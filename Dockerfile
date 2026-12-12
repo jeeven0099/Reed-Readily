@@ -27,10 +27,11 @@ RUN pip install torch==2.15.0 --index-url https://download.pytorch.org/whl/cpu \
 USER user
 ENV HOME=/home/user HF_HOME=/home/user/.cache/huggingface
 
-# Bake in the search model (about 1.3 GB) so a cold start does not download it.
+# Bake in the search model (about 1.3 GB) so a cold start does not download it. The app loads
+# it from this copy without network calls (build_index.load_model). The network stays on for
+# saving Alex's work to a private dataset (readily/persist.py).
 # Must be build_index.MODEL (tests/test_index_inputs.py checks this line).
 RUN python -c "from sentence_transformers import SentenceTransformer; SentenceTransformer('BAAI/bge-large-en-v1.5', device='cpu')"
-ENV HF_HUB_OFFLINE=1
 
 COPY --chown=user:user . .
 

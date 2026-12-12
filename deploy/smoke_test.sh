@@ -19,6 +19,10 @@ for path in /api/guides /api/questionnaires /api/policies /api/journal /static/a
   echo "ok   $path"
 done
 
+# Saving to a private dataset is off here (READILY_SYNC_REPO is not set), and the health check says so.
+curl -sf "$URL/api/health" | grep -q '"state":"off"' || { echo "FAIL: /api/health"; exit 1; }
+echo "ok   /api/health (saving off)"
+
 # No passcode is set in this container, so paid and saving actions must be refused.
 code=$(curl -s -o /dev/null -w "%{http_code}" -X POST "$URL/api/unlock" \
        -H "content-type: application/json" -d '{"passcode": "guess"}')
@@ -26,7 +30,8 @@ code=$(curl -s -o /dev/null -w "%{http_code}" -X POST "$URL/api/unlock" \
 echo "ok   paid actions locked without a passcode"
 
 # Search: the baked-in model and the committed index must load on Linux and find the right policy.
-docker exec -i readily-smoke python - <<'EOF'
+# HF_ENDPOINT points nowhere, so this only passes if the model loads from the image, not the network.
+docker exec -i -e HF_ENDPOINT=http://127.0.0.1:9 readily-smoke python - <<'EOF'
 import sys
 sys.path.insert(0, "readily")
 from search import Searcher

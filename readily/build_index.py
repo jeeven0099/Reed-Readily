@@ -67,7 +67,10 @@ def load_model():
     except ImportError:
         pass
     from sentence_transformers import SentenceTransformer
-    return SentenceTransformer(MODEL, device="cpu")
+    try:  # the copy already on disk (baked into the Docker image): no network call at start
+        return SentenceTransformer(MODEL, device="cpu", local_files_only=True)
+    except Exception:  # first run on a new machine: download it once (~1.3 GB)
+        return SentenceTransformer(MODEL, device="cpu")
 
 
 def embed(model, texts: list[str], parts: Path, tag: str) -> np.ndarray:
