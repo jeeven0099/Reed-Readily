@@ -44,7 +44,9 @@ def read_jsonl(p: Path) -> list[dict]:
 
 
 def sha(p: Path) -> str:
-    return hashlib.sha256(p.read_bytes()).hexdigest()[:16]
+    """Hash of a text input. Line endings are ignored, so a Windows checkout (CRLF) and a
+    Linux one (LF, as git stores it) give the same hash and the index is not taken as stale."""
+    return hashlib.sha256(p.read_bytes().replace(b"\r\n", b"\n")).hexdigest()[:16]
 
 
 def policy_summary(p: dict) -> str:
