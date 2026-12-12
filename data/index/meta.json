@@ -9,11 +9,15 @@
     "chunks.jsonl": "a49e52435a63e63a",
     "policies.jsonl": "b74e7f3738845d23"
   },
+  "definitions_in_search": {
+    "on": false,
+    "left_out": []
+  },
   "chunk_tokens": {
     "median": 99,
     "max": 409,
     "over_limit": 0
   },
-  "built": "2026-12-11 12:41:48",
-  "seconds": 618
+  "built": "2026-12-12 09:35:56",
+  "seconds": 80
 }
