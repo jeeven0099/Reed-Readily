@@ -1,0 +1,2642 @@
+{
+ "AA.1000": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [
+   "no POLICY/PROCEDURE section"
+  ],
+  "body_words": 0,
+  "chunk_words": 0,
+  "coverage": null
+ },
+ "AA.1207a": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 1735,
+  "chunk_words": 1731,
+  "coverage": 0.998
+ },
+ "AA.1207b": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 995,
+  "chunk_words": 1042,
+  "coverage": 1.047
+ },
+ "AA.1207c": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 929,
+  "chunk_words": 979,
+  "coverage": 1.054
+ },
+ "AA.1208": {
+  "rejected_markers": [
+   "p3: (b)(2) that gift certificates of less than ten dollars ($10) may be re"
+  ],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 1535,
+  "chunk_words": 1522,
+  "coverage": 0.992
+ },
+ "AA.1219a": {
+  "rejected_markers": [
+   "p2: a. The three (3) year term shall coincide with CalOptima Health’s fisc",
+   "p2: b. Effective July 1, 2023, staggered nominations shall occur at a rate",
+   "p5: O. CalOptima Health’s Board shall review and have final approval for a",
+   "p6: P. MAC members shall attend all regularly scheduled meetings unless th"
+  ],
+  "misaligned_markers": [],
+  "duplicate_labels": [
+   "II.H.3",
+   "II.H.1",
+   "II.H.2"
+  ],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 2478,
+  "chunk_words": 2462,
+  "coverage": 0.994
+ },
+ "AA.1219b": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 1796,
+  "chunk_words": 1783,
+  "coverage": 0.993
+ },
+ "AA.1220": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 890,
+  "chunk_words": 889,
+  "coverage": 0.999
+ },
+ "AA.1251": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 1557,
+  "chunk_words": 1548,
+  "coverage": 0.994
+ },
+ "AA.1270": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 931,
+  "chunk_words": 914,
+  "coverage": 0.982
+ },
+ "AA.1271": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 2447,
+  "chunk_words": 2429,
+  "coverage": 0.993
+ },
+ "AA.1275": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 648,
+  "chunk_words": 646,
+  "coverage": 0.997
+ },
+ "DD.2001": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 1233,
+  "chunk_words": 1222,
+  "coverage": 0.991
+ },
+ "DD.2002": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 3690,
+  "chunk_words": 3650,
+  "coverage": 0.989
+ },
+ "DD.2003": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 618,
+  "chunk_words": 617,
+  "coverage": 0.998
+ },
+ "DD.2004": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 511,
+  "chunk_words": 511,
+  "coverage": 1.0
+ },
+ "DD.2005": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 2046,
+  "chunk_words": 2035,
+  "coverage": 0.995
+ },
+ "DD.2006": {
+  "rejected_markers": [
+   "p4: 3. CalOptima Health shall transition the Member to the Member’s previo",
+   "p5: 4. The Member’s Health Network shall be responsible for all Covered Se",
+   "p5: II.C, of this Policy, CalOptima Health shall transition the Member to "
+  ],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 2349,
+  "chunk_words": 2345,
+  "coverage": 0.998
+ },
+ "DD.2006b": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 1684,
+  "chunk_words": 1671,
+  "coverage": 0.992
+ },
+ "DD.2008": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 2182,
+  "chunk_words": 2163,
+  "coverage": 0.991
+ },
+ "DD.2012": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 2398,
+  "chunk_words": 2388,
+  "coverage": 0.996
+ },
+ "DD.2013": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 1451,
+  "chunk_words": 1448,
+  "coverage": 0.998
+ },
+ "DD.2014": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 2159,
+  "chunk_words": 2113,
+  "coverage": 0.979
+ },
+ "EE.1101": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 5183,
+  "chunk_words": 5289,
+  "coverage": 1.02
+ },
+ "EE.1103": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 3063,
+  "chunk_words": 3037,
+  "coverage": 0.992
+ },
+ "EE.1106": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 1404,
+  "chunk_words": 1399,
+  "coverage": 0.996
+ },
+ "EE.1111": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 1547,
+  "chunk_words": 1540,
+  "coverage": 0.995
+ },
+ "EE.1112": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 1233,
+  "chunk_words": 1227,
+  "coverage": 0.995
+ },
+ "EE.1116": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 828,
+  "chunk_words": 820,
+  "coverage": 0.99
+ },
+ "EE.1119": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 1217,
+  "chunk_words": 1194,
+  "coverage": 0.981
+ },
+ "EE.1124": {
+  "rejected_markers": [
+   "p2: c. Rejected records: Utilizes all files submitted during the measureme",
+   "p3: d. Encounter timeliness analysis: Utilizes all files submitted during "
+  ],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 733,
+  "chunk_words": 722,
+  "coverage": 0.985
+ },
+ "EE.1135": {
+  "rejected_markers": [
+   "p2: II.B, and III.B, of this Policy."
+  ],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 1195,
+  "chunk_words": 1188,
+  "coverage": 0.994
+ },
+ "EE.1141": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 1974,
+  "chunk_words": 1961,
+  "coverage": 0.993
+ },
+ "EE.1144": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [
+   "III.G.3"
+  ],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 1991,
+  "chunk_words": 1947,
+  "coverage": 0.978
+ },
+ "EE.1145": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 1404,
+  "chunk_words": 1385,
+  "coverage": 0.986
+ },
+ "FF.1001": {
+  "rejected_markers": [
+   "p3: (IS) Department shall post a Member-level detail report to CalOptima H"
+  ],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 1928,
+  "chunk_words": 1900,
+  "coverage": 0.985
+ },
+ "FF.1002": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 696,
+  "chunk_words": 684,
+  "coverage": 0.983
+ },
+ "FF.1003": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [
+   "III.O"
+  ],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 6806,
+  "chunk_words": 6778,
+  "coverage": 0.996
+ },
+ "FF.1004": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 1543,
+  "chunk_words": 1537,
+  "coverage": 0.996
+ },
+ "FF.1005a": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 378,
+  "chunk_words": 367,
+  "coverage": 0.971
+ },
+ "FF.1005c": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 853,
+  "chunk_words": 853,
+  "coverage": 1.0
+ },
+ "FF.1006": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 838,
+  "chunk_words": 838,
+  "coverage": 1.0
+ },
+ "FF.1007": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 1852,
+  "chunk_words": 1837,
+  "coverage": 0.992
+ },
+ "FF.1009": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 1041,
+  "chunk_words": 1028,
+  "coverage": 0.988
+ },
+ "FF.1010": {
+  "rejected_markers": [
+   "p6: 15. Such settlement shall be considered final."
+  ],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 3220,
+  "chunk_words": 3192,
+  "coverage": 0.991
+ },
+ "FF.1014": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 3443,
+  "chunk_words": 3435,
+  "coverage": 0.998
+ },
+ "FF.2001": {
+  "rejected_markers": [
+   "p5: a. Send the Provider a notice of denial via a remittance advice, withi",
+   "p5: b. Forward the claim to the appropriate Health Network, within ten (10"
+  ],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 3657,
+  "chunk_words": 3621,
+  "coverage": 0.99
+ },
+ "FF.2003": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 3820,
+  "chunk_words": 3795,
+  "coverage": 0.993
+ },
+ "FF.2004": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 449,
+  "chunk_words": 449,
+  "coverage": 1.0
+ },
+ "FF.2005": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 867,
+  "chunk_words": 867,
+  "coverage": 1.0
+ },
+ "FF.2007": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 1706,
+  "chunk_words": 1696,
+  "coverage": 0.994
+ },
+ "FF.2011": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 5002,
+  "chunk_words": 4948,
+  "coverage": 0.989
+ },
+ "FF.2012": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [
+   "III.A.2.b",
+   "III.A.2.c"
+  ],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 3687,
+  "chunk_words": 3656,
+  "coverage": 0.992
+ },
+ "FF.3001": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 1466,
+  "chunk_words": 1443,
+  "coverage": 0.984
+ },
+ "FF.3002": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 1704,
+  "chunk_words": 1693,
+  "coverage": 0.994
+ },
+ "FF.3003": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 970,
+  "chunk_words": 962,
+  "coverage": 0.992
+ },
+ "FF.4000": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 1,
+  "warnings": [],
+  "body_words": 3598,
+  "chunk_words": 3612,
+  "coverage": 1.004
+ },
+ "FF.4002": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 514,
+  "chunk_words": 514,
+  "coverage": 1.0
+ },
+ "GA.7110": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 2479,
+  "chunk_words": 2451,
+  "coverage": 0.989
+ },
+ "GA.7111": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 1931,
+  "chunk_words": 1886,
+  "coverage": 0.977
+ },
+ "GG.1100": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 2388,
+  "chunk_words": 2368,
+  "coverage": 0.992
+ },
+ "GG.1101": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 2642,
+  "chunk_words": 2630,
+  "coverage": 0.995
+ },
+ "GG.1102": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 1561,
+  "chunk_words": 1542,
+  "coverage": 0.988
+ },
+ "GG.1103": {
+  "rejected_markers": [
+   "p4: d. CalOptima Health and its Health Networks shall coordinate care for "
+  ],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 2559,
+  "chunk_words": 2535,
+  "coverage": 0.991
+ },
+ "GG.1105": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 1662,
+  "chunk_words": 1647,
+  "coverage": 0.991
+ },
+ "GG.1107": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 452,
+  "chunk_words": 452,
+  "coverage": 1.0
+ },
+ "GG.1109": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 910,
+  "chunk_words": 898,
+  "coverage": 0.987
+ },
+ "GG.1110": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 2638,
+  "chunk_words": 2607,
+  "coverage": 0.988
+ },
+ "GG.1111": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 416,
+  "chunk_words": 416,
+  "coverage": 1.0
+ },
+ "GG.1112": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 964,
+  "chunk_words": 964,
+  "coverage": 1.0
+ },
+ "GG.1113": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 651,
+  "chunk_words": 645,
+  "coverage": 0.991
+ },
+ "GG.1114": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 667,
+  "chunk_words": 663,
+  "coverage": 0.994
+ },
+ "GG.1116": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 1468,
+  "chunk_words": 1467,
+  "coverage": 0.999
+ },
+ "GG.1118": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 1689,
+  "chunk_words": 1689,
+  "coverage": 1.0
+ },
+ "GG.1119": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 273,
+  "chunk_words": 272,
+  "coverage": 0.996
+ },
+ "GG.1120": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 267,
+  "chunk_words": 266,
+  "coverage": 0.996
+ },
+ "GG.1121": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 2627,
+  "chunk_words": 2611,
+  "coverage": 0.994
+ },
+ "GG.1122": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 256,
+  "chunk_words": 256,
+  "coverage": 1.0
+ },
+ "GG.1125": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 979,
+  "chunk_words": 973,
+  "coverage": 0.994
+ },
+ "GG.1128": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 1151,
+  "chunk_words": 1146,
+  "coverage": 0.996
+ },
+ "GG.1130": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 5464,
+  "chunk_words": 5415,
+  "coverage": 0.991
+ },
+ "GG.1132": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 1052,
+  "chunk_words": 1041,
+  "coverage": 0.99
+ },
+ "GG.1201": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 1801,
+  "chunk_words": 1789,
+  "coverage": 0.993
+ },
+ "GG.1204": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 624,
+  "chunk_words": 624,
+  "coverage": 1.0
+ },
+ "GG.1205": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 922,
+  "chunk_words": 920,
+  "coverage": 0.998
+ },
+ "GG.1206": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 1599,
+  "chunk_words": 1594,
+  "coverage": 0.997
+ },
+ "GG.1211": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 776,
+  "chunk_words": 775,
+  "coverage": 0.999
+ },
+ "GG.1213": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 3244,
+  "chunk_words": 3209,
+  "coverage": 0.989
+ },
+ "GG.1301": {
+  "rejected_markers": [
+   "p7: DD) Waiver; and"
+  ],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 3819,
+  "chunk_words": 3797,
+  "coverage": 0.994
+ },
+ "GG.1302a": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 611,
+  "chunk_words": 610,
+  "coverage": 0.998
+ },
+ "GG.1304": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 2732,
+  "chunk_words": 2729,
+  "coverage": 0.999
+ },
+ "GG.1308": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 285,
+  "chunk_words": 285,
+  "coverage": 1.0
+ },
+ "GG.1312": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 316,
+  "chunk_words": 316,
+  "coverage": 1.0
+ },
+ "GG.1313": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 2066,
+  "chunk_words": 2054,
+  "coverage": 0.994
+ },
+ "GG.1317": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 1010,
+  "chunk_words": 1010,
+  "coverage": 1.0
+ },
+ "GG.1318": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 498,
+  "chunk_words": 498,
+  "coverage": 1.0
+ },
+ "GG.1320": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 463,
+  "chunk_words": 463,
+  "coverage": 1.0
+ },
+ "GG.1321": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 931,
+  "chunk_words": 930,
+  "coverage": 0.999
+ },
+ "GG.1323": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 1049,
+  "chunk_words": 1039,
+  "coverage": 0.99
+ },
+ "GG.1324": {
+  "rejected_markers": [],
+  "misaligned_markers": [
+   "p6: 2. CalOptima Health or a Health Network is not req (x 103 vs 113)"
+  ],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 2254,
+  "chunk_words": 2227,
+  "coverage": 0.988
+ },
+ "GG.1325": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [
+   "II.I"
+  ],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 6102,
+  "chunk_words": 6043,
+  "coverage": 0.99
+ },
+ "GG.1330": {
+  "rejected_markers": [
+   "p8: 2. CalOptima Health or a Health Network shall ensure ongoing Care Coor"
+  ],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 5183,
+  "chunk_words": 5129,
+  "coverage": 0.99
+ },
+ "GG.1352": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 846,
+  "chunk_words": 846,
+  "coverage": 1.0
+ },
+ "GG.1353": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 2966,
+  "chunk_words": 2924,
+  "coverage": 0.986
+ },
+ "GG.1354": {
+  "rejected_markers": [],
+  "misaligned_markers": [
+   "p16: F. CalOptima Health shall accept referrals by facs (x 99 vs 91)"
+  ],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 5550,
+  "chunk_words": 5526,
+  "coverage": 0.996
+ },
+ "GG.1355": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 6898,
+  "chunk_words": 6827,
+  "coverage": 0.99
+ },
+ "GG.1356": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 2702,
+  "chunk_words": 2681,
+  "coverage": 0.992
+ },
+ "GG.1357": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 1932,
+  "chunk_words": 1914,
+  "coverage": 0.991
+ },
+ "GG.1401": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 2085,
+  "chunk_words": 2082,
+  "coverage": 0.999
+ },
+ "GG.1407": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 914,
+  "chunk_words": 912,
+  "coverage": 0.998
+ },
+ "GG.1409": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 568,
+  "chunk_words": 568,
+  "coverage": 1.0
+ },
+ "GG.1422": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 514,
+  "chunk_words": 507,
+  "coverage": 0.986
+ },
+ "GG.1428": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 1353,
+  "chunk_words": 1352,
+  "coverage": 0.999
+ },
+ "GG.1500": {
+  "rejected_markers": [],
+  "misaligned_markers": [
+   "p5: D. Prior Authorization Request (x 85 vs 94)",
+   "p7: E. Retrospective Authorization (x 85 vs 94)",
+   "p8: F. A Provider or Practitioner may request to modif (x 85 vs 94)",
+   "p8: G. CalOptima Health shall process a request for au (x 85 vs 94)",
+   "p8: H. CalOptima Health shall process a request for au (x 85 vs 94)",
+   "p8: I. Services Excluded from the Prior Authorization  (x 85 vs 94)"
+  ],
+  "duplicate_labels": [
+   "II.C"
+  ],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 2558,
+  "chunk_words": 2537,
+  "coverage": 0.992
+ },
+ "GG.1501": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 397,
+  "chunk_words": 397,
+  "coverage": 1.0
+ },
+ "GG.1502": {
+  "rejected_markers": [
+   "p3: K. CalOptima Health or a Health Network shall consider DME to be purch",
+   "p4: L. CalOptima Health or a Health Network shall be responsible for autho",
+   "p5: (UM) Department, or a Health Network."
+  ],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 2671,
+  "chunk_words": 2655,
+  "coverage": 0.994
+ },
+ "GG.1503": {
+  "rejected_markers": [
+   "p1: II.C of this policy. CalOptima Health and its Health Networks shall be"
+  ],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 3473,
+  "chunk_words": 3518,
+  "coverage": 1.013
+ },
+ "GG.1504": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 1817,
+  "chunk_words": 1803,
+  "coverage": 0.992
+ },
+ "GG.1505": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [
+   "II.I.13",
+   "II.I"
+  ],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 5040,
+  "chunk_words": 4984,
+  "coverage": 0.989
+ },
+ "GG.1506": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 223,
+  "chunk_words": 223,
+  "coverage": 1.0
+ },
+ "GG.1507": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 2092,
+  "chunk_words": 2072,
+  "coverage": 0.99
+ },
+ "GG.1508": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 5719,
+  "chunk_words": 5625,
+  "coverage": 0.984
+ },
+ "GG.1510": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [
+   "II.Y"
+  ],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 5114,
+  "chunk_words": 5074,
+  "coverage": 0.992
+ },
+ "GG.1513": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 638,
+  "chunk_words": 638,
+  "coverage": 1.0
+ },
+ "GG.1515": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 789,
+  "chunk_words": 788,
+  "coverage": 0.999
+ },
+ "GG.1516": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 661,
+  "chunk_words": 660,
+  "coverage": 0.998
+ },
+ "GG.1517": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 1604,
+  "chunk_words": 1597,
+  "coverage": 0.996
+ },
+ "GG.1531": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 3357,
+  "chunk_words": 3332,
+  "coverage": 0.993
+ },
+ "GG.1532": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 881,
+  "chunk_words": 871,
+  "coverage": 0.989
+ },
+ "GG.1535": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 1358,
+  "chunk_words": 1357,
+  "coverage": 0.999
+ },
+ "GG.1538": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 1007,
+  "chunk_words": 1007,
+  "coverage": 1.0
+ },
+ "GG.1539": {
+  "rejected_markers": [],
+  "misaligned_markers": [
+   "p3: B. Authorization for Out-of-Area Covered Services: (x 85 vs 94)",
+   "p4: C. Authorization for Out-of-Network Covered Servic (x 85 vs 94)",
+   "p5: D. Authorization for Out-of-State Providers (x 85 vs 94)",
+   "p5: E. Establishing an LOA with an Out-of-Network prov (x 85 vs 94)"
+  ],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 1829,
+  "chunk_words": 1810,
+  "coverage": 0.99
+ },
+ "GG.1541": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 1176,
+  "chunk_words": 1157,
+  "coverage": 0.984
+ },
+ "GG.1546": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 521,
+  "chunk_words": 521,
+  "coverage": 1.0
+ },
+ "GG.1547": {
+  "rejected_markers": [
+   "p5: D. CalOptima Health shall maintain a record of authorizations for Main"
+  ],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 1917,
+  "chunk_words": 1907,
+  "coverage": 0.995
+ },
+ "GG.1548": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [
+   "III.B.5"
+  ],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 2610,
+  "chunk_words": 2591,
+  "coverage": 0.993
+ },
+ "GG.1549": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 549,
+  "chunk_words": 549,
+  "coverage": 1.0
+ },
+ "GG.1550": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 2293,
+  "chunk_words": 2275,
+  "coverage": 0.992
+ },
+ "GG.1600": {
+  "rejected_markers": [
+   "p8: D. Mandatory Providers"
+  ],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 9912,
+  "chunk_words": 9801,
+  "coverage": 0.989
+ },
+ "GG.1602": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 1768,
+  "chunk_words": 1757,
+  "coverage": 0.994
+ },
+ "GG.1603": {
+  "rejected_markers": [
+   "p8: xi. Annual Cognitive Health Assessment:"
+  ],
+  "misaligned_markers": [],
+  "duplicate_labels": [
+   "III.C.6.a"
+  ],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 2605,
+  "chunk_words": 2548,
+  "coverage": 0.978
+ },
+ "GG.1605": {
+  "rejected_markers": [
+   "p9: III.B of this Policy."
+  ],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 3571,
+  "chunk_words": 3532,
+  "coverage": 0.989
+ },
+ "GG.1607": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 1040,
+  "chunk_words": 1029,
+  "coverage": 0.989
+ },
+ "GG.1608": {
+  "rejected_markers": [
+   "p6: 2. Medical Record selection",
+   "p17: (RN) or physician."
+  ],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 7503,
+  "chunk_words": 7574,
+  "coverage": 1.009
+ },
+ "GG.1611": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 1330,
+  "chunk_words": 1345,
+  "coverage": 1.011
+ },
+ "GG.1613": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [
+   "III.E"
+  ],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 2081,
+  "chunk_words": 2053,
+  "coverage": 0.987
+ },
+ "GG.1615": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 2745,
+  "chunk_words": 2699,
+  "coverage": 0.983
+ },
+ "GG.1616": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 3988,
+  "chunk_words": 3972,
+  "coverage": 0.996
+ },
+ "GG.1617": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 1487,
+  "chunk_words": 1474,
+  "coverage": 0.991
+ },
+ "GG.1618": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 1133,
+  "chunk_words": 1163,
+  "coverage": 1.026
+ },
+ "GG.1619": {
+  "rejected_markers": [
+   "p12: III.G of this Policy."
+  ],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 4772,
+  "chunk_words": 4725,
+  "coverage": 0.99
+ },
+ "GG.1620": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 1085,
+  "chunk_words": 1071,
+  "coverage": 0.987
+ },
+ "GG.1621": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 774,
+  "chunk_words": 774,
+  "coverage": 1.0
+ },
+ "GG.1628": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 467,
+  "chunk_words": 467,
+  "coverage": 1.0
+ },
+ "GG.1629": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 1850,
+  "chunk_words": 1847,
+  "coverage": 0.998
+ },
+ "GG.1630": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 402,
+  "chunk_words": 402,
+  "coverage": 1.0
+ },
+ "GG.1633": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 671,
+  "chunk_words": 671,
+  "coverage": 1.0
+ },
+ "GG.1634": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 1918,
+  "chunk_words": 1914,
+  "coverage": 0.998
+ },
+ "GG.1637": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 765,
+  "chunk_words": 765,
+  "coverage": 1.0
+ },
+ "GG.1639": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 713,
+  "chunk_words": 712,
+  "coverage": 0.999
+ },
+ "GG.1643": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 678,
+  "chunk_words": 677,
+  "coverage": 0.999
+ },
+ "GG.1645": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 337,
+  "chunk_words": 337,
+  "coverage": 1.0
+ },
+ "GG.1650": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [
+   "III.D"
+  ],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 7041,
+  "chunk_words": 7021,
+  "coverage": 0.997
+ },
+ "GG.1651": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [
+   "III.C"
+  ],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 5163,
+  "chunk_words": 5142,
+  "coverage": 0.996
+ },
+ "GG.1652": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 3896,
+  "chunk_words": 3856,
+  "coverage": 0.99
+ },
+ "GG.1655": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 689,
+  "chunk_words": 688,
+  "coverage": 0.999
+ },
+ "GG.1656": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 1381,
+  "chunk_words": 1362,
+  "coverage": 0.986
+ },
+ "GG.1657": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 2113,
+  "chunk_words": 2042,
+  "coverage": 0.966
+ },
+ "GG.1658": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 1404,
+  "chunk_words": 1388,
+  "coverage": 0.989
+ },
+ "GG.1659": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 2358,
+  "chunk_words": 2349,
+  "coverage": 0.996
+ },
+ "GG.1660": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 839,
+  "chunk_words": 839,
+  "coverage": 1.0
+ },
+ "GG.1661": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 1143,
+  "chunk_words": 1131,
+  "coverage": 0.99
+ },
+ "GG.1665": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 2789,
+  "chunk_words": 2755,
+  "coverage": 0.988
+ },
+ "GG.1666": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 1788,
+  "chunk_words": 1775,
+  "coverage": 0.993
+ },
+ "GG.1667": {
+  "rejected_markers": [
+   "p11: b. By January 1, 2025, CalOptima Health will coordinate warm handoffs "
+  ],
+  "misaligned_markers": [],
+  "duplicate_labels": [
+   "III.F.2.i"
+  ],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 2923,
+  "chunk_words": 2861,
+  "coverage": 0.979
+ },
+ "GG.1668": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 1002,
+  "chunk_words": 1002,
+  "coverage": 1.0
+ },
+ "GG.1701": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 1848,
+  "chunk_words": 1831,
+  "coverage": 0.991
+ },
+ "GG.1704": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 1670,
+  "chunk_words": 1664,
+  "coverage": 0.996
+ },
+ "GG.1706": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 453,
+  "chunk_words": 453,
+  "coverage": 1.0
+ },
+ "GG.1707": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 2035,
+  "chunk_words": 2025,
+  "coverage": 0.995
+ },
+ "GG.1713": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 1153,
+  "chunk_words": 1152,
+  "coverage": 0.999
+ },
+ "GG.1717": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 1488,
+  "chunk_words": 1473,
+  "coverage": 0.99
+ },
+ "GG.1800": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 2574,
+  "chunk_words": 2555,
+  "coverage": 0.993
+ },
+ "GG.1802": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [
+   "II.I.3",
+   "III.E"
+  ],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 2303,
+  "chunk_words": 2290,
+  "coverage": 0.994
+ },
+ "GG.1803": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 3418,
+  "chunk_words": 3412,
+  "coverage": 0.998
+ },
+ "GG.1804": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [
+   "III.H"
+  ],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 2116,
+  "chunk_words": 2097,
+  "coverage": 0.991
+ },
+ "GG.1805": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [
+   "II.B.1"
+  ],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 1294,
+  "chunk_words": 1286,
+  "coverage": 0.994
+ },
+ "GG.1806": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 2893,
+  "chunk_words": 2931,
+  "coverage": 1.013
+ },
+ "GG.1808": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 509,
+  "chunk_words": 509,
+  "coverage": 1.0
+ },
+ "GG.1809": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 535,
+  "chunk_words": 535,
+  "coverage": 1.0
+ },
+ "GG.1810": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 1201,
+  "chunk_words": 1201,
+  "coverage": 1.0
+ },
+ "GG.1811": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 919,
+  "chunk_words": 918,
+  "coverage": 0.999
+ },
+ "GG.1814": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 509,
+  "chunk_words": 509,
+  "coverage": 1.0
+ },
+ "GG.1815": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 322,
+  "chunk_words": 322,
+  "coverage": 1.0
+ },
+ "GG.1816": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 801,
+  "chunk_words": 800,
+  "coverage": 0.999
+ },
+ "GG.1822": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 1589,
+  "chunk_words": 1568,
+  "coverage": 0.987
+ },
+ "GG.1826": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 849,
+  "chunk_words": 846,
+  "coverage": 0.996
+ },
+ "GG.1828": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 1317,
+  "chunk_words": 1315,
+  "coverage": 0.998
+ },
+ "GG.1829": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 758,
+  "chunk_words": 758,
+  "coverage": 1.0
+ },
+ "GG.1830": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [
+   "II.C"
+  ],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 1742,
+  "chunk_words": 1737,
+  "coverage": 0.997
+ },
+ "GG.1831": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 1853,
+  "chunk_words": 1849,
+  "coverage": 0.998
+ },
+ "GG.1832": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 1621,
+  "chunk_words": 1619,
+  "coverage": 0.999
+ },
+ "GG.1834": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 1085,
+  "chunk_words": 1079,
+  "coverage": 0.994
+ },
+ "GG.1900": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 6278,
+  "chunk_words": 6195,
+  "coverage": 0.987
+ },
+ "HH.1101": {
+  "rejected_markers": [
+   "p5: a. Resolution of Complaints submitted by Provider to CalOptima Health",
+   "p6: b. Implementation of Resolution by CalOptima Health"
+  ],
+  "misaligned_markers": [],
+  "duplicate_labels": [
+   "III.B.4.i",
+   "III.B.4.ii"
+  ],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 3214,
+  "chunk_words": 3178,
+  "coverage": 0.989
+ },
+ "HH.1102": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 3121,
+  "chunk_words": 3097,
+  "coverage": 0.992
+ },
+ "HH.1104": {
+  "rejected_markers": [
+   "p5: E. The written record of Discrimination Grievances shall be reviewed p",
+   "p5: F. CalOptima Health GARS shall present to the Quality Improvement Heal"
+  ],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 1514,
+  "chunk_words": 1511,
+  "coverage": 0.998
+ },
+ "HH.1105": {
+  "rejected_markers": [
+   "p6: 7. CalOptima Health shall implement a Service Verification Survey proc"
+  ],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 1840,
+  "chunk_words": 2172,
+  "coverage": 1.18
+ },
+ "HH.1106": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 463,
+  "chunk_words": 462,
+  "coverage": 0.998
+ },
+ "HH.1107": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 1945,
+  "chunk_words": 1934,
+  "coverage": 0.994
+ },
+ "HH.1108": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 2720,
+  "chunk_words": 2704,
+  "coverage": 0.994
+ },
+ "HH.1109": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 460,
+  "chunk_words": 459,
+  "coverage": 0.998
+ },
+ "HH.2002": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 1481,
+  "chunk_words": 1466,
+  "coverage": 0.99
+ },
+ "HH.2003": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 1094,
+  "chunk_words": 1075,
+  "coverage": 0.983
+ },
+ "HH.2005": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 1876,
+  "chunk_words": 1845,
+  "coverage": 0.983
+ },
+ "HH.2007": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 1198,
+  "chunk_words": 1179,
+  "coverage": 0.984
+ },
+ "HH.2014": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 510,
+  "chunk_words": 510,
+  "coverage": 1.0
+ },
+ "HH.2015": {
+  "rejected_markers": [
+   "p7: III.G of this Policy."
+  ],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 3563,
+  "chunk_words": 3523,
+  "coverage": 0.989
+ },
+ "HH.2018": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 1138,
+  "chunk_words": 1135,
+  "coverage": 0.997
+ },
+ "HH.2019": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 1021,
+  "chunk_words": 1014,
+  "coverage": 0.993
+ },
+ "HH.2020": {
+  "rejected_markers": [],
+  "misaligned_markers": [
+   "p5: 10. The Chief Compliance Officer or Designee shall (x 107 vs 116)"
+  ],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 1997,
+  "chunk_words": 1981,
+  "coverage": 0.992
+ },
+ "HH.2021": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 2755,
+  "chunk_words": 2746,
+  "coverage": 0.997
+ },
+ "HH.2022": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 743,
+  "chunk_words": 743,
+  "coverage": 1.0
+ },
+ "HH.2023": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 1273,
+  "chunk_words": 1272,
+  "coverage": 0.999
+ },
+ "HH.2025": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 1588,
+  "chunk_words": 1569,
+  "coverage": 0.988
+ },
+ "HH.2027": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 711,
+  "chunk_words": 709,
+  "coverage": 0.997
+ },
+ "HH.2028": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 1040,
+  "chunk_words": 1023,
+  "coverage": 0.984
+ },
+ "HH.3000": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 1409,
+  "chunk_words": 1407,
+  "coverage": 0.999
+ },
+ "HH.3001": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 2426,
+  "chunk_words": 2402,
+  "coverage": 0.99
+ },
+ "HH.3002": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 1612,
+  "chunk_words": 1588,
+  "coverage": 0.985
+ },
+ "HH.3003": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [
+   "III.D.3"
+  ],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 1224,
+  "chunk_words": 1211,
+  "coverage": 0.989
+ },
+ "HH.3004": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 1020,
+  "chunk_words": 1014,
+  "coverage": 0.994
+ },
+ "HH.3005": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 1094,
+  "chunk_words": 1094,
+  "coverage": 1.0
+ },
+ "HH.3006": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 657,
+  "chunk_words": 657,
+  "coverage": 1.0
+ },
+ "HH.3007": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 695,
+  "chunk_words": 687,
+  "coverage": 0.988
+ },
+ "HH.3008": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 610,
+  "chunk_words": 650,
+  "coverage": 1.066
+ },
+ "HH.3009": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 480,
+  "chunk_words": 489,
+  "coverage": 1.019
+ },
+ "HH.3010": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 1898,
+  "chunk_words": 1881,
+  "coverage": 0.991
+ },
+ "HH.3011": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 819,
+  "chunk_words": 818,
+  "coverage": 0.999
+ },
+ "HH.3012": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 747,
+  "chunk_words": 747,
+  "coverage": 1.0
+ },
+ "HH.3014": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 428,
+  "chunk_words": 427,
+  "coverage": 0.998
+ },
+ "HH.3015": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 1091,
+  "chunk_words": 1090,
+  "coverage": 0.999
+ },
+ "HH.3016": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 565,
+  "chunk_words": 562,
+  "coverage": 0.995
+ },
+ "HH.3019": {
+  "rejected_markers": [
+   "p3: 3. Re-identification of information"
+  ],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 725,
+  "chunk_words": 720,
+  "coverage": 0.993
+ },
+ "HH.3020": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 2094,
+  "chunk_words": 2078,
+  "coverage": 0.992
+ },
+ "HH.3022": {
+  "rejected_markers": [
+   "p2: 2) and 164.504 (e)(1-2), which shall include, but not be limited to, t"
+  ],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 1369,
+  "chunk_words": 1357,
+  "coverage": 0.991
+ },
+ "HH.3023": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 909,
+  "chunk_words": 909,
+  "coverage": 1.0
+ },
+ "HH.3024": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 1460,
+  "chunk_words": 1449,
+  "coverage": 0.992
+ },
+ "HH.4001": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 662,
+  "chunk_words": 650,
+  "coverage": 0.982
+ },
+ "HH.5000": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 1200,
+  "chunk_words": 1193,
+  "coverage": 0.994
+ },
+ "HH.5004": {
+  "rejected_markers": [],
+  "misaligned_markers": [],
+  "duplicate_labels": [],
+  "long_clauses": 0,
+  "warnings": [],
+  "body_words": 550,
+  "chunk_words": 550,
+  "coverage": 1.0
+ }
+}
