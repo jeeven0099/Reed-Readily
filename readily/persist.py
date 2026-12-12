@@ -84,3 +84,16 @@ def start(data: Path) -> dict:
     STATUS.update(state="on", error=None)
     _log(f"saving changes every {EVERY_MIN} min")
     return STATUS
+
+
+def flush(timeout: float = 20) -> None:
+    """Save now, because the site is stopping (a deploy or restart): work finished since the last
+    save is then not lost. The answer being worked on at that moment is, so a run is resumed by
+    answering again; finished answers are skipped."""
+    if _saver is None:
+        return
+    try:
+        _saver.trigger().result(timeout=timeout)
+        _log("saved before stopping")
+    except Exception as e:
+        _log(f"could not save before stopping - {type(e).__name__}: {e}")

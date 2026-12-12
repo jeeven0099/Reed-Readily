@@ -67,7 +67,7 @@ jobs:
     needs: image
     if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request' && vars.HF_SPACE != ''
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 110
     concurrency:
       group: deploy
       cancel-in-progress: false
@@ -85,6 +85,18 @@ jobs:
           cat deploy/space_header.md README.md > _space/README.md
           cp deploy/space.gitattributes _space/.gitattributes
           rm -rf _space/.github _space/tests
+      - name: Wait until Reed is not running a job (the restart would stop it)
+        env:
+          HF_SPACE: ${{ vars.HF_SPACE }}
+        run: |
+          site="https://$(echo "$HF_SPACE" | tr 'A-Z' 'a-z' | tr '/_.' '---').hf.space"
+          for i in $(seq 1 90); do
+            running=$(curl -sf --max-time 20 "$site/api/jobs" | python -c "import sys, json; print(next((j['label'] for j in json.load(sys.stdin) if j.get('status') == 'running'), ''))" 2>/dev/null || true)
+            if [ -z "$running" ]; then echo "No job running; deploying."; exit 0; fi
+            echo "Waiting for: $running"
+            sleep 60
+          done
+          echo "::warning::A job was still running after 90 minutes; deploying anyway."
       - name: Upload (the Space then rebuilds and restarts)
         env:
           HF_TOKEN: ${{ secrets.HF_TOKEN }}

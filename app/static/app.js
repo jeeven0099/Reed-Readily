@@ -702,7 +702,14 @@ function watchJob(job, onDone) {
   const bar = $("#jobbar");
   bar.hidden = false; bar.classList.remove("failed");
   const tick = async () => {
-    const j = await fetch(`/api/jobs/${job.id}`).then((r) => r.json());
+    let j;
+    try {
+      const r = await fetch(`/api/jobs/${job.id}`);
+      // jobs live in the server's memory: after a restart (a deploy) it no longer knows this one
+      if (r.status === 404) j = { ...job, status: "failed", lost: true, message: "", error: "" };
+      else if (!r.ok) throw new Error(String(r.status));
+      else j = await r.json();
+    } catch { setTimeout(tick, 4000); return; }   // the site is restarting or offline for a moment: keep asking
     const pct = j.total ? Math.round((100 * j.done) / j.total) : (j.status === "done" ? 100 : 5);
     const what = h(lowerFirst(j.label));
     bar.innerHTML = `<div class="row" style="align-items:center"><span class="jobface"></span><b>${j.status === "running" ? `Reed is ${what}` : j.status === "failed" ? `Reed couldn't finish ${what}` : `Reed finished ${what}`}</b><span class="muted">${h(j.message || "")}</span>
@@ -720,7 +727,13 @@ function watchJob(job, onDone) {
     if (j.status === "failed") {
       bar.classList.add("failed");
       REED.busy = false; REED.until = Date.now() + 15000;
-      reedSay(`Something went wrong while ${what}.${j.error ? `<span class="small">${h(j.error)}</span>` : ""}`, "concern");
+      if (j.lost) {
+        const why = `The site restarted while I was ${what} (usually because an update was deployed), so I stopped. Everything I finished before the restart is kept.${job.kind === "answer" ? " Press <b>Answer</b> again to do the rest: questions that already have an answer are skipped, so they are not paid for twice." : " Start it again to finish."}`;
+        bar.querySelector("b").textContent = `Reed's run was stopped by a site restart`;
+        bar.insertAdjacentHTML("beforeend", `<div class="err">${why}</div>`);
+        reedSay(why, "concern");
+        try { if (onDone) await onDone(j); } catch { /* the page refreshes what was kept; nothing more to do */ }
+      } else reedSay(`Something went wrong while ${what}.${j.error ? `<span class="small">${h(j.error)}</span>` : ""}`, "concern");
       setTimeout(reedBack, 15100);
       return;
     }
@@ -864,6 +877,22 @@ function usesHtml(u, verb) {
   return `<p class="small">${nn(u.count, "answer or Guide check", "answers and Guide checks")} read this P&amp;P${verb ? `. ${verb}` : ""}</p>
     <ul class="tight small">${ql.join("")}${gl.join("")}</ul><p class="muted small">* cited it as evidence.</p>`;
 }
+// a table as the PDF lays it out; each group of rows the search holds as one piece is its own <tbody>, so a link to that piece can mark it
+function gridHtml(t) {
+  const owner = {};
+  t.pieces.forEach((x) => x.rows.forEach((i) => (owner[i] = x.id)));
+  const cols = Math.max(t.header.length, ...t.rows.map((r) => r.length));
+  const cells = (r, tag) => Array.from({ length: cols }, (_, k) => `<${tag}>${h(r[k] || "")}</${tag}>`).join("");
+  const groups = [];
+  t.rows.forEach((r, i) => {
+    const id = owner[i] || "", g = groups[groups.length - 1];
+    if (g && g.id === id) g.rows.push(r); else groups.push({ id, rows: [r] });
+  });
+  const under = t.label.replace(/\.?¶\d+\(table\)$/, "");
+  return `<div class="clause tbl"><span class="pg"><b>Table under ${h(under)}</b> · p. ${t.page} · ${nn(t.rows.length, "row")}${t.pieces.length > 1 ? ` · searched as ${t.pieces.length} pieces, split by the darker lines` : ""}</span>
+    <div class="tbl-wrap"><table class="grid">${t.header.length ? `<thead><tr>${cells(t.header, "th")}</tr></thead>` : ""}
+    ${groups.map((g) => `<tbody${g.id ? ` data-cid="${h(g.id)}" title="${h(g.id.slice(g.id.indexOf(":") + 1))}"` : ""}>${g.rows.map((r) => `<tr>${cells(r, "td")}</tr>`).join("")}</tbody>`).join("")}</table></div></div>`;
+}
 async function openPolicy(pid, focus) {
   P.open = pid;
   $("#pol-list").hidden = true;
@@ -873,6 +902,13 @@ async function openPolicy(pid, focus) {
   const p = v.policy;
   const bySec = {};
   v.clauses.forEach((c) => (bySec[c.section] = bySec[c.section] || []).push(c));
+  const grid = {}, drawn = new Set();
+  (v.tables || []).forEach((t) => t.pieces.forEach((x) => (grid[x.id] = t)));
+  const clauseHtml = (c) => {
+    const t = grid[c.id];
+    if (t) { if (drawn.has(t)) return ""; drawn.add(t); return gridHtml(t); }
+    return `<div class="clause" data-cid="${h(c.id)}"><span class="pg"><b>${h(c.label)}</b> · ${pages(c.pages)} · ${c.words} words${c.kind === "table" ? " · table row" : ""}</span><div>${h(c.text)}</div></div>`;
+  };
   el.innerHTML = `<p><button class="link" id="pol-back">← All P&amp;Ps</button></p>
     <div class="card">
       <div class="head"><b>${h(p.policy)}</b><span>${h(p.department || "")}${p.section ? ` · ${h(p.section)}` : ""}</span>
@@ -890,7 +926,7 @@ async function openPolicy(pid, focus) {
     <details class="part" open><summary><b>Used by</b></summary><div class="part-body">${usesHtml(v.uses, "If this P&P is replaced, they are marked so you can run them again.")}</div></details>
     ${v.changes.length ? `<details class="part" open><summary><b>Changes made here</b> (${v.changes.length})</summary><div class="part-body"><ul class="tight">${v.changes.map((c) => `<li class="small">${changeLine(c)}${c.note ? `<br><span class="muted">Note: ${h(c.note)}</span>` : ""}</li>`).join("")}</ul></div></details>` : ""}
     ${Object.keys(bySec).map((s) => `<details class="part" ${Object.keys(bySec).length === 1 ? "open" : ""}><summary><b>${h(SECT[s] || s)}</b> · ${nn(bySec[s].length, "clause")} in the search</summary><div class="part-body">
-      ${bySec[s].map((c) => `<div class="clause" data-cid="${h(c.id)}"><span class="pg"><b>${h(c.label)}</b> · ${pages(c.pages)} · ${c.words} words${c.kind === "table" ? " · table row" : ""}</span><div>${h(c.text)}</div></div>`).join("")}</div></details>`).join("")}
+      ${bySec[s].map(clauseHtml).join("")}</div></details>`).join("")}
     ${v.definitions.length ? `<details class="part"><summary><b>Glossary</b> · ${nn(v.definitions.length, "term")}</summary><div class="part-body">${v.definitions.map((d) => `<div class="clause" data-cid="${h(`${pid}:def:${d.term}`)}"><b>${h(d.term)}</b>: ${h(d.definition)}</div>`).join("")}</div></details>` : ""}`;
   $("#pol-back").onclick = () => { P.open = null; renderPolList(); window.scrollTo(0, 0); };
   $$("#pol-detail [data-pol]").forEach((b) => b.onclick = () => P.list.policies.some((x) => x.policy === b.dataset.pol) ? openPolicy(b.dataset.pol) : alert(`${b.dataset.pol} is not in the Medi-Cal library.`));

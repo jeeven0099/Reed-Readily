@@ -10,6 +10,7 @@ those actions are refused. One paid or long job runs at a time; its progress is 
 from __future__ import annotations
 
 import hmac, os, sys, threading, time, traceback, uuid
+from contextlib import asynccontextmanager
 from pathlib import Path
 
 from fastapi import FastAPI, File, Form, Header, HTTPException, UploadFile
@@ -29,7 +30,15 @@ import policies_app as pa  # noqa: E402
 STATIC = Path(__file__).parent / "static"
 MAX_PDF = 40 * 1024 * 1024
 
-app = FastAPI(title="Readily")
+
+
+@asynccontextmanager
+async def lifespan(_app):
+    yield
+    persist.flush()   # stopping (a deploy or restart): save what was done since the last save
+
+
+app = FastAPI(title="Readily", lifespan=lifespan)
 app.add_middleware(GZipMiddleware, minimum_size=2000)   # a questionnaire view is ~1 MB of JSON, ~10x smaller zipped
 
 

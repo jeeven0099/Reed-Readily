@@ -105,3 +105,21 @@ def test_what_is_saved():
     ]
     kept = list(filter_repo_objects(paths + skipped, allow_patterns=persist.ALLOW, ignore_patterns=persist.IGNORE))
     assert kept == paths
+
+
+def test_saves_once_more_when_the_site_stops(monkeypatch):
+    """A deploy restarts the site: what was done since the last 2-minute save is saved first."""
+    from concurrent.futures import Future
+    pushed = []
+
+    class Saver:
+        def trigger(self):
+            pushed.append(1)
+            f = Future()
+            f.set_result(None)
+            return f
+
+    persist.flush()                       # saving off: nothing to do, no error
+    monkeypatch.setattr(persist, "_saver", Saver())
+    persist.flush()
+    assert pushed == [1]
