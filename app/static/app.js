@@ -48,7 +48,8 @@ function reedBack() {
 const TIPS = {
   questionnaire: ["I tick the clauses I cited, but the citations on the form are yours: tick or untick any clause I read.",
     "When every question is approved, I fill in the DHCS form with your answers and citations.",
-    "<b>Draft email to manager</b> lists the requirements the P&amp;Ps don't cover yet, ready to paste into your email."],
+    "<b>Open in full P&amp;P</b> on any clause shows it where it sits in the whole policy; <b>Back to questionnaire</b> brings you back to the same question.",
+    "<b>Draft email</b> lists the requirements the P&amp;Ps don't cover yet, ready to paste into your email."],
   guide: ["Only want what changed? In step 1, choose the parts marked “Updated”.",
     "Every rule shows the Guide sentence it came from, so you can check how I read it.",
     "I show you the cost before any billed step, and I reuse work I've already done for free."],
@@ -372,7 +373,7 @@ async function loadGaps() {
       <span class="muted">${R.reviewed} of ${R.rows.length} reviewed</span>
       <span style="margin-left:auto"></span>
       <a href="/api/guides/${S.gid}/results.csv"><button class="ghost" type="button">Export CSV</button></a>
-      <button class="ghost" id="btn-mail">Draft email to manager</button>
+      <button class="ghost" id="btn-mail">Draft email</button>
     </div>
     <div id="gap-cards"></div>`;
   $$(".chip", el).forEach((b) => b.onclick = () => { f.group = b.dataset.group; f.pchanged = false; loadGaps(); });
@@ -412,7 +413,7 @@ function cardHtml(r) {
   const els = r.elements.map((e) => {
     const cit = r.citations.find((c) => c.clause_id === e.clause_id);
     return `<tr><td class="st-${h(e.status)}" style="white-space:nowrap">${h((e.status || "").replace("_", " "))}</td><td>${h(e.element)}</td>
-      <td class="quote">${e.quote ? `“${h(e.quote)}”<br><span class="muted small">${h(e.clause_id)}${cit ? ` · ${h(cit.title)} · ${pages(cit.pages)}` : ""}${e.quote_verified === false ? ` · <b style="color:var(--no)">quote not found in the policy</b>` : ""}</span>` : `<span class="muted">no clause</span>`}
+      <td class="quote">${e.quote ? `“${h(e.quote)}”<br><span class="muted small">${h(e.clause_id)}${cit ? ` · ${h(cit.title)} · ${pages(cit.pages)}` : ""} · ${gotoBtn(e.clause_id)}${e.quote_verified === false ? ` · <b style="color:var(--no)">quote not found in the policy</b>` : ""}</span>` : `<span class="muted">no clause</span>`}
       ${e.note ? `<div class="small muted">${h(e.note)}</div>` : ""}</td></tr>`;
   }).join("");
   return `<div class="card ${d ? "done" : ""}" data-id="${h(r.id)}">
@@ -500,7 +501,7 @@ function renderQHead() {
       <div style="margin-left:auto;display:flex;gap:8px;align-items:center;flex-wrap:wrap">
         ${formBtn}
         <a href="/api/questionnaires/${Q.id}/answers.csv"><button class="ghost" type="button">Export CSV</button></a>
-        <button class="ghost" id="btn-qmail">Draft email to manager</button>
+        <button class="ghost" id="btn-qmail">Draft email</button>
       </div>
     </div>
     ${v.form.has_form ? `<p class="small muted">Form header: plan <b>${h(m.plan_name || "")}</b> · county <b>${h(m.county || "")}</b> <button class="link" id="btn-header">Edit</button></p>` : ""}`;
@@ -549,7 +550,7 @@ function optHtml(r, o, on, locked, hide) {
   return `<label class="opt ${on ? "on" : ""} ${hide ? "hide" : ""}">
     <input type="checkbox" data-cite="${h(o.id)}" ${on ? "checked" : ""} ${locked ? "disabled" : ""}>
     <span><b>${h(o.id)}</b> <span class="cited-tag">Citation</span>${o.model ? `<span class="tag grey">Reed's pick</span>` : ""}
-      <span class="muted small opt-meta">${h(o.title)} · ${pages(o.pages)}${o.general ? " · general clause" : ""}${o.how ? ` · read as ${h(o.how)}` : ""}</span>
+      <span class="muted small opt-meta">${h(o.title)} · ${pages(o.pages)}${o.general ? " · general clause" : ""}${o.how ? ` · read as ${h(o.how)}` : ""} · ${gotoBtn(o.id)}</span>
       ${o.quote ? `<span class="quote small">“${h(o.quote)}”</span>` : ""}
       ${o.text ? `<details class="small"><summary>Full clause</summary><div class="src">${h(o.text)}</div></details>` : ""}</span></label>`;
 }
@@ -564,7 +565,7 @@ function qCardHtml(r) {
   const opts = [...r.options].sort((a, b) => (Number(picks.has(b.id)) - Number(picks.has(a.id))) || (Number(!!b.model) - Number(!!a.model)));
   const view = picks.size ? "cited" : "all";
   const els = r.elements.map((e) => `<tr><td class="st-${h(e.status)}" style="white-space:nowrap">${h((e.status || "").replace("_", " "))}</td><td>${h(e.element)}</td>
-      <td class="quote">${e.quote ? `“${h(e.quote)}”<br><span class="muted small">${h(e.clause_id)}${e.quote_verified === false ? ` · <b style="color:var(--no)">quote not found in the policy</b>` : ""}</span>` : `<span class="muted">no clause</span>`}
+      <td class="quote">${e.quote ? `“${h(e.quote)}”<br><span class="muted small">${h(e.clause_id)} · ${gotoBtn(e.clause_id)}${e.quote_verified === false ? ` · <b style="color:var(--no)">quote not found in the policy</b>` : ""}</span>` : `<span class="muted">no clause</span>`}
       ${e.note ? `<div class="small muted">${h(e.note)}</div>` : ""}</td></tr>`).join("");
   const line = citeLine(r, [...picks]);
   const body = `
@@ -742,6 +743,65 @@ async function resumeJobs() {
   else watchJob(run, async () => { await loadGuides(run.result?.guide || S.gid); });
 }
 
+// ------------------------------------------------------------ from a clause to its full P&P, and back
+// Any clause Reed read can be opened in the Policies tab, marked where it sits in the full P&P.
+// The way back is kept until Alex uses it or leaves the Policies tab by hand.
+let RETURN = null;   // { tab, sel, what, label, y, clause }
+const gotoBtn = (id) => id ? `<button type="button" class="link goto" data-goto="${h(id)}" title="Show this clause in the full P&amp;P, in the Policies tab">Open in full P&amp;P</button>` : "";
+function onGoto(root, from) {
+  $(root).addEventListener("click", (e) => {
+    const b = e.target.closest("[data-goto]"), card = b?.closest(".card");
+    if (!b || !card) return;
+    e.preventDefault(); e.stopPropagation();   // the button sits inside a clause's tick box label
+    gotoClause(b.dataset.goto, from(card));
+  });
+}
+function setReturn(r) {
+  RETURN = r;
+  const el = $("#pol-return");
+  el.hidden = !r;
+  el.innerHTML = r ? `<button data-return>← ${h(r.label)}</button><span class="small">You came here from <b>${h(r.what)}</b> to read <b>${h(r.clause)}</b>. Going back keeps your place and your ticks.</span>` : "";
+}
+async function gotoClause(id, from) {
+  const pid = id.split(":")[0];
+  if (!P.list) await loadPolicies();
+  if (!P.list.policies.some((p) => p.policy === pid)) return alert(`${pid} is no longer in the P&P library (it was retired), so there is no full P&P to open.`);
+  setReturn({ ...from, y: window.scrollY, clause: id });
+  showTab("policies");
+  await openPolicy(pid, id);
+}
+function showClause(pid, id) {
+  // the exact clause; else its parts (a heading such as III.B is split into III.B.1, III.B.2 …); else the nearest heading above it
+  const all = $$("#pol-detail [data-cid]"), lc = id.toLowerCase();
+  let hits = all.filter((x) => x.dataset.cid.toLowerCase() === lc), how = "";
+  if (!hits.length) { hits = all.filter((x) => x.dataset.cid.startsWith(id + ".")); how = hits.length ? "parts" : ""; }
+  for (let up = id; !hits.length && up.lastIndexOf(".") > up.indexOf(":");) {
+    up = up.slice(0, up.lastIndexOf("."));
+    hits = all.filter((x) => x.dataset.cid === up); how = hits.length ? "above" : "";
+  }
+  if (!hits.length) {
+    $("#pol-detail").insertAdjacentHTML("afterbegin", `<div class="note warn small"><b>${h(id)}</b> is not in ${h(pid)} as it reads now. It may have been renumbered or taken out when the P&amp;P was replaced; the clauses below are the current ones.</div>`);
+    return reedTab("policies", `I couldn't find <b>${h(id)}</b> in ${h(pid)} as it reads now. It may have been renumbered when the P&amp;P was replaced.`, "concern");
+  }
+  hits.forEach((x) => { x.closest("details").open = true; x.classList.add("hit"); });
+  hits[0].scrollIntoView({ block: "center" });
+  const where = how === "parts" ? `${h(id)} is split into ${nn(hits.length, "part")} here; they are marked`
+    : how === "above" ? `${h(id)} is not split out on its own here, so I marked the heading it sits under, ${h(hits[0].dataset.cid)}` : `Here is <b>${h(id)}</b>, marked`;
+  reedTab("policies", `${where}, with the rest of ${h(pid)} around it.${RETURN ? ` “${h(RETURN.label)}” at the top takes you back to ${h(RETURN.what)}.` : ""}`);
+}
+function goBack() {
+  const r = RETURN;
+  setReturn(null);
+  if (!r) return;
+  showTab(r.tab);
+  window.scrollTo(0, r.y);
+  const card = $(r.sel);
+  if (!card) return;
+  const box = card.getBoundingClientRect();
+  if (box.bottom < 80 || box.top > window.innerHeight) card.scrollIntoView({ block: "start" });
+  card.classList.remove("back-here"); void card.offsetWidth; card.classList.add("back-here");
+}
+
 // ------------------------------------------------------------ policies
 const P = { list: null, filter: { q: "", folder: "" }, open: null, view: null, preview: null };
 const PACT = { added: "added", replaced: "replaced", retired: "retired" };
@@ -804,7 +864,7 @@ function usesHtml(u, verb) {
   return `<p class="small">${nn(u.count, "answer or Guide check", "answers and Guide checks")} read this P&amp;P${verb ? `. ${verb}` : ""}</p>
     <ul class="tight small">${ql.join("")}${gl.join("")}</ul><p class="muted small">* cited it as evidence.</p>`;
 }
-async function openPolicy(pid) {
+async function openPolicy(pid, focus) {
   P.open = pid;
   $("#pol-list").hidden = true;
   const el = $("#pol-detail"); el.hidden = false;
@@ -830,13 +890,14 @@ async function openPolicy(pid) {
     <details class="part" open><summary><b>Used by</b></summary><div class="part-body">${usesHtml(v.uses, "If this P&P is replaced, they are marked so you can run them again.")}</div></details>
     ${v.changes.length ? `<details class="part" open><summary><b>Changes made here</b> (${v.changes.length})</summary><div class="part-body"><ul class="tight">${v.changes.map((c) => `<li class="small">${changeLine(c)}${c.note ? `<br><span class="muted">Note: ${h(c.note)}</span>` : ""}</li>`).join("")}</ul></div></details>` : ""}
     ${Object.keys(bySec).map((s) => `<details class="part" ${Object.keys(bySec).length === 1 ? "open" : ""}><summary><b>${h(SECT[s] || s)}</b> · ${nn(bySec[s].length, "clause")} in the search</summary><div class="part-body">
-      ${bySec[s].map((c) => `<div class="clause"><span class="pg"><b>${h(c.label)}</b> · ${pages(c.pages)} · ${c.words} words${c.kind === "table" ? " · table row" : ""}</span><div>${h(c.text)}</div></div>`).join("")}</div></details>`).join("")}
-    ${v.definitions.length ? `<details class="part"><summary><b>Glossary</b> · ${nn(v.definitions.length, "term")}</summary><div class="part-body">${v.definitions.map((d) => `<div class="clause"><b>${h(d.term)}</b>: ${h(d.definition)}</div>`).join("")}</div></details>` : ""}`;
+      ${bySec[s].map((c) => `<div class="clause" data-cid="${h(c.id)}"><span class="pg"><b>${h(c.label)}</b> · ${pages(c.pages)} · ${c.words} words${c.kind === "table" ? " · table row" : ""}</span><div>${h(c.text)}</div></div>`).join("")}</div></details>`).join("")}
+    ${v.definitions.length ? `<details class="part"><summary><b>Glossary</b> · ${nn(v.definitions.length, "term")}</summary><div class="part-body">${v.definitions.map((d) => `<div class="clause" data-cid="${h(`${pid}:def:${d.term}`)}"><b>${h(d.term)}</b>: ${h(d.definition)}</div>`).join("")}</div></details>` : ""}`;
   $("#pol-back").onclick = () => { P.open = null; renderPolList(); window.scrollTo(0, 0); };
   $$("#pol-detail [data-pol]").forEach((b) => b.onclick = () => P.list.policies.some((x) => x.policy === b.dataset.pol) ? openPolicy(b.dataset.pol) : alert(`${b.dataset.pol} is not in the Medi-Cal library.`));
   $("#pol-replace").onclick = pUpload;
   $("#pol-retire").onclick = () => pRetire(v);
   window.scrollTo(0, 0);
+  if (focus) showClause(pid, focus);
 }
 
 // word-level comparison of a reworded clause: removed words struck through, new words underlined
@@ -935,7 +996,10 @@ async function loadJournal() {
 }
 
 // ------------------------------------------------------------ wiring
-$$(".tabs button").forEach((b) => (b.onclick = () => showTab(b.dataset.tab)));
+$$(".tabs button").forEach((b) => (b.onclick = () => { if (b.dataset.tab !== "policies") setReturn(null); showTab(b.dataset.tab); }));
+onGoto("#tab-questionnaire", (c) => ({ tab: "questionnaire", sel: `#q-cards .card[data-n="${c.dataset.n}"]`, what: `Q${c.dataset.n}`, label: "Back to questionnaire" }));
+onGoto("#tab-guide", (c) => ({ tab: "guide", sel: `#gap-cards .card[data-id="${CSS.escape(c.dataset.id)}"]`, what: c.dataset.id, label: "Back to Guide check" }));
+$("#pol-return").addEventListener("click", (e) => { if (e.target.closest("[data-return]")) goBack(); });
 $$("#steps li").forEach((li) => (li.onclick = () => showStep(li.dataset.step)));
 $("#guide-pick").onchange = (e) => { S.gid = e.target.value; guideChanged(); };
 $("#lock").onclick = async () => { if (passcode()) { if (confirm("Lock again? Paid runs and saving will ask for the passcode.")) { sessionStorage.removeItem("readily-pass"); setLock(); } } else await askPasscode(); };
@@ -986,11 +1050,8 @@ $("#dlg-retire").addEventListener("close", async () => {
   watchJob(job, afterPolicyJob(null));
 });
 $("#mail-which").onchange = buildMail;
-$("#mail-to").value = localStorage.getItem("readily-manager") || "";
-$("#mail-to").oninput = (e) => localStorage.setItem("readily-manager", e.target.value.trim());
 $("#mail-copy").onclick = async () => {
-  const to = $("#mail-to").value.trim();
-  await navigator.clipboard.writeText(`${to ? `To: ${to}\n` : ""}Subject: ${$("#mail-subject").value}\n\n${$("#mail-body").value}`);
+  await navigator.clipboard.writeText(`Subject: ${$("#mail-subject").value}\n\n${$("#mail-body").value}`);
   $("#mail-copied").textContent = "Copied";
 };
 $("#reed-stage").addEventListener("click", reedTip);

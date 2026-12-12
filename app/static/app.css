@@ -229,6 +229,13 @@ details.clauses .sum-hint { margin-left: auto; }
 .pol-table td { font-size: 13px; }
 .clause { border-left: 3px solid var(--line); padding: 4px 10px; margin: 8px 0; font-size: 13px; white-space: pre-wrap; }
 .clause .pg { display: block; color: var(--muted); font-size: 12px; white-space: normal; }
+.clause.hit { border-left-color: var(--amber); background: var(--amber-bg); border-radius: 0 8px 8px 0; }
+.return-bar { position: sticky; top: 76px; z-index: 4; display: flex; align-items: center; gap: 12px; flex-wrap: wrap;
+  background: var(--amber-bg); border: 1px solid var(--amber-line); border-radius: 12px; padding: 8px 14px; margin: 0 0 12px; box-shadow: var(--shadow); }
+.return-bar[hidden] { display: none; }
+button.link.goto { font-size: 12px; }
+.card.back-here { animation: back-here 1.8s ease-out; }
+@keyframes back-here { from { box-shadow: 0 0 0 3px var(--amber); } to { box-shadow: var(--shadow); } }
 del { background: var(--no-bg); color: var(--no); text-decoration: line-through; }
 ins { background: var(--ok-bg); color: var(--ok); text-decoration: underline; }
 #dlg-ppreview #pp-body { max-height: 62vh; overflow: auto; }

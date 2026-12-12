@@ -216,6 +216,7 @@ A full run cost about **$1.30** on Sonnet 5.5 before glossary definitions were a
 |---|---|
 | Each question card | Yes/No, verdict badge, Reed's explanation in its own box, **Reed's thought process** (one line per part with its status and note), and dropdowns for the **Citations** and the other **Clauses Reed saw**. |
 | Choosing citations | Reed's citations are pre-selected. Alex can add or remove any clause she saw. |
+| Open in full P&P | Every clause Reed saw, and every clause in the thought process, has an **Open in full P&P** link. It opens the Policies tab at that clause, marked in yellow, with the rest of the policy around it. A heading that the library splits into parts (III.B → III.B.1, III.B.2 …) marks all its parts. A **Back to questionnaire** bar stays at the top and returns to the same question, scroll position and ticks. Guide check cards have the same link, with **Back to Guide check**. |
 | Accept / change | Alex accepts Reed's verdict or changes it. Every click is saved to her **Profile** journal. |
 | Form fill | When every question is approved, the app fills the questionnaire form (Yes/No + citations) and offers it as a PDF and CSV. |
 | Manager email | The app **drafts** an email listing the questions the policies do not cover. Alex copies it into her own email. The app never sends email. |
