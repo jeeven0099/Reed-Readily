@@ -33,6 +33,17 @@ app = FastAPI(title="Readily")
 app.add_middleware(GZipMiddleware, minimum_size=2000)   # a questionnaire view is ~1 MB of JSON, ~10x smaller zipped
 
 
+@app.middleware("http")
+async def revalidate_page(request, call_next):
+    """The page and its scripts must always come from the same deploy: a browser that kept an old
+    index.html but fetched a new app.js would break. no-cache makes it ask every time; an unchanged
+    file costs only a 304 (StaticFiles sends an ETag), so loading stays fast."""
+    resp = await call_next(request)
+    if request.url.path == "/" or request.url.path.startswith("/static/"):
+        resp.headers["Cache-Control"] = "no-cache"
+    return resp
+
+
 # ---------------------------------------------------------------- passcode
 def _passcode() -> str:
     v = os.environ.get("APP_PASSCODE", "")

@@ -12,6 +12,9 @@ echo "waiting for the server"
 for _ in $(seq 60); do curl -sf "$URL/" >/dev/null && break; sleep 2; done
 curl -sf "$URL/" | grep -q "<title>" || { echo "FAIL: the page did not load"; exit 1; }
 echo "ok   page"
+# The page and its script must be re-checked on every load, or a deploy can pair an old page with a new script.
+curl -sI "$URL/static/app.js" | grep -qi "^cache-control: no-cache" || { echo "FAIL: app.js is not sent with Cache-Control: no-cache"; exit 1; }
+echo "ok   page and scripts re-checked on every load"
 
 for path in /api/guides /api/questionnaires /api/policies /api/journal /static/app.js; do
   code=$(curl -s -o /dev/null -w "%{http_code}" "$URL$path")
