@@ -50,6 +50,55 @@ SCHEMA = {
 }
 
 
+# Lenient mode (readily/prompts/verdict_system_lenient.md): an element may be shown by up
+# to three related clauses together, and Reed reports a split that changed the meaning.
+# The relatedness of the cited policies and every quote are checked in code (verdict.check).
+SYSTEM_LENIENT = (HERE / "prompts" / "verdict_system_lenient.md").read_text(encoding="utf-8")
+MAX_CITATIONS = 3
+SCHEMA_LENIENT = {
+    "type": "object",
+    "properties": {
+        "split_problem": {"type": "string",
+                          "description": "how the given elements change the requirement's meaning; empty if they do not"},
+        "elements": {
+            "type": "array",
+            "items": {
+                "type": "object",
+                "properties": {
+                    "element": {"type": "string", "description": "one separate demand of the requirement"},
+                    "status": {"type": "string", "enum": STATUS},
+                    "citations": {
+                        "type": "array",
+                        "description": f"the clauses that show it, at most {MAX_CITATIONS}; empty if not_met",
+                        "items": {
+                            "type": "object",
+                            "properties": {
+                                "clause_id": {"type": "string"},
+                                "quote": {"type": "string", "description": "exact words from that clause"},
+                            },
+                            "required": ["clause_id", "quote"],
+                            "additionalProperties": False,
+                        },
+                    },
+                    "note": {"type": "string", "description": "why, in one or two sentences; what each citation shows"},
+                    "general": {"type": "boolean",
+                                "description": "true if a cited clause covers a broader group and does not name the service or program"},
+                },
+                "required": ["element", "status", "citations", "note", "general"],
+                "additionalProperties": False,
+            },
+        },
+        "verdict": {"type": "string", "enum": VERDICT},
+        "explanation": {"type": "string"},
+        "look_in": {"type": "array", "items": {"type": "string"},
+                    "description": "policy numbers that shown clauses point to for missing detail"},
+    },
+    "required": ["split_problem", "elements", "verdict", "explanation", "look_in"],
+    "additionalProperties": False,
+}
+MODES = {"strict": (SYSTEM, SCHEMA), "lenient": (SYSTEM_LENIENT, SCHEMA_LENIENT)}
+
+
 class Definitions:
     def __init__(self, data_dir="data/policies"):
         from defined_terms import DefinedTerms

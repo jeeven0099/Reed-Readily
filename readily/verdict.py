@@ -18,8 +18,8 @@ import argparse, json, re, sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
-from verdict_prompt import SYSTEM, SCHEMA, Definitions, user_message  # noqa: E402
-from search import READ_WHOLE_WORDS  # noqa: E402
+from verdict_prompt import MODES, MAX_CITATIONS, Definitions, user_message  # noqa: E402
+from search import READ_WHOLE_WORDS, PROGRAMS  # noqa: E402
 
 LOOK_IN_MAX = 2        # policies searched on a second look
 LOOK_IN_CLAUSES = 3    # clauses taken from each
@@ -28,6 +28,41 @@ LOOK_IN_CLAUSES = 3    # clauses taken from each
 def _norm(t: str) -> str:
     t = t.replace("’", "'").replace("‘", "'").replace("“", '"').replace("”", '"')
     return re.sub(r"\s+", " ", t).strip().lower()
+
+
+POLICY_NO = re.compile(r"\b[A-Z]{2}\.\d{4}\b")
+GLOSSARY = "AA.1000"
+
+
+def unrelated(cits: list[dict]) -> str:
+    """Lenient mode: several verified citations may show one element together only if
+    their policies are related. Two policies are related when they are the same policy,
+    one is the glossary (AA.1000), a cited text of one names the other by number, or both
+    titles belong to the same program (search.PROGRAMS). Every policy must be linked to
+    the others through such relations. Returns "" when they are, else the reason."""
+    pols = list(dict.fromkeys(c["policy"] for c in cits if c.get("policy")))
+    if len(pols) < 2:
+        return ""
+    title = {c["policy"]: c.get("title") or "" for c in cits}
+    names = {p: set() for p in pols}   # policy -> policy numbers its cited texts name
+    for c in cits:
+        names[c["policy"]] |= set(POLICY_NO.findall(c.get("_text", "")))
+
+    def related(a, b):
+        return (GLOSSARY in (a, b) or b in names[a] or a in names[b]
+                or any(re.search(pat, title[a], re.I) and re.search(pat, title[b], re.I)
+                       for pat in PROGRAMS.values()))
+
+    linked, todo = {pols[0]}, set(pols[1:])
+    grew = True
+    while todo and grew:
+        grew = False
+        for p in sorted(todo):
+            if any(related(p, q) for q in linked):
+                linked.add(p)
+                todo.discard(p)
+                grew = True
+    return f"combined from unrelated policies ({' + '.join(pols)})" if todo else ""
 
 
 def overall(statuses: list[str]) -> str:
@@ -106,42 +141,87 @@ def check(parsed: dict, hits: list[dict], stored_elements=None, defs=None) -> di
                 return {**h, "id": cited, "text": h["heading"]}
         return None
 
+    def cite(c):
+        """Verify one {clause_id, quote}: returns it with quote_verified, and when verified
+        the clause's policy, title, pages (and the sub-item it comes from)."""
+        c = {"clause_id": c["clause_id"], "quote": c["quote"]}
+        cid, h = find(c["clause_id"])
+        if h and cid != c["clause_id"]:
+            c["cited_as"], c["clause_id"] = c["clause_id"], cid
+        ok = bool(h and c["quote"].strip() and _norm(c["quote"]) in _norm(h["text"]))
+        if not ok and c["quote"].strip():
+            hh = from_heading(c["clause_id"], c["quote"])
+            if hh:
+                ok, h = True, hh
+                c.pop("cited_as", None)
+        c["quote_verified"] = ok
+        if ok:
+            c["policy"], c["title"], c["pages"] = h["policy"], h["title"], h["pages"]
+            c["_text"] = h["text"]
+            # a whole part: trace the quote to the sub-item and page it comes from
+            m = next((m for m in (h.get("members") or []) if _norm(c["quote"]) in _norm(m["text"])), None)
+            if m:
+                c["part_id"], c["pages"] = m["id"], m["pages"]
+        return c
+
+    lenient = "split_problem" in parsed
     elements = []
     for e in parsed["elements"]:
         e = dict(e)
         if e["status"] == "not_met":
             e["general"] = False
-        if e["status"] in ("met", "conflict"):
-            cid, h = find(e["clause_id"])
-            if h and cid != e["clause_id"]:
-                e["cited_as"], e["clause_id"] = e["clause_id"], cid
-            ok = bool(h and e["quote"].strip() and _norm(e["quote"]) in _norm(h["text"]))
-            if not ok and e["quote"].strip():
-                hh = from_heading(e["clause_id"], e["quote"])
-                if hh:
-                    ok, h, cid = True, hh, e["clause_id"]
-                    e.pop("cited_as", None)
-            e["quote_verified"] = ok
-            if not ok:
+            if lenient:
+                e["citations"], e["clause_id"], e["quote"] = [], "", ""
+        if e["status"] in ("met", "conflict") and not lenient:
+            c = cite(e)
+            c.pop("_text", None)
+            e.update(c)
+            if not c["quote_verified"]:
                 e["claimed_status"], e["status"] = e["status"], "not_met"
                 e["note"] = "quote not found in the cited clause; " + e["note"]
-            else:
-                e["policy"], e["title"], e["pages"] = h["policy"], h["title"], h["pages"]
-                # a whole part: trace the quote to the sub-item and page it comes from
-                m = next((m for m in (h.get("members") or []) if _norm(e["quote"]) in _norm(m["text"])), None)
-                if m:
-                    e["part_id"], e["pages"] = m["id"], m["pages"]
+        elif e["status"] in ("met", "conflict"):
+            cits = [cite(c) for c in e.get("citations") or []]
+            problem = ("no citation given" if not cits else
+                       f"more than {MAX_CITATIONS} citations" if len(cits) > MAX_CITATIONS else
+                       "quote not found in the cited clause" if not all(c["quote_verified"] for c in cits) else
+                       unrelated(cits))
+            first = cits[0] if cits else {"clause_id": "", "quote": ""}
+            e["clause_id"], e["quote"] = first["clause_id"], first["quote"]
+            e["quote_verified"] = bool(cits) and all(c["quote_verified"] for c in cits)
+            if e["quote_verified"]:
+                e.update({k: first[k] for k in ("policy", "title", "pages", "part_id") if k in first})
+            e["citations"] = cits
+            if problem:
+                e["claimed_status"], e["status"] = e["status"], "not_met"
+                e["note"] = problem + "; " + e["note"]
+                e["unrelated"] = problem.startswith("combined from unrelated")
         elements.append(e)
+    if lenient:
+        # A detail is a specific of its parent: when both are met, their citations must
+        # come from related policies too, or the detail could describe another activity.
+        for e in elements:
+            k = e.get("of", 0)
+            if e.get("role") == "detail" and e["status"] == "met" and 1 <= k <= len(elements):
+                parent = elements[k - 1]
+                if parent["status"] in ("met", "conflict") and parent.get("citations"):
+                    problem = unrelated(parent["citations"] + e["citations"])
+                    if problem:
+                        e["claimed_status"], e["status"], e["unrelated"] = e["status"], "not_met", True
+                        e["note"] = f"{problem} (with element {k}); " + e["note"]
+        for e in elements:
+            for c in e.get("citations") or []:
+                c.pop("_text", None)
     # A "follows" element restates its parent and adds no obligation: when the parent is
     # met and no clause sets a different standard for it (conflict), it is met with the
-    # parent's citation.
-    for e in elements:
+    # parent's citation. Not when Reed reports that the split changed the meaning.
+    for e in elements if not parsed.get("split_problem") else []:
         k = e.get("of", 0)
         if e.get("role") == "follows" and e["status"] == "not_met" and 1 <= k <= len(elements):
             parent = elements[k - 1]
             if parent["status"] == "met":
                 e["claimed_status"] = e["status"]
-                e.update({x: parent.get(x) for x in ("clause_id", "quote", "policy", "title", "pages", "general")})
+                e.update({x: parent.get(x) for x in ("clause_id", "quote", "policy", "title", "pages", "general",
+                                                     "citations") if x in parent})
                 e["status"], e["quote_verified"] = "met", parent.get("quote_verified")
                 e["note"] = f"follows from element {k}, which is met; " + e["note"]
     verdict = overall([e["status"] for e in elements])
@@ -153,14 +233,19 @@ def check(parsed: dict, hits: list[dict], stored_elements=None, defs=None) -> di
         "elements": elements,
         "element_problems": element_problems,
         "general_only": [e["element"] for e in elements if e["status"] == "met" and e.get("general")],
-        "citations": [{k: e.get(k) for k in ("clause_id", "part_id", "policy", "title", "pages", "quote", "general")}
-                      for e in elements if e["status"] in ("met", "conflict")],
+        "citations": [{k: c.get(k) for k in ("clause_id", "part_id", "policy", "title", "pages", "quote")}
+                      | {"general": e.get("general")}
+                      for e in elements if e["status"] in ("met", "conflict")
+                      for c in (e.get("citations") if lenient else [e])],
+        **({"split_problem": parsed["split_problem"],
+            "combined": sum(len(e.get("citations") or []) > 1 for e in elements if e["status"] != "not_met"),
+            "unrelated_blocked": sum(bool(e.get("unrelated")) for e in elements)} if lenient else {}),
     }
 
 
 class Judge:
     def __init__(self, searcher, reed=None, defs=None, whole_words=READ_WHOLE_WORDS, link=True,
-                 search_defs=False):
+                 search_defs=False, mode="strict"):
         """whole_words: Reed reads whole policy parts up to this many words around
         each found clause (search.read_whole); None shows the found clauses alone.
         link: also read the matching Policy <-> Procedure item (search `link`).
@@ -172,6 +257,8 @@ class Judge:
         self.link = link
         self.search_defs = search_defs
         self.found_defs = []
+        self.mode = mode
+        self.system, self.schema = MODES[mode]
 
     def _find_defs(self, requirement, elements, aliases):
         """Definitions found by what they say, for the requirement and each part: best first,
@@ -199,7 +286,7 @@ class Judge:
         self.last_defs = defs
         if self.reed is None:  # dry run
             return user, None
-        return user, self.reed.call(step, SYSTEM, user, SCHEMA)
+        return user, self.reed.call(step, self.system, user, self.schema)
 
     def run(self, requirement, source="", aliases=(), program=None, step="verdict",
             fake_look_in=None, elements=None, passage=None) -> dict:
