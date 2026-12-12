@@ -1,0 +1,47 @@
+# Free checks on every push and pull request: no model calls, no API key, no cost.
+name: CI
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  python:
+    name: Unit tests and lint (Python)
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.14"
+          cache: pip
+          cache-dependency-path: requirements-dev.txt
+      - name: Install test tools
+        run: python -m pip install -r requirements-dev.txt
+      - name: Lint (ruff)
+        run: ruff check . --output-format=github
+      - name: Unit tests (pytest)
+        run: pytest
+
+  frontend:
+    name: Type check (TypeScript)
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: "24"
+          cache: npm
+      - name: Install type-check tools
+        run: npm ci
+      - name: Type check app/static
+        run: npm run typecheck

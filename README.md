@@ -279,6 +279,29 @@ python readily/eval_verdict.py --dry-run            # builds every request and e
 
 `eval_search.py` reports, per search setting, how often the right clause is in the top 1 / 3 / 8, whether it is among what Reed reads, and the mean reciprocal rank.
 
+### Unit tests and CI (free, no API key)
+
+The parts that decide without a model have unit tests in `tests/`:
+
+| Test file | What it pins down |
+|---|---|
+| `test_verdict.py` | The verdict rule (covered / partial / not covered / conflict) and the quote check: a quote must be in the cited clause, a sub-item, the parent heading or a definition, or the element is downgraded |
+| `test_rule_checks.py` | The numbers-and-units check: "5 calendar days" is not "5 working days", and every number, month and unit must be in the cited sentences |
+| `test_defined_terms.py` | Which definitions Reed is given: the policy's own first, then the AA.1000 glossary; plurals, qualifiers, acronyms |
+| `test_textnorm.py` | Word normalisation for keyword search: number words, stems, ids such as GG.1503 and APL 25-008 |
+| `test_split_gg1503.py` | Splitting one real policy (GG.1503): header, outline ids, the level-of-care table and definitions, compared with the committed `chunks.jsonl` |
+
+Two cases are marked as a known bug (`xfail`): compound number words outside a fixed list ("seventy-two (72) hours") are read as "70-72". The fix changes the keyword index, so it waits for a search re-evaluation.
+
+```
+.venv/Scripts/python.exe -m pip install -r requirements-dev.txt
+.venv/Scripts/python.exe -m pytest          # unit tests
+.venv/Scripts/python.exe -m ruff check .    # lint
+npm ci && npm run typecheck                 # TypeScript check of app/static/*.js
+```
+
+`.github/workflows/ci.yml` runs all three on every push and pull request. The front end is plain JavaScript with no build step; `tsconfig.json` has TypeScript check it as it is (`checkJs`), using the three.js r187 types for the 3D figure.
+
 ---
 
 ## 12. Cost control (`readily/llm.py`)
