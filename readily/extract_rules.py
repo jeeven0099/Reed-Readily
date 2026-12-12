@@ -170,7 +170,7 @@ def main():
         print(f"{u['id']:12} rules {len(res['rules']):3}  rulings {len(res['rulings']):3}  "
               f"unresolved {len(res['unresolved'])}  {'(saved)' if res['cached'] else ''}")
 
-    allrules = finish(registers)
+    finish(registers)
     print(f"spent this run ${reed.spent:.2f}")
 
 

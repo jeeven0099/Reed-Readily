@@ -1,0 +1,17 @@
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["readily"]
+addopts = "-ra"
+
+[tool.ruff]
+target-version = "py314"
+extend-exclude = ["data", "app/static/vendor"]
+
+[tool.ruff.lint]
+# Rules that catch bugs (pyflakes, bugbear, syntax errors), not layout or style.
+select = ["E9", "F", "B"]
+ignore = [
+    "B008",  # FastAPI's File()/Form() defaults are the framework's own idiom
+    "B904",  # HTTPException raised inside an except block is intended
+    "B905",  # zip() over lists built to the same length
+]

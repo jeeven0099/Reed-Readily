@@ -56,7 +56,7 @@ def build():
     units = {u["id"]: u for u in json.loads((ROOT / "data/ecm/updated_units.json").read_text(encoding="utf-8"))}
     owner = assign(nodes, units)
     out = []
-    for uid, title, start, end, policy, note in UNITS:
+    for uid, title, _start, _end, policy, note in UNITS:
         part = [n for i, n in enumerate(nodes) if owner.get(i, ("",))[0] == uid]
         sents, fn_used = [], []
         for n in part:

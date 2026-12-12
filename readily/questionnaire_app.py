@@ -27,7 +27,7 @@ the app starts, so its 64 answers are not paid for again.
 """
 from __future__ import annotations
 
-import csv, io, json, re, shutil, time
+import csv, io, re, shutil, time
 from pathlib import Path
 
 import sys

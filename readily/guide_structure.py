@@ -602,7 +602,7 @@ class GuideParser:
                 close()
                 digits = ""
                 k = 0
-                for k, c in enumerate(vl.chars):
+                for k, c in enumerate(vl.chars):  # noqa: B007 - k is used after the loop
                     if c.c.isdigit() and c.size <= 8: digits += c.c
                     elif c.c.strip(): break
                 cur_num, buf = int(digits), _TextBuf()

@@ -7,11 +7,10 @@ definitions of terms those clauses use. Local and free: nothing is sent here.
 prints the full request and a rough size, so the prompt can be checked before
 anything is billed.
 """
-import argparse, html, json, re, sys
+import argparse, html, sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
-from build_index import read_jsonl  # noqa: E402
 
 HERE = Path(__file__).parent
 SYSTEM = (HERE / "prompts" / "verdict_system.md").read_text(encoding="utf-8")
