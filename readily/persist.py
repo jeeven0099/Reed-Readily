@@ -14,7 +14,7 @@ Rules:
     uploaded over the saved ones.
   - A dataset that is not private is refused.
   - Nothing is ever deleted on the dataset. The app does not delete saved files; it only replaces
-    them. Upload staging, the library's temporary folders, build caches and *.tmp files are
+    them. Upload staging folders, the library's temporary folders, build caches and *.tmp files are
     not saved.
 
 With READILY_SYNC_REPO unset (a laptop, CI, the smoke test), this module does nothing.
@@ -26,7 +26,7 @@ from pathlib import Path
 
 ALLOW = ["app/*", "llm/*"]                     # paths inside data/
 IGNORE = ["*.tmp", "*/parts/*", ".cache/*",              # half-written files, build caches, download notes
-          "app/library/staging/*", "app/library/seed-*", "app/library/old-*"]   # library work folders
+          "app/staging/*", "app/library/staging/*", "app/library/seed-*", "app/library/old-*"]   # work folders
 EVERY_MIN = 2                                  # at most ~2 minutes of work lost on a hard crash
 STATUS: dict = {"state": "off", "last_save": None, "error": None}
 _saver = None

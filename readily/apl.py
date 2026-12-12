@@ -56,7 +56,7 @@ def parse(pdf: str | Path) -> dict:
     """-> {"id", "title", "date", "pages", "blocks": [{kind, text, pages, heading}], "footnotes"}
     kind: heading | para | item. Paragraphs that run over a page break are joined."""
     import pymupdf
-    doc = pymupdf.open(str(pdf))
+    doc = pymupdf.open(stream=Path(pdf).read_bytes(), filetype="pdf")  # read into memory: no open file left behind
     lines = []   # (page, y, bold, text, is_item)
     footnotes, fn_cur = {}, None
     for pno, page in enumerate(doc, 1):

@@ -37,6 +37,7 @@ import guide_update as gu  # noqa: E402  (storage helpers, journal, lock, sugges
 from guide_update import _read, _write, LOCK, journal, DATA, ROOT  # noqa: E402
 
 QDIR = DATA / "questionnaires"
+STAGING = DATA / "staging"        # an upload is read here and moved into QDIR only if it reads cleanly
 DEFAULT_ID = "dhcs-hospice-apl25-008"
 MINE_ID = "my-questions"
 VERDICT_MODEL, VERDICT_EFFORT = "sonnet-5-5", "medium"
@@ -96,7 +97,7 @@ def map_form(pdf: Path) -> dict:
     the foot of the page before. Radio buttons under the boxes are mapped the same way and
     set to match. Field names are not used: they do not follow the question numbers."""
     import pymupdf
-    doc = pymupdf.open(str(pdf))
+    doc = pymupdf.open(stream=Path(pdf).read_bytes(), filetype="pdf")  # read into memory: no open file left behind
     mid = lambda r: (r.y0 + r.y1) / 2
     labels, pairs, header = [], {"CheckBox": [], "RadioButton": []}, {}
     for pno, page in enumerate(doc):
@@ -246,50 +247,90 @@ def seed_default() -> None:
 
 
 def add_questionnaire(pdf: bytes, title: str, apl_pdf: bytes | None, progress=lambda **k: None) -> str:
-    """Save an uploaded questionnaire (and its APL), read its questions and map its form. Free."""
+    """Save an uploaded questionnaire (and its APL), read its questions and map its form. Free.
+
+    Everything is read in a staging folder first. If anything cannot be read, the folder is removed
+    and a ValueError explains why in plain words (the job shows it), so the list never holds a
+    half-read questionnaire."""
     import parse_questionnaire, apl as aplmod
     qid = _new_id(title)
-    d = QDIR / qid
+    d = STAGING / f"q-{qid}-{int(time.time() * 1000)}"
     d.mkdir(parents=True)
-    (d / "form.pdf").write_bytes(pdf)
-    m = {"id": qid, "title": title, "apl": None, "added": time.strftime("%Y-%m-%d %H:%M"), "status": "reading",
-         "has_form": False, "plan_name": PLAN_NAME, "county": COUNTY,
-         "source_fmt": title + " Q{n}", "step_fmt": f"questionnaire.{qid}.Q{{n}}"}
-    _write(d / "meta.json", m)
     try:
+        (d / "form.pdf").write_bytes(pdf)
+        m = {"id": qid, "title": title, "apl": None, "added": time.strftime("%Y-%m-%d %H:%M"), "status": "reading",
+             "has_form": False, "plan_name": PLAN_NAME, "county": COUNTY,
+             "source_fmt": title + " Q{n}", "step_fmt": f"questionnaire.{qid}.Q{{n}}"}
         progress(message="Reading the questions")
         try:
             qs = parse_questionnaire.parse(d / "form.pdf")
-        except SystemExit as e:          # the parser stops on numbering it cannot follow
-            raise ValueError(str(e))
-        if not qs:
-            raise ValueError("No numbered questions found (they should start like '1. Does the P&P …').")
+        except ValueError:
+            raise
+        except Exception as e:
+            raise ValueError("The PDF could not be opened. It may be damaged; try saving it again.") from e
         _write(d / "questions.json", qs)
         progress(message="Finding the Yes / No boxes and Citation lines")
         fmap = map_form(d / "form.pdf")
         _write(d / "form_map.json", fmap)
         m["has_form"] = fmap["ok"] and fmap["count"] == len(qs)
-        passages = {}
+        passages, apl_note = {}, None
         if apl_pdf:
             progress(message="Reading the APL and matching each question to the text it came from")
             (d / "apl.pdf").write_bytes(apl_pdf)
-            a = aplmod.parse(d / "apl.pdf")
+            try:
+                a = aplmod.parse(d / "apl.pdf")
+            except Exception as e:
+                raise ValueError("The APL PDF could not be opened. It may be damaged; try saving it again.") from e
+            passages, apl_note = check_apl(a, qs, aplmod.match_all)
             m["apl"] = a["id"]
-            passages = aplmod.match_all(a, qs)
             m["source_fmt"] = f"{title} Q{{n}} ({a['id']})"
         _write(d / "passages.json", passages)
         _write(d / "parts.json", {})
         _write(d / "answers.json", [])
         _write(d / "review.json", {})
         m.update(status="ready", questions=len(qs),
-                 apl_matched=sum(1 for p in passages.values() if p.get("found")),
+                 apl_matched=sum(1 for p in passages.values() if p.get("found")), apl_note=apl_note,
                  form_note=None if m["has_form"] else
                  (f"Found {fmap['count']} Citation lines for {len(qs)} questions, so the form cannot be filled "
                   "automatically. Answers can still be exported as CSV."))
-    except Exception as e:
-        m.update(status="failed", error=f"{type(e).__name__}: {e}")
-    _write(d / "meta.json", m)
+        _write(d / "meta.json", m)
+        with LOCK:
+            if (QDIR / qid).exists():          # another upload took the name meanwhile
+                qid = m["id"] = _new_id(title)
+                m["step_fmt"] = f"questionnaire.{qid}.Q{{n}}"
+                _write(d / "meta.json", m)
+            QDIR.mkdir(parents=True, exist_ok=True)
+            d.rename(QDIR / qid)
+    except ValueError as e:
+        raise ValueError(f"I couldn't read \u201c{title}\u201d as a questionnaire. {e}") from e
+    finally:
+        shutil.rmtree(d, ignore_errors=True)  # gone already after a successful move
     return qid
+
+
+APL_NO = re.compile(r"APL\s*(\d{2}-\d{3})")
+
+
+def check_apl(a: dict, qs: list[dict], match_all) -> tuple[dict, str | None]:
+    """The second upload must be the APL the questions cite. Refused if it has no APL number or a
+    different one; a warning (shown on the questionnaire) if under half its questions find their text."""
+    cited = sorted({f"APL {n}" for q in qs for n in APL_NO.findall(q.get("reference") or "")})
+    if not APL_NO.fullmatch(a["id"]):
+        raise ValueError("The file added as the APL does not look like an All Plan Letter: no "
+                         "\u201cALL PLAN LETTER 25-008\u201d-style number was found on its first page. "
+                         "Upload again with the right APL, or without one.")
+    if a["id"] not in cited:
+        which = ", ".join(cited) if cited else "no APL"
+        raise ValueError(f"The questions cite {which}, but the file added as the APL is {a['id']}. "
+                         "Upload again with the right APL, or without one.")
+    passages = match_all(a, qs)
+    found = sum(1 for p in passages.values() if p.get("found"))
+    note = None
+    if found * 2 < len(passages):
+        note = (f"Only {found} of the {len(passages)} questions that cite {a['id']} were matched to its text. "
+                "The others are answered without the APL passage. Check that this is the right version "
+                "of the APL.")
+    return passages, note
 
 
 def add_question(text: str, reference: str = "") -> dict:

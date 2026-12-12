@@ -93,6 +93,7 @@ def test_what_is_saved():
     skipped = [
         "app/guides/ecm-2026-01/decisions.json.tmp",
         "app/library/staging/ab12/upload.pdf",
+        "app/staging/q-new-form-1765580000000/form.pdf",
         "app/library/staging/build-1a2b3c4d/index/chunk_emb.npy",
         "app/library/seed-a1b2c3/policies/chunks.jsonl",
         "app/library/old-20261212-101500/index/meta.json",
