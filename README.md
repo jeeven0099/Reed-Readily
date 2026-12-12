@@ -325,6 +325,7 @@ The parts that decide without a model have unit tests in `tests/`:
 | `test_defined_terms.py` | Which definitions Reed is given: the policy's own first, then the AA.1000 glossary; plurals, qualifiers, acronyms |
 | `test_textnorm.py` | Word normalisation for keyword search: number words, stems, ids such as GG.1503 and APL 25-008 |
 | `test_split_gg1503.py` | Splitting one real policy (GG.1503): header, outline ids, the level-of-care table and definitions, compared with the committed `chunks.jsonl` |
+| `test_index_inputs.py` | The committed search indexes match the committed policy files on any machine (the input hash ignores Windows/Linux line endings), and the Docker image bakes in the same search model the index was built with |
 | `test_verdict_lenient.py` | The lenient experiment's checks: several quotes all verified, unrelated policies never combined into "met", related ones (same policy, glossary, named by number, same program) allowed |
 
 These tests found one bug, since fixed: number words outside a short fixed list were read wrongly, so "seventy-two (72) hours" became "70-72" and "three hundred sixty-five (365)" became "3 100 60-365", and a keyword search for 72 or 365 missed them (272 of 7,755 policy pieces). After the fix the search test gave the same rank for every labelled question on all three sets; of the 64 questionnaire questions, 57 send Reed exactly the same request as before, 4 see the same clauses in a different order, and 3 swap one clause that was not cited.
@@ -336,7 +337,7 @@ These tests found one bug, since fixed: number words outside a short fixed list 
 npm ci && npm run typecheck                 # TypeScript check of app/static/*.js
 ```
 
-`.github/workflows/ci.yml` runs all three on every push and pull request. The front end is plain JavaScript with no build step; `tsconfig.json` has TypeScript check it as it is (`checkJs`), using the three.js r187 types for the 3D figure.
+`.github/workflows/ci.yml` runs all three on every push and pull request. On `main` it then builds the app's Docker image, smoke-tests it (`deploy/smoke_test.sh`: the page, the read-only API, the passcode lock and a real search) and deploys it (section 13). The front end is plain JavaScript with no build step; `tsconfig.json` has TypeScript check it as it is (`checkJs`), using the three.js r187 types for the 3D figure.
 
 ---
 
@@ -385,6 +386,28 @@ python -m uvicorn app.server:app --host 127.0.0.1 --port 8000
 
 Then open http://127.0.0.1:8000. The app keeps its own data in `READILY_DATA` (default `data/app`). On first start it copies the built policies and index into its library.
 
+### Live deployment (Hugging Face Space)
+
+The code lives on GitHub; the running app is a Docker Space on Hugging Face (free CPU hardware, 16 GB memory, enough for the search model). GitHub Pages cannot host it: it serves static files only, with no server for search, no secret for the API key and nowhere to save Alex's work.
+
+| Step | Where | What happens |
+|---|---|---|
+| 1. Checks | GitHub Actions, every push | Unit tests, lint, TypeScript check |
+| 2. Image | GitHub Actions, `main` only, after 1 passes | `docker build` with the same `Dockerfile` the Space uses, then `deploy/smoke_test.sh` |
+| 3. Deploy | GitHub Actions, `main` only, after 2 passes | The committed files are uploaded to the Space (`hf upload`); the Space rebuilds and restarts |
+
+The image installs the pinned `requirements.txt` (CPU-only torch) and bakes in the search model, so a cold start does not download it. Secrets never enter the image or the repository: the Space reads them from its settings at run time.
+
+One-time setup (done by the account owner):
+
+1. On Hugging Face, create a Space with the **Docker** SDK (blank template), for example `<user>/reed-readily`.
+2. In the Space's **Settings → Variables and secrets**, add the secrets `ANTHROPIC_API_KEY` and `APP_PASSCODE`. Without them the app still opens, read-only.
+3. Create a Hugging Face access token that can write to that Space.
+4. On GitHub, **Settings → Secrets and variables → Actions**: add the secret `HF_TOKEN` (the token) and the variable `HF_SPACE` (`<user>/reed-readily`). Until `HF_SPACE` is set, the deploy step is skipped.
+5. Push to `main`, or run the CI workflow by hand (**Actions → CI → Run workflow**).
+
+What the free Space does not keep: anything saved while it runs (Alex's decisions, uploaded policies, new answers, the journal) is stored inside the container and is lost when the Space restarts or is redeployed; each deploy starts again from the committed data. For a demo that is enough. For Alex's daily use the saved data moves to a database (see `docs/design.md`).
+
 ---
 
 ## 14. File map
@@ -419,4 +442,7 @@ Then open http://127.0.0.1:8000. The app keeps its own data in `READILY_DATA` (d
 | `readily/questionnaire_page.py`, `readily/review_page.py`, `readily/rules_page.py` | Standalone HTML review pages: questionnaire answers, verdict test, extracted ECM rules (free, read saved files only) |
 | `readily/show_prompts.py` | Shows the exact requests that would be sent for chosen items, without sending anything |
 | `app/server.py`, `app/static/` | The web app (FastAPI + plain JavaScript; Reed's 3D figure is `reed.js`) |
+| `Dockerfile`, `.dockerignore` | The app image for the Hugging Face Space |
+| `deploy/smoke_test.sh` | Starts the image and checks the page, the read-only API, the passcode lock and search |
+| `deploy/space_header.md`, `deploy/space.gitattributes` | The Space's settings header (prepended to this README) and its large-file rules, used by the deploy job |
 | `docs/design.md` | Platform design notes |
