@@ -219,7 +219,7 @@ A full run cost about **$1.30** on Sonnet 5.5 before glossary definitions were a
 | Accept / change | Alex accepts Reed's verdict or changes it. Every click is saved to her **Profile** journal. |
 | Form fill | When every question is approved, the app fills the questionnaire form (Yes/No + citations) and offers it as a PDF and CSV. |
 | Manager email | The app **drafts** an email listing the questions the policies do not cover. Alex copies it into her own email. The app never sends email. |
-| New questionnaires | Alex can upload a new questionnaire or type her own questions. Answering them is billed, so the app shows an estimate first. |
+| New questionnaires | Alex can upload a new questionnaire or type her own questions. Answering them is billed, so the app shows an estimate first. Reading an upload is free and is done in a staging folder: a file that cannot be read (not a questionnaire, a scan with no text, a damaged or locked PDF, questions out of order, a question that starts with a word the reader does not know, or an APL other than the one the questions cite) is refused with the reason in plain words, and nothing is added. An APL that matches fewer than half its questions is accepted with a warning. |
 | Passcode | Anything billed or saved requires the passcode (`APP_PASSCODE`). |
 
 ---
@@ -325,6 +325,7 @@ The parts that decide without a model have unit tests in `tests/`:
 | `test_defined_terms.py` | Which definitions Reed is given: the policy's own first, then the AA.1000 glossary; plurals, qualifiers, acronyms |
 | `test_textnorm.py` | Word normalisation for keyword search: number words, stems, ids such as GG.1503 and APL 25-008 |
 | `test_split_gg1503.py` | Splitting one real policy (GG.1503): header, outline ids, the level-of-care table and definitions, compared with the committed `chunks.jsonl` |
+| `test_questionnaire_upload.py` | Uploads made from small generated PDFs: a good one is added; each kind of bad file (not a questionnaire, no text, damaged, a missing or merged question, a wrong or different APL) is refused with a plain reason and leaves nothing behind; a weakly matching APL gives a warning |
 | `test_persist.py` | Saving to the private dataset, with a stand-in for Hugging Face (no network): off unless configured, needs a token, refuses a public dataset, keeps saving off if the restore fails, and saves exactly Alex's work and Reed's cache (not staging, temporary folders or `*.tmp` files) |
 | `test_index_inputs.py` | The committed search indexes match the committed policy files on any machine (the input hash ignores Windows/Linux line endings), and the Docker image bakes in the same search model the index was built with |
 | `test_verdict_lenient.py` | The lenient experiment's checks: several quotes all verified, unrelated policies never combined into "met", related ones (same policy, glossary, named by number, same program) allowed |
