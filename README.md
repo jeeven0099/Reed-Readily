@@ -269,15 +269,48 @@ Alex can add, replace or retire a P&P. A new PDF is split (section 2) and previe
 | `data/eval/hospice_retrieval.json` | Hospice questions with the clauses that answer them, labelled by hand | `eval_search.py` (free) |
 | `data/eval/ecm_retrieval.json` | ECM requirements with their answering clauses | `eval_search.py` (free) |
 | `data/eval/paraphrase_retrieval.json` | The same requirements reworded by another model, to test that search finds meaning and not just matching words | `eval_search.py` (free) |
-| `data/eval/verdict_labels.json` | 33 items with the expected verdict, checked by a second model | `eval_verdict.py` (billed, about $0.60 on Sonnet) |
+| `data/eval/verdict_labels.json` | 33 items with the expected verdict, checked by a second model | `eval_verdict.py` (billed, about $1.00 on Sonnet) |
 
 ```
 python readily/eval_search.py --set data/eval/hospice_retrieval.json --set data/eval/ecm_retrieval.json \
        --set data/eval/paraphrase_retrieval.json --modes +nbrs+whole+link [--index data/index.defs]
 python readily/eval_verdict.py --dry-run            # builds every request and estimates the cost; sends nothing
+python readily/eval_verdict.py --model sonnet-5-5   # billed; results in data/eval/verdict_results.sonnet-5-5.json
 ```
 
 `eval_search.py` reports, per search setting, how often the right clause is in the top 1 / 3 / 8, whether it is among what Reed reads, and the mean reciprocal rank.
+
+**Current verdict result** (Sonnet 5.5, whole items and Policy ↔ Procedure link, $1.03): 30 of 33 right (29 exact, 1 acceptable), no false "covered", the one labelled conflict caught, no rejected quotes. The three misses:
+
+| Item | Expected | Got | Why |
+|---|---|---|---|
+| A17 | covered | partial | GG.1354 III.B.2 does not list "First 5" program data. Reed looks right; the label probably needs changing. |
+| H55 | covered | not covered | The stored part asks the P&P to *state* the Medi-Cal fee-for-service rule. GG.1503 follows it but does not state it, so the split is the problem, not the verdict. |
+| H20 | partial | not covered | A real miss. |
+
+Before Reed read whole items and links, the same test gave 26 of 33 (22 exact). Most of the gain came from reading whole items, not from the prompt.
+
+### Tried: a lenient verdict mode (kept as an experiment)
+
+`readily/prompts/verdict_system_lenient.md`, run with `eval_verdict.py --mode lenient`. The app does not use it.
+
+| What changes | Strict (in use) | Lenient (experiment) |
+|---|---|---|
+| Evidence per element | 1 quote | Up to 3 quotes, each checked word for word |
+| Which clauses may be combined | — | Only related ones, checked in code: the same policy, the AA.1000 glossary, a policy a cited clause names by number, or the same program (e.g. two ECM policies). Anything else counts as not met and is flagged "combined from unrelated policies". A detail element's citation must also be related to its parent's. |
+| Split check | — | Reed reports when the stored elements change the requirement's meaning (for example, alternatives joined by "or" split into separate demands). The "follows" rule is then turned off. |
+| "Stricter" | A stricter standard is met | Judged by effect: stricter on the plan is met; stricter on members or providers (an extra condition, "and" for "or") is a conflict |
+
+Result on the same 33 items, same evidence:
+
+| | Strict | Lenient |
+|---|---|---|
+| Right (exact or acceptable) | **30/33** | 29/33 |
+| False "covered" | 0 | 0 |
+| Rejected quotes | 0 | 1 |
+| Cost | $1.03 | $1.30 |
+
+The two modes agreed on 30 of 33. Where they disagreed (H1, H47, A38), strict was right or acceptable each time. Lenient turned H1 from right to wrong. On H47 the relatedness rule blocked FF.2003 + GG.1503 although FF.2003 alone was enough, because Reed had added a supporting quote. The rule also worked as meant: Reed declined to combine an unrelated GG.1667 clause in A17. Lenient is kept off because it costs more and is no more accurate; strict is what the app uses. Results: `data/eval/verdict_results.sonnet-5-5.lenient.json`.
 
 ### Unit tests and CI (free, no API key)
 
@@ -290,6 +323,7 @@ The parts that decide without a model have unit tests in `tests/`:
 | `test_defined_terms.py` | Which definitions Reed is given: the policy's own first, then the AA.1000 glossary; plurals, qualifiers, acronyms |
 | `test_textnorm.py` | Word normalisation for keyword search: number words, stems, ids such as GG.1503 and APL 25-008 |
 | `test_split_gg1503.py` | Splitting one real policy (GG.1503): header, outline ids, the level-of-care table and definitions, compared with the committed `chunks.jsonl` |
+| `test_verdict_lenient.py` | The lenient experiment's checks: several quotes all verified, unrelated policies never combined into "met", related ones (same policy, glossary, named by number, same program) allowed |
 
 These tests found one bug, since fixed: number words outside a short fixed list were read wrongly, so "seventy-two (72) hours" became "70-72" and "three hundred sixty-five (365)" became "3 100 60-365", and a keyword search for 72 or 365 missed them (272 of 7,755 policy pieces). After the fix the search test gave the same rank for every labelled question on all three sets; of the 64 questionnaire questions, 57 send Reed exactly the same request as before, 4 see the same clauses in a different order, and 3 swap one clause that was not cited.
 
@@ -365,6 +399,7 @@ Then open http://127.0.0.1:8000. The app keeps its own data in `READILY_DATA` (d
 | `readily/apl.py` | APL passage behind each question |
 | `readily/split_query.py` | Question → parts with roles (Haiku) |
 | `readily/verdict_prompt.py`, `readily/prompts/verdict_system.md` | What Reed is shown, and Reed's instructions |
+| `readily/prompts/verdict_system_lenient.md` | Instructions for the lenient experiment (section 11); not used by the app |
 | `readily/verdict.py` | Search → model → quote checks → verdict |
 | `readily/run_questionnaire.py` | Answers a whole questionnaire |
 | `readily/questionnaire_app.py` | Review, form fill, email draft, journal |

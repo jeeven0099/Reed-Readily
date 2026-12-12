@@ -126,20 +126,20 @@ A new setting can be tried on those for a few cents before anything is re-checke
 | Search | bge-large-en-v1.5 (exact cosine) + BM25 keywords at 0.5 + policy match at 0.5, merged by reciprocal rank fusion; "the MCP" rewritten to "CalOptima Health" (`readily/search.py`) | Free |
 | Programme preference | For ECM rules, the four ECM P&Ps (FF.4002, GG.1353, GG.1354, GG.1356) get 3 of every 4 result slots | Free |
 | Neighbouring clauses | The clause before and after each of the top 8, if relevant enough | Free |
-| Reranker | Cross-encoder over the top 20, blended with the search order. Model choice pending: bge-reranker-large vs v2-m3 are close | Free, about 20 seconds per question on CPU |
-| Question split | Long questions split into parts, each searched separately. Under test | About $0.0001 per question |
-| Verdict | Reed on Sonnet 5.5: per-element met / conflict / not met with exact quotes, overall verdict; general clauses count but are flagged (`readily/verdict.py`). Judges the requirement's stored elements when it has them; an element left unanswered counts as not met | About $0.017 per requirement |
+| Reranker | Tried (bge-reranker-large, v2-m3) and switched off: no gain over the hybrid ranking with neighbours, whole items and link | — |
+| Question split | Reed on Haiku 5.5 splits each question once into parts (demand / detail / follows); the parts are stored and become the verdict's elements | About $0.0001 per question |
+| Verdict | Reed on Sonnet 5.5 reads whole policy items (up to 400 words) and the matching Policy ↔ Procedure item: per-element met / conflict / not met with exact quotes, overall verdict; general clauses count but are flagged (`readily/verdict.py`). Judges the requirement's stored elements; an element left unanswered counts as not met | About $0.033 per requirement |
 | Second look | If the policy points to another P&P for the detail ("in accordance with GG.1508"), search inside that policy and ask once more | Only when needed |
 
-Measured on the 33 labelled verdict items, Sonnet 5.5 gave no false "covered" verdicts and caught both known conflicts, for $0.57.
+Measured on the 33 labelled verdict items, Sonnet 5.5 got 30 right (29 exact), gave no false "covered" verdicts and caught the labelled conflict, for $1.03. A lenient mode (up to three related quotes per element, code-checked relatedness) was tested on the same items: 29 right, no false "covered", $1.30. It is kept as an experiment and not used (README section 11).
 
 ## 8. Cost model
 
 | Activity | Unit cost (measured or estimated) | First run, current scope |
 |---|---|---|
 | Extract requirements from a guidance section | about $0.05 per section | 17 ECM sections: about $0.80 (47 Section VIII rules reused from the earlier run) |
-| Check a requirement | about $0.017 | about 150 ECM rules: about $2.50 |
-| Answer a questionnaire question | about $0.02 including split | 64 hospice questions: about $1.30 |
+| Check a requirement | about $0.035 (measured) | 70 ECM rules: about $2.45 (measured) |
+| Answer a questionnaire question | about $0.033 including split (measured) | 64 hospice questions: about $2.20 (measured) |
 | P&P revised | Search is free; checks only where evidence changed | Proportional to the change |
 
 ## 9. Screens
