@@ -1,0 +1,53 @@
+# Keep the live site awake, and check that it answers.
+#
+# A Space on free CPU hardware goes to sleep when nobody uses it for a while; the next visitor
+# then waits a minute or two while it starts. This job visits the site every 6 hours so a
+# reviewer finds it awake. It also works as an uptime check: the run fails (and GitHub
+# emails the repo owner) if the site does not answer within about 5 minutes.
+#
+# Off until turned on: set the repository variable KEEP_AWAKE to "true" (Settings → Secrets and
+# variables → Actions → Variables). Set it to anything else to turn it off. "Run workflow" on
+# the Actions tab runs one check at any time, on or off. It needs HF_SPACE (owner/space-name),
+# the same variable the deploy uses. SPACE_URL overrides the site address if it differs.
+# Free: no API key, no passcode, no Reed calls; it only reads /api/health.
+name: Keep awake
+
+on:
+  schedule:
+    - cron: "17 */6 * * *"     # 00:17, 06:17, 12:17, 18:17 UTC. Schedules run on the default branch only
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  ping:
+    if: vars.HF_SPACE != '' && (vars.KEEP_AWAKE == 'true' || github.event_name == 'workflow_dispatch')
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Visit the site and wait for it to answer
+        env:
+          HF_SPACE: ${{ vars.HF_SPACE }}
+          SPACE_URL: ${{ vars.SPACE_URL }}
+        run: |
+          # owner/My_Space -> https://owner-my-space.hf.space (lower case; "/", "_" and "." become "-")
+          url="${SPACE_URL:-https://$(echo "$HF_SPACE" | tr 'A-Z' 'a-z' | sed 's#[/_.]#-#g').hf.space}"
+          url="${url%/}"
+          echo "site: $url"
+          # Opening the Space's page on huggingface.co is what wakes a sleeping Space.
+          curl -s -o /dev/null --max-time 30 "https://huggingface.co/spaces/$HF_SPACE" || true
+          for i in $(seq 30); do
+            if body=$(curl -sf --max-time 20 "$url/api/health") && echo "$body" | grep -q '"ok":true'; then
+              echo "answered after about $(( (i - 1) * 10 )) s: $body"
+              {
+                echo "### Live site is up"
+                echo "$url"
+                echo
+                echo "Health: \`$body\`"
+              } >> "$GITHUB_STEP_SUMMARY"
+              exit 0
+            fi
+            sleep 10
+          done
+          echo "::error::$url did not answer /api/health within 5 minutes"
+          exit 1
