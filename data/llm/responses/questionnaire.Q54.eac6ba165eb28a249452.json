@@ -1,0 +1,41 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "Consulting/special physician services under Revenue Code 0657 may be billed only for physician services to manage symptoms that the attending physician cannot remedy.",
+    "status": "met",
+    "clause_id": "GG.1503:def:Special Physician Services",
+    "quote": "services to manage symptoms that cannot be remedied by the Member’s Hospice attending physician because of one of the following",
+    "note": "The definition limits Special Physician Services (billed under code 0657) to managing symptoms the hospice attending physician cannot remedy, and ties code 0657 billing to it.",
+    "general": false
+   },
+   {
+    "element": "Such consulting/special physician services may be billed only when the attending physician cannot remedy the symptoms due to immediate need.",
+    "status": "conflict",
+    "clause_id": "GG.1503:II.K",
+    "quote": "a. Immediate need; and",
+    "note": "The policy requires immediate need AND lack of special skills, whereas the requirement accepts either one, so members and providers face an extra condition.",
+    "general": false
+   },
+   {
+    "element": "Such consulting/special physician services may be billed only when the attending physician cannot remedy the symptoms because the attending physician does not have the required special skills.",
+    "status": "conflict",
+    "clause_id": "GG.1503:II.K",
+    "quote": "b. The Hospice attending physician does not have the required special skills.",
+    "note": "The policy joins this with immediate need using 'and', so both are required where the requirement treats lack of special skills as a sufficient alternative.",
+    "general": false
+   }
+  ],
+  "verdict": "conflict",
+  "explanation": "GG.1503 limits Special Physician Services (code 0657) to symptoms the hospice attending physician cannot remedy, which matches the core requirement. However, both GG.1503 section II.K and its definition list immediate need and lack of special skills with 'and', while DHCS allows either one. GG.1503 should be revised to say 'or'.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 16824,
+  "output_tokens": 615,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3726
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.04017
+}
