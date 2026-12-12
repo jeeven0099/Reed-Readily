@@ -17,3 +17,6 @@ data/index.defs/
 data/index/defs/
 # hand-made backups of code before a change
 data/**/*.before_*.py
+
+# front-end type check tools (npm ci rebuilds it)
+node_modules/

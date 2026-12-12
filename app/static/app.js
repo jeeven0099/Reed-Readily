@@ -142,7 +142,6 @@ function reedGuide(st) {
 }
 function stepCounts() {
   const set = (st, txt) => { const li = $(`#steps li[data-step=${st}]`); $(".count", li)?.remove(); if (txt) li.insertAdjacentHTML("beforeend", `<span class="count">${h(txt)}</span>`); };
-  const g = S.guides.find((x) => x.id === S.gid) || {};
   if (S.rules) { const n = S.rules.parts.reduce((a, p) => a + p.rules.length, 0); set("choose", `${S.rules.parts.length} parts`); set("rules", `${n} rules`); }
   if (S.results) { set("gaps", `${S.results.counts.gaps} gaps · ${S.results.reviewed} reviewed`); set("check", `${S.results.rows.length} checked`); }
 }
@@ -560,7 +559,7 @@ function qCardHtml(r) {
   }
   const d = r.review, picks = picksOf(r);
   // one list: what is cited first, then Reed's other picks, then the rest Reed read
-  const opts = [...r.options].sort((a, b) => (picks.has(b.id) - picks.has(a.id)) || (!!b.model - !!a.model));
+  const opts = [...r.options].sort((a, b) => (Number(picks.has(b.id)) - Number(picks.has(a.id))) || (Number(!!b.model) - Number(!!a.model)));
   const view = picks.size ? "cited" : "all";
   const els = r.elements.map((e) => `<tr><td class="st-${h(e.status)}" style="white-space:nowrap">${h((e.status || "").replace("_", " "))}</td><td>${h(e.element)}</td>
       <td class="quote">${e.quote ? `“${h(e.quote)}”<br><span class="muted small">${h(e.clause_id)}${e.quote_verified === false ? ` · <b style="color:var(--no)">quote not found in the policy</b>` : ""}</span>` : `<span class="muted">no clause</span>`}
@@ -712,7 +711,8 @@ function watchJob(job, onDone) {
       const first = !REED.busy || REED.job !== j.id;
       REED.busy = true; REED.job = j.id;
       reedSay(`I'm ${what}…${j.message ? `<span class="small">${h(j.message)}</span>` : ""}${j.total ? `<span class="small">${j.done} of ${j.total}${j.spent ? ` · ${usd(j.spent)} so far` : ""}</span>` : ""}`, "thinking", first);
-      return setTimeout(tick, 1500);
+      setTimeout(tick, 1500);
+      return;
     }
     if (j.status === "failed") {
       bar.classList.add("failed");
