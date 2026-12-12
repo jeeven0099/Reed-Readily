@@ -325,6 +325,7 @@ The parts that decide without a model have unit tests in `tests/`:
 | `test_defined_terms.py` | Which definitions Reed is given: the policy's own first, then the AA.1000 glossary; plurals, qualifiers, acronyms |
 | `test_textnorm.py` | Word normalisation for keyword search: number words, stems, ids such as GG.1503 and APL 25-008 |
 | `test_split_gg1503.py` | Splitting one real policy (GG.1503): header, outline ids, the level-of-care table and definitions, compared with the committed `chunks.jsonl` |
+| `test_persist.py` | Saving to the private dataset, with a stand-in for Hugging Face (no network): off unless configured, needs a token, refuses a public dataset, keeps saving off if the restore fails, and saves exactly Alex's work and Reed's cache (not staging, temporary folders or `*.tmp` files) |
 | `test_index_inputs.py` | The committed search indexes match the committed policy files on any machine (the input hash ignores Windows/Linux line endings), and the Docker image bakes in the same search model the index was built with |
 | `test_verdict_lenient.py` | The lenient experiment's checks: several quotes all verified, unrelated policies never combined into "met", related ones (same policy, glossary, named by number, same program) allowed |
 
@@ -337,7 +338,7 @@ These tests found one bug, since fixed: number words outside a short fixed list 
 npm ci && npm run typecheck                 # TypeScript check of app/static/*.js
 ```
 
-`.github/workflows/ci.yml` runs all three on every push and pull request. On `main` it then builds the app's Docker image, smoke-tests it (`deploy/smoke_test.sh`: the page, the read-only API, the passcode lock and a real search) and deploys it (section 13). The front end is plain JavaScript with no build step; `tsconfig.json` has TypeScript check it as it is (`checkJs`), using the three.js r187 types for the 3D figure.
+`.github/workflows/ci.yml` runs all three on every push and pull request. On `main` it then builds the app's Docker image, smoke-tests it (`deploy/smoke_test.sh`: the page, the read-only API, the health check, the passcode lock and a real search with the network address blocked, which proves the model loads from the image) and deploys it (section 13). The front end is plain JavaScript with no build step; `tsconfig.json` has TypeScript check it as it is (`checkJs`), using the three.js r187 types for the 3D figure.
 
 ---
 
@@ -400,13 +401,40 @@ The image installs the pinned `requirements.txt` (CPU-only torch) and bakes in t
 
 One-time setup (done by the account owner):
 
-1. On Hugging Face, create a Space with the **Docker** SDK (blank template), for example `<user>/reed-readily`.
-2. In the Space's **Settings → Variables and secrets**, add the secrets `ANTHROPIC_API_KEY` and `APP_PASSCODE`. Without them the app still opens, read-only.
-3. Create a Hugging Face access token that can write to that Space.
-4. On GitHub, **Settings → Secrets and variables → Actions**: add the secret `HF_TOKEN` (the token) and the variable `HF_SPACE` (`<user>/reed-readily`). Until `HF_SPACE` is set, the deploy step is skipped.
-5. Push to `main`, or run the CI workflow by hand (**Actions → CI → Run workflow**).
+1. On Hugging Face, create a Space with the **Docker** SDK (blank template, CPU basic), for example `<user>/reed-readily`. Creating a Docker Space needs a PRO account; the CPU hardware itself is free.
+2. Create a **private** dataset for saved work, for example `<user>/reed-readily-data` (New → Dataset → Private). It can stay empty.
+3. Create a fine-grained Hugging Face access token with write access to that Space and that dataset.
+4. In the Space's **Settings → Variables and secrets**, add the secrets `ANTHROPIC_API_KEY`, `APP_PASSCODE`, `HF_TOKEN` (the token) and `READILY_SYNC_REPO` (`<user>/reed-readily-data`). Without the first two, the app still opens, read-only. Without the last two, it works but forgets saved work on restart.
+5. On GitHub, **Settings → Secrets and variables → Actions**: add the secret `HF_TOKEN` (the same token) and the variable `HF_SPACE` (`<user>/reed-readily`). Until `HF_SPACE` is set, the deploy step is skipped.
+6. Push to `main`, or run the CI workflow by hand (**Actions → CI → Run workflow**).
 
-What the free Space does not keep: anything saved while it runs (Alex's decisions, uploaded policies, new answers, the journal) is stored inside the container and is lost when the Space restarts or is redeployed; each deploy starts again from the committed data. For a demo that is enough. For Alex's daily use the saved data moves to a database (see `docs/design.md`).
+#### Saved work survives restarts
+
+The Space's own disk is wiped whenever it restarts or is redeployed. Alex's saved work (decisions, rule edits, uploaded policies and the rebuilt index, answers, the journal) and Reed's response cache and spend ledger are therefore copied to the private dataset (`readily/persist.py`, using the Hugging Face library's scheduled folder upload):
+
+| When | What happens |
+|---|---|
+| Start | The saved copy is downloaded over `data/app` and `data/llm` before the app reads them. The saved copy wins over the files that came with the code. |
+| Every 2 minutes | Files that changed are uploaded as one commit. Nothing changed, nothing is sent. |
+| Shutdown | One last upload. A hard crash loses at most the last 2 minutes. |
+
+Safeguards: if the download fails, saving stays off for that run, so the starting files are never uploaded over the saved ones. A dataset that is not private is refused. Nothing is deleted on the dataset, and every upload is a commit, so any earlier state can be restored from the dataset's history. `GET /api/health` shows whether saving is on and when the last save happened, never the dataset name or error text (those go to the Space's log).
+
+One consequence: once something is saved, a newer committed copy of the same file (for example a fresh questionnaire run made on a laptop and pushed) does not replace it on the live site. To start the live site again from the committed data, delete the `app/` and `llm/` folders in the dataset (or point `READILY_SYNC_REPO` at a new private dataset) and restart the Space. Runs made on the live site itself are saved as usual.
+
+This is the single-user version of persistence. Several analysts working at once need a database (see `docs/design.md`).
+
+#### Keeping the site awake
+
+Free CPU Spaces sleep after a period without visitors, and the next visitor waits a minute or two while it starts again (restore and model load). `.github/workflows/keep_awake.yml` visits `/api/health` every 6 hours, which also makes it an uptime check: the run fails, and GitHub emails the repository owner, if the site does not answer within about 5 minutes. It costs nothing (no Reed calls) and is **off until turned on**:
+
+| To | Do |
+|---|---|
+| Turn it on (for example while the company is reviewing) | GitHub → Settings → Secrets and variables → Actions → Variables: set `KEEP_AWAKE` to `true` |
+| Turn it off | Set `KEEP_AWAKE` to `false`, or delete it |
+| Check the site once, on or off | Actions → Keep awake → Run workflow |
+
+It derives the address from `HF_SPACE` (`<user>/reed-readily` → `https://<user>-reed-readily.hf.space`); a `SPACE_URL` variable overrides it. GitHub pauses scheduled workflows in a repository with no activity for 60 days.
 
 ---
 
@@ -443,6 +471,8 @@ What the free Space does not keep: anything saved while it runs (Alex's decision
 | `readily/show_prompts.py` | Shows the exact requests that would be sent for chosen items, without sending anything |
 | `app/server.py`, `app/static/` | The web app (FastAPI + plain JavaScript; Reed's 3D figure is `reed.js`) |
 | `Dockerfile`, `.dockerignore` | The app image for the Hugging Face Space |
-| `deploy/smoke_test.sh` | Starts the image and checks the page, the read-only API, the passcode lock and search |
+| `readily/persist.py` | Live site only: restores saved work from the private dataset at start and uploads changes every 2 minutes |
+| `.github/workflows/keep_awake.yml` | Visits the live site every 6 hours when `KEEP_AWAKE` is `true`; fails if it does not answer |
+| `deploy/smoke_test.sh` | Starts the image and checks the page, the read-only API, the health check, the passcode lock and search |
 | `deploy/space_header.md`, `deploy/space.gitattributes` | The Space's settings header (prepended to this README) and its large-file rules, used by the deploy job |
 | `docs/design.md` | Platform design notes |
