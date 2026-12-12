@@ -1,0 +1,19 @@
+.venv/
+__pycache__/
+.env
+# rebuilt by readily/build_index.py (embedding blocks are resumable scratch)
+data/index/parts/
+data/*.log
+# experiments that lost (windows, 30-word lead-ins) and file backups
+data/index.windows/
+data/policies.windows/
+data/policies.rows_v1/
+data/policies.before_rows/
+data/eval/*.before_*.py
+data/eval/*.before_*.md
+data/eval/*.rows_v1.py
+# experiments that were switched off (rebuildable, see README section 5)
+data/index.defs/
+data/index/defs/
+# hand-made backups of code before a change
+data/**/*.before_*.py

@@ -1,0 +1,11 @@
+pymupdf
+sentence-transformers
+torch
+bm25s
+snowballstemmer
+truststore
+numpy
+anthropic
+fastapi
+uvicorn
+python-multipart
