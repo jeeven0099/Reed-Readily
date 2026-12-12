@@ -20,3 +20,6 @@ data/**/*.before_*.py
 
 # front-end type check tools (npm ci rebuilds it)
 node_modules/
+
+# Download bookkeeping from restoring saved work (live site only)
+data/.cache/

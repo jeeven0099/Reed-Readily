@@ -20,6 +20,8 @@ from pydantic import BaseModel
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "readily"))
+import persist  # noqa: E402
+persist.start(ROOT / "data")   # live site only: bring back saved work before anything reads it
 import guide_update as gu  # noqa: E402
 import questionnaire_app as qa  # noqa: E402
 import policies_app as pa  # noqa: E402
@@ -92,6 +94,12 @@ def start_job(kind: str, label: str, fn, **meta) -> dict:
 
     threading.Thread(target=run, daemon=True).start()
     return job
+
+
+@app.get("/api/health")
+def health():
+    """For uptime checks: the app answers, and whether saved work is being kept (see readily/persist.py)."""
+    return {"ok": True, "saving": persist.STATUS}
 
 
 @app.get("/api/jobs")
