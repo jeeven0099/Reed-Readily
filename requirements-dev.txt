@@ -1,9 +1,11 @@
 # What CI needs to run the free checks: the unit tests and the linter.
-# No model, no torch, no API key. Pinned to the versions the tests were written against;
+# No model, no torch, no API key. huggingface_hub is only for the saving tests (no network).
+# Pinned to the versions the tests were written against;
 # pymupdf is pinned because the GG.1503 splitting test compares against committed chunks.
 numpy==2.5.5
 snowballstemmer==3.2.1
 pymupdf==2.2
 bm25s==0.3.17
+huggingface_hub==2.7.0
 pytest==9.2.0
 ruff==0.17.7
