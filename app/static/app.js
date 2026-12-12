@@ -472,6 +472,7 @@ function renderQ() { renderQHead(); renderQCards(); }
 function reedQ() {
   const v = Q.v, c = v.counts, m = v.meta;
   const title = (Q.list.find((q) => q.id === Q.id) || {}).title || "this questionnaire";
+  if (m.status === "failed") return reedTab("questionnaire", `I couldn't read <b>${h(title)}</b>.${m.error ? ` ${h(m.error)}` : ""}`, "concern");
   if (m.status !== "ready") return reedTab("questionnaire", `I'm still reading <b>${h(title)}</b>.`, "thinking");
   if (c.policy_changed) return reedTab("questionnaire", `${nn(c.policy_changed, "answer")} of mine read a P&amp;P that has changed since. I can answer ${c.policy_changed === 1 ? "it" : "them"} again; I'll show you the cost first.`, "concern");
   const left = c.questions - c.approved;
@@ -488,6 +489,7 @@ function renderQHead() {
     : v.form.ready ? `<a href="/api/questionnaires/${Q.id}/form.pdf"><button type="button">Download the filled form</button></a>`
     : `<button type="button" disabled title="Approve every question first">Download the filled form</button><span class="muted small">${left} left to approve</span>`;
   $("#q-summary").innerHTML = `
+    ${m.apl_note ? `<div class="note warn">${h(m.apl_note)}</div>` : ""}
     ${m.form_note ? `<div class="note warn">${h(m.form_note)}</div>` : ""}
     ${c.policy_changed ? `<div class="note warn">${nn(c.policy_changed, "answer")} read a P&amp;P that was replaced or retired after it was answered. <button id="btn-qreanswer">Answer ${c.policy_changed === 1 ? "it" : "them"} again</button> <button class="link" id="btn-qpshow">Show them</button></div>` : ""}
     ${v.form.ready ? `<div class="note">Every question is approved. The form is filled from your decisions: <b>Yes</b> where the P&amp;Ps cover the requirement, <b>No</b> otherwise, with the citations you ticked.</div>` : ""}
