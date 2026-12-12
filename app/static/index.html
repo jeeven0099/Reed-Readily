@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Readily</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 16 16%22%3E%3Crect width=%2216%22 height=%2216%22 rx=%224%22 fill=%22%231aa39a%22/%3E%3Ccircle cx=%228%22 cy=%227%22 r=%223%22 fill=%22%23f2a93b%22/%3E%3C/svg%3E">
+<script type="importmap">{ "imports": { "three": "/static/vendor/three/three.module.js" } }</script>
+<link rel="stylesheet" href="/static/app.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand"><span class="mark" aria-hidden="true">R</span>Readily <span class="sub">for CalOptima Health compliance</span></div>
+  <nav class="tabs" role="tablist">
+    <button data-tab="questionnaire" class="on">Questionnaire</button>
+    <button data-tab="guide">Guide updates</button>
+    <button data-tab="policies">Policies</button>
+    <button data-tab="profile">Profile</button>
+  </nav>
+  <button id="lock" class="lock" title="Paid runs and saving need the passcode">Locked</button>
+</header>
+
+<div class="layout">
+<aside id="reed" class="reed" data-mood="idle" aria-label="Reed Readily, your assistant">
+  <div id="reed-stage" class="reed-stage" title="Reed Readily (click to say hi)"></div>
+  <div class="reed-name"><b>Reed Readily</b><span>your compliance assistant</span></div>
+  <div id="reed-say" class="reed-say" role="status" aria-live="polite">Hi Alex, I'm Reed. I read the P&amp;Ps and the DHCS documents, and show you exactly where each answer comes from.</div>
+</aside>
+<main>
+  <!-- Questionnaire -->
+  <section id="tab-questionnaire" class="tab">
+    <div class="guidebar">
+      <label>Questionnaire <select id="q-pick"></select></label>
+      <span id="q-info" class="muted"></span>
+      <span style="margin-left:auto"></span>
+      <button id="btn-qupload" class="ghost">Upload a questionnaire (PDF)</button>
+    </div>
+    <div id="q-summary"></div>
+    <div id="q-toolbar"></div>
+    <div id="q-cards"></div>
+  </section>
+
+  <!-- Guide updates -->
+  <section id="tab-guide" class="tab" hidden>
+    <div class="guidebar">
+      <label>Guide <select id="guide-pick"></select></label>
+      <span id="guide-info" class="muted"></span>
+      <button id="btn-upload" class="ghost">Add a new Guide (PDF)</button>
+    </div>
+
+    <ol class="steps" id="steps">
+      <li data-step="choose"><b>1</b> Choose parts</li>
+      <li data-step="rules"><b>2</b> Review rules</li>
+      <li data-step="check"><b>3</b> Check policies</li>
+      <li data-step="gaps"><b>4</b> Gaps</li>
+    </ol>
+
+    <div id="step-choose" class="step"></div>
+    <div id="step-rules" class="step" hidden></div>
+    <div id="step-check" class="step" hidden></div>
+    <div id="step-gaps" class="step" hidden></div>
+  </section>
+
+  <!-- Policies: the library Reed searches -->
+  <section id="tab-policies" class="tab" hidden>
+    <div class="guidebar">
+      <b>P&amp;P library</b>
+      <span id="pol-info" class="muted"></span>
+      <span style="margin-left:auto"></span>
+      <button id="btn-pupload">Add or replace a P&amp;P (PDF)</button>
+    </div>
+    <p class="muted small">These are the Medi-Cal P&amp;Ps that every questionnaire answer and Guide check searches. When a P&amp;P is revised, upload the new PDF: you see what changed before anything is saved, and the answers and checks that read the old version are marked so you can run them again.</p>
+    <div id="pol-changes"></div>
+    <div id="pol-list"></div>
+    <div id="pol-detail" hidden></div>
+  </section>
+
+  <!-- Profile: journal -->
+  <section id="tab-profile" class="tab" hidden>
+    <h2>Alex's journal</h2>
+    <p class="muted">Every answer you approve or change, the citations you pick, every Guide verdict you accept or change, and every rule you edit, add or delete.</p>
+    <div id="journal"></div>
+  </section>
+</main>
+</div>
+
+<div id="jobbar" class="jobbar" hidden></div>
+
+<dialog id="dlg-unlock">
+  <form method="dialog" id="form-unlock">
+    <h3>Enter the passcode</h3>
+    <p class="muted">Needed before Reed does billed work (it is charged to the company key) and before your decisions are saved.</p>
+    <input type="password" id="unlock-code" autocomplete="current-password" required>
+    <p id="unlock-err" class="err"></p>
+    <div class="row end"><button value="cancel" formnovalidate class="ghost">Cancel</button><button id="unlock-go" value="ok">Unlock</button></div>
+  </form>
+</dialog>
+
+<dialog id="dlg-upload">
+  <form method="dialog" id="form-upload">
+    <h3>Add a new Guide</h3>
+    <p class="muted">The PDF is read for headings, paragraphs, tables, footnotes and "(Updated …)" markers. Reading is free. Reed only starts billed work when you extract rules.</p>
+    <label>Title <input id="up-title" required placeholder="DHCS ECM Policy Guide (July 2026)"></label>
+    <label>Program <input id="up-program" value="ECM" placeholder="ECM"></label>
+    <p class="muted small">The program decides which P&amp;Ps are searched first (ECM: the GG.135x ECM policies). Leave it empty to search all.</p>
+    <label>PDF <input type="file" id="up-file" accept="application/pdf" required></label>
+    <div class="row end"><button value="cancel" formnovalidate class="ghost">Cancel</button><button value="ok">Upload and read</button></div>
+  </form>
+</dialog>
+
+<dialog id="dlg-qupload">
+  <form method="dialog" id="form-qupload">
+    <h3>Upload a questionnaire</h3>
+    <p class="muted">A DHCS questionnaire PDF with numbered questions ("1. Does the P&amp;P state …?"). Reading it is free: the questions are read, and the Yes / No boxes and Citation lines of a fillable form are found so it can be filled in when you have approved every answer. Answering costs money and asks first.</p>
+    <label>Title <input id="qu-title" required placeholder="DHCS Regulatory Questionnaire: Hospice (APL 25-008)"></label>
+    <label>Questionnaire PDF <input type="file" id="qu-file" accept="application/pdf" required></label>
+    <label>The APL it refers to (PDF, optional) <input type="file" id="qu-apl" accept="application/pdf"></label>
+    <p class="muted small">With the APL, each question is matched to the APL text it was written from, so Reed reads exactly what DHCS asks for.</p>
+    <div class="row end"><button value="cancel" formnovalidate class="ghost">Cancel</button><button value="ok">Upload and read</button></div>
+  </form>
+</dialog>
+
+<dialog id="dlg-header">
+  <form method="dialog">
+    <h3>Form header</h3>
+    <p class="muted">Written into the PLAN NAME and COUNTY(S) boxes of the form. The DHCS reviewer boxes are left empty.</p>
+    <label>Plan name <input id="hd-plan" required></label>
+    <label>County(s) <input id="hd-county" required></label>
+    <div class="row end"><button value="cancel" formnovalidate class="ghost">Cancel</button><button value="ok">Save</button></div>
+  </form>
+</dialog>
+
+<dialog id="dlg-rule">
+  <form method="dialog" id="form-rule">
+    <h3 id="rule-title">Edit rule</h3>
+    <label>Question the P&amp;P should answer <textarea id="rule-question" rows="3" required></textarea></label>
+    <label>What the Guide requires <textarea id="rule-obligation" rows="3"></textarea></label>
+    <label>Elements, one per line (each must be met for "covered") <textarea id="rule-elements" rows="4"></textarea></label>
+    <div class="row">
+      <label>Strength <select id="rule-strength">
+        <option value="must">must</option><option value="must_not">must not</option><option value="expected">expected</option>
+        <option value="right">right</option><option value="change">change</option>
+        <option value="should">should</option><option value="may">may</option>
+        <option value="scope">scope</option><option value="exempt">exempt</option></select></label>
+      <label class="grow">Other words for the same thing, comma separated <input id="rule-aliases"></label>
+    </div>
+    <p class="muted small">must, must not, expected, right and change are mandatory; should and may are recommendations; scope and exempt are context.</p>
+    <div class="row end"><button value="cancel" formnovalidate class="ghost">Cancel</button><button value="ok">Save</button></div>
+  </form>
+</dialog>
+
+<dialog id="dlg-pupload">
+  <form method="dialog" id="form-pupload">
+    <h3>Add or replace a P&amp;P</h3>
+    <p class="muted">A CalOptima Health P&amp;P PDF. The policy number (like GG.1503) is read from page 1. If that number is already in the library, the new PDF replaces it; otherwise it is added.</p>
+    <p class="muted small">Reading is free and changes nothing: you see the clauses that were added, removed or reworded first, and decide then. Only P&amp;Ps marked as applying to Medi-Cal are accepted.</p>
+    <label>PDF <input type="file" id="pu-file" accept="application/pdf" required></label>
+    <div class="row end"><button value="cancel" formnovalidate class="ghost">Cancel</button><button value="ok">Read and compare</button></div>
+  </form>
+</dialog>
+
+<dialog id="dlg-ppreview" class="wide">
+  <form method="dialog">
+    <div id="pp-body"></div>
+    <label>Note for the journal (optional) <textarea id="pp-note" rows="2" placeholder="Why, for example: revised by the Utilization Management Committee on …"></textarea></label>
+    <div class="row end"><button value="cancel" class="ghost">Cancel, change nothing</button><button value="ok" id="pp-go">Save to the library</button></div>
+  </form>
+</dialog>
+
+<dialog id="dlg-retire">
+  <form method="dialog">
+    <h3 id="rt-title">Retire</h3>
+    <div id="rt-body"></div>
+    <label>Why (for the journal) <textarea id="rt-note" rows="2" required placeholder="Retired on …, replaced by …"></textarea></label>
+    <div class="row end"><button value="cancel" formnovalidate class="ghost">Cancel</button><button value="ok" class="danger">Retire it</button></div>
+  </form>
+</dialog>
+
+<dialog id="dlg-email" class="wide">
+  <form method="dialog">
+    <h3>Draft an email</h3>
+    <p class="muted">Copy this into your email. Nothing is sent from here.</p>
+    <div class="row">
+      <label class="grow">To (your manager) <input id="mail-to" type="email" placeholder="manager@caloptima.org"></label>
+      <label>Include <select id="mail-which">
+        <option value="reviewed">Gaps you accepted or changed</option>
+        <option value="shown">Every gap shown now</option></select></label>
+    </div>
+    <label>Subject <input id="mail-subject"></label>
+    <label>Body <textarea id="mail-body" rows="18"></textarea></label>
+    <div class="row end"><span id="mail-copied" class="muted"></span><button type="button" id="mail-copy" class="ghost">Copy for my email</button><button value="cancel">Close</button></div>
+  </form>
+</dialog>
+
+<script src="/static/app.js"></script>
+<script type="module" src="/static/reed.js"></script>
+</body>
+</html>
