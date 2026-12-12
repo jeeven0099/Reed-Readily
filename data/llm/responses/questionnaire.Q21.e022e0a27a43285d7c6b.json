@@ -1,0 +1,41 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "Payment and/or hospice care services coverage may be denied if it is determined, based on documentation, that the hospice care services are not medically necessary.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause states that payment or hospice coverage may be denied for lack of medical necessity based on documentation; clauses only list documents to submit or mention medical necessity for approval.",
+    "general": false
+   },
+   {
+    "element": "Payment and/or hospice care services coverage may be denied if it is determined, based on documentation, that the Member is not terminally ill.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "Clauses require a Certification of Terminal Illness but none states that payment or coverage may be denied if the Member is not terminally ill.",
+    "general": false
+   },
+   {
+    "element": "Liability for denied hospice care payment or services is placed on the hospice Provider.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "The only liability clause makes the Hospice Provider responsible for services related to the Terminal Illness, not liable for denied payment or coverage.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "The shown clauses of GG.1503 cover notification, documentation and responsibility for terminal-illness services, but none states that payment or coverage may be denied when services are not medically necessary or the Member is not terminally ill. None places liability for such denials on the hospice Provider. The natural place to add this is GG.1503, in the hospice notification and validation section (III.F).",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 4831,
+  "output_tokens": 505,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3180
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01503
+}

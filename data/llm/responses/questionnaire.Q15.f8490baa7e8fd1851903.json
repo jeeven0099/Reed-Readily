@@ -1,0 +1,33 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "The P&P defines \"terminally ill\" as an individual having a medical prognosis that their life expectancy is six months or less if the illness runs its normal course.",
+    "status": "conflict",
+    "clause_id": "GG.1503:II.C",
+    "quote": "A hospice physician (and attending physician, if any) certifies the Member’s illness is terminal (life expectancy is six (6) months or less if the disease is to run its normal course);",
+    "note": "The eligibility clause mentions six months, but the policy's defined term 'Terminal Illness' means a high probability of death within one year or less, a weaker standard than six months, so no clause defines it as the requirement does.",
+    "general": false
+   },
+   {
+    "element": "The P&P requires that the physician certification specify that the individual's prognosis is for a life expectancy of six months or less if the terminal illness runs its normal course.",
+    "status": "met",
+    "clause_id": "GG.1503:II.C",
+    "quote": "A hospice physician (and attending physician, if any) certifies the Member’s illness is terminal (life expectancy is six (6) months or less if the disease is to run its normal course);",
+    "note": "The physician certification is required to state a life expectancy of six months or less if the disease runs its normal course; GG.1503:III.A.1 also requires certification complying with 42 CFR 418.22.",
+    "general": false
+   }
+  ],
+  "verdict": "conflict",
+  "explanation": "GG.1503 requires the hospice physician to certify a life expectancy of six months or less if the disease runs its normal course, which meets the certification element. However, the policy's defined term 'Terminal Illness' uses a one-year-or-less standard, which conflicts with the six-month definition DHCS requires. Update the Terminal Illness definition in GG.1503 to the six-month prognosis standard.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 5576,
+  "output_tokens": 585,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3130
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01732
+}

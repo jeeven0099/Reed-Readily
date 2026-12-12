@@ -1,0 +1,33 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "School-based clinics",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause names school-based clinics as a provider type CalOptima Health contracts with or is encouraged to contract with for ECM.",
+    "general": false
+   },
+   {
+    "element": "Medical providers depending on underlying reasons for ED utilization",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause states that the plan contracts with medical providers matched to the underlying reasons for ED utilization for this population; GG.1356 II.B lists FQHCs, community clinics and CBOs only generally, with no link to this POF or to ED utilization.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "The policies list the Children and Youth At Risk for Avoidable Hospitalization or ED Use population and give general ECM provider network categories (GG.1356 II.B). None of the shown clauses states that the plan is strongly encouraged to contract with school-based clinics or with medical providers suited to the underlying reasons for ED use. The natural place to add this is GG.1356, in the provider network development section.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 13552,
+  "output_tokens": 376,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3614
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.03123
+}

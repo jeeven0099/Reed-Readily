@@ -1,0 +1,24 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "Members who qualify for and elect hospice care services remain enrolled in the MCP (CalOptima Health) while receiving those services",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "The shown GG.1503 clauses make CalOptima Health responsible for hospice care and set eligibility and notification rules, but none states that a Member who elects hospice stays enrolled in the plan (i.e., is not disenrolled)."
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "GG.1503 makes CalOptima Health or its Health Networks responsible for providing hospice care to Medi-Cal primary Members. It also covers eligibility criteria, election forms, and care for conditions unrelated to the Terminal Illness. None of the shown clauses says that electing hospice does not end a Member's enrollment, or that the Member remains enrolled in CalOptima Health while receiving hospice. GG.1503 (for example, its Policy section II) is the natural place to add that statement.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 4247,
+  "output_tokens": 453,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1931
+ },
+ "model": "opus-5-5",
+ "cost_usd": 0.02643
+}

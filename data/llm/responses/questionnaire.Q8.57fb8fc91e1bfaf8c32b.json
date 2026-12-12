@@ -1,0 +1,41 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "The P&P states that, to avoid delays in hospice care while the MCP processes requests from out-of-Network hospice Providers, Members must be told how to access hospice care in a timely manner.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause addresses out-of-Network hospice requests or telling Members how to access hospice care without delay; the 24-hour access sentence is general and does not mention out-of-Network processing.",
+    "general": false
+   },
+   {
+    "element": "The P&P describes how Members access hospice care timely after the MCP confirms qualifications or agreement with the out-of-Network hospice Provider.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause describes access after CalOptima Health confirms an out-of-Network hospice Provider's qualifications or agreement.",
+    "general": false
+   },
+   {
+    "element": "The P&P describes how Members access hospice care timely when they transfer to an in-Network hospice Provider.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "The transfer clause covers only certification and recertification documentation between Hospice Providers, not how the Member accesses care timely or transfers to an in-Network Provider.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "GG.1503 says Medi-Cal primary Members may access hospice within 24 hours of Notification and sets out transfer documentation rules between Hospice Providers. It says nothing about out-of-Network hospice requests, access after qualifications or agreement are confirmed, or transfer to an in-Network Provider. GG.1503 is the natural place to add a section on out-of-Network hospice access.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 6033,
+  "output_tokens": 553,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3180
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01791
+}

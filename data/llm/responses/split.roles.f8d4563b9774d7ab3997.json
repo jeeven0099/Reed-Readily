@@ -1,0 +1,39 @@
+{
+ "parsed": {
+  "parts": [
+   {
+    "text": "For dually eligible SNF residents receiving hospice, payment for room and board must be made directly to the hospice Provider in accordance with Medicare policy.",
+    "role": "demand",
+    "of": 0
+   },
+   {
+    "text": "The hospice benefit billed to the MCP under Medicare does not cover room and board charges for dually eligible SNF residents.",
+    "role": "demand",
+    "of": 0
+   },
+   {
+    "text": "After Medicare payment, the hospice Provider bills the MCP for the Medicare co-payment amount, with total reimbursement not exceeding the Medicare rate.",
+    "role": "demand",
+    "of": 0
+   },
+   {
+    "text": "For Medicare Members entitled only to Medicare Part B, hospice benefits are billed directly to the MCP.",
+    "role": "demand",
+    "of": 0
+   },
+   {
+    "text": "No Medicare denial is required before the MCP pays hospice claims for Medicare Members entitled only to Part B.",
+    "role": "demand",
+    "of": 0
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 571,
+  "output_tokens": 307,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 977
+ },
+ "model": "haiku-5-5",
+ "cost_usd": 0.00022
+}

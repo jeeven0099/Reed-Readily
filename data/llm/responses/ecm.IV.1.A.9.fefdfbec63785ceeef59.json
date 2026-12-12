@@ -1,0 +1,25 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "The P&P states that the MCP must enter into a memorandum of understanding (MOU) with Local Educational Agencies (LEAs).",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause says CalOptima Health must enter into an MOU with LEAs; GG.1321 only covers coordination of LEA services and the AA.1000 MOU definition is only a glossary entry.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "The shown clauses address coordination of care for LEA services (GG.1321) and ECM provider administration (GG.1356), but none requires CalOptima Health to enter into an MOU with LEAs. The natural place to add this is GG.1321, Coordination of Care for Local Education Agency Services, or a policy on MOUs with third-party entities.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 11279,
+  "output_tokens": 286,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3614
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.02578
+}

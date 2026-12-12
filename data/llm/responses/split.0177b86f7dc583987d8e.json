@@ -1,0 +1,16 @@
+{
+ "parsed": {
+  "parts": [
+   "The MCP informs Members and their families, guardians and caregivers about Enhanced Care Management (ECM), the ECM Populations of Focus, and the process to request ECM.",
+   "The MCP informs ECM Providers, Community Supports Providers, other Providers, and community-based organizations (CBOs) about ECM, the ECM Populations of Focus, and the process to request ECM."
+  ]
+ },
+ "usage": {
+  "input_tokens": 87,
+  "output_tokens": 133,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 544
+ },
+ "model": "haiku-5-5",
+ "cost_usd": 8e-05
+}

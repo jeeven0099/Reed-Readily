@@ -1,0 +1,15 @@
+{
+ "parsed": {
+  "parts": [
+   "The plan must send enrollment materials to a beneficiary after DHCS supplies eligibility details for a beneficiary eligible to join a delegated network."
+  ]
+ },
+ "usage": {
+  "input_tokens": 52,
+  "output_tokens": 59,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 544
+ },
+ "model": "haiku-5-5",
+ "cost_usd": 4e-05
+}

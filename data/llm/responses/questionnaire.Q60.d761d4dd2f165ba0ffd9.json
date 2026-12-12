@@ -1,0 +1,49 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "The P&P must state that the MCP applies appropriate compliance review protocols and procedures to claim processing and Utilization Management systems upon receipt of a hospice election form or hospice claim.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "The clauses describe notification and validation of hospice elections by providers, but none states compliance review protocols applied to claim processing or UM systems on receipt of an election form or claim.",
+    "general": false
+   },
+   {
+    "element": "The P&P must state that these protocols and procedures identify the Member as receiving hospice.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause states that protocols or procedures identify the Member as receiving hospice in claims or UM systems; this follows from element 1, which is not met.",
+    "general": false
+   },
+   {
+    "element": "The P&P must state that the protocols and procedures include informing the Member's PCP to notify them of the Member's election to hospice.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "The only PCP mention concerns PCP-provided covered services unrelated to the terminal illness; nothing says the PCP is informed of the hospice election.",
+    "general": false
+   },
+   {
+    "element": "The P&P must state that the protocols and procedures include adding any other system indicators to flag Members receiving hospice services.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause mentions system indicators or flags for Members receiving hospice.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "The shown hospice policy covers provider notification, validation documents, timeframes and responsibilities for services. It says nothing about compliance review protocols on claims and UM systems, informing the PCP of the election, or system flags for hospice Members. These could be added to GG.1503, or a claims or UM policy could be checked for them.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 5665,
+  "output_tokens": 607,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3180
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01772
+}

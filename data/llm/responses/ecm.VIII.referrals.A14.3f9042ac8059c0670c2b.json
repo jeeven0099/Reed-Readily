@@ -1,0 +1,25 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "MCPs must have clear instructions for making referrals to ECM on their public-facing webpage(s).",
+    "status": "met",
+    "clause_id": "GG.1356:III.E",
+    "quote": "CalOptima Health shall inform Members, their family member(s), guardian, caregiver, and/or a Member’s authorized support person(s) about the referral process, including how to submit a request for ECM, through the CalOptima Health website",
+    "note": "The plan must tell Members and their supporters how to submit an ECM request through its website; GG.1354:III.F.1 and GG.1356:III.D add that the ECM Referral form and referral process are published on the website.",
+    "general": false
+   }
+  ],
+  "verdict": "covered",
+  "explanation": "GG.1356 requires CalOptima Health to explain how to submit an ECM request through its website, and GG.1354 requires the ECM Referral form to be available there. Together these show the plan maintains referral instructions on its public webpage. The policies do not use the word \"clear\", but the obligation to publish how to submit a request is stated.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 9005,
+  "output_tokens": 351,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3614
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.02188
+}

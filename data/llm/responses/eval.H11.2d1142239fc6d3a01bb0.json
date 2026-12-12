@@ -1,0 +1,41 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "Election of hospice care occurs when the Member or Authorized Representative voluntarily files an election statement with the hospice Provider",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "Clauses say the Member signs a statement choosing hospice (II.C.4) and file a revocation statement (II.D), but none states that election occurs when the statement is filed with the hospice Provider.",
+    "general": false
+   },
+   {
+    "element": "The hospice Provider is responsible for coordination of hospice services",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "III.B makes the Hospice Provider responsible for services related to the Terminal Illness, but does not state responsibility for coordinating hospice services.",
+    "general": false
+   },
+   {
+    "element": "The hospice Provider must submit the DHCS Medi-Cal Hospice Program Election Notice to the Member's MCP within five calendar days of certification and election",
+    "status": "conflict",
+    "clause_id": "GG.1503:III.F.1",
+    "quote": "A Hospice Provider shall submit Notification of Hospice election immediately and no later than thirty (30) calendar days after start of services.",
+    "note": "Sets a 30-day notification deadline after start of services, weaker than the required 5 calendar days from certification and election, and does not name the DHCS election form.",
+    "general": false
+   }
+  ],
+  "verdict": "conflict",
+  "explanation": "The policy allows hospice providers up to 30 calendar days after start of services to notify CalOptima Health, which conflicts with the five-calendar-day requirement for submitting the DHCS Medi-Cal Hospice Program Election Notice. It also does not state that election occurs on filing of the election statement with the hospice, nor that the hospice coordinates services. GG.1503 section III.F is the natural place to correct the deadline and add the missing language.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 4585,
+  "output_tokens": 601,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 2393
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01542
+}

@@ -1,0 +1,33 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "MCP makes ECM authorization decisions as soon as possible, within five working days for routine authorizations",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "GG.1354 sends ECM requests to GG.1500/GG.1508, and GG.1508 shows a 14-calendar-day routine default-denial timeframe, not five working days; no clause states the five-working-day standard for ECM.",
+    "general": false
+   },
+   {
+    "element": "MCP makes ECM authorization decisions within 72 hours for expedited requests",
+    "status": "met",
+    "clause_id": "GG.1508:III.C.3",
+    "quote": "Such request is required to be decided within seventy-two (72) hours or as soon as the Member’s health condition requires.",
+    "note": "General clause for all urgent authorization requests; ECM is not named, but it states the 72-hour expedited standard.",
+    "general": true
+   }
+  ],
+  "verdict": "partial",
+  "explanation": "The 72-hour expedited standard appears in GG.1508 for all urgent authorization requests, though it does not name ECM. No clause sets a five-working-day routine timeframe for ECM; the only routine timeframe shown is 14 calendar days in GG.1508, and GG.1354 only refers ECM requests to GG.1500 and GG.1508. The natural place to add the ECM-specific five-working-day and 72-hour standards is GG.1354 (Eligibility and Outreach).",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 6400,
+  "output_tokens": 474,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 2202
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01776
+}

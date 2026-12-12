@@ -1,0 +1,201 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "Counties",
+    "status": "met",
+    "clause_id": "GG.1356:II.B",
+    "quote": "The County of Orange to serve as the ECM Provider for POFs for which the entity has experience and expertise.",
+    "note": "Names the County of Orange as an ECM Provider.",
+    "general": false
+   },
+   {
+    "element": "County behavioral health Providers",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause names county behavioral health Providers as ECM Providers.",
+    "general": false
+   },
+   {
+    "element": "PCPs or Specialist or Physician groups",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "Only Health Networks and Street Medicine PCPs are mentioned; PCPs or Physician groups are not listed as ECM Provider types generally.",
+    "general": false
+   },
+   {
+    "element": "FQHCs",
+    "status": "met",
+    "clause_id": "GG.1356:II.B",
+    "quote": "Federally Qualified Health Centers, Community Clinics, and Community-Based Organizations for POFs for which the entity has experience and expertise.",
+    "note": "FQHCs are named.",
+    "general": false
+   },
+   {
+    "element": "Community Health Centers (CHCs)",
+    "status": "met",
+    "clause_id": "GG.1356:II.B",
+    "quote": "Federally Qualified Health Centers, Community Clinics, and Community-Based Organizations for POFs for which the entity has experience and expertise.",
+    "note": "'Community Clinics' corresponds to Community Health Centers.",
+    "general": false
+   },
+   {
+    "element": "CBOs",
+    "status": "met",
+    "clause_id": "GG.1356:II.B",
+    "quote": "Federally Qualified Health Centers, Community Clinics, and Community-Based Organizations for POFs for which the entity has experience and expertise.",
+    "note": "CBOs are named.",
+    "general": false
+   },
+   {
+    "element": "Hospitals or hospital-based Physician groups or clinics (including public hospitals and district and/or municipal public hospitals)",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause names hospitals as ECM Providers.",
+    "general": false
+   },
+   {
+    "element": "Rural Health Clinics (RHCs)",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "RHCs are not named.",
+    "general": false
+   },
+   {
+    "element": "Indian Health Service Programs",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "Not named.",
+    "general": false
+   },
+   {
+    "element": "Intimate partner violence and domestic violence shelters and organizations (including those serving pregnant and postpartum individuals and families)",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "Not named.",
+    "general": false
+   },
+   {
+    "element": "Behavioral health entities",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "Not named.",
+    "general": false
+   },
+   {
+    "element": "Community mental health centers",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "Not named.",
+    "general": false
+   },
+   {
+    "element": "SUD treatment Providers",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "Not named.",
+    "general": false
+   },
+   {
+    "element": "CBAS Providers",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "Not named.",
+    "general": false
+   },
+   {
+    "element": "SNFs",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "Not named.",
+    "general": false
+   },
+   {
+    "element": "Organizations serving individuals experiencing homelessness",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "Not named; the CBO clause is general and does not name these organizations.",
+    "general": false
+   },
+   {
+    "element": "Organizations serving justice-involved individuals",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "Not named.",
+    "general": false
+   },
+   {
+    "element": "Organizations serving pregnant and postpartum individuals (including organizations and entities with perinatal expertise in home visiting, intimate partner violence, behavioral health, nutrition services (including local WIC agencies), and housing)",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "Not named as ECM Providers.",
+    "general": false
+   },
+   {
+    "element": "CCS Providers",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "Not named.",
+    "general": false
+   },
+   {
+    "element": "Regional Centers",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "Not named.",
+    "general": false
+   },
+   {
+    "element": "County First 5s",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "Not named.",
+    "general": false
+   },
+   {
+    "element": "School-Based Health Centers",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "Not named.",
+    "general": false
+   },
+   {
+    "element": "Other qualified Providers or entities not listed, as approved by DHCS",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "Clause says ECM Providers are selected per DHCS qualifications but does not state other entities approved by DHCS may serve.",
+    "general": false
+   }
+  ],
+  "verdict": "partial",
+  "explanation": "GG.1356 names the County of Orange, FQHCs, Community Clinics and CBOs, plus Health Networks, as ECM Providers. Most other DHCS-listed entity types (hospitals, RHCs, IHS, behavioral health, SUD, CBAS, SNFs, CCS, Regional Centers, First 5s, school-based clinics, etc.) and the DHCS-approved other entities are not named. GG.1356 section II.B is the natural place to add the full list.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 11494,
+  "output_tokens": 1764,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3614
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.04099
+}

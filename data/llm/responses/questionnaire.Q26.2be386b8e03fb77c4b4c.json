@@ -1,0 +1,65 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "The P&P must state that physician services include general supervisory services of the hospice medical director.",
+    "status": "met",
+    "clause_id": "GG.1503:def:Physician Services",
+    "quote": "general supervisory services of the hospice medical director",
+    "note": "The GG.1503 definition of Physician Services lists the hospice medical director's general supervisory services.",
+    "general": false
+   },
+   {
+    "element": "The P&P must state that physician services include participation by the hospice interdisciplinary team physician in establishing plans of care, supervising care and services, periodically reviewing and updating plans of care, and establishing governing policies.",
+    "status": "met",
+    "clause_id": "GG.1503:def:Physician Services",
+    "quote": "participation in the establishment of plans of care, supervision of care and services, periodic review and updating of plans of care, and establishment of governing policies by the physician of the hospice interdisciplinary team",
+    "note": "The definition of Physician Services states all listed activities of the interdisciplinary team physician.",
+    "general": false
+   },
+   {
+    "element": "The P&P must state that physician services not described above must be billed separately to the MCP.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause says that other physician services are billed separately to CalOptima Health; the Special Physician Services billing (code 0657) concerns a different service and the per diem clause does not address it.",
+    "general": false
+   },
+   {
+    "element": "The P&P must state that the separately billed services include services of the Member's attending or consulting physicians who are not hospice employees or providing services under arrangement with the hospice.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause addresses separate billing for non-hospice-employed attending or consulting physicians.",
+    "general": false
+   },
+   {
+    "element": "The P&P must state that physician visits by a hospice-employed physician, medical director, or consultant are billable separately to the MCP.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause states that visits by hospice-employed physicians, medical directors or consultants are billable separately; the clauses suggest physician services fall within the hospice responsibility or per diem.",
+    "general": false
+   },
+   {
+    "element": "The P&P must state that palliative items or services in the context of Medi-Cal hospice benefits are defined separately from the services referenced in Medi-Cal Palliative Care under APL 18-020 or subsequent APLs.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause states that hospice palliative items or services are defined separately from Medi-Cal Palliative Care; GG.1503 only refers to GG.1550 for concurrent care of members under 21.",
+    "general": false
+   }
+  ],
+  "verdict": "partial",
+  "explanation": "GG.1503's definition of Physician Services covers the medical director's supervisory services and the interdisciplinary team physician's activities. The policies do not state that other physician services, attending or consulting physician services, or hospice-employed physician visits are billed separately to CalOptima Health. They also do not say that hospice palliative items or services are defined separately from Medi-Cal Palliative Care. GG.1503 is the natural place to add these statements.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 10497,
+  "output_tokens": 1016,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3614
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.03152
+}

@@ -1,0 +1,33 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "The MCP may continue to use its portal to exchange Member information lists and authorization information.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "Clauses describe daily secured exchange of Member information and a centralized authorization system, but none mentions a portal or states the plan may keep using one for member lists and authorizations.",
+    "general": false
+   },
+   {
+    "element": "The MCP should not otherwise require Providers to use the portal.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause addresses whether Providers may be required, or not required, to use a portal; the weekly return file via secure FTP is a different mechanism and does not state this.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "The ECM administration policy (GG.1356) covers secure data exchange, a centralized authorization system and a secure FTP return file. It never mentions a portal, or says that Providers are not otherwise required to use one. The natural place to add this is GG.1356, in the sections on data exchange and information technology.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 10723,
+  "output_tokens": 347,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3614
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.02528
+}

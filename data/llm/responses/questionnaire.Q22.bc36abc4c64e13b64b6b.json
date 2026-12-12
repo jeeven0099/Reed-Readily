@@ -1,0 +1,41 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "MCP procedures must facilitate Member election of hospice care services by avoiding unnecessary delays and complications.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause states that CalOptima Health procedures facilitate hospice election or avoid unnecessary delays and complications; the clauses only set notification deadlines and documentation requirements.",
+    "general": false
+   },
+   {
+    "element": "MCP procedures must place appropriate safeguards to validate Member elections of hospice care services.",
+    "status": "met",
+    "clause_id": "GG.1503:III.A",
+    "quote": "shall be responsible for providing Hospice Care to a Medi-Cal primary Member if the following criteria are validated:",
+    "note": "Hospice care is provided only if criteria are validated, including a signed Notice of Election with the provider, acknowledgement, effective date and signature, which corresponds to validating Member elections.",
+    "general": false
+   },
+   {
+    "element": "MCP procedures must place appropriate safeguards to prevent Fraud, Waste, and Abuse in Member elections of hospice care services.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause mentions preventing Fraud, Waste, and Abuse in hospice elections; the validation criteria are about eligibility and documentation, not stated as FWA safeguards.",
+    "general": false
+   }
+  ],
+  "verdict": "partial",
+  "explanation": "The policy requires validation of the signed election form and certification of terminal illness before CalOptima Health or its Health Networks provide hospice care, which meets the validation safeguard. It does not state that procedures facilitate election while avoiding unnecessary delays or complications, and it has no Fraud, Waste, and Abuse safeguard language. GG.1503 would be the natural place to add both.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 5881,
+  "output_tokens": 587,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3130
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01794
+}

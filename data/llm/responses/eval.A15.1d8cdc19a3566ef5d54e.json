@@ -1,0 +1,25 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "The MCP trains call center staff on ECM so they can complete an ECM referral or efficiently route callers to staff who can support completing a referral",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "The ECM training clauses (GG.1356:III.F, II.H) cover ECM Providers and care management staff, not call center staff; GG.1325:II.Q covers call center training only on Continuity of Care; GG.1356:III.E only says Members are informed through Customer Service staff, without any training.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "The ECM policy requires training for ECM Providers and their care management staff, and the only call center training clause is about Continuity of Care requests. Nothing states that call center staff are trained on ECM to complete referrals or route callers. GG.1356 (ECM Administration) would be the natural place to add this, possibly with reference to EE.1103 on Provider education and training.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 3656,
+  "output_tokens": 323,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 2202
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01076
+}

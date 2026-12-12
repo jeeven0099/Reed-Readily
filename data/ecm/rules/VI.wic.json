@@ -1,0 +1,42 @@
+{
+ "part": "VI.wic",
+ "rules": [],
+ "rulings": [
+  {
+   "id": "p88.s04",
+   "ruling": "heading",
+   "reason": "Section heading for the WIC program description."
+  },
+  {
+   "id": "p88.s05",
+   "ruling": "background",
+   "reason": "Describes the WIC program's reach and services; imposes no obligation on the MCP."
+  },
+  {
+   "id": "p88.s06",
+   "ruling": "background",
+   "reason": "States WIC's own eligibility criteria as program background. These are not ECM Population of Focus criteria and the MCP does not apply them."
+  },
+  {
+   "id": "p88.s07",
+   "ruling": "background",
+   "reason": "Describes what WIC local agencies do; no MCP obligation."
+  },
+  {
+   "id": "p88.s08",
+   "ruling": "background",
+   "reason": "Describes WIC local agencies issuing the California WIC Card; no MCP obligation."
+  },
+  {
+   "id": "p89.s16",
+   "ruling": "lead_in",
+   "reason": "Stray list item (Local health departments;) from the ECM Provider network list. It carries no obligation on its own in this part and has no list introduction here."
+  },
+  {
+   "id": "fn65",
+   "ruling": "background",
+   "reason": "Compares WIC and Medi-Cal income eligibility thresholds and points to the ASPE website for poverty levels; it is informational and imposes no obligation."
+  }
+ ],
+ "unresolved": []
+}

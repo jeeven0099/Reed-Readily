@@ -1,0 +1,31 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "For out-of-Network hospice Providers, CalOptima Health should seek an agreement (e.g., single case agreement or letter of agreement) to cover hospice care services",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "The LOA clauses (EE.1141, GG.1325) address out-of-network Providers generally, for access or continuity of care, but none mentions hospice Providers or seeking an agreement to cover hospice services."
+   },
+   {
+    "element": "Agreements with the out-of-Network hospice Provider require the Provider to submit necessary documentation so CalOptima Health can ensure hospice services are provided per coverage policy, including Medical Necessity",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause requires an out-of-network hospice agreement to include documentation submission; GG.1503:II.K covers Notification with medical justification only for Special Physician Services, not out-of-network hospice agreements."
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "The policies have general single case agreement/LOA provisions for out-of-network Providers (EE.1141, GG.1325), but none is specific to hospice. Nothing requires hospice agreements to include documentation for coverage policy and Medical Necessity review. GG.1503 (Hospice Coverage, Notification and Validation Requirements) is the natural place to add both points.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 4135,
+  "output_tokens": 466,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1931
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01312
+}

@@ -1,0 +1,25 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "The P&P must state that hospice providers do not cover these services: private pay room and board or residential care; acute inpatient hospitalization unrelated to the terminal illness; Level A or Level B NF for unrelated issues; physician services not related to the terminal illness or not provided by hospice employees or under a hospice arrangement; and other necessary services for conditions unrelated to the terminal illness.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "Clauses make CalOptima Health or Health Networks responsible for Medically Necessary services unrelated to the Terminal Illness, covering only the fifth item in general terms; no clause lists private pay room and board, unrelated acute inpatient stays, Level A/B NF for unrelated issues, or non-hospice physician services as excluded from hospice coverage.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "GG.1503 says the hospice provider is responsible for services related to the Terminal Illness and that CalOptima Health or Health Networks cover unrelated Medically Necessary services. It does not state the five listed services as not covered by the hospice provider. The natural place to add the list is GG.1503 (Hospice Coverage, Notification and Validation Requirements), near section III.B.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 4298,
+  "output_tokens": 432,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3130
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01323
+}

@@ -1,0 +1,49 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "Hospice Providers must use Revenue Code 0657 when billing for physician services for pain and symptom management related to a Member's terminal condition.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause mentions Revenue Code 0657 or requires hospice Providers to bill it; Special Physician Services clauses cover notification and validation only, and the Rev Code table lists only 651, 652, 655, 656 and 658.",
+    "general": false
+   },
+   {
+    "element": "The physician providing those services must be employed by, or under arrangements made by, the hospice Provider.",
+    "status": "conflict",
+    "clause_id": "GG.1503:II.K",
+    "quote": "The Special Physician Services shall not be provided by the Member’s Hospice attending physician and requires:",
+    "note": "The clause limits Special Physician Services to physicians other than the attending physician and says nothing about employment or arrangements by the hospice, which falls short of the requirement.",
+    "general": false
+   },
+   {
+    "element": "MCPs must reimburse Revenue Code 0657 for these hospice physician services.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause states CalOptima Health reimburses Revenue Code 0657; the payment clause covers only the per diem and Routine Home Care rates, and the Rev Code table omits 0657.",
+    "general": false
+   },
+   {
+    "element": "Reimbursement under Revenue Code 0657 is limited to one visit per day per Member.",
+    "status": "met",
+    "clause_id": "GG.1503:II.K",
+    "quote": "Special Physician Services is limited to one (1) visit-per-day, per Member.",
+    "note": "Special Physician Services for pain and symptom management are limited to one visit per day per Member, which corresponds to the 0657 limit though the code is not named.",
+    "general": false
+   }
+  ],
+  "verdict": "conflict",
+  "explanation": "GG.1503 limits Special Physician Services to one visit per day per Member, but it never mentions Revenue Code 0657 as the billing code or states that CalOptima Health reimburses it. It also requires that the physician not be the attending physician, without stating that physicians employed by or under arrangement with the hospice are covered. GG.1503 section II.K and the Rev Code table in II.A are the natural places to add the code and the employed or arranged physician language.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 7711,
+  "output_tokens": 756,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3180
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.0233
+}

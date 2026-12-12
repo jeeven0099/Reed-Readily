@@ -1,0 +1,3402 @@
+[
+ {
+  "id": "IV.0",
+  "covered": 0.674,
+  "missing_words": [
+   "updated",
+   "january",
+   "2026",
+   "11"
+  ],
+  "title": "Section IV overview: ECM Populations of Focus",
+  "likely_policy": "GG.1354",
+  "note": "overview graphic",
+  "pages": [
+   10
+  ],
+  "nodes": 3,
+  "updated_nodes": 1,
+  "words": 289,
+  "sentences": [
+   {
+    "id": "p10.s01",
+    "page": 10,
+    "kind": "heading",
+    "heading": "IV. ECM POPULATIONS OF FOCUS",
+    "text": "IV. ECM POPULATIONS OF FOCUS",
+    "links": []
+   },
+   {
+    "id": "p10.s02",
+    "page": 10,
+    "kind": "paragraph",
+    "heading": "IV. ECM POPULATIONS OF FOCUS",
+    "text": "To be eligible for ECM, Members must be enrolled in a Medi-Cal Managed Care Plan and meet at least one of the ECM Populations of Focus definitions described below:",
+    "links": []
+   },
+   {
+    "id": "p10.t1.r01",
+    "page": 10,
+    "kind": "table",
+    "heading": "IV. ECM POPULATIONS OF FOCUS",
+    "text": "ECM Populations of Focus: 1a | : X Individuals Experiencing Homelessness: Adults without Dependent Children/Youth Living with Them Experiencing Homelessness | Adults: X",
+    "links": []
+   },
+   {
+    "id": "p10.t1.r02",
+    "page": 10,
+    "kind": "table",
+    "heading": "IV. ECM POPULATIONS OF FOCUS",
+    "text": "ECM Populations of Focus: 1b | : X Individuals Experiencing Homelessness: Homeless Families or Unaccompanied Children/Youth Experiencing Homelessness | Adults: X | Children & Youth: X",
+    "links": []
+   },
+   {
+    "id": "p10.t1.r03",
+    "page": 10,
+    "kind": "table",
+    "heading": "IV. ECM POPULATIONS OF FOCUS",
+    "text": "ECM Populations of Focus: 2 | : X Individuals At Risk for Avoidable Hospital or ED Utilization (Formerly “High Utilizers”) | Adults: X | Children & Youth: X",
+    "links": []
+   },
+   {
+    "id": "p10.t1.r04",
+    "page": 10,
+    "kind": "table",
+    "heading": "IV. ECM POPULATIONS OF FOCUS",
+    "text": "ECM Populations of Focus: 3 | : Individuals with Serious Mental Health and/or SUD X Needs | Adults: X | Children & Youth: X",
+    "links": []
+   },
+   {
+    "id": "p10.t1.r05",
+    "page": 10,
+    "kind": "table",
+    "heading": "IV. ECM POPULATIONS OF FOCUS",
+    "text": "ECM Populations of Focus: 4 | : X Individuals Transitioning from Incarceration | Adults: X | Children & Youth: X",
+    "links": []
+   },
+   {
+    "id": "p10.t1.r06",
+    "page": 10,
+    "kind": "table",
+    "heading": "IV. ECM POPULATIONS OF FOCUS",
+    "text": "ECM Populations of Focus: 5 | : X Adults Living in the Community and At Risk for LTC Institutionalization | Adults: X",
+    "links": []
+   },
+   {
+    "id": "p10.t1.r07",
+    "page": 10,
+    "kind": "table",
+    "heading": "IV. ECM POPULATIONS OF FOCUS",
+    "text": "ECM Populations of Focus: 6 | : X Adult Nursing Facility Residents Transitioning to the Community | Adults: X",
+    "links": []
+   },
+   {
+    "id": "p10.t1.r08",
+    "page": 10,
+    "kind": "table",
+    "heading": "IV. ECM POPULATIONS OF FOCUS",
+    "text": "ECM Populations of Focus: 7 | : Children and Youth Enrolled in CCS or CCS WCM with Additional Needs Beyond the CCS Condition | Children & Youth: X",
+    "links": []
+   },
+   {
+    "id": "p10.t1.r09",
+    "page": 10,
+    "kind": "table",
+    "heading": "IV. ECM POPULATIONS OF FOCUS",
+    "text": "ECM Populations of Focus: 8 | : Children and Youth Involved in Child Welfare | Children & Youth: X",
+    "links": []
+   },
+   {
+    "id": "p10.t1.r10",
+    "page": 10,
+    "kind": "table",
+    "heading": "IV. ECM POPULATIONS OF FOCUS",
+    "text": "ECM Populations of Focus: 9 | : X Birth Equity Population of Focus | Adults: X | Children & Youth: X",
+    "links": []
+   },
+   {
+    "id": "fn6",
+    "page": 10,
+    "kind": "footnote",
+    "heading": "footnote 6",
+    "text": "Medi-Cal recipients with a Share of Cost, excluding long-term care share of cost, are excluded from managed care and are thus not eligible for ECM.",
+    "links": []
+   }
+  ]
+ },
+ {
+  "id": "IV.1.A",
+  "covered": 0.841,
+  "missing_words": [
+   "12",
+   "7",
+   "iii",
+   "iv",
+   "vi",
+   "8",
+   "13",
+   "9",
+   "3",
+   "10",
+   "11",
+   "15",
+   "updated"
+  ],
+  "title": "POF 1 Homelessness: eligibility criteria",
+  "likely_policy": "GG.1354",
+  "note": "new definition from Jan 2026 plus the older definition",
+  "pages": [
+   11,
+   12,
+   13,
+   14,
+   15
+  ],
+  "nodes": 31,
+  "updated_nodes": 31,
+  "words": 812,
+  "sentences": [
+   {
+    "id": "p11.s15",
+    "page": 11,
+    "kind": "heading",
+    "heading": "1. Individuals and Families Experiencing Homelessness > A.Population of Focus Eligibility Criteria:",
+    "text": "A.Population of Focus Eligibility Criteria:",
+    "links": []
+   },
+   {
+    "id": "p12.s01",
+    "page": 12,
+    "kind": "paragraph",
+    "heading": "1. Individuals and Families Experiencing Homelessness > A.Population of Focus Eligibility Criteria:",
+    "text": "This Population of Focus went live for homeless adults and families with the launch of ECM in 2022.",
+    "links": []
+   },
+   {
+    "id": "p12.s02",
+    "page": 12,
+    "kind": "paragraph",
+    "heading": "1. Individuals and Families Experiencing Homelessness > A.Population of Focus Eligibility Criteria:",
+    "text": "Eligibility criteria was broadened to include unaccompanied children and youth, as well as whole families, with the launch of ECM for children and youth in July 2023, as laid out below.",
+    "links": []
+   },
+   {
+    "id": "p12.s03",
+    "page": 12,
+    "kind": "paragraph",
+    "heading": "1. Individuals and Families Experiencing Homelessness > A.Population of Focus Eligibility Criteria:",
+    "text": "Eligibility Criteria Applicable from January 2026 and Onwards",
+    "links": []
+   },
+   {
+    "id": "p12.s04",
+    "page": 12,
+    "kind": "list_item",
+    "heading": "1. Individuals and Families Experiencing Homelessness > A.Population of Focus Eligibility Criteria:",
+    "text": "Adults (whether or not they have dependent children/youth living with them)",
+    "links": []
+   },
+   {
+    "id": "p12.s05",
+    "page": 12,
+    "kind": "paragraph",
+    "heading": "1. Individuals and Families Experiencing Homelessness > A.Population of Focus Eligibility Criteria:",
+    "text": "who:",
+    "links": []
+   },
+   {
+    "id": "p12.s06",
+    "page": 12,
+    "kind": "list_item",
+    "heading": "1. Individuals and Families Experiencing Homelessness > A.Population of Focus Eligibility Criteria:",
+    "text": "Are experiencing homelessness, defined as meeting one or more of the following conditions:",
+    "links": []
+   },
+   {
+    "id": "p12.s07",
+    "page": 12,
+    "kind": "list_item",
+    "heading": "1. Individuals and Families Experiencing Homelessness > A.Population of Focus Eligibility Criteria:",
+    "text": "Lacking a fixed, regular, and adequate nighttime residence;",
+    "links": []
+   },
+   {
+    "id": "p12.s08",
+    "page": 12,
+    "kind": "list_item",
+    "heading": "1. Individuals and Families Experiencing Homelessness > A.Population of Focus Eligibility Criteria:",
+    "text": "Having a primary residence that is a public or private place not designed for or ordinarily used as a regular sleeping accommodation for human beings, including a car, park, abandoned building, bus or train station, airport, or camping ground;",
+    "links": []
+   },
+   {
+    "id": "p12.s09",
+    "page": 12,
+    "kind": "list_item",
+    "heading": "1. Individuals and Families Experiencing Homelessness > A.Population of Focus Eligibility Criteria:",
+    "text": "Living in a supervised publicly or privately operated shelter, designed to provide temporary living arrangements (including hotels and motels paid for by federal, state, or local government programs for low income individuals or by charitable organizations, congregate shelters, and transitional housing);",
+    "links": []
+   },
+   {
+    "id": "p12.s10",
+    "page": 12,
+    "kind": "list_item",
+    "heading": "1. Individuals and Families Experiencing Homelessness > A.Population of Focus Eligibility Criteria:",
+    "text": "Exiting an institution into homelessness (regardless of length of stay in the institution);",
+    "links": []
+   },
+   {
+    "id": "p12.s11",
+    "page": 12,
+    "kind": "list_item",
+    "heading": "1. Individuals and Families Experiencing Homelessness > A.Population of Focus Eligibility Criteria:",
+    "text": "Will imminently lose housing in next 30 days;",
+    "links": []
+   },
+   {
+    "id": "p12.s12",
+    "page": 12,
+    "kind": "list_item",
+    "heading": "1. Individuals and Families Experiencing Homelessness > A.Population of Focus Eligibility Criteria:",
+    "text": "Fleeing domestic violence, dating violence, sexual assault, stalking, and other dangerous, traumatic, or life-threatening conditions relating to such violence;",
+    "links": []
+   },
+   {
+    "id": "p13.s01",
+    "page": 13,
+    "kind": "paragraph",
+    "heading": "1. Individuals and Families Experiencing Homelessness > A.Population of Focus Eligibility Criteria:",
+    "text": "AND",
+    "links": []
+   },
+   {
+    "id": "p13.s02",
+    "page": 13,
+    "kind": "list_item",
+    "heading": "1. Individuals and Families Experiencing Homelessness > A.Population of Focus Eligibility Criteria:",
+    "text": "Have at least one complex physical, behavioral, or developmental need, with inability to successfully self-manage, for whom coordination of services would likely result in improved health outcomes and/or decreased utilization of high- cost services.",
+    "links": []
+   },
+   {
+    "id": "p13.s03",
+    "page": 13,
+    "kind": "paragraph",
+    "heading": "1. Individuals and Families Experiencing Homelessness > A.Population of Focus Eligibility Criteria:",
+    "text": "OR",
+    "links": []
+   },
+   {
+    "id": "p13.s04",
+    "page": 13,
+    "kind": "list_item",
+    "heading": "1. Individuals and Families Experiencing Homelessness > A.Population of Focus Eligibility Criteria:",
+    "text": "Members authorized for Transitional Rent",
+    "links": []
+   },
+   {
+    "id": "p13.s05",
+    "page": 13,
+    "kind": "paragraph",
+    "heading": "1. Individuals and Families Experiencing Homelessness > A.Population of Focus Eligibility Criteria:",
+    "text": "No further criteria are required to be met to qualify for this ECM Population of Focus.",
+    "links": []
+   },
+   {
+    "id": "p13.s06",
+    "page": 13,
+    "kind": "paragraph",
+    "heading": "1. Individuals and Families Experiencing Homelessness > A.Population of Focus Eligibility Criteria:",
+    "text": "MCPs may not impose additional eligibility requirements for authorization of ECM.",
+    "links": []
+   },
+   {
+    "id": "p13.s07",
+    "page": 13,
+    "kind": "paragraph",
+    "heading": "1. Individuals and Families Experiencing Homelessness > A.Population of Focus Eligibility Criteria:",
+    "text": "As of July 2023, the ECM eligibility criteria for this Population of Focus also includes children and youth, as shown below.",
+    "links": []
+   },
+   {
+    "id": "p13.s08",
+    "page": 13,
+    "kind": "paragraph",
+    "heading": "1. Individuals and Families Experiencing Homelessness > A.Population of Focus Eligibility Criteria:",
+    "text": "The purpose of these modifications is to ensure that ECM captures the breadth of unsafe, substandard, and insecure living conditions that families, children, and youth may experience.",
+    "links": []
+   },
+   {
+    "id": "p13.s09",
+    "page": 13,
+    "kind": "paragraph",
+    "heading": "1. Individuals and Families Experiencing Homelessness > A.Population of Focus Eligibility Criteria:",
+    "text": "To do this, the Population of Focus eligibility criteria are modified for children and youth from 45 CFR 11431a McKinney-Vento Homeless Assistance Act’s definition of “at risk of homelessness.”",
+    "links": []
+   },
+   {
+    "id": "p13.s10",
+    "page": 13,
+    "kind": "paragraph",
+    "heading": "1. Individuals and Families Experiencing Homelessness > A.Population of Focus Eligibility Criteria:",
+    "text": "The California Department of Education (CDE) uses a similar definition of homelessness to identify students in need of housing support.",
+    "links": []
+   },
+   {
+    "id": "p13.s11",
+    "page": 13,
+    "kind": "paragraph",
+    "heading": "1. Individuals and Families Experiencing Homelessness > A.Population of Focus Eligibility Criteria:",
+    "text": "DHCS continues to strengthen partnerships with CDE, such as the requirement for MCPs and Local Educational Agencies (LEAs) to enter into memoranda of understanding (MOUs) per the upcoming Medi-Cal Managed Care contract procurement going live in January 2024.",
+    "links": []
+   },
+   {
+    "id": "p13.s12",
+    "page": 13,
+    "kind": "list_item",
+    "heading": "1. Individuals and Families Experiencing Homelessness > A.Population of Focus Eligibility Criteria:",
+    "text": "Homeless Families or Unaccompanied Children/Youth Experiencing Homelessness",
+    "links": []
+   },
+   {
+    "id": "p14.s01",
+    "page": 14,
+    "kind": "paragraph",
+    "heading": "1. Individuals and Families Experiencing Homelessness > A.Population of Focus Eligibility Criteria:",
+    "text": "(In Effect July 1, 2023, and Onwards)",
+    "links": []
+   },
+   {
+    "id": "p14.s02",
+    "page": 14,
+    "kind": "paragraph",
+    "heading": "1. Individuals and Families Experiencing Homelessness > A.Population of Focus Eligibility Criteria:",
+    "text": "Children, Youth, and Families with members under 21 years of age who:",
+    "links": []
+   },
+   {
+    "id": "p14.s03",
+    "page": 14,
+    "kind": "list_item",
+    "heading": "1. Individuals and Families Experiencing Homelessness > A.Population of Focus Eligibility Criteria:",
+    "text": "Are experiencing homelessness, as defined above in (a) under the modified HHS 42 CFR Section 11302 “Homeless” definition;",
+    "links": [
+     "https://www.law.cornell.edu/uscode/text/42/11302"
+    ]
+   },
+   {
+    "id": "p14.s04",
+    "page": 14,
+    "kind": "paragraph",
+    "heading": "1. Individuals and Families Experiencing Homelessness > A.Population of Focus Eligibility Criteria:",
+    "text": "OR",
+    "links": []
+   },
+   {
+    "id": "p14.s05",
+    "page": 14,
+    "kind": "list_item",
+    "heading": "1. Individuals and Families Experiencing Homelessness > A.Population of Focus Eligibility Criteria:",
+    "text": "Sharing the housing of other persons (i.e., couch surfing) due to loss of housing, economic hardship, or a similar reason; are living in motels, hotels, trailer parks, or camping grounds due to the lack of alternative adequate accommodations; are living in emergency or transitional shelters; or abandoned in hospitals (in hospital without a safe place to be discharged to to), as modified from the 45 CFR 11434a McKinney-Vento Homeless Assistance Act definition of “at risk of homelessness”",
+    "links": []
+   },
+   {
+    "id": "p14.s06",
+    "page": 14,
+    "kind": "paragraph",
+    "heading": "1. Individuals and Families Experiencing Homelessness > A.Population of Focus Eligibility Criteria:",
+    "text": "OR",
+    "links": []
+   },
+   {
+    "id": "p14.s07",
+    "page": 14,
+    "kind": "list_item",
+    "heading": "1. Individuals and Families Experiencing Homelessness > A.Population of Focus Eligibility Criteria:",
+    "text": "Members authorized for Transitional Rent",
+    "links": []
+   },
+   {
+    "id": "p14.s08",
+    "page": 14,
+    "kind": "paragraph",
+    "heading": "1. Individuals and Families Experiencing Homelessness > A.Population of Focus Eligibility Criteria:",
+    "text": "Notes on the (b) Definition:",
+    "links": []
+   },
+   {
+    "id": "p14.s09",
+    "page": 14,
+    "kind": "list_item",
+    "heading": "1. Individuals and Families Experiencing Homelessness > A.Population of Focus Eligibility Criteria:",
+    "text": "Children, youth, and families do not need to meet the additional “complex physical, behavioral, or developmental need” criteria noted above in Clause",
+    "links": []
+   },
+   {
+    "id": "p14.s10",
+    "page": 14,
+    "kind": "list_item",
+    "heading": "1. Individuals and Families Experiencing Homelessness > A.Population of Focus Eligibility Criteria:",
+    "text": "for adults in (a).",
+    "links": []
+   },
+   {
+    "id": "p14.s11",
+    "page": 14,
+    "kind": "list_item",
+    "heading": "1. Individuals and Families Experiencing Homelessness > A.Population of Focus Eligibility Criteria:",
+    "text": "Clause (2) for children, youth, and families in (b) is modified from the 45 CFR 11434a McKinney-Vento Homeless Assistance Act definition of “at risk of homelessness” and is included in this Population of Focus to ensure ECM captures the breadth of unsafe, substandard, and insecure living conditions that Members, particularly children and youth, may experience.",
+    "links": []
+   },
+   {
+    "id": "p15.s01",
+    "page": 15,
+    "kind": "paragraph",
+    "heading": "1. Individuals and Families Experiencing Homelessness > A.Population of Focus Eligibility Criteria:",
+    "text": "No further criteria are required to be met to qualify for this ECM Population of Focus.",
+    "links": []
+   },
+   {
+    "id": "p15.s02",
+    "page": 15,
+    "kind": "paragraph",
+    "heading": "1. Individuals and Families Experiencing Homelessness > A.Population of Focus Eligibility Criteria:",
+    "text": "MCPs may not impose additional eligibility requirements for authorization of ECM.",
+    "links": []
+   },
+   {
+    "id": "fn7",
+    "page": 12,
+    "kind": "footnote",
+    "heading": "footnote 7",
+    "text": "From 2022 until June 30, 2023, children and youth were eligible only as part of a family unit with a qualifying adult meeting the Individuals Experiencing Homelessness POF definition.",
+    "links": []
+   },
+   {
+    "id": "fn8",
+    "page": 12,
+    "kind": "footnote",
+    "heading": "footnote 8",
+    "text": "This definition of homelessness is based on the U.S. Department of Health and Human Services (HHS) 42 CFR § 11302 - General definition of homeless individual with the modification to Clause (v) timeframe for an individual who will imminently lose housing has been extended from 14 days (HHS definition) to 30 days. The wording of this definition has also been slightly modified for clarity, relative to the originally released definition.",
+    "links": [
+     "https://www.law.cornell.edu/uscode/text/42/11302"
+    ]
+   },
+   {
+    "id": "fn9",
+    "page": 13,
+    "kind": "footnote",
+    "heading": "footnote 9",
+    "text": "Pregnant and postpartum individuals who are homeless are considered to have met this definition.",
+    "links": []
+   },
+   {
+    "id": "fn10",
+    "page": 13,
+    "kind": "footnote",
+    "heading": "footnote 10",
+    "text": "Refer to the Community Supports Policy Guide (Volume II) for further Transitional Rent policy guidance.",
+    "links": [
+     "https://www.dhcs.ca.gov/Documents/MCQMD/DHCS-Community-Supports-Policy-Guide-Volume-2.pdf"
+    ]
+   },
+   {
+    "id": "fn11",
+    "page": 14,
+    "kind": "footnote",
+    "heading": "footnote 11",
+    "text": "See McKinney-Vento Homeless Assistance Act",
+    "links": [
+     "https://uscode.house.gov/view.xhtml?path=/prelim@title42/chapter119/subchapter6/partB&edition=prelim"
+    ]
+   },
+   {
+    "id": "fn12",
+    "page": 14,
+    "kind": "footnote",
+    "heading": "footnote 12",
+    "text": "Refer to the Community Supports Policy Guide (Volume II) for further Transitional Rent policy guidance.",
+    "links": [
+     "https://uscode.house.gov/view.xhtml?path=/prelim@title42/chapter119/subchapter6/partB&edition=prelim",
+     "https://www.dhcs.ca.gov/Documents/MCQMD/DHCS-Community-Supports-Policy-Guide-Volume-2.pdf"
+    ]
+   },
+   {
+    "id": "fn13",
+    "page": 14,
+    "kind": "footnote",
+    "heading": "footnote 13",
+    "text": "See McKinney-Vento Homeless Assistance Act",
+    "links": [
+     "https://uscode.house.gov/view.xhtml?path=/prelim@title42/chapter119/subchapter6/partB&edition=prelim"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "IV.1.B",
+  "covered": 0.991,
+  "missing_words": [
+   "c"
+  ],
+  "title": "POF 1 Homelessness: examples of eligible Members",
+  "likely_policy": "GG.1354",
+  "note": "",
+  "pages": [
+   15
+  ],
+  "nodes": 6,
+  "updated_nodes": 6,
+  "words": 117,
+  "sentences": [
+   {
+    "id": "p15.s03",
+    "page": 15,
+    "kind": "heading",
+    "heading": "1. Individuals and Families Experiencing Homelessness > B.Examples of Eligible MCP Members Under",
+    "text": "B.Examples of Eligible MCP Members Under this Population of Focus:",
+    "links": []
+   },
+   {
+    "id": "p15.s04",
+    "page": 15,
+    "kind": "list_item",
+    "heading": "1. Individuals and Families Experiencing Homelessness > B.Examples of Eligible MCP Members Under this Population of Focus:",
+    "text": "Member over age 21 experiencing homelessness who has complex health care needs as a result of unmanaged medical, psychiatric, or SUD-related conditions.",
+    "links": []
+   },
+   {
+    "id": "p15.s05",
+    "page": 15,
+    "kind": "list_item",
+    "heading": "1. Individuals and Families Experiencing Homelessness > B.Examples of Eligible MCP Members Under this Population of Focus:",
+    "text": "Member with complex health care needs as a result of medical, psychiatric or SUD-related condition, who have recently received an eviction notice and will imminently lose housing in the next 30 days.",
+    "links": []
+   },
+   {
+    "id": "p15.s06",
+    "page": 15,
+    "kind": "list_item",
+    "heading": "1. Individuals and Families Experiencing Homelessness > B.Examples of Eligible MCP Members Under this Population of Focus:",
+    "text": "Youth who has been excluded from home due to their gender identity or sexual orientation and is now temporarily living with the family of a friend (e.g., couch surfing).",
+    "links": []
+   },
+   {
+    "id": "p15.s07",
+    "page": 15,
+    "kind": "list_item",
+    "heading": "1. Individuals and Families Experiencing Homelessness > B.Examples of Eligible MCP Members Under this Population of Focus:",
+    "text": "Parent and child who are fleeing domestic violence from a spouse at home.",
+    "links": []
+   },
+   {
+    "id": "p15.s08",
+    "page": 15,
+    "kind": "list_item",
+    "heading": "1. Individuals and Families Experiencing Homelessness > B.Examples of Eligible MCP Members Under this Population of Focus:",
+    "text": "A pregnant person or person within 12 months postpartum experiencing homelessness.",
+    "links": []
+   }
+  ]
+ },
+ {
+  "id": "IV.1.C.oe",
+  "covered": 0.985,
+  "missing_words": [],
+  "title": "POF 1 Homelessness: outreach and engagement",
+  "likely_policy": "GG.1354",
+  "note": "",
+  "pages": [
+   16
+  ],
+  "nodes": 2,
+  "updated_nodes": 0,
+  "words": 205,
+  "sentences": [
+   {
+    "id": "p16.s01",
+    "page": 16,
+    "kind": "list_item",
+    "heading": "1. Individuals and Families Experiencing Homelessness > C. Operational Guidance:",
+    "text": "As is true for all ECM Lead Care Managers, ECM requires engagement with the Member in the community or at Provider locations.",
+    "links": []
+   },
+   {
+    "id": "p16.s02",
+    "page": 16,
+    "kind": "list_item",
+    "heading": "1. Individuals and Families Experiencing Homelessness > C. Operational Guidance:",
+    "text": "Street medicine provides an opportunity to provide care to individuals who are experiencing homelessness by meeting them where they are.",
+    "links": []
+   },
+   {
+    "id": "p16.s03",
+    "page": 16,
+    "kind": "list_item",
+    "heading": "1. Individuals and Families Experiencing Homelessness > C. Operational Guidance:",
+    "text": "Separately from ECM, DHCS issued a Street Medicine All Plan letter 24-001 to clarify how street medicine providers may utilize Presumptive Eligibility in mobile clinics, street teams or other locations to be able to provide immediate access to Medi-Cal Services.",
+    "links": [
+     "https://www.dhcs.ca.gov/formsandpubs/Documents/MMCDAPLsandPolicyLetters/APL%202024/APL24-001.pdf"
+    ]
+   },
+   {
+    "id": "p16.s04",
+    "page": 16,
+    "kind": "list_item",
+    "heading": "1. Individuals and Families Experiencing Homelessness > C. Operational Guidance:",
+    "text": "Street medicine providers may be ideally suited to conduct outreach and engage with Members who are experiencing homelessness, whether serving as ECM Lead Care Managers within their own teams or handing off to other ECM Providers who will take on the longitudinal role.",
+    "links": []
+   },
+   {
+    "id": "p16.s05",
+    "page": 16,
+    "kind": "list_item",
+    "heading": "1. Individuals and Families Experiencing Homelessness > C. Operational Guidance:",
+    "text": "MCPs are strongly encouraged to conduct outreach for eligible ECM Members within family homeless shelters and coordinate with homeless outreach teams and other entities where families are known to be experiencing or at risk of homelessness.",
+    "links": []
+   },
+   {
+    "id": "p16.s06",
+    "page": 16,
+    "kind": "list_item",
+    "heading": "1. Individuals and Families Experiencing Homelessness > C. Operational Guidance:",
+    "text": "Examples of these entities may include local housing and homelessness programs serving families or pregnant or postpartum people, Head Start, schools, local WIC agencies, diaper banks, food banks, county First 5s, and CBOs supporting pregnant and postpartum people or families experiencing intimate partner violence.",
+    "links": []
+   }
+  ]
+ },
+ {
+  "id": "IV.1.C.svc",
+  "covered": 0.943,
+  "missing_words": [
+   "15"
+  ],
+  "title": "POF 1 Homelessness: examples of applicable ECM services",
+  "likely_policy": "GG.1353",
+  "note": "",
+  "pages": [
+   17
+  ],
+  "nodes": 6,
+  "updated_nodes": 1,
+  "words": 231,
+  "sentences": [
+   {
+    "id": "p17.s01",
+    "page": 17,
+    "kind": "paragraph",
+    "heading": "1. Individuals and Families Experiencing Homelessness > C. Operational Guidance:",
+    "text": "For this Population of Focus, ECM should include addressing barriers to housing stability by connecting Members and their families to housing, health and social support resources.",
+    "links": []
+   },
+   {
+    "id": "p17.s02",
+    "page": 17,
+    "kind": "paragraph",
+    "heading": "1. Individuals and Families Experiencing Homelessness > C. Operational Guidance:",
+    "text": "Examples of applicable services for this Population of Focus to be included in ECM include (but are not limited to):",
+    "links": []
+   },
+   {
+    "id": "p17.s03",
+    "page": 17,
+    "kind": "list_item",
+    "heading": "1. Individuals and Families Experiencing Homelessness > C. Operational Guidance:",
+    "text": "Facilitating access to housing-related Community Supports to identify housing and preparing individuals to secure and/or maintain stable housing, including housing that meets the unique needs of pregnant and postpartum individuals and families.",
+    "links": []
+   },
+   {
+    "id": "p17.s04",
+    "page": 17,
+    "kind": "list_item",
+    "heading": "1. Individuals and Families Experiencing Homelessness > C. Operational Guidance:",
+    "text": "Maintaining regular contact with Members to ensure there are not gaps in the activities designed to address an individual’s health and social service needs, and swiftly addressing any gaps to ensure progress toward regaining health and function.",
+    "links": []
+   },
+   {
+    "id": "p17.s05",
+    "page": 17,
+    "kind": "list_item",
+    "heading": "1. Individuals and Families Experiencing Homelessness > C. Operational Guidance:",
+    "text": "Coordinating and collaborating with various health and social services providers, including Regional Centers and county First 5s, including sharing data (as appropriate) to facilitate better-coordinated whole-person care.",
+    "links": []
+   },
+   {
+    "id": "p17.s06",
+    "page": 17,
+    "kind": "list_item",
+    "heading": "1. Individuals and Families Experiencing Homelessness > C. Operational Guidance:",
+    "text": "Supporting Member treatment adherence, including scheduling appointments, appointment reminders, coordinating transportation, ensuring connection to public benefits, identifying barriers to adherence and accompanying Members to appointments, as needed.",
+    "links": []
+   },
+   {
+    "id": "p17.s07",
+    "page": 17,
+    "kind": "list_item",
+    "heading": "1. Individuals and Families Experiencing Homelessness > C. Operational Guidance:",
+    "text": "Utilizing best practices such as Housing First, Harm Reduction, Progressive Engagement, Motivational Interviewing, and Trauma Informed Care.",
+    "links": []
+   },
+   {
+    "id": "fn15",
+    "page": 17,
+    "kind": "footnote",
+    "heading": "footnote 15",
+    "text": "County First 5s are local, county-based entities in each of California’s 58 counties to provide essential resources and services at the local level to support child development, care, and education of children up to age five. Please visit the First 5 webpage for additional information.",
+    "links": [
+     "https://www.law.cornell.edu/cfr/text/42/438.208",
+     "https://www.law.cornell.edu/cfr/text/42/441.301#c_1",
+     "https://www.ccfc.ca.gov/about/about.html"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "IV.1.C.cs",
+  "covered": 0.61,
+  "missing_words": [
+   "updated",
+   "january",
+   "2026",
+   "14",
+   "as",
+   "established",
+   "42",
+   "cfr",
+   "438",
+   "208",
+   "441",
+   "301",
+   "15",
+   "county",
+   "first"
+  ],
+  "title": "POF 1 Homelessness: Community Supports",
+  "likely_policy": "GG.1353",
+  "note": "",
+  "pages": [
+   17,
+   18
+  ],
+  "nodes": 5,
+  "updated_nodes": 1,
+  "words": 199,
+  "sentences": [
+   {
+    "id": "p17.s08",
+    "page": 17,
+    "kind": "paragraph",
+    "heading": "1. Individuals and Families Experiencing Homelessness > C. Operational Guidance:",
+    "text": "MCPs are strongly encouraged to offer the housing- related Community Supports to Members who enroll in ECM under this Population of Focus.",
+    "links": []
+   },
+   {
+    "id": "p18.s01",
+    "page": 18,
+    "kind": "list_item",
+    "heading": "1. Individuals and Families Experiencing Homelessness > C. Operational Guidance:",
+    "text": "Transitional Rent provides up to six months of rental assistance in interim and permanent settings.",
+    "links": []
+   },
+   {
+    "id": "p18.s02",
+    "page": 18,
+    "kind": "list_item",
+    "heading": "1. Individuals and Families Experiencing Homelessness > C. Operational Guidance:",
+    "text": "When the MCP authorizes a Member for Transitional Rent, it must also authorize the Member for ECM.",
+    "links": []
+   },
+   {
+    "id": "p18.s03",
+    "page": 18,
+    "kind": "list_item",
+    "heading": "1. Individuals and Families Experiencing Homelessness > C. Operational Guidance:",
+    "text": "The MCP is required to ensure that the ECM Provider conducts weekly in-person outreach visits to the Member.",
+    "links": []
+   },
+   {
+    "id": "p18.s04",
+    "page": 18,
+    "kind": "list_item",
+    "heading": "1. Individuals and Families Experiencing Homelessness > C. Operational Guidance:",
+    "text": "Transition Navigation Services, Housing Deposits, and Housing Tenancy and Sustaining Services provide support to achieve long-term housing.",
+    "links": []
+   },
+   {
+    "id": "p18.s05",
+    "page": 18,
+    "kind": "list_item",
+    "heading": "1. Individuals and Families Experiencing Homelessness > C. Operational Guidance:",
+    "text": "( Housing Trio) Housing Transition Navigation Services, Housing Deposits, and Housing Tenancy and Sustaining Services provide support to achieve long-term housing.",
+    "links": []
+   },
+   {
+    "id": "p18.s06",
+    "page": 18,
+    "kind": "list_item",
+    "heading": "1. Individuals and Families Experiencing Homelessness > C. Operational Guidance:",
+    "text": "Recuperative Care (Medical Respite) and Short-Term Post-Hospitalization Housing provide recovery-focused housing.",
+    "links": []
+   },
+   {
+    "id": "p18.s07",
+    "page": 18,
+    "kind": "list_item",
+    "heading": "1. Individuals and Families Experiencing Homelessness > C. Operational Guidance:",
+    "text": "Medically Tailored Meals/Medically-Supportive Food, Day Habilitation Programs, or Sobering Centers may also address the needs of this Population of Focus, depending on individual circumstances.",
+    "links": []
+   },
+   {
+    "id": "fn16",
+    "page": 18,
+    "kind": "footnote",
+    "heading": "footnote 16",
+    "text": "For the comprehensive menu of Community Supports services and their corresponding service definitions, refer to the Community Supports Policy Guide: Volume 1 (non-housing) and Volume II (housing).",
+    "links": [
+     "https://www.dhcs.ca.gov/Documents/MCQMD/DHCS-Community-Supports-Policy-Guide.pdf",
+     "https://www.dhcs.ca.gov/Documents/MCQMD/DHCS-Community-Supports-Policy-Guide-Volume-2.pdf"
+    ]
+   },
+   {
+    "id": "fn17",
+    "page": 18,
+    "kind": "footnote",
+    "heading": "footnote 17",
+    "text": "Refer to the Community Supports Policy Guide (Volume II) for further Transitional Rent policy guidance on automatic ECM authorization, guidance on ECM Provider outreach, and implementation timeline.",
+    "links": [
+     "https://www.dhcs.ca.gov/Documents/MCQMD/DHCS-Community-Supports-Policy-Guide-Volume-2.pdf"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "IV.1.C.pc",
+  "covered": 0.722,
+  "missing_words": [
+   "contracting",
+   "16",
+   "comprehensive",
+   "menu",
+   "community",
+   "supports",
+   "services",
+   "their",
+   "corresponding",
+   "service",
+   "definitions",
+   "policy",
+   "guide",
+   "volume",
+   "1"
+  ],
+  "title": "POF 1 Homelessness: provider contracting",
+  "likely_policy": "GG.1356",
+  "note": "",
+  "pages": [
+   18,
+   19
+  ],
+  "nodes": 2,
+  "updated_nodes": 0,
+  "words": 158,
+  "sentences": [
+   {
+    "id": "p18.s08",
+    "page": 18,
+    "kind": "list_item",
+    "heading": "1. Individuals and Families Experiencing Homelessness > C. Operational Guidance:",
+    "text": "MCPs must contract with ECM Providers specializing in each of the specific Populations of Focus, who have an existing footprint in the communities they serve.",
+    "links": []
+   },
+   {
+    "id": "p18.s09",
+    "page": 18,
+    "kind": "list_item",
+    "heading": "1. Individuals and Families Experiencing Homelessness > C. Operational Guidance:",
+    "text": "As suggested above, MCPs are encouraged to contract with street medicine providers and other organizations specializing in serving individuals experiencing homelessness to serve as ECM Providers, provided they meet all other ECM Provider requirements.",
+    "links": []
+   },
+   {
+    "id": "p18.s10",
+    "page": 18,
+    "kind": "list_item",
+    "heading": "1. Individuals and Families Experiencing Homelessness > C. Operational Guidance:",
+    "text": "MCPs are also encouraged to contract with housing providers that meet the needs of individuals from pregnancy through 12 months postpartum, including with family shelters, to ensure the individual has a safe place to live during pregnancy and through 12 months postpartum.",
+    "links": []
+   },
+   {
+    "id": "p18.s11",
+    "page": 18,
+    "kind": "list_item",
+    "heading": "1. Individuals and Families Experiencing Homelessness > C. Operational Guidance:",
+    "text": "Please refer to Section VII.",
+    "links": []
+   },
+   {
+    "id": "p18.s12",
+    "page": 18,
+    "kind": "list_item",
+    "heading": "1. Individuals and Families Experiencing Homelessness > C. Operational Guidance:",
+    "text": "ECM Provider Network below for more information.",
+    "links": []
+   },
+   {
+    "id": "p18.s13",
+    "page": 18,
+    "kind": "list_item",
+    "heading": "1. Individuals and Families Experiencing Homelessness > C. Operational Guidance:",
+    "text": "For homeless families, MCPs are strongly encouraged to work with ECM Providers to serve the family unit together through one ECM team, whenever possible and appropriate.",
+    "links": []
+   },
+   {
+    "id": "p19.s01",
+    "page": 19,
+    "kind": "list_item",
+    "heading": "1. Individuals and Families Experiencing Homelessness > C. Operational Guidance:",
+    "text": "MCPs may develop specific payment models (e.g., bundled rates) to reimburse ECM Providers for ECM delivered to a family.",
+    "links": []
+   }
+  ]
+ },
+ {
+  "id": "IV.3.C.pc",
+  "covered": 0.982,
+  "missing_words": [
+   "31"
+  ],
+  "title": "POF 3 Mental health/SUD: provider contracting",
+  "likely_policy": "GG.1356",
+  "note": "",
+  "pages": [
+   30
+  ],
+  "nodes": 3,
+  "updated_nodes": 0,
+  "words": 341,
+  "sentences": [
+   {
+    "id": "p30.s06",
+    "page": 30,
+    "kind": "list_item",
+    "heading": "3. Individuals with Serious Mental Health and/or SUD Needs: > C. Operational Guidance",
+    "text": "MCPs must contract with ECM Providers specializing in each of the specific Populations of Focus, who have an existing footprint in the communities they serve.",
+    "links": []
+   },
+   {
+    "id": "p30.s07",
+    "page": 30,
+    "kind": "list_item",
+    "heading": "3. Individuals with Serious Mental Health and/or SUD Needs: > C. Operational Guidance",
+    "text": "Members in this Population of Focus are also likely receiving SMHS services through county MHPs and/or SUD services through DMC- ODS or DMC programs.",
+    "links": []
+   },
+   {
+    "id": "p30.s08",
+    "page": 30,
+    "kind": "list_item",
+    "heading": "3. Individuals with Serious Mental Health and/or SUD Needs: > C. Operational Guidance",
+    "text": "Therefore, it is important for MCPs to coordinate with county behavioral health agencies and providers to ensure continuity of care and non-duplication of care management services with ECM.",
+    "links": []
+   },
+   {
+    "id": "p30.s09",
+    "page": 30,
+    "kind": "list_item",
+    "heading": "3. Individuals with Serious Mental Health and/or SUD Needs: > C. Operational Guidance",
+    "text": "As such, the DHCS MCP contract requires that MCPs must prioritize contracting with county behavioral health agencies or their subcontracted providers to serve as ECM Providers, provided they agree and are able to coordinate all services needed by the Member, not just behavioral health services; and unless the Member (or their parent, guardian, or caretaker) desires a different ECM Provider.",
+    "links": []
+   },
+   {
+    "id": "p30.s10",
+    "page": 30,
+    "kind": "list_item",
+    "heading": "3. Individuals with Serious Mental Health and/or SUD Needs: > C. Operational Guidance",
+    "text": "Please refer to Section VII.",
+    "links": []
+   },
+   {
+    "id": "p30.s11",
+    "page": 30,
+    "kind": "list_item",
+    "heading": "3. Individuals with Serious Mental Health and/or SUD Needs: > C. Operational Guidance",
+    "text": "ECM Provider Network below for more information.",
+    "links": []
+   },
+   {
+    "id": "p30.s12",
+    "page": 30,
+    "kind": "list_item",
+    "heading": "3. Individuals with Serious Mental Health and/or SUD Needs: > C. Operational Guidance",
+    "text": "When MCPs are not able to contract with the county behavioral health agency or its subcontracted provider as the ECM Provider, the ECM Provider for a Member within this population should have experience and expertise working with individuals with serious mental health needs and SUD, as well as the ability to adequately coordinate services across multiple delivery systems.",
+    "links": []
+   },
+   {
+    "id": "p30.s13",
+    "page": 30,
+    "kind": "list_item",
+    "heading": "3. Individuals with Serious Mental Health and/or SUD Needs: > C. Operational Guidance",
+    "text": "MCPs are also encouraged to contract with behavioral health providers and their care teams who meet the needs of individuals from pregnancy through 12 months postpartum.",
+    "links": []
+   },
+   {
+    "id": "p30.s14",
+    "page": 30,
+    "kind": "list_item",
+    "heading": "3. Individuals with Serious Mental Health and/or SUD Needs: > C. Operational Guidance",
+    "text": "For the children and youth in this Population of Focus, given the broader ECM eligibility criteria, it is possible that the county MHPs or their subcontracted Providers may not have sufficient capacity to serve all ECM eligible children and youth.",
+    "links": []
+   },
+   {
+    "id": "p30.s15",
+    "page": 30,
+    "kind": "list_item",
+    "heading": "3. Individuals with Serious Mental Health and/or SUD Needs: > C. Operational Guidance",
+    "text": "MCPs should work closely with the county behavioral health agency to determine which sub-populations would best be served by a county behavioral health ECM Provider (e.g., those with ongoing mental health or SUD needs) versus an alternative community- based provider that may be better poised to meet the underlying social and other needs of the Member (e.g., a dyadic services provider integrated with the Member’s primary care clinic).",
+    "links": []
+   }
+  ]
+ },
+ {
+  "id": "IV.4.B",
+  "covered": 0.992,
+  "missing_words": [
+   "c"
+  ],
+  "title": "POF 4 Transitioning from incarceration: examples",
+  "likely_policy": "GG.1354",
+  "note": "",
+  "pages": [
+   33
+  ],
+  "nodes": 5,
+  "updated_nodes": 5,
+  "words": 140,
+  "sentences": [
+   {
+    "id": "p33.s01",
+    "page": 33,
+    "kind": "heading",
+    "heading": "4. Individuals Transitioning from Incarceration > B.Examples of Eligible MCP Members Under",
+    "text": "B.Examples of Eligible MCP Members Under this Population of Focus:",
+    "links": []
+   },
+   {
+    "id": "p33.s02",
+    "page": 33,
+    "kind": "list_item",
+    "heading": "4. Individuals Transitioning from Incarceration > B.Examples of Eligible MCP Members Under this Population of Focus:",
+    "text": "A Member who has a SUD diagnosis, was incarcerated 3 months ago in a county jail for 2 days, did not receive pre-release services while incarcerated, and was referred to the MCP by a federally qualified health center (FQHC).",
+    "links": []
+   },
+   {
+    "id": "p33.s03",
+    "page": 33,
+    "kind": "list_item",
+    "heading": "4. Individuals Transitioning from Incarceration > B.Examples of Eligible MCP Members Under this Population of Focus:",
+    "text": "A Member who has HIV, was incarcerated in a California state prison for two years, was found eligible for and received targeted pre-release services which included pre-release care management and began receiving post-release ECM services beginning the day of their release.",
+    "links": []
+   },
+   {
+    "id": "p33.s04",
+    "page": 33,
+    "kind": "list_item",
+    "heading": "4. Individuals Transitioning from Incarceration > B.Examples of Eligible MCP Members Under this Population of Focus:",
+    "text": "A Member who is pregnant or within 12 months postpartum and is transitioning from a jail.",
+    "links": []
+   },
+   {
+    "id": "p33.s05",
+    "page": 33,
+    "kind": "list_item",
+    "heading": "4. Individuals Transitioning from Incarceration > B.Examples of Eligible MCP Members Under this Population of Focus:",
+    "text": "A youth Member was incarcerated in a youth correctional facility for 30 days, was found eligible for and received targeted pre-release services, and began receiving post-release ECM services beginning the day of their release.",
+    "links": []
+   }
+  ]
+ },
+ {
+  "id": "IV.7.B",
+  "covered": 0.969,
+  "missing_words": [
+   "43",
+   "c"
+  ],
+  "title": "POF 7 CCS/WCM children: examples",
+  "likely_policy": "GG.1354",
+  "note": "",
+  "pages": [
+   42
+  ],
+  "nodes": 7,
+  "updated_nodes": 5,
+  "words": 166,
+  "sentences": [
+   {
+    "id": "p42.s04",
+    "page": 42,
+    "kind": "paragraph",
+    "heading": "7. Children and Youth Enrolled in CCS or CCS Whole Child Model (WCM) with Additional Needs Beyond the CCS Condition > A. Population of Focus Eligibility Criteria:",
+    "text": "AND",
+    "links": []
+   },
+   {
+    "id": "p42.s07",
+    "page": 42,
+    "kind": "paragraph",
+    "heading": "7. Children and Youth Enrolled in CCS or CCS Whole Child Model (WCM) with Additional Needs Beyond the CCS Condition > A. Population of Focus Eligibility Criteria:",
+    "text": "No further criteria are required to be met to qualify for this ECM Population of Focus.",
+    "links": []
+   },
+   {
+    "id": "p42.s08",
+    "page": 42,
+    "kind": "paragraph",
+    "heading": "7. Children and Youth Enrolled in CCS or CCS Whole Child Model (WCM) with Additional Needs Beyond the CCS Condition > A. Population of Focus Eligibility Criteria:",
+    "text": "MCPs may not impose additional eligibility requirements for authorization of ECM.",
+    "links": []
+   },
+   {
+    "id": "p42.s09",
+    "page": 42,
+    "kind": "heading",
+    "heading": "7. Children and Youth Enrolled in CCS or CCS Whole Child Model (WCM) with Additional Needs Beyond the CCS Condition > B.Examples of Eligible MCP Members Under",
+    "text": "B.Examples of Eligible MCP Members Under this Population of Focus:",
+    "links": []
+   },
+   {
+    "id": "p42.s10",
+    "page": 42,
+    "kind": "list_item",
+    "heading": "7. Children and Youth Enrolled in CCS or CCS Whole Child Model (WCM) with Additional Needs Beyond the CCS Condition > B.Examples of Eligible MCP Members Under this Population of Focus:",
+    "text": "Child enrolled in CCS due to their cerebral palsy and child’s family requests assistance to address food insecurity within the child’s household.",
+    "links": []
+   },
+   {
+    "id": "p42.s11",
+    "page": 42,
+    "kind": "list_item",
+    "heading": "7. Children and Youth Enrolled in CCS or CCS Whole Child Model (WCM) with Additional Needs Beyond the CCS Condition > B.Examples of Eligible MCP Members Under this Population of Focus:",
+    "text": "Child enrolled in CCS WCM due to traumatic injuries from a car accident and developed post-traumatic stress disorder due to the accident, and has a recent law enforcement interaction.",
+    "links": []
+   },
+   {
+    "id": "p42.s12",
+    "page": 42,
+    "kind": "list_item",
+    "heading": "7. Children and Youth Enrolled in CCS or CCS Whole Child Model (WCM) with Additional Needs Beyond the CCS Condition > B.Examples of Eligible MCP Members Under this Population of Focus:",
+    "text": "Pregnant youth enrolled in CCS due to their sickle cell disease and challenges accessing transportation for prenatal care appointments.",
+    "links": []
+   },
+   {
+    "id": "p42.s13",
+    "page": 42,
+    "kind": "list_item",
+    "heading": "7. Children and Youth Enrolled in CCS or CCS Whole Child Model (WCM) with Additional Needs Beyond the CCS Condition > B.Examples of Eligible MCP Members Under this Population of Focus:",
+    "text": "Toddler enrolled in CCS while in the hospital to treat recent lead poisoning and will continue receiving chelation medication on an outpatient basis.",
+    "links": []
+   },
+   {
+    "id": "p42.s14",
+    "page": 42,
+    "kind": "list_item",
+    "heading": "7. Children and Youth Enrolled in CCS or CCS Whole Child Model (WCM) with Additional Needs Beyond the CCS Condition > B.Examples of Eligible MCP Members Under this Population of Focus:",
+    "text": "The child is clinically ready for hospital discharge, but cannot safely transfer home because the family cannot afford the necessary repairs to abate the environmental lead housing hazards identified by the local health department inspector.",
+    "links": []
+   }
+  ]
+ },
+ {
+  "id": "IV.8.B",
+  "covered": 0.989,
+  "missing_words": [
+   "c"
+  ],
+  "title": "POF 8 Child welfare: examples",
+  "likely_policy": "GG.1354",
+  "note": "",
+  "pages": [
+   47
+  ],
+  "nodes": 6,
+  "updated_nodes": 6,
+  "words": 109,
+  "sentences": [
+   {
+    "id": "p47.s01",
+    "page": 47,
+    "kind": "heading",
+    "heading": "8. Children and Youth Involved in Child Welfare43 > B.Examples of Eligible MCP Members Under",
+    "text": "B.Examples of Eligible MCP Members Under this Population of Focus:",
+    "links": []
+   },
+   {
+    "id": "p47.s02",
+    "page": 47,
+    "kind": "list_item",
+    "heading": "8. Children and Youth Involved in Child Welfare43 > B.Examples of Eligible MCP Members Under this Population of Focus:",
+    "text": "A Member under age 21 who is currently receiving foster care services.",
+    "links": []
+   },
+   {
+    "id": "p47.s03",
+    "page": 47,
+    "kind": "list_item",
+    "heading": "8. Children and Youth Involved in Child Welfare43 > B.Examples of Eligible MCP Members Under this Population of Focus:",
+    "text": "A Member under age 21 who has received foster care services any time in the last 12 months.",
+    "links": []
+   },
+   {
+    "id": "p47.s04",
+    "page": 47,
+    "kind": "list_item",
+    "heading": "8. Children and Youth Involved in Child Welfare43 > B.Examples of Eligible MCP Members Under this Population of Focus:",
+    "text": "A Member up to age 18 (or under age 21 for children with a “mental or physical disability”) who is eligible for and/or are in California’s Adoption Assistance Program.",
+    "links": []
+   },
+   {
+    "id": "p47.s05",
+    "page": 47,
+    "kind": "list_item",
+    "heading": "8. Children and Youth Involved in Child Welfare43 > B.Examples of Eligible MCP Members Under this Population of Focus:",
+    "text": "A Member up to age 18 who is receiving (or has received in the last 12 months) Family Maintenance services.",
+    "links": []
+   },
+   {
+    "id": "p47.s06",
+    "page": 47,
+    "kind": "list_item",
+    "heading": "8. Children and Youth Involved in Child Welfare43 > B.Examples of Eligible MCP Members Under this Population of Focus:",
+    "text": "A Member under age 21 who is currently receiving foster care services and is pregnant or within 12 months postpartum.",
+    "links": []
+   }
+  ]
+ },
+ {
+  "id": "IV.9.C.id",
+  "covered": 0.993,
+  "missing_words": [
+   "52"
+  ],
+  "title": "POF 9 Birth equity: identification",
+  "likely_policy": "GG.1354",
+  "note": "",
+  "pages": [
+   51
+  ],
+  "nodes": 6,
+  "updated_nodes": 0,
+  "words": 291,
+  "sentences": [
+   {
+    "id": "p51.s04",
+    "page": 51,
+    "kind": "list_item",
+    "heading": "9. Birth Equity Population of Focus45 > C. Operational Guidance:",
+    "text": "MCPs must work to identify eligible Members for this Population of Focus as soon as they become aware of a Member’s pregnancy (e.g., encounter data, Provider records or reports).",
+    "links": []
+   },
+   {
+    "id": "p51.s05",
+    "page": 51,
+    "kind": "list_item",
+    "heading": "9. Birth Equity Population of Focus45 > C. Operational Guidance:",
+    "text": "MCPs must have strategies in place to support timely identification of a Member’s pregnancy and not rely solely on claims and encounter data, which have significant lag time.",
+    "links": []
+   },
+   {
+    "id": "p51.s06",
+    "page": 51,
+    "kind": "list_item",
+    "heading": "9. Birth Equity Population of Focus45 > C. Operational Guidance:",
+    "text": "DHCS and MCPs collect race and ethnicity data at multiple interventions (e.g., eligibility, enrollment, Provider recorded).",
+    "links": []
+   },
+   {
+    "id": "p51.s07",
+    "page": 51,
+    "kind": "list_item",
+    "heading": "9. Birth Equity Population of Focus45 > C. Operational Guidance:",
+    "text": "MCPs will be expected to leverage any data source available to them in order to identify pregnant and postpartum (up to 12 months) individuals who may experience health disparities with maternal morbidity and mortality (aligned with Clause (2)).",
+    "links": []
+   },
+   {
+    "id": "p51.s08",
+    "page": 51,
+    "kind": "list_item",
+    "heading": "9. Birth Equity Population of Focus45 > C. Operational Guidance:",
+    "text": "MCPs should partner with local programs serving pregnant and postpartum individuals to help with identification, including Comprehensive Perinatal Services Program (CPSP), Black Infant Health (BIH) Program, California Perinatal Equity Initiative (PEI), county First 5s, Indian Health Program, American Indian Maternal Support Services (AIMSS), CDPH’s California Home Visiting Program (CHVP), CDSS’ CalWORKs Home Visiting Program (HVP), county behavioral health programs, local Women, Infants, and Children (WIC) agencies, local food banks, local diaper banks, and CBOs supporting individuals experiencing intimate partner violence.",
+    "links": []
+   },
+   {
+    "id": "p51.s09",
+    "page": 51,
+    "kind": "list_item",
+    "heading": "9. Birth Equity Population of Focus45 > C. Operational Guidance:",
+    "text": "As for all ECM Populations of Focus, MCPs must establish policies and procedures that allow network Providers to refer patients to the MCP for ECM if they suspect eligibility criteria are met.",
+    "links": []
+   },
+   {
+    "id": "p51.s10",
+    "page": 51,
+    "kind": "list_item",
+    "heading": "9. Birth Equity Population of Focus45 > C. Operational Guidance:",
+    "text": "MCPs should specifically focus on establishing robust referral pathways with all maternity care providers, including midwives, doulas, and hospitals to identify and refer eligible Members.",
+    "links": []
+   },
+   {
+    "id": "p51.s11",
+    "page": 51,
+    "kind": "list_item",
+    "heading": "9. Birth Equity Population of Focus45 > C. Operational Guidance:",
+    "text": "Effective January 1, 2023, when all MCPs are expected to use ADT feed data, when available, across their PHM Programs, MCPs should use ADT feed data to identify potentially eligible members in a timelier fashion.",
+    "links": []
+   },
+   {
+    "id": "p51.s12",
+    "page": 51,
+    "kind": "list_item",
+    "heading": "9. Birth Equity Population of Focus45 > C. Operational Guidance:",
+    "text": "Members and their families may self-refer to ECM.",
+    "links": []
+   }
+  ]
+ },
+ {
+  "id": "IV.9.C.pc",
+  "covered": 0.956,
+  "missing_words": [
+   "contracting",
+   "48",
+   "49cpsp",
+   "49",
+   "55",
+   "v"
+  ],
+  "title": "POF 9 Birth equity: provider contracting",
+  "likely_policy": "GG.1356",
+  "note": "",
+  "pages": [
+   54
+  ],
+  "nodes": 3,
+  "updated_nodes": 0,
+  "words": 379,
+  "sentences": [
+   {
+    "id": "p54.s01",
+    "page": 54,
+    "kind": "list_item",
+    "heading": "9. Birth Equity Population of Focus45 > C. Operational Guidance:",
+    "text": "MCPs must contract with ECM Providers specializing in each of the specific Populations of Focus, who have an existing footprint in the communities they serve.",
+    "links": []
+   },
+   {
+    "id": "p54.s02",
+    "page": 54,
+    "kind": "list_item",
+    "heading": "9. Birth Equity Population of Focus45 > C. Operational Guidance:",
+    "text": "Please refer to Section VII.",
+    "links": []
+   },
+   {
+    "id": "p54.s03",
+    "page": 54,
+    "kind": "list_item",
+    "heading": "9. Birth Equity Population of Focus45 > C. Operational Guidance:",
+    "text": "ECM Provider Network below for more information.",
+    "links": []
+   },
+   {
+    "id": "p54.s04",
+    "page": 54,
+    "kind": "list_item",
+    "heading": "9. Birth Equity Population of Focus45 > C. Operational Guidance:",
+    "text": "There are no limitations on who can be an ECM Provider for this Population of Focus.",
+    "links": []
+   },
+   {
+    "id": "p54.s05",
+    "page": 54,
+    "kind": "list_item",
+    "heading": "9. Birth Equity Population of Focus45 > C. Operational Guidance:",
+    "text": "There are natural fits on who this Provider type could be to best support pregnant and postpartum individuals, such as OB/GYNs (Obstetrics / Gynecology), Family Medicine Physicians, Midwives, Doulas, Community Health Representatives (CHRs), or Promotoras.",
+    "links": []
+   },
+   {
+    "id": "p54.s06",
+    "page": 54,
+    "kind": "list_item",
+    "heading": "9. Birth Equity Population of Focus45 > C. Operational Guidance:",
+    "text": "There are also existing California programs that support pregnant and postpartum individuals including home visiting programs,  CPSP, BIH Program, PEI, Indian Health Program, AIMSS, county behavioral health programs, local WIC agencies, and CBOs supporting individuals experiencing intimate partner violence.",
+    "links": []
+   },
+   {
+    "id": "p54.s07",
+    "page": 54,
+    "kind": "list_item",
+    "heading": "9. Birth Equity Population of Focus45 > C. Operational Guidance:",
+    "text": "Given these programs’ perinatal expertise, MCPs should conduct outreach to these programs to encourage them to serve as an ECM Provider and support pregnant and postpartum individuals already receiving care through these programs in order to receive additional support, as needed, through ECM (see Section VI.",
+    "links": []
+   },
+   {
+    "id": "p54.s08",
+    "page": 54,
+    "kind": "list_item",
+    "heading": "9. Birth Equity Population of Focus45 > C. Operational Guidance:",
+    "text": "Program Overlaps and Exclusions).",
+    "links": []
+   },
+   {
+    "id": "p54.s09",
+    "page": 54,
+    "kind": "list_item",
+    "heading": "9. Birth Equity Population of Focus45 > C. Operational Guidance:",
+    "text": "DHCS has recently introduced a Doula benefit in Medi-Cal.",
+    "links": []
+   },
+   {
+    "id": "p54.s10",
+    "page": 54,
+    "kind": "list_item",
+    "heading": "9. Birth Equity Population of Focus45 > C. Operational Guidance:",
+    "text": "Members receiving doula services who also qualify for ECM are not be precluded from receiving ECM as long as the MCP ensures that Providers do not receive duplicative reimbursement for the same services provided to the same Member.",
+    "links": []
+   },
+   {
+    "id": "p54.s11",
+    "page": 54,
+    "kind": "list_item",
+    "heading": "9. Birth Equity Population of Focus45 > C. Operational Guidance:",
+    "text": "Doula services are available to any birthing individual in Medi-Cal, whereas ECM eligibility is limited to a qualifying Population of Focus.",
+    "links": []
+   },
+   {
+    "id": "p54.s12",
+    "page": 54,
+    "kind": "list_item",
+    "heading": "9. Birth Equity Population of Focus45 > C. Operational Guidance:",
+    "text": "Doulas and ECM Care Coordinators are envisioned to have separate and distinct roles, though if eligible (see Section VII.",
+    "links": []
+   },
+   {
+    "id": "p54.s13",
+    "page": 54,
+    "kind": "list_item",
+    "heading": "9. Birth Equity Population of Focus45 > C. Operational Guidance:",
+    "text": "ECM Provider Network), doulas are welcome to contract with MCPs as ECM Providers.",
+    "links": []
+   },
+   {
+    "id": "p54.s14",
+    "page": 54,
+    "kind": "list_item",
+    "heading": "9. Birth Equity Population of Focus45 > C. Operational Guidance:",
+    "text": "To learn more about DHCS’ new Medi-Cal covered doula benefit, see the DHCS Doula Services webpage.",
+    "links": [
+     "https://www.dhcs.ca.gov/provgovpart/Pages/Doula-Services.aspx"
+    ]
+   },
+   {
+    "id": "fn48",
+    "page": 54,
+    "kind": "footnote",
+    "heading": "footnote 48",
+    "text": "CDPH operates the California Home Visiting Program (CHVP) and provides infrastructure, support, and funding for evidence-based home visiting programs statewide. As of December 2022, CHVP has approved three evidence-based home visiting models: Healthy Families America (HFA), Nurse-Family Partnership (NFP), and Parents as Teachers (PAT). See more on these programs here.",
+    "links": []
+   },
+   {
+    "id": "fn49",
+    "page": 54,
+    "kind": "footnote",
+    "heading": "footnote 49",
+    "text": "CDSS operates the CalWORKs Home Visiting Program (HVP) and provides infrastructure and supervision, with administration provided by participating California counties. CDSS permits counties to adopt HVPs that align with the U.S. HHS’ evidence-based home visiting requirements.",
+    "links": [
+     "https://homvee.acf.gov/HRSA-Models-Eligible-MIECHV-Grantees"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "VI.fig2",
+  "covered": 0.671,
+  "missing_words": [
+   "updated",
+   "january",
+   "2026",
+   "64",
+   "65",
+   "1"
+  ],
+  "title": "Figure 2: approaches to ECM overlaps / non-duplication",
+  "likely_policy": "GG.1353",
+  "note": "table",
+  "pages": [
+   63,
+   64,
+   65
+  ],
+  "nodes": 7,
+  "updated_nodes": 5,
+  "words": 807,
+  "sentences": [
+   {
+    "id": "p63.s02",
+    "page": 63,
+    "kind": "caption",
+    "heading": "VI. PROGRAM OVERLAPS AND EXCLUSIONS",
+    "text": "Figure 2: Summary of Approaches to ECM Overlaps/Non",
+    "links": []
+   },
+   {
+    "id": "p63.s03",
+    "page": 63,
+    "kind": "heading",
+    "heading": "VI. PROGRAM OVERLAPS AND EXCLUSIONS > duplication",
+    "text": "duplication",
+    "links": []
+   },
+   {
+    "id": "p63.t1.r01",
+    "page": 63,
+    "kind": "table",
+    "heading": "VI. PROGRAM OVERLAPS AND EXCLUSIONS > duplication",
+    "text": ": 1915(c) Waivers | Other Programs: Multipurpose Senior Services Program (MSSP) | Enrolled in either ECM or the other program: ✓",
+    "links": []
+   },
+   {
+    "id": "p63.t1.r02",
+    "page": 63,
+    "kind": "table",
+    "heading": "VI. PROGRAM OVERLAPS AND EXCLUSIONS > duplication",
+    "text": "Other Programs: Assisted Living Waiver (ALW) | Enrolled in either ECM or the other program: ✓",
+    "links": []
+   },
+   {
+    "id": "p63.t1.r03",
+    "page": 63,
+    "kind": "table",
+    "heading": "VI. PROGRAM OVERLAPS AND EXCLUSIONS > duplication",
+    "text": "Other Programs: Home and Community-Based Alternatives Waiver (HCBA) | Enrolled in either ECM or the other program: ✓",
+    "links": []
+   },
+   {
+    "id": "p63.t1.r04",
+    "page": 63,
+    "kind": "table",
+    "heading": "VI. PROGRAM OVERLAPS AND EXCLUSIONS > duplication",
+    "text": "Other Programs: Home and Community-Based Alternatives Waiver (HCBA) | Enrolled in either ECM or the other program: ✓",
+    "links": []
+   },
+   {
+    "id": "p63.t1.r05",
+    "page": 63,
+    "kind": "table",
+    "heading": "VI. PROGRAM OVERLAPS AND EXCLUSIONS > duplication",
+    "text": "Other Programs: Medi-Cal Waiver Program (formerly the HIV/AIDS Waiver) | Enrolled in either ECM or the other program: ✓",
+    "links": []
+   },
+   {
+    "id": "p63.t1.r06",
+    "page": 63,
+    "kind": "table",
+    "heading": "VI. PROGRAM OVERLAPS AND EXCLUSIONS > duplication",
+    "text": "Other Programs: HCBS Waiver for Individuals with Developmental Disabilities (I/DD) | Enrolled in either ECM or the other program: ✓",
+    "links": []
+   },
+   {
+    "id": "p63.t1.r07",
+    "page": 63,
+    "kind": "table",
+    "heading": "VI. PROGRAM OVERLAPS AND EXCLUSIONS > duplication",
+    "text": "Other Programs: Self-Determination program for Individuals with I/DD | Enrolled in either ECM or the other program: ✓",
+    "links": []
+   },
+   {
+    "id": "p63.t1.r08",
+    "page": 63,
+    "kind": "table",
+    "heading": "VI. PROGRAM OVERLAPS AND EXCLUSIONS > duplication",
+    "text": ": Services Carved out of Managed Care | Other Programs: California Children’s Services (CCS) | Enrolled i both ECM and the other program: ✓",
+    "links": []
+   },
+   {
+    "id": "p63.t1.r09",
+    "page": 63,
+    "kind": "table",
+    "heading": "VI. PROGRAM OVERLAPS AND EXCLUSIONS > duplication",
+    "text": "Other Programs: County based Targeted Case Management (TCM) | Not eligible to enroll in ECM: ✓",
+    "links": []
+   },
+   {
+    "id": "p63.t1.r10",
+    "page": 63,
+    "kind": "table",
+    "heading": "VI. PROGRAM OVERLAPS AND EXCLUSIONS > duplication",
+    "text": "Other Programs: Specialty Mental Health Services (SMHS) Targeted Case Management (TCM) | Enrolled i both ECM and the other program: ✓",
+    "links": []
+   },
+   {
+    "id": "p63.t1.r11",
+    "page": 63,
+    "kind": "table",
+    "heading": "VI. PROGRAM OVERLAPS AND EXCLUSIONS > duplication",
+    "text": "Other Programs: SMHA Intensive Care Coordination for Children (ICC) | Enrolled i both ECM and the other program: ✓",
+    "links": []
+   },
+   {
+    "id": "p63.t1.r12",
+    "page": 63,
+    "kind": "table",
+    "heading": "VI. PROGRAM OVERLAPS AND EXCLUSIONS > duplication",
+    "text": "Other Programs: Drug Medi-Cal Organized Delivery System (DMC-ODS) and Drug Medi-Cal (DMC) Care Coordination & Management Programs | Enrolled i both ECM and the other program: ✓",
+    "links": []
+   },
+   {
+    "id": "p64.t1.r01",
+    "page": 64,
+    "kind": "table",
+    "heading": "VI. PROGRAM OVERLAPS AND EXCLUSIONS > duplication",
+    "text": "Other Programs: Full Service Partnership (FSP) | Enrolled in both ECM and the other program: ✓",
+    "links": []
+   },
+   {
+    "id": "p64.t1.r02",
+    "page": 64,
+    "kind": "table",
+    "heading": "VI. PROGRAM OVERLAPS AND EXCLUSIONS > duplication",
+    "text": "Other Programs: Health Care Program for Children in Foster Care (HCPCFC) | Enrolled in both ECM and the other program: ✓",
+    "links": []
+   },
+   {
+    "id": "p64.t1.r03",
+    "page": 64,
+    "kind": "table",
+    "heading": "VI. PROGRAM OVERLAPS AND EXCLUSIONS > duplication",
+    "text": "Other Programs: In Home Supportive Services (IHSS) | Enrolled in both ECM and the other program: ✓",
+    "links": []
+   },
+   {
+    "id": "p64.t1.r04",
+    "page": 64,
+    "kind": "table",
+    "heading": "VI. PROGRAM OVERLAPS AND EXCLUSIONS > duplication",
+    "text": "Other Programs: Genetically Handicapped Person’s Program (GHPP) | Enrolled in both ECM and the other program: ✓",
+    "links": []
+   },
+   {
+    "id": "p64.t1.r05",
+    "page": 64,
+    "kind": "table",
+    "heading": "VI. PROGRAM OVERLAPS AND EXCLUSIONS > duplication",
+    "text": ": Services Carved in to Managed Care | Other Programs: CCS Whole Child Model (WCM) | Enrolled in both ECM and the other program: ✓",
+    "links": []
+   },
+   {
+    "id": "p64.t1.r06",
+    "page": 64,
+    "kind": "table",
+    "heading": "VI. PROGRAM OVERLAPS AND EXCLUSIONS > duplication",
+    "text": "Other Programs: Managed Care Plan Complex Care Management (CCM) | Enrolled in either ECM or the other program: ✓",
+    "links": []
+   },
+   {
+    "id": "p64.t1.r07",
+    "page": 64,
+    "kind": "table",
+    "heading": "VI. PROGRAM OVERLAPS AND EXCLUSIONS > duplication",
+    "text": "Other Programs: Community-Based Adult Services (CBAS) | Enrolled in both ECM and the other program: ✓",
+    "links": []
+   },
+   {
+    "id": "p64.t1.r08",
+    "page": 64,
+    "kind": "table",
+    "heading": "VI. PROGRAM OVERLAPS AND EXCLUSIONS > duplication",
+    "text": ": Dual-Eligible Members | Other Programs: Medicare Advantage enrollees | Enrolled in both ECM and the other program: ✓",
+    "links": []
+   },
+   {
+    "id": "p64.t1.r09",
+    "page": 64,
+    "kind": "table",
+    "heading": "VI. PROGRAM OVERLAPS AND EXCLUSIONS > duplication",
+    "text": "Other Programs: FFS Medicare enrollees | Enrolled in both ECM and the other program: ✓",
+    "links": []
+   },
+   {
+    "id": "p64.t1.r10",
+    "page": 64,
+    "kind": "table",
+    "heading": "VI. PROGRAM OVERLAPS AND EXCLUSIONS > duplication",
+    "text": "Other Programs: Fully Integrated Dual Eligible Special Needs Plans (FIDE-SNPs) | Not eligible to enroll in ECM: ✓",
+    "links": []
+   },
+   {
+    "id": "p64.t1.r11",
+    "page": 64,
+    "kind": "table",
+    "heading": "VI. PROGRAM OVERLAPS AND EXCLUSIONS > duplication",
+    "text": "Other Programs: Program for All-Inclusive Care for the Elderly (PACE) | Not eligible to enroll in ECM: ✓",
+    "links": []
+   },
+   {
+    "id": "p64.t1.r12",
+    "page": 64,
+    "kind": "table",
+    "heading": "VI. PROGRAM OVERLAPS AND EXCLUSIONS > duplication",
+    "text": "Other Programs: If in any other excluded program (eg. 1915c or CCT program) | Enrolled in either ECM or the other program: ✓",
+    "links": []
+   },
+   {
+    "id": "p64.t1.r13",
+    "page": 64,
+    "kind": "table",
+    "heading": "VI. PROGRAM OVERLAPS AND EXCLUSIONS > duplication",
+    "text": ": Other Programs | Other Programs: California Community Transitions (CCT) Money Follows the Person (MFTP) | Enrolled in either ECM or the other program: ✓",
+    "links": []
+   },
+   {
+    "id": "p64.t1.r14",
+    "page": 64,
+    "kind": "table",
+    "heading": "VI. PROGRAM OVERLAPS AND EXCLUSIONS > duplication",
+    "text": "Other Programs: Family Mosaic Project | Not eligible to enroll in ECM: ✓",
+    "links": []
+   },
+   {
+    "id": "p64.t1.r15",
+    "page": 64,
+    "kind": "table",
+    "heading": "VI. PROGRAM OVERLAPS AND EXCLUSIONS > duplication",
+    "text": "Other Programs: Hospice | Not eligible to enroll in ECM: ✓",
+    "links": []
+   },
+   {
+    "id": "p64.t1.r16",
+    "page": 64,
+    "kind": "table",
+    "heading": "VI. PROGRAM OVERLAPS AND EXCLUSIONS > duplication",
+    "text": "Other Programs: California Wrap Around | Enrolled in both ECM and the other program: ✓",
+    "links": []
+   },
+   {
+    "id": "p64.t1.r17",
+    "page": 64,
+    "kind": "table",
+    "heading": "VI. PROGRAM OVERLAPS AND EXCLUSIONS > duplication",
+    "text": "Other Programs: Regional Center | Enrolled in both ECM and the other program: ✓",
+    "links": []
+   },
+   {
+    "id": "p64.t1.r18",
+    "page": 64,
+    "kind": "table",
+    "heading": "VI. PROGRAM OVERLAPS AND EXCLUSIONS > duplication",
+    "text": ": Programs Serving Pregnant and Post-Partum Individuals | Other Programs: Comprehensive Perinatal Services Program (CPSP) | Enrolled in both ECM and the other program: ✓",
+    "links": []
+   },
+   {
+    "id": "p64.t1.r19",
+    "page": 64,
+    "kind": "table",
+    "heading": "VI. PROGRAM OVERLAPS AND EXCLUSIONS > duplication",
+    "text": "Other Programs: Black Infant Health (BIH) Program | Enrolled in both ECM and the other program: ✓",
+    "links": []
+   },
+   {
+    "id": "p64.t1.r20",
+    "page": 64,
+    "kind": "table",
+    "heading": "VI. PROGRAM OVERLAPS AND EXCLUSIONS > duplication",
+    "text": "Other Programs: California Perinatal Equity Initiative (PEI) | Enrolled in both ECM and the other program: ✓",
+    "links": []
+   },
+   {
+    "id": "p64.t1.r21",
+    "page": 64,
+    "kind": "table",
+    "heading": "VI. PROGRAM OVERLAPS AND EXCLUSIONS > duplication",
+    "text": "Other Programs: Indian Health Program/American Indian Maternal Support Services (AIMSS) | Enrolled in both ECM and the other program: ✓",
+    "links": []
+   },
+   {
+    "id": "p64.t1.r22",
+    "page": 64,
+    "kind": "table",
+    "heading": "VI. PROGRAM OVERLAPS AND EXCLUSIONS > duplication",
+    "text": "Other Programs: CHPH Home visiting program (CHVP) | Enrolled in both ECM and the other program: ✓",
+    "links": []
+   },
+   {
+    "id": "p64.t1.r23",
+    "page": 65,
+    "kind": "table",
+    "heading": "VI. PROGRAM OVERLAPS AND EXCLUSIONS > duplication",
+    "text": "Other Programs: CDSS CalWORKs Home Visiting Program (HVP) | Enrolled in both ECM and the other program: ✓",
+    "links": []
+   },
+   {
+    "id": "p65.s01",
+    "page": 65,
+    "kind": "paragraph",
+    "heading": "VI. PROGRAM OVERLAPS AND EXCLUSIONS > duplication",
+    "text": "Ultimately, MCPs are responsible for ensuring non-duplication of services provided through ECM and any other program(s).",
+    "links": []
+   },
+   {
+    "id": "p65.s02",
+    "page": 65,
+    "kind": "paragraph",
+    "heading": "VI. PROGRAM OVERLAPS AND EXCLUSIONS > duplication",
+    "text": "As such, MCPs should regularly check available data feeds to evaluate which of their Members might be enrolled in other programs that provide care coordination.",
+    "links": []
+   },
+   {
+    "id": "p65.s03",
+    "page": 65,
+    "kind": "paragraph",
+    "heading": "VI. PROGRAM OVERLAPS AND EXCLUSIONS > duplication",
+    "text": "In addition, MCPs should establish processes and requirements to ensure ECM Providers ask Members about their participation in other programs as part of the in-person comprehensive assessment and care planning process.",
+    "links": []
+   },
+   {
+    "id": "p65.s04",
+    "page": 65,
+    "kind": "paragraph",
+    "heading": "VI. PROGRAM OVERLAPS AND EXCLUSIONS > duplication",
+    "text": "If ECM is being provided in addition to an existing care management program, the existing program must not be discontinued.",
+    "links": []
+   },
+   {
+    "id": "p65.s05",
+    "page": 65,
+    "kind": "paragraph",
+    "heading": "VI. PROGRAM OVERLAPS AND EXCLUSIONS > duplication",
+    "text": "The section below offers additional guidance about the relationship between ECM and the other programs.",
+    "links": []
+   },
+   {
+    "id": "p65.s07",
+    "page": 65,
+    "kind": "paragraph",
+    "heading": "VI. PROGRAM OVERLAPS AND EXCLUSIONS > 1.) 1915(c) Waiver Programs",
+    "text": "California has six 1915(c) waivers, including Multipurpose Senior Services Program (MSSP), Assisted Living Waiver (ALW), Home and Community-Based Alternatives (HCBA) Waiver, Medi-Cal Waiver Program (MCWP) (formerly HIV/AIDS Waiver), HCBS Waiver for I/DD, Self-Determination Program for Individuals with I/DD.",
+    "links": []
+   }
+  ]
+ },
+ {
+  "id": "VI.wic",
+  "covered": 0.958,
+  "missing_words": [
+   "65",
+   "89",
+   "vii"
+  ],
+  "title": "CDPH WIC program overlap",
+  "likely_policy": "GG.1353",
+  "note": "",
+  "pages": [
+   88,
+   89
+  ],
+  "nodes": 3,
+  "updated_nodes": 3,
+  "words": 241,
+  "sentences": [
+   {
+    "id": "p88.s04",
+    "page": 88,
+    "kind": "heading",
+    "heading": "6.) Programs Serving Pregnant & Postpartum Individuals > CDPH Women, Infant & Children (WIC)",
+    "text": "CDPH Women, Infant & Children (WIC) Program",
+    "links": []
+   },
+   {
+    "id": "p88.s05",
+    "page": 88,
+    "kind": "paragraph",
+    "heading": "6.) Programs Serving Pregnant & Postpartum Individuals > CDPH Women, Infant & Children (WIC) Program",
+    "text": "In California, 84 WIC local agencies at over 500 sites across the state support pregnant and postpartum individuals and their families in accessing healthy food, nutrition education, and lactation supports and services.",
+    "links": [
+     "https://www.cdph.ca.gov/Programs/CFH/DWICSN/Pages/ResearchandData/WICLocalAgencyInfo.aspx"
+    ]
+   },
+   {
+    "id": "p88.s06",
+    "page": 88,
+    "kind": "paragraph",
+    "heading": "6.) Programs Serving Pregnant & Postpartum Individuals > CDPH Women, Infant & Children (WIC) Program",
+    "text": "To be eligible, applicants' annual household income must fall at or below 185 percent of the U.S. Poverty Income Guidelines and deemed to have a nutritional risk.",
+    "links": []
+   },
+   {
+    "id": "p88.s07",
+    "page": 88,
+    "kind": "paragraph",
+    "heading": "6.) Programs Serving Pregnant & Postpartum Individuals > CDPH Women, Infant & Children (WIC) Program",
+    "text": "WIC local agencies, which include local health departments and non-profit agencies, provide nutrition education and counseling as well as breastfeeding support, and provide referrals to health care and other community resources.",
+    "links": []
+   },
+   {
+    "id": "p88.s08",
+    "page": 88,
+    "kind": "paragraph",
+    "heading": "6.) Programs Serving Pregnant & Postpartum Individuals > CDPH Women, Infant & Children (WIC) Program",
+    "text": "In addition, the WIC local agencies issue the California WIC Card for families to purchase specific foods that provide key nutrients needed by pregnant and breastfeeding mothers, infants and young children.",
+    "links": []
+   },
+   {
+    "id": "p89.s16",
+    "page": 89,
+    "kind": "list_item",
+    "heading": "VII. ECM Provider Network > Development of a Diverse ECM Provider Network",
+    "text": "Local health departments;",
+    "links": []
+   },
+   {
+    "id": "fn65",
+    "page": 88,
+    "kind": "footnote",
+    "heading": "footnote 65",
+    "text": "Medi-Cal and WIC have different federal poverty levels (FPL) for eligibility criteria. WIC’s income eligibility criteria includes at or below 185% of the FPL (or, $28,952.50 annual income for a family size of one in 2025). Medi-Cal’s income eligibility criteria for a pregnant person includes at or below 213% of the FPL (or $33,334.50 annual income for a family size of one in 2025) and up to 322% of the FPL (or $50,393.00 annual income for a family size of one in 2025) using the from-conception-to-the-end-of-pregnancy CHIP-funded option. The annual U.S. federal poverty levels can be accessed on the Office of the Assistant Secretary for Planning and Evaluation (ASPE) website.",
+    "links": [
+     "https://www.fns.usda.gov/wic/income-eligibility-guidelines-2025-26",
+     "https://www.dhcs.ca.gov/services/medi-cal/eligibility/letters/Documents/25-01.pdf",
+     "https://aspe.hhs.gov/topics/poverty-economic-mobility/poverty-guidelines"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "VII.network",
+  "covered": 0.886,
+  "missing_words": [
+   "66all",
+   "66",
+   "90",
+   "91",
+   "92",
+   "93"
+  ],
+  "title": "Development of a diverse ECM provider network",
+  "likely_policy": "GG.1356",
+  "note": "priority provider tables",
+  "pages": [
+   89,
+   90,
+   91,
+   92,
+   93
+  ],
+  "nodes": 33,
+  "updated_nodes": 33,
+  "words": 864,
+  "sentences": [
+   {
+    "id": "p89.s02",
+    "page": 89,
+    "kind": "heading",
+    "heading": "VII. ECM Provider Network > Development of a Diverse ECM",
+    "text": "Development of a Diverse ECM Provider Network",
+    "links": []
+   },
+   {
+    "id": "p89.s03",
+    "page": 89,
+    "kind": "paragraph",
+    "heading": "VII. ECM Provider Network > Development of a Diverse ECM Provider Network",
+    "text": "ECM is designed to be delivered by community-based ECM Providers that enter into contracts with MCPs.",
+    "links": []
+   },
+   {
+    "id": "p89.s04",
+    "page": 89,
+    "kind": "paragraph",
+    "heading": "VII. ECM Provider Network > Development of a Diverse ECM Provider Network",
+    "text": "All exceptional scenarios in which the MCP will provide ECM in-house must be approved by DHCS in advance, as described below in the “MCP Serving as ECM Provider” section.",
+    "links": []
+   },
+   {
+    "id": "p89.s05",
+    "page": 89,
+    "kind": "paragraph",
+    "heading": "VII. ECM Provider Network > Development of a Diverse ECM Provider Network",
+    "text": "ECM Providers may include, but are not limited to, the following entities:",
+    "links": []
+   },
+   {
+    "id": "p89.s06",
+    "page": 89,
+    "kind": "list_item",
+    "heading": "VII. ECM Provider Network > Development of a Diverse ECM Provider Network",
+    "text": "Counties;",
+    "links": []
+   },
+   {
+    "id": "p89.s07",
+    "page": 89,
+    "kind": "list_item",
+    "heading": "VII. ECM Provider Network > Development of a Diverse ECM Provider Network",
+    "text": "County behavioral health Providers;",
+    "links": []
+   },
+   {
+    "id": "p89.s08",
+    "page": 89,
+    "kind": "list_item",
+    "heading": "VII. ECM Provider Network > Development of a Diverse ECM Provider Network",
+    "text": "PCPs or Specialist or Physician groups;",
+    "links": []
+   },
+   {
+    "id": "p89.s09",
+    "page": 89,
+    "kind": "list_item",
+    "heading": "VII. ECM Provider Network > Development of a Diverse ECM Provider Network",
+    "text": "FQHCs;",
+    "links": []
+   },
+   {
+    "id": "p89.s10",
+    "page": 89,
+    "kind": "list_item",
+    "heading": "VII. ECM Provider Network > Development of a Diverse ECM Provider Network",
+    "text": "Community Health Centers (CHCs);",
+    "links": []
+   },
+   {
+    "id": "p89.s11",
+    "page": 89,
+    "kind": "list_item",
+    "heading": "VII. ECM Provider Network > Development of a Diverse ECM Provider Network",
+    "text": "CBOs;",
+    "links": []
+   },
+   {
+    "id": "p89.s12",
+    "page": 89,
+    "kind": "list_item",
+    "heading": "VII. ECM Provider Network > Development of a Diverse ECM Provider Network",
+    "text": "Hospitals or hospital-based Physician groups or clinics (including public hospitals and district and/or municipal public hospitals);",
+    "links": []
+   },
+   {
+    "id": "p89.s13",
+    "page": 89,
+    "kind": "list_item",
+    "heading": "VII. ECM Provider Network > Development of a Diverse ECM Provider Network",
+    "text": "Rural Health Clinics (RHCs);",
+    "links": []
+   },
+   {
+    "id": "p89.s14",
+    "page": 89,
+    "kind": "list_item",
+    "heading": "VII. ECM Provider Network > Development of a Diverse ECM Provider Network",
+    "text": "Indian Health Service Programs;",
+    "links": []
+   },
+   {
+    "id": "p89.s15",
+    "page": 89,
+    "kind": "list_item",
+    "heading": "VII. ECM Provider Network > Development of a Diverse ECM Provider Network",
+    "text": "Intimate partner violence and domestic violence shelters and organizations (including those serving pregnant and postpartum individuals and families);",
+    "links": []
+   },
+   {
+    "id": "p89.s17",
+    "page": 89,
+    "kind": "list_item",
+    "heading": "VII. ECM Provider Network > Development of a Diverse ECM Provider Network",
+    "text": "Behavioral health entities;",
+    "links": []
+   },
+   {
+    "id": "p89.s18",
+    "page": 89,
+    "kind": "list_item",
+    "heading": "VII. ECM Provider Network > Development of a Diverse ECM Provider Network",
+    "text": "Community mental health centers;",
+    "links": []
+   },
+   {
+    "id": "p89.s19",
+    "page": 89,
+    "kind": "list_item",
+    "heading": "VII. ECM Provider Network > Development of a Diverse ECM Provider Network",
+    "text": "SUD treatment Providers;",
+    "links": []
+   },
+   {
+    "id": "p89.s20",
+    "page": 89,
+    "kind": "list_item",
+    "heading": "VII. ECM Provider Network > Development of a Diverse ECM Provider Network",
+    "text": "CBAS Providers;",
+    "links": []
+   },
+   {
+    "id": "p90.s01",
+    "page": 90,
+    "kind": "list_item",
+    "heading": "VII. ECM Provider Network > Development of a Diverse ECM Provider Network",
+    "text": "SNFs;",
+    "links": []
+   },
+   {
+    "id": "p90.s02",
+    "page": 90,
+    "kind": "list_item",
+    "heading": "VII. ECM Provider Network > Development of a Diverse ECM Provider Network",
+    "text": "Organizations serving individuals experiencing homelessness;",
+    "links": []
+   },
+   {
+    "id": "p90.s03",
+    "page": 90,
+    "kind": "list_item",
+    "heading": "VII. ECM Provider Network > Development of a Diverse ECM Provider Network",
+    "text": "Organizations serving justice-involved individuals;",
+    "links": []
+   },
+   {
+    "id": "p90.s04",
+    "page": 90,
+    "kind": "list_item",
+    "heading": "VII. ECM Provider Network > Development of a Diverse ECM Provider Network",
+    "text": "Organizations serving pregnant and postpartum individuals (including organizations and entities with perinatal expertise in home visiting, intimate partner violence, behavioral health, nutrition services (including local WIC agencies), and housing;",
+    "links": []
+   },
+   {
+    "id": "p90.s05",
+    "page": 90,
+    "kind": "list_item",
+    "heading": "VII. ECM Provider Network > Development of a Diverse ECM Provider Network",
+    "text": "CCS Providers;",
+    "links": []
+   },
+   {
+    "id": "p90.s06",
+    "page": 90,
+    "kind": "list_item",
+    "heading": "VII. ECM Provider Network > Development of a Diverse ECM Provider Network",
+    "text": "Regional Centers;",
+    "links": []
+   },
+   {
+    "id": "p90.s07",
+    "page": 90,
+    "kind": "list_item",
+    "heading": "VII. ECM Provider Network > Development of a Diverse ECM Provider Network",
+    "text": "County First 5s;",
+    "links": []
+   },
+   {
+    "id": "p90.s08",
+    "page": 90,
+    "kind": "list_item",
+    "heading": "VII. ECM Provider Network > Development of a Diverse ECM Provider Network",
+    "text": "School-Based Health Centers; and",
+    "links": []
+   },
+   {
+    "id": "p90.s09",
+    "page": 90,
+    "kind": "list_item",
+    "heading": "VII. ECM Provider Network > Development of a Diverse ECM Provider Network",
+    "text": "Other qualified Providers or entities that are not listed above, as approved by DHCS.",
+    "links": []
+   },
+   {
+    "id": "p90.s10",
+    "page": 90,
+    "kind": "paragraph",
+    "heading": "VII. ECM Provider Network > Development of a Diverse ECM Provider Network",
+    "text": "In order to ensure that the needs of all ECM Populations of Focus are met, MCPs must contract with ECM Providers specializing in each of the specific Populations of Focus, who have an existing footprint in the communities they serve.",
+    "links": []
+   },
+   {
+    "id": "p90.s11",
+    "page": 90,
+    "kind": "paragraph",
+    "heading": "VII. ECM Provider Network > Development of a Diverse ECM Provider Network",
+    "text": "MCPs are discouraged from relying on a single type of provider.",
+    "links": []
+   },
+   {
+    "id": "p90.s12",
+    "page": 90,
+    "kind": "paragraph",
+    "heading": "VII. ECM Provider Network > Development of a Diverse ECM Provider Network",
+    "text": "DHCS also expects MCPs to work in close collaboration, and prioritize contracting with, counties – including county behavioral health systems (who often are the primary Providers of services to a subset of Medi-Cal beneficiaries), and counties in their role as payers and providers of services to children.",
+    "links": []
+   },
+   {
+    "id": "p90.s13",
+    "page": 90,
+    "kind": "paragraph",
+    "heading": "VII. ECM Provider Network > Development of a Diverse ECM Provider Network",
+    "text": "ECM Providers do not have to have prior experience serving Medi-Cal MCP Members specifically.",
+    "links": []
+   },
+   {
+    "id": "p90.s14",
+    "page": 90,
+    "kind": "paragraph",
+    "heading": "VII. ECM Provider Network > Development of a Diverse ECM Provider Network",
+    "text": "MCPs should determine what they deem as “sufficient experience” and should think creatively about how to engage Providers with POF-specific expertise.",
+    "links": []
+   },
+   {
+    "id": "p90.s15",
+    "page": 90,
+    "kind": "paragraph",
+    "heading": "VII. ECM Provider Network > Development of a Diverse ECM Provider Network",
+    "text": "DHCS is monitoring MCPs’ ECM and Community Supports networks for the inclusion of counties, as well as the inclusion of diverse provider types generally.",
+    "links": []
+   },
+   {
+    "id": "p90.s16",
+    "page": 90,
+    "kind": "paragraph",
+    "heading": "VII. ECM Provider Network > Development of a Diverse ECM Provider Network",
+    "text": "DHCS strongly encourages MCPs to form contracts with the following provider types:",
+    "links": []
+   },
+   {
+    "id": "p91.t1.r01",
+    "page": 91,
+    "kind": "table",
+    "heading": "VII. ECM Provider Network > Development of a Diverse ECM Provider Network",
+    "text": "Adult ECM Populations of Focus: Adults with Serious Mental Health and/or SUD Needs | Example Priority Provider Types: »County Departments of Behavioral Health »Community-Based Behavioral Health and Medication-Assisted Treatment (MAT) providers who also provide SMHS and/or DMC/DMC-ODS services »Perinatal Providers with an Expertise in Behavioral Health (e.g., Psychiatrists, Psychologists, Licensed Marriage and Family Therapists)",
+    "links": []
+   },
+   {
+    "id": "p91.t1.r02",
+    "page": 91,
+    "kind": "table",
+    "heading": "VII. ECM Provider Network > Development of a Diverse ECM Provider Network",
+    "text": "Adult ECM Populations of Focus: Individuals and Families Experiencing Homelessness | Example Priority Provider Types: »Street Medicine providers »Homeless Navigation Centers »Transitional Housing for Homeless Youth »Homeless Shelters and Domestic Violence Shelters for Pregnant and Postpartum Individuals and Families",
+    "links": []
+   },
+   {
+    "id": "p91.t1.r03",
+    "page": 91,
+    "kind": "table",
+    "heading": "VII. ECM Provider Network > Development of a Diverse ECM Provider Network",
+    "text": "Adult ECM Populations of Focus: Adult Birth Equity Population | Example Priority Provider Types: »Maternity Providers (e.g., OB/GYNs, Family Medicine Physicians, Midwives, CPSP Providers) »Organizations with Care Teams that include Doulas, CHWs, and Promotoras »Home Visiting Providers »Dyadic Services Providers »Organizations that Provide Perinatal Behavioral Health Services with Care Teams that include Psychiatrists, Psychologists, and Licensed Marriage and Family Therapists »Local WIC Agencies",
+    "links": []
+   },
+   {
+    "id": "p91.t1.r04",
+    "page": 91,
+    "kind": "table",
+    "heading": "VII. ECM Provider Network > Development of a Diverse ECM Provider Network",
+    "text": "Adult ECM Populations of Focus: Adult Nursing Facility Residents Transitioning to the Community | Example Priority Provider Types: »California Community Transitions Lead Organizations »Affordable Housing Communities",
+    "links": []
+   },
+   {
+    "id": "p91.t1.r05",
+    "page": 92,
+    "kind": "table",
+    "heading": "VII. ECM Provider Network > Development of a Diverse ECM Provider Network",
+    "text": "Example Priority Provider Types: »Memory Care, Assisted Living, and Independent Living Organizations »Alzheimer’s Association",
+    "links": []
+   },
+   {
+    "id": "p91.t1.r06",
+    "page": 92,
+    "kind": "table",
+    "heading": "VII. ECM Provider Network > Development of a Diverse ECM Provider Network",
+    "text": "Adult ECM Populations of Focus: Adults Living in the Community and At Risk for LTC Institutionalization | Example Priority Provider Types: »CBAS Centers »Area Agencies on Aging »Home Health Agencies »Centers for Independent Living »Alzheimer’s Association »Memory Care, Assisted Living, and Independent Living Organizations",
+    "links": []
+   },
+   {
+    "id": "p92.t1.r01",
+    "page": 92,
+    "kind": "table",
+    "heading": "VII. ECM Provider Network > Development of a Diverse ECM Provider Network",
+    "text": "Children/Youth ECM Populations of Focus: Children with Serious Mental Health and/or SUD Needs (includes children with high ACEs scores) | Example Priority Provider Types: »School-based clinics/BH providers »Public Health & Social Service Programs »CBOs serving children and families with social needs »County behavioral health services",
+    "links": []
+   },
+   {
+    "id": "p92.t1.r02",
+    "page": 92,
+    "kind": "table",
+    "heading": "VII. ECM Provider Network > Development of a Diverse ECM Provider Network",
+    "text": "Children/Youth ECM Populations of Focus: Children and Youth Enrolled in California Children’s Services (CCS) | Example Priority Provider Types: »CCS paneled providers, including specialty care centers, and pediatric acute care hospitals",
+    "links": []
+   },
+   {
+    "id": "p92.t1.r03",
+    "page": 92,
+    "kind": "table",
+    "heading": "VII. ECM Provider Network > Development of a Diverse ECM Provider Network",
+    "text": "Children/Youth ECM Populations of Focus: Children and Youth At Risk for Avoidable Hospitalization or ED Use | Example Priority Provider Types: »School-based clinics »Medical providers depending on underlying reasons for ED utilization",
+    "links": []
+   },
+   {
+    "id": "p92.t1.r04",
+    "page": 92,
+    "kind": "table",
+    "heading": "VII. ECM Provider Network > Development of a Diverse ECM Provider Network",
+    "text": "Children/Youth ECM Populations of Focus: Children and Youth Involved in Child Welfare | Example Priority Provider Types: »CBOs, Public Health & Social Service Programs: First 5, Help Me Grow, WIC, Black Infant Health Program, etc.",
+    "links": []
+   },
+   {
+    "id": "p92.t1.r05",
+    "page": 93,
+    "kind": "table",
+    "heading": "VII. ECM Provider Network > Development of a Diverse ECM Provider Network",
+    "text": "Children/Youth ECM Populations of Focus: Children and Youth Birth Equity Population | Example Priority Provider Types: »Maternity Providers (e.g. ,OB/GYNs, Family Medicine Physicians, Midwives, CPSP Providers) »Organizations with Care Teams that include Doulas, CHWs, and Promotoras »Home Visiting Providers »Dyadic Services Providers »Organizations that Provide Behavioral Health Services with Care Teams that include Psychiatrists, Psychologists, and Licensed Marriage and Family Therapists »Local WIC Agencies",
+    "links": []
+   },
+   {
+    "id": "fn66",
+    "page": 89,
+    "kind": "footnote",
+    "heading": "footnote 66",
+    "text": "To provide Members with ongoing care coordination provided in HHP and WPC Pilot counties before the launch of ECM in 2022, MCPs were expected to contract with each WPC Lead Entity or HHP Community-Based Care Management Entity (CB- CME) as an ECM Provider unless there was an applicable exception.",
+    "links": []
+   }
+  ]
+ },
+ {
+  "id": "VII.docsys",
+  "covered": 1.0,
+  "missing_words": [],
+  "title": "Requirement to have a care management documentation system",
+  "likely_policy": "GG.1356",
+  "note": "",
+  "pages": [
+   97
+  ],
+  "nodes": 3,
+  "updated_nodes": 3,
+  "words": 238,
+  "sentences": [
+   {
+    "id": "p97.s05",
+    "page": 97,
+    "kind": "heading",
+    "heading": "VII. ECM Provider Network > Requirement to have a Care",
+    "text": "Requirement to have a Care Management Documentation System",
+    "links": []
+   },
+   {
+    "id": "p97.s06",
+    "page": 97,
+    "kind": "paragraph",
+    "heading": "VII. ECM Provider Network > Requirement to have a Care Management Documentation System",
+    "text": "ECM Providers must use a care management documentation system or process that supports the documentation and integration of physical, behavioral, social service and administrative data and information from other entities to support the management and maintenance of a Member care plan that can be shared with other Providers and organizations involved in each Member’s care.",
+    "links": []
+   },
+   {
+    "id": "p97.s07",
+    "page": 97,
+    "kind": "paragraph",
+    "heading": "VII. ECM Provider Network > Requirement to have a Care Management Documentation System",
+    "text": "Care management documentation systems may include Certified Electronic Health Record Technology, or other documentation tools that can: document Member goals and goal attainment status; develop and assign care team tasks; define and support Member care coordination and care management needs; gather information from other sources to identify Member needs and support care team coordination and communication; and support notifications regarding Member health status and transitions in care (e.g., discharges from a hospital or long-term care facility, housing status).",
+    "links": []
+   },
+   {
+    "id": "p97.s08",
+    "page": 97,
+    "kind": "paragraph",
+    "heading": "VII. ECM Provider Network > Requirement to have a Care Management Documentation System",
+    "text": "MCPs may not require ECM Providers to utilize an MCP portal for documentation of ECM services—MCPs must be able to accept data on documentation of ECM services when it is submitted in a standardized, machine-readable format.",
+    "links": []
+   },
+   {
+    "id": "p97.s09",
+    "page": 97,
+    "kind": "paragraph",
+    "heading": "VII. ECM Provider Network > Requirement to have a Care Management Documentation System",
+    "text": "However, MCPs may choose to offer access to their care management documentation system as an option for Providers.",
+    "links": []
+   },
+   {
+    "id": "p97.s10",
+    "page": 97,
+    "kind": "paragraph",
+    "heading": "VII. ECM Provider Network > Requirement to have a Care Management Documentation System",
+    "text": "DHCS understands that requirements to use MCP portals can create duplicative documentation and be administratively burdensome to Providers.",
+    "links": []
+   },
+   {
+    "id": "p97.s11",
+    "page": 97,
+    "kind": "paragraph",
+    "heading": "VII. ECM Provider Network > Requirement to have a Care Management Documentation System",
+    "text": "MCPs may continue to use their portals to exchange Member information lists and authorization information, but should not otherwise require Providers to use the portal.",
+    "links": []
+   }
+  ]
+ },
+ {
+  "id": "VIII.referrals",
+  "covered": 0.974,
+  "missing_words": [
+   "universal",
+   "71",
+   "100",
+   "101"
+  ],
+  "title": "ECM referrals for Members",
+  "likely_policy": "GG.1354",
+  "note": "",
+  "pages": [
+   99,
+   100,
+   101
+  ],
+  "nodes": 10,
+  "updated_nodes": 10,
+  "words": 903,
+  "sentences": [
+   {
+    "id": "p99.s02",
+    "page": 99,
+    "kind": "heading",
+    "heading": "VIII. ENGAGING MEMBERS IN ECM > ECM Referrals for Members",
+    "text": "ECM Referrals for Members",
+    "links": []
+   },
+   {
+    "id": "p99.s03",
+    "page": 99,
+    "kind": "paragraph",
+    "heading": "VIII. ENGAGING MEMBERS IN ECM > ECM Referrals for Members",
+    "text": "DHCS is committed to standardizing key areas of ECM program design to reduce administrative burden, promote better community awareness of ECM, and improve ECM access and uptake across the state.",
+    "links": []
+   },
+   {
+    "id": "p99.s04",
+    "page": 99,
+    "kind": "paragraph",
+    "heading": "VIII. ENGAGING MEMBERS IN ECM > ECM Referrals for Members",
+    "text": "DHCS conducted extensive stakeholder feedback on early implementation of ECM across the state in 2023 which resulted in an ECM/Community Supports “Action Plan” and a published ECM/Community Supports “Cheat Sheet” summarizing the areas for standardization and reforms to streamline access to both services.",
+    "links": [
+     "https://www.dhcs.ca.gov/Documents/MCQMD/ECM-Community-Supports-Action-Plan-Updates-Fall-2024.pdf",
+     "https://www.dhcs.ca.gov/Documents/MCQMD/ECM-and-Community-Supports-Policy-Cheat-Sheet.pdf"
+    ]
+   },
+   {
+    "id": "p99.s05",
+    "page": 99,
+    "kind": "paragraph",
+    "heading": "VIII. ENGAGING MEMBERS IN ECM > ECM Referrals for Members",
+    "text": "Reforms to standardize ECM referrals and authorization are a key component of the ECM/Community Supports Action Plan.",
+    "links": []
+   },
+   {
+    "id": "p99.s06",
+    "page": 99,
+    "kind": "paragraph",
+    "heading": "VIII. ENGAGING MEMBERS IN ECM > ECM Referrals for Members",
+    "text": "DHCS has created ECM Referral Standards to standardize and streamline ECM referrals made to MCPs from ECM Providers, healthcare providers, community partners, and other entities.",
+    "links": []
+   },
+   {
+    "id": "p99.s07",
+    "page": 99,
+    "kind": "paragraph",
+    "heading": "VIII. ENGAGING MEMBERS IN ECM > ECM Referrals for Members",
+    "text": "Effective January 1, 2025, all MCPs are required to operationalize guidance in the ECM Referral Standards, including updating existing ECM referral forms to align with the guidance.",
+    "links": []
+   },
+   {
+    "id": "p99.s08",
+    "page": 99,
+    "kind": "paragraph",
+    "heading": "VIII. ENGAGING MEMBERS IN ECM > ECM Referrals for Members",
+    "text": "DHCS created ECM Referral Standards to improve the consistency of information collected by MCPs to process an ECM referral, so that entities making referrals to multiple MCPs have a predictable, common set of information they must send on each Member referred to ECM.",
+    "links": []
+   },
+   {
+    "id": "p99.s09",
+    "page": 99,
+    "kind": "paragraph",
+    "heading": "VIII. ENGAGING MEMBERS IN ECM > ECM Referrals for Members",
+    "text": "This also is intended to support DHCS’ vision that the majority of ECM referrals originate from community-based sources (e.g. primary care providers, case managers, hospitals, social service providers, Medi-Cal Members, etc.), as these entities often have an existing relationship with the Member, and community-based referrals have demonstrated higher rates of ECM engagement/acceptance.",
+    "links": []
+   },
+   {
+    "id": "p99.s10",
+    "page": 99,
+    "kind": "paragraph",
+    "heading": "VIII. ENGAGING MEMBERS IN ECM > ECM Referrals for Members",
+    "text": "These ECM Referral Standards build on – and supersede – previous ECM Member Information Sharing Guidance for ECM referrals (“Potential ECM Member Referral File”), which will be eliminated.",
+    "links": [
+     "https://www.dhcs.ca.gov/CalAIM/ECM/Documents/Member-Level-Information-Sharing-Between-MCPs-ECM-Providers.pdf"
+    ]
+   },
+   {
+    "id": "p99.s11",
+    "page": 99,
+    "kind": "heading",
+    "heading": "ECM Referrals for Members > No Additional Documentation for ECM Referrals and Authorization:",
+    "text": "No Additional Documentation for ECM Referrals and Authorization:",
+    "links": []
+   },
+   {
+    "id": "p99.s12",
+    "page": 99,
+    "kind": "paragraph",
+    "heading": "ECM Referrals for Members > No Additional Documentation for ECM Referrals and Authorization:",
+    "text": "MCPs may not require nor request community partners or ECM Providers to submit supplemental eligibility checklists, outreach authorization forms, ICD-10 codes, additional proof of homelessness, Treatment Authorization Request (TAR) forms, or other supplemental information beyond the information provided in the ECM Referral Standards to confirm eligibility and authorize ECM.",
+    "links": []
+   },
+   {
+    "id": "p100.s01",
+    "page": 100,
+    "kind": "paragraph",
+    "heading": "ECM Referrals for Members > No Additional Documentation for ECM Referrals and Authorization:",
+    "text": "Through stakeholder feedback, DHCS determined there was previously significant variation in the supplemental documentation MCPs requested from community referral partners and ECM Providers to verify a Member’s eligibility for ECM.",
+    "links": []
+   },
+   {
+    "id": "p100.s02",
+    "page": 100,
+    "kind": "paragraph",
+    "heading": "ECM Referrals for Members > No Additional Documentation for ECM Referrals and Authorization:",
+    "text": "Information outlined in the DHCS ECM Referral Standards are the only elements MCPs can require to determine Member eligibility and authorize ECM.",
+    "links": []
+   },
+   {
+    "id": "p100.s03",
+    "page": 100,
+    "kind": "paragraph",
+    "heading": "ECM Referrals for Members > No Additional Documentation for ECM Referrals and Authorization:",
+    "text": "MCPs may collect additional Member information for the purposes of supporting Member outreach and care coordination as long as this is distinct from the eligibility and authorization determination and does not disrupt the timing of the eligibility and authorization determination.",
+    "links": []
+   },
+   {
+    "id": "p100.s04",
+    "page": 100,
+    "kind": "paragraph",
+    "heading": "ECM Referrals for Members > No Additional Documentation for ECM Referrals and Authorization:",
+    "text": "The ECM Referral Standards are designed to align with Closed-Loop Referral (CLR) for MCPs.",
+    "links": []
+   },
+   {
+    "id": "p100.s05",
+    "page": 100,
+    "kind": "paragraph",
+    "heading": "ECM Referrals for Members > No Additional Documentation for ECM Referrals and Authorization:",
+    "text": "DHCS CLR Implementation Guidance details MCP requirements for tracking, supporting and monitoring referrals to ECM and Community Supports.",
+    "links": []
+   },
+   {
+    "id": "p100.s06",
+    "page": 100,
+    "kind": "paragraph",
+    "heading": "ECM Referrals for Members > No Additional Documentation for ECM Referrals and Authorization:",
+    "text": "CLR implementation guidance is detailed in an addendum to the PHM Policy Guide, updated in May 2025.",
+    "links": [
+     "https://www.dhcs.ca.gov/CalAIM/Documents/CLR-Implementation-Guidance.pdf",
+     "https://www.dhcs.ca.gov/CalAIM/Documents/PHM-Policy-Guide.pdf"
+    ]
+   },
+   {
+    "id": "p100.s07",
+    "page": 100,
+    "kind": "paragraph",
+    "heading": "ECM Referrals for Members > No Additional Documentation for ECM Referrals and Authorization:",
+    "text": "The primary mechanism for Member identification for ECM should be referrals from the community.",
+    "links": []
+   },
+   {
+    "id": "p100.s08",
+    "page": 100,
+    "kind": "paragraph",
+    "heading": "ECM Referrals for Members > No Additional Documentation for ECM Referrals and Authorization:",
+    "text": "MCPs must inform Members and their families, guardians and caregivers, ECM Providers, Community Supports Providers, other Providers, and CBOs about ECM, the ECM Populations of Focus, and the process to request ECM.",
+    "links": []
+   },
+   {
+    "id": "p100.s09",
+    "page": 100,
+    "kind": "paragraph",
+    "heading": "ECM Referrals for Members > No Additional Documentation for ECM Referrals and Authorization:",
+    "text": "MCPs must consider requests for ECM on behalf of Members from all of the entities described above.",
+    "links": []
+   },
+   {
+    "id": "p100.s10",
+    "page": 100,
+    "kind": "paragraph",
+    "heading": "ECM Referrals for Members > No Additional Documentation for ECM Referrals and Authorization:",
+    "text": "DHCS expects MCPs to source the majority of referrals for ECM from the community i.e., from the MCP’s network of providers (inclusive of PCPs and other clinical Providers, ECM and Community Supports Providers) and other community-based referral sources, including the entities described above.",
+    "links": []
+   },
+   {
+    "id": "p100.s11",
+    "page": 100,
+    "kind": "paragraph",
+    "heading": "ECM Referrals for Members > No Additional Documentation for ECM Referrals and Authorization:",
+    "text": "Thus, each MCP is expected to maintain and grow a strong process to receive and respond to referral requests, regardless of whether they originate from ECM Providers or from other entities.",
+    "links": []
+   },
+   {
+    "id": "p100.s12",
+    "page": 100,
+    "kind": "paragraph",
+    "heading": "ECM Referrals for Members > No Additional Documentation for ECM Referrals and Authorization:",
+    "text": "For example, shelters, homeless services providers, recuperative care providers and other service providers will be better positioned to identify individuals and families experiencing homelessness.",
+    "links": []
+   },
+   {
+    "id": "p100.s13",
+    "page": 100,
+    "kind": "paragraph",
+    "heading": "ECM Referrals for Members > No Additional Documentation for ECM Referrals and Authorization:",
+    "text": "Similarly, county behavioral health plans will be well-positioned to refer adults with serious mental health and/or SUD needs who may benefit from ECM.",
+    "links": []
+   },
+   {
+    "id": "p100.s14",
+    "page": 100,
+    "kind": "paragraph",
+    "heading": "ECM Referrals for Members > No Additional Documentation for ECM Referrals and Authorization:",
+    "text": "MCPs should actively monitor sources of referrals for ECM, levels of Member engagement/acceptance of ECM, and improving overall referral and engagement patterns to improve ECM utilization among eligible Members.",
+    "links": []
+   },
+   {
+    "id": "p100.s15",
+    "page": 100,
+    "kind": "paragraph",
+    "heading": "ECM Referrals for Members > No Additional Documentation for ECM Referrals and Authorization:",
+    "text": "As part of this monitoring, MCPs should track referral source mix in pursuit of having a majority of ECM referrals originate from community-based sources, rather than from the MCP itself.",
+    "links": []
+   },
+   {
+    "id": "p100.s16",
+    "page": 100,
+    "kind": "paragraph",
+    "heading": "ECM Referrals for Members > No Additional Documentation for ECM Referrals and Authorization:",
+    "text": "In addition, MCPs should actively assess which Members may have pre-existing relationships with certain ECM Providers and ensure that qualifying Members are being assigned to those ECM Providers with whom they have a relationship, independent of what the source of the referral is to ECM.",
+    "links": []
+   },
+   {
+    "id": "p101.s01",
+    "page": 101,
+    "kind": "paragraph",
+    "heading": "ECM Referrals for Members > No Additional Documentation for ECM Referrals and Authorization:",
+    "text": "MCPs must have clear instructions for making referrals to ECM on their public-facing webpage(s).",
+    "links": []
+   },
+   {
+    "id": "p101.s02",
+    "page": 101,
+    "kind": "paragraph",
+    "heading": "ECM Referrals for Members > No Additional Documentation for ECM Referrals and Authorization:",
+    "text": "The MCP Evidence of Coverage Member Handbook and public-facing webpage(s) must include up to date Member and provider-facing information about ECM, how to make a referral to ECM using the ECM Referral Standards, and how to request an assessment for ECM.",
+    "links": []
+   },
+   {
+    "id": "p101.s03",
+    "page": 101,
+    "kind": "paragraph",
+    "heading": "ECM Referrals for Members > No Additional Documentation for ECM Referrals and Authorization:",
+    "text": "MCPs must also ensure that call center staff receive training on ECM and are prepared to either complete an ECM referral or efficiently route callers to MCP staff who can support a caller in completing a referral to ECM.",
+    "links": []
+   },
+   {
+    "id": "p101.s04",
+    "page": 101,
+    "kind": "paragraph",
+    "heading": "ECM Referrals for Members > No Additional Documentation for ECM Referrals and Authorization:",
+    "text": "MCPs are encouraged to work with other MCPs, PATH Collaborative Planning and Implementation (CPI) Facilitators and ECM Providers to improve community knowledge and awareness of ECM and educate key referral sources on pathways to making referrals to ECM using the ECM Referral Standards.",
+    "links": [
+     "https://ca-path.com/collaborative"
+    ]
+   },
+   {
+    "id": "fn71",
+    "page": 99,
+    "kind": "footnote",
+    "heading": "footnote 71",
+    "text": "For more information, see the ECM Referral Standards and Form Templates.",
+    "links": [
+     "https://www.dhcs.ca.gov/CalAIM/Documents/ECM-Referral-Standards-and-Form-Templates.pdf"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "VIII.auth",
+  "covered": 0.957,
+  "missing_words": [
+   "103",
+   "72in",
+   "updated",
+   "january",
+   "104"
+  ],
+  "title": "Authorizing ECM, incl. standard authorization timeframes",
+  "likely_policy": "GG.1354",
+  "note": "",
+  "pages": [
+   102,
+   103,
+   104
+  ],
+  "nodes": 10,
+  "updated_nodes": 10,
+  "words": 705,
+  "sentences": [
+   {
+    "id": "p102.s17",
+    "page": 102,
+    "kind": "heading",
+    "heading": "VIII. ENGAGING MEMBERS IN ECM > Authorizing ECM for MCP Members",
+    "text": "Authorizing ECM for MCP Members",
+    "links": []
+   },
+   {
+    "id": "p102.s18",
+    "page": 102,
+    "kind": "paragraph",
+    "heading": "VIII. ENGAGING MEMBERS IN ECM > Authorizing ECM for MCP Members",
+    "text": "Through the ECM and Community Supports Action Plan, DHCS established priorities that streamline and standardize access to ECM and Community Supports for Members across Managed Care Plans, and outlined the areas of standardization in both services for MCPs, providers and community partners in the ECM/Community Supports Cheat Sheet.",
+    "links": [
+     "https://www.dhcs.ca.gov/CalAIM/ECM/Documents/ECM-Community-Supports-Action-Plan-03192024.pdf",
+     "https://www.dhcs.ca.gov/Documents/MCQMD/ECM-and-Community-Supports-Policy-Cheat-Sheet.pdf",
+     "https://dhcscagovauthoring/CalAIM/Documents/ECM-Referral-Standards-and-Form-Templates.pdf"
+    ]
+   },
+   {
+    "id": "p102.s19",
+    "page": 102,
+    "kind": "paragraph",
+    "heading": "VIII. ENGAGING MEMBERS IN ECM > Authorizing ECM for MCP Members",
+    "text": "The Action Plan identified improving ECM authorization processes as a high priority in order to streamline authorization processes for select Providers and enable services to be rendered immediately to ECM-eligible Members.",
+    "links": []
+   },
+   {
+    "id": "p103.s01",
+    "page": 103,
+    "kind": "paragraph",
+    "heading": "VIII. ENGAGING MEMBERS IN ECM > Authorizing ECM for MCP Members",
+    "text": "In 2023, DHCS standardized authorization timeframes for ECM and emphasized the application of agency guidance for processing authorizations in accordance with APL 21-011.",
+    "links": [
+     "https://www.dhcs.ca.gov/formsandpubs/Documents/MMCDAPLsandPolicyLetters/APL2021/APL21-011.pdf"
+    ]
+   },
+   {
+    "id": "p103.s02",
+    "page": 103,
+    "kind": "paragraph",
+    "heading": "VIII. ENGAGING MEMBERS IN ECM > Authorizing ECM for MCP Members",
+    "text": "MCPs must implement streamlined authorization (formerly referred to as “presumptive authorization”) arrangements with select ECM Providers.",
+    "links": []
+   },
+   {
+    "id": "p103.s03",
+    "page": 103,
+    "kind": "paragraph",
+    "heading": "VIII. ENGAGING MEMBERS IN ECM > Authorizing ECM for MCP Members",
+    "text": "In 2026, DHCS renamed “presumptive authorization” to “streamlined authorization” to clarify that the policy does not change existing requirements and authorities for MCPs to do full reviews of Members’ ECM eligibility and make authorization decisions, and does not shift the authorization function to ECM Providers.",
+    "links": []
+   },
+   {
+    "id": "p103.s04",
+    "page": 103,
+    "kind": "paragraph",
+    "heading": "VIII. ENGAGING MEMBERS IN ECM > Authorizing ECM for MCP Members",
+    "text": "However, the underlying streamlined authorization policy requirements did not change.",
+    "links": []
+   },
+   {
+    "id": "p103.s05",
+    "page": 103,
+    "kind": "paragraph",
+    "heading": "VIII. ENGAGING MEMBERS IN ECM > Authorizing ECM for MCP Members",
+    "text": "The ECM streamlined authorization policy enables a subset of ECM Providers to initiate ECM services for a timeframe of 30 calendar days, so they can more rapidly engage Members in the care they need, as described below.",
+    "links": []
+   },
+   {
+    "id": "p103.s06",
+    "page": 103,
+    "kind": "paragraph",
+    "heading": "VIII. ENGAGING MEMBERS IN ECM > Authorizing ECM for MCP Members",
+    "text": "DHCS is releasing updates to the ECM streamlined authorization policy in parallel to the ECM Referral Standards that together are designed to ease the administrative burden of the referral and authorization process on ECM Providers and community referral partners.",
+    "links": []
+   },
+   {
+    "id": "p103.s07",
+    "page": 103,
+    "kind": "paragraph",
+    "heading": "VIII. ENGAGING MEMBERS IN ECM > Authorizing ECM for MCP Members",
+    "text": "The ECM streamlined authorization policy does not change existing requirements on ECM authorization timeframes and authorization processing requirements in APL-21-011 (within five working days for routine authorizations and within 72 hours for expedited requests).",
+    "links": [
+     "https://www.dhcs.ca.gov/formsandpubs/Documents/MMCDAPLsandPolicyLetters/APL2021/APL21-011.pdf"
+    ]
+   },
+   {
+    "id": "p103.s08",
+    "page": 103,
+    "kind": "paragraph",
+    "heading": "VIII. ENGAGING MEMBERS IN ECM > Authorizing ECM for MCP Members",
+    "text": "ECM streamlined authorization is distinct from “presumptive eligibility” policies for Medi-Cal coverage for special populations (children, pregnant individuals, individuals experiencing homelessness) that enable some health care providers to apply for immediate, temporary health coverage under Medi-Cal for individuals.",
+    "links": []
+   },
+   {
+    "id": "p103.s09",
+    "page": 103,
+    "kind": "paragraph",
+    "heading": "VIII. ENGAGING MEMBERS IN ECM > Authorizing ECM for MCP Members",
+    "text": "In practice, both policies can work together to serve some of Medi-Cal's most vulnerable populations.",
+    "links": []
+   },
+   {
+    "id": "p103.s10",
+    "page": 103,
+    "kind": "paragraph",
+    "heading": "VIII. ENGAGING MEMBERS IN ECM > Authorizing ECM for MCP Members",
+    "text": "For all Members authorized to receive ECM by their MCP, the initial authorization period will be 12 months and the reauthorization period will be 6 months.",
+    "links": []
+   },
+   {
+    "id": "p103.s11",
+    "page": 103,
+    "kind": "paragraph",
+    "heading": "VIII. ENGAGING MEMBERS IN ECM > Authorizing ECM for MCP Members",
+    "text": "MCPs may not impose additional requirements for authorization of ECM services beyond the Population of Focus eligibility criteria specified by DHCS.",
+    "links": []
+   },
+   {
+    "id": "p103.s12",
+    "page": 103,
+    "kind": "paragraph",
+    "heading": "VIII. ENGAGING MEMBERS IN ECM > Authorizing ECM for MCP Members",
+    "text": "For example, MCPs may not withhold an authorization until a care plan has been completed.",
+    "links": []
+   },
+   {
+    "id": "p103.s13",
+    "page": 103,
+    "kind": "paragraph",
+    "heading": "VIII. ENGAGING MEMBERS IN ECM > Authorizing ECM for MCP Members",
+    "text": "MCPs must follow the guidance below that was issued previously for all ECM authorization requests.",
+    "links": []
+   },
+   {
+    "id": "p104.s01",
+    "page": 104,
+    "kind": "paragraph",
+    "heading": "VIII. ENGAGING MEMBERS IN ECM > Authorizing ECM for MCP Members",
+    "text": "The DHCS ECM Referral Standards and ECM streamlined authorization policy do not change existing DHCS requirements outlined below.",
+    "links": []
+   },
+   {
+    "id": "p104.s02",
+    "page": 104,
+    "kind": "paragraph",
+    "heading": "VIII. ENGAGING MEMBERS IN ECM > Authorizing ECM for MCP Members",
+    "text": "For requests from Providers, other external entities, Members or family:",
+    "links": []
+   },
+   {
+    "id": "p104.s03",
+    "page": 104,
+    "kind": "list_item",
+    "heading": "VIII. ENGAGING MEMBERS IN ECM > Authorizing ECM for MCP Members",
+    "text": "DHCS emphasizes that the MCP must ensure that authorization or a decision not to authorize ECM occurs as soon as possible (i.e., within five working days for routine authorizations and within 72 hours for expedited requests), in accordance with Exhibit A, Attachment 5, Provision 3, Timeframes for Medical Authorization and APL 21-011.",
+    "links": [
+     "https://www.dhcs.ca.gov/formsandpubs/Documents/MMCDAPLsandPolicyLetters/APL2021/APL21-011.pdf"
+    ]
+   },
+   {
+    "id": "p104.s04",
+    "page": 104,
+    "kind": "list_item",
+    "heading": "VIII. ENGAGING MEMBERS IN ECM > Authorizing ECM for MCP Members",
+    "text": "Requirements for timely processing of authorization requests applies in all cases including requests for streamlined authorization; requests that are submitted individually or by batch, machine-readable file formats or alternative submission processes; requests submitted by Members and their families; ECM Providers, a Community Partner, and other referring entities.",
+    "links": []
+   },
+   {
+    "id": "p104.s05",
+    "page": 104,
+    "kind": "list_item",
+    "heading": "VIII. ENGAGING MEMBERS IN ECM > Authorizing ECM for MCP Members",
+    "text": "If the MCP does not authorize ECM, the MCP must ensure the Member and the requesting individual or entity (as applicable) who requested ECM on a Member’s behalf are informed of the Member’s right to appeal and the appeals process by way of the Notice of Action (NOA) process as described in Exhibit A, Attachment 13, Provision 8, Denial, Deferral, or Modification of Prior Authorization Requests, and Attachment 14, Member Grievance and Appeal System, and APL 21-011.",
+    "links": [
+     "https://www.dhcs.ca.gov/formsandpubs/Documents/MMCDAPLsandPolicyLetters/APL2021/APL21-011.pdf"
+    ]
+   },
+   {
+    "id": "p104.s06",
+    "page": 104,
+    "kind": "list_item",
+    "heading": "VIII. ENGAGING MEMBERS IN ECM > Authorizing ECM for MCP Members",
+    "text": "For Members who were not authorized to receive ECM, the MCP must follow its standard Grievances and Appeals process outlined in Exhibit A, Attachment 14, Member Grievance and Appeal System, and APL 21-011.",
+    "links": [
+     "https://www.dhcs.ca.gov/formsandpubs/Documents/MMCDAPLsandPolicyLetters/APL2021/APL21-011.pdf"
+    ]
+   },
+   {
+    "id": "p104.s07",
+    "page": 104,
+    "kind": "list_item",
+    "heading": "VIII. ENGAGING MEMBERS IN ECM > Authorizing ECM for MCP Members",
+    "text": "To inform Members that ECM has been authorized, the MCP must follow its standard notice process outlined in Exhibit A, Attachment 13, Provision 8, Denial, Deferral, or Modification of Prior Authorization Requests, and APL 21-011.",
+    "links": [
+     "https://www.dhcs.ca.gov/formsandpubs/Documents/MMCDAPLsandPolicyLetters/APL2021/APL21-011.pdf"
+    ]
+   },
+   {
+    "id": "fn72",
+    "page": 103,
+    "kind": "footnote",
+    "heading": "footnote 72",
+    "text": "For more see DHCS policy: Hospital Presumptive Eligibility Program (ca.gov), Children’s-Presumptive-Eligibility (ca.gov), Presumptive Eligibility (ca.gov).",
+    "links": [
+     "https://www.dhcs.ca.gov/services/medi-cal/eligibility/Pages/HospitalPE.aspx",
+     "https://www.dhcs.ca.gov/services/medi-cal/eligibility/Pages/Childrens-Presumptive-Eligibility.aspx",
+     "https://www.dhcs.ca.gov/services/medi-cal/eligibility/Pages/PE.aspx"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "VIII.streamlined",
+  "covered": 0.92,
+  "missing_words": [
+   "105",
+   "106",
+   "73",
+   "74",
+   "107",
+   "108",
+   "109",
+   "110"
+  ],
+  "title": "ECM streamlined authorization requirements",
+  "likely_policy": "GG.1354",
+  "note": "Figure 5 table",
+  "pages": [
+   104,
+   105,
+   106,
+   107,
+   108,
+   109,
+   110
+  ],
+  "nodes": 25,
+  "updated_nodes": 25,
+  "words": 1722,
+  "sentences": [
+   {
+    "id": "p104.s08",
+    "page": 104,
+    "kind": "heading",
+    "heading": "VIII. ENGAGING MEMBERS IN ECM > ECM Streamlined Authorization",
+    "text": "ECM Streamlined Authorization Requirements",
+    "links": []
+   },
+   {
+    "id": "p104.s09",
+    "page": 104,
+    "kind": "paragraph",
+    "heading": "VIII. ENGAGING MEMBERS IN ECM > ECM Streamlined Authorization Requirements",
+    "text": "The goal of ECM streamlined authorization arrangements is to allow select ECM Providers who are already contracted in the MCP’s ECM Provider network to more rapidly initiate ECM services for Members and to increase certainty of MCP payment during a 30-day streamlined authorization timeframe.",
+    "links": []
+   },
+   {
+    "id": "p104.s10",
+    "page": 104,
+    "kind": "paragraph",
+    "heading": "VIII. ENGAGING MEMBERS IN ECM > ECM Streamlined Authorization Requirements",
+    "text": "The select ECM Providers eligible for streamlined authorization often care for Members eligible for the ECM POFs the Providers serve, such as OB/GYN Practices contracted to provide ECM to the Birth Equity POF.",
+    "links": []
+   },
+   {
+    "id": "p105.s01",
+    "page": 105,
+    "kind": "paragraph",
+    "heading": "VIII. ENGAGING MEMBERS IN ECM > ECM Streamlined Authorization Requirements",
+    "text": "ECM streamlined authorization applies only to entities that are already contracted ECM Providers with the MCP and does not extend to other entities referring Members to MCPs for ECM.",
+    "links": []
+   },
+   {
+    "id": "p105.s02",
+    "page": 105,
+    "kind": "paragraph",
+    "heading": "VIII. ENGAGING MEMBERS IN ECM > ECM Streamlined Authorization Requirements",
+    "text": "DHCS defines ECM streamlined authorization as an arrangement between an MCP and an ECM Provider in their network that enables that ECM Provider to initiate ECM services for a Member during a 30 calendar day timeframe and be paid by the Member’s MCP for ECM services delivered during the 30 days.",
+    "links": []
+   },
+   {
+    "id": "p105.s03",
+    "page": 105,
+    "kind": "paragraph",
+    "heading": "VIII. ENGAGING MEMBERS IN ECM > ECM Streamlined Authorization Requirements",
+    "text": "During the streamlined authorization period, the ECM Provider must submit the Member’s referral information to the MCP for formal authorization to continue to receive reimbursement for services beyond the streamlined authorization timeframe.",
+    "links": []
+   },
+   {
+    "id": "p105.s04",
+    "page": 105,
+    "kind": "paragraph",
+    "heading": "VIII. ENGAGING MEMBERS IN ECM > ECM Streamlined Authorization Requirements",
+    "text": "MCPs should encourage ECM Providers to submit their referral for ECM to MCPs as soon as possible and no later than five working days before the end of the streamlined authorization period to limit gaps in authorization and reimbursement for ECM services provided to Members.",
+    "links": []
+   },
+   {
+    "id": "p105.s05",
+    "page": 105,
+    "kind": "paragraph",
+    "heading": "VIII. ENGAGING MEMBERS IN ECM > ECM Streamlined Authorization Requirements",
+    "text": "MCPs must implement streamlined authorization for ECM for a subset of ECM Provider types – each paired with a specific ECM Member POF (Figure 5).",
+    "links": []
+   },
+   {
+    "id": "p105.s06",
+    "page": 105,
+    "kind": "paragraph",
+    "heading": "VIII. ENGAGING MEMBERS IN ECM > ECM Streamlined Authorization Requirements",
+    "text": "MCPs are required to implement streamlined authorization arrangements with the specific ECM Providers in their networks serving the specific Populations of Focus listed in Figure 5.",
+    "links": []
+   },
+   {
+    "id": "p105.s07",
+    "page": 105,
+    "kind": "paragraph",
+    "heading": "VIII. ENGAGING MEMBERS IN ECM > ECM Streamlined Authorization Requirements",
+    "text": "To fall under ECM streamlined authorization requirements, ECM Providers must be contracted in network with the Member’s assigned MCP to provide ECM for the POF in Column 1 and meet the provider type requirements outlined in Column 2.",
+    "links": []
+   },
+   {
+    "id": "p106.s01",
+    "page": 106,
+    "kind": "caption",
+    "heading": "VIII. ENGAGING MEMBERS IN ECM > ECM Streamlined Authorization Requirements",
+    "text": "Figure 5: ECM Provider Eligibility for Streamlined Authorization",
+    "links": []
+   },
+   {
+    "id": "p106.t1.r01",
+    "page": 106,
+    "kind": "table",
+    "heading": "VIII. ENGAGING MEMBERS IN ECM > ECM Streamlined Authorization Requirements",
+    "text": "Column 1: ECM Population of Focus: 1) Adults & Children Experiencing Homelessness | Column 2: ECM Providers Covered by Streamlined Authorization Requirements: »Street Medicine Providers »Community Supports Providers of the Housing Trio Services: Housing Transition Navigation Services, Housing Deposits, and Housing Tenancy and Sustaining Services »County-contracted and County-operated Specialty Behavioral Health Providers",
+    "links": []
+   },
+   {
+    "id": "p106.t1.r02",
+    "page": 106,
+    "kind": "table",
+    "heading": "VIII. ENGAGING MEMBERS IN ECM > ECM Streamlined Authorization Requirements",
+    "text": "Column 1: ECM Population of Focus: 2) Adults & Children At Risk for Avoidable Hospital or ED Utilization | Column 2: ECM Providers Covered by Streamlined Authorization Requirements: »Primary Care Provider practices (including Federally Qualified Health Centers (FQHCs), County-operated primary care, and other primary care)",
+    "links": []
+   },
+   {
+    "id": "p106.t1.r03",
+    "page": 106,
+    "kind": "table",
+    "heading": "VIII. ENGAGING MEMBERS IN ECM > ECM Streamlined Authorization Requirements",
+    "text": "Column 1: ECM Population of Focus: 3) Adults & Children with Serious Mental Health and/or SUD Needs | Column 2: ECM Providers Covered by Streamlined Authorization Requirements: »County-contracted and County-operated Specialty Behavioral Health Providers",
+    "links": []
+   },
+   {
+    "id": "p106.t1.r04",
+    "page": 106,
+    "kind": "table",
+    "heading": "VIII. ENGAGING MEMBERS IN ECM > ECM Streamlined Authorization Requirements",
+    "text": "Column 1: ECM Population of Focus: 4) Adults & Children Transitioning from Incarceration | Column 2: ECM Providers Covered by Streamlined Authorization Requirements: »Existing DHCS guidance governs authorizations and warm handoffs to support Members receiving pre-release services in the JI POF. See Section 13.3.d of the Policy and Operations Guide for Planning and Implementing the CalAIM Justice-Involved Initiative for details.",
+    "links": []
+   },
+   {
+    "id": "p106.t1.r05",
+    "page": 107,
+    "kind": "table",
+    "heading": "VIII. ENGAGING MEMBERS IN ECM > ECM Streamlined Authorization Requirements",
+    "text": "Column 1: ECM Population of Focus: 5) Adults Living in the Community and At Risk for LTC Institutionalization | Column 2: ECM Providers Covered by Streamlined Authorization Requirements: »California Community Transitions (CCT) Lead Organizations »Community Supports Providers of the Nursing Facility Transition/Diversion to Assisted Living Facilities and Community Transition Services",
+    "links": []
+   },
+   {
+    "id": "p106.t1.r06",
+    "page": 107,
+    "kind": "table",
+    "heading": "VIII. ENGAGING MEMBERS IN ECM > ECM Streamlined Authorization Requirements",
+    "text": "Column 1: ECM Population of Focus: 6) Adult SNF Residents Transitioning to the Community | Column 2: ECM Providers Covered by Streamlined Authorization Requirements: »California Community Transitions (CCT) Lead Organizations »Community Supports Providers of Nursing Facility Transition/Diversion to Assisted Living Facilities and Community Transition Services",
+    "links": []
+   },
+   {
+    "id": "p106.t1.r07",
+    "page": 107,
+    "kind": "table",
+    "heading": "VIII. ENGAGING MEMBERS IN ECM > ECM Streamlined Authorization Requirements",
+    "text": "Column 1: ECM Population of Focus: 7) Children & Youth Enrolled in CCS/CCS WCM | Column 2: ECM Providers Covered by Streamlined Authorization Requirements: »CCS Paneled Providers and Local Health Department CCS Programs",
+    "links": []
+   },
+   {
+    "id": "p106.t1.r08",
+    "page": 107,
+    "kind": "table",
+    "heading": "VIII. ENGAGING MEMBERS IN ECM > ECM Streamlined Authorization Requirements",
+    "text": "Column 1: ECM Population of Focus: 8) Children & Youth Involved in Child Welfare | Column 2: ECM Providers Covered by Streamlined Authorization Requirements: »County-contracted and County-operated Specialty Behavioral Health Providers »High Fidelity Wraparound Providers »Health Care Program for Children in Foster Care Providers »Department of Social Services (DSS) Offices »Foster Family Agencies »Transitional Housing Programs Current and Former Foster Youth »Children’s Crisis Residential Programs",
+    "links": []
+   },
+   {
+    "id": "p106.t1.r09",
+    "page": 108,
+    "kind": "table",
+    "heading": "VIII. ENGAGING MEMBERS IN ECM > ECM Streamlined Authorization Requirements",
+    "text": "Column 1: ECM Population of Focus: 9) Birth Equity Population of Focus | Column 2: ECM Providers Covered by Streamlined Authorization Requirements: »OB/GYN Practices »Midwifery Practices »Entities that deliver the following services: Black Infant Health (BIH) Program, Perinatal Equity Initiative (PEI), Indian Health Program, American Indian Maternal Support Services (AIMSS)",
+    "links": []
+   },
+   {
+    "id": "p108.s01",
+    "page": 108,
+    "kind": "paragraph",
+    "heading": "VIII. ENGAGING MEMBERS IN ECM > ECM Streamlined Authorization Requirements",
+    "text": "MCPs are only required to implement ECM streamlined authorization for an ECM Provider contracted to provide ECM for the specific POFs outlined in the Figure 5.",
+    "links": []
+   },
+   {
+    "id": "p108.s02",
+    "page": 108,
+    "kind": "heading",
+    "heading": "ECM Streamlined Authorization Requirements > Example 1: Local Health Department CCS Program Provider eligibility",
+    "text": "Example 1: Local Health Department CCS Program Provider eligibility for streamlined authorization:",
+    "links": []
+   },
+   {
+    "id": "p108.s03",
+    "page": 108,
+    "kind": "list_item",
+    "heading": "ECM Streamlined Authorization Requirements > Example 1: Local Health Department CCS Program Provider eligibility for streamlined authorization:",
+    "text": "A child is enrolled in CCS and their county-based CCS case manager determines that the child and family need additional care management offered through ECM.",
+    "links": []
+   },
+   {
+    "id": "p108.s04",
+    "page": 108,
+    "kind": "list_item",
+    "heading": "ECM Streamlined Authorization Requirements > Example 1: Local Health Department CCS Program Provider eligibility for streamlined authorization:",
+    "text": "If the county health department providing CCS is also an ECM Provider contracted with the child’s MCP for the Children & Youth Enrolled in CCS POF, then the team can initiate services for the Member and be reimbursed for services under a streamlined authorization arrangement for up to 30 days while they complete the ECM referral for the child and await the MCP’s ECM authorization decision.",
+    "links": []
+   },
+   {
+    "id": "p108.s05",
+    "page": 108,
+    "kind": "list_item",
+    "heading": "ECM Streamlined Authorization Requirements > Example 1: Local Health Department CCS Program Provider eligibility for streamlined authorization:",
+    "text": "Alternatively, if the county is not contracted as an ECM Provider with the MCP for the Children & Youth Enrolled in CCS POF, it would not be able to access ECM streamlined authorization arrangements for this POF, and would refer the child to the MCP for ECM.",
+    "links": []
+   },
+   {
+    "id": "p108.s06",
+    "page": 108,
+    "kind": "list_item",
+    "heading": "ECM Streamlined Authorization Requirements > Example 1: Local Health Department CCS Program Provider eligibility for streamlined authorization:",
+    "text": "The MCP would assign the child to an ECM Provider from its network that would be most appropriate to meet the child’s needs (e.g. the PCP practice, if in network).",
+    "links": []
+   },
+   {
+    "id": "p108.s07",
+    "page": 108,
+    "kind": "heading",
+    "heading": "ECM Streamlined Authorization Requirements > Example 2: Street Medicine Provider eligibility for streamlined",
+    "text": "Example 2: Street Medicine Provider eligibility for streamlined authorization:",
+    "links": []
+   },
+   {
+    "id": "p108.s08",
+    "page": 108,
+    "kind": "list_item",
+    "heading": "ECM Streamlined Authorization Requirements > Example 2: Street Medicine Provider eligibility for streamlined authorization:",
+    "text": "An entity operating as both a Street Medicine Provider and as an ECM Provider contracted in the MCP’s network for the Individuals and Families Experiencing Homelessness POF can presumptively authorize Members eligible for this specific POF.",
+    "links": []
+   },
+   {
+    "id": "p109.s01",
+    "page": 109,
+    "kind": "paragraph",
+    "heading": "ECM Streamlined Authorization Requirements > Example 2: Street Medicine Provider eligibility for streamlined authorization:",
+    "text": "The DHCS-required pairings of ECM Providers and POFs for streamlined authorization are minimum requirements and do not limit MCPs from extending streamlined authorization arrangements to more ECM Providers or additional POFs.",
+    "links": []
+   },
+   {
+    "id": "p109.s02",
+    "page": 109,
+    "kind": "paragraph",
+    "heading": "ECM Streamlined Authorization Requirements > Example 2: Street Medicine Provider eligibility for streamlined authorization:",
+    "text": "The MCP and ECM Provider can discuss options for expanding ECM streamlined authorization authority beyond the DHCS minimum requirements.",
+    "links": []
+   },
+   {
+    "id": "p109.s03",
+    "page": 109,
+    "kind": "list_item",
+    "heading": "ECM Streamlined Authorization Requirements > Example 2: Street Medicine Provider eligibility for streamlined authorization:",
+    "text": "In Example 2, if the Street Medicine Provider/ECM Provider identifies a Member who meets eligibility only through a different POF (e.g. Birth Equity POF), DHCS policy does not require the MCP to presumptively authorize this Member.",
+    "links": []
+   },
+   {
+    "id": "p109.s04",
+    "page": 109,
+    "kind": "list_item",
+    "heading": "ECM Streamlined Authorization Requirements > Example 2: Street Medicine Provider eligibility for streamlined authorization:",
+    "text": "However, the MCP could still decide to extend streamlined authorization to this POF through agreements with the ECM Provider.",
+    "links": []
+   },
+   {
+    "id": "p109.s05",
+    "page": 109,
+    "kind": "paragraph",
+    "heading": "ECM Streamlined Authorization Requirements > Example 2: Street Medicine Provider eligibility for streamlined authorization:",
+    "text": "Streamlined authorization requirements apply only to the initial ECM authorization for the Member, not subsequent renewals and re-authorizations.",
+    "links": []
+   },
+   {
+    "id": "p109.s06",
+    "page": 109,
+    "kind": "paragraph",
+    "heading": "ECM Streamlined Authorization Requirements > Example 2: Street Medicine Provider eligibility for streamlined authorization:",
+    "text": "MCPs must allow network ECM Providers under streamlined authorization to start billing for ECM services from the date the Member first receives ECM services.",
+    "links": []
+   },
+   {
+    "id": "p109.s07",
+    "page": 109,
+    "kind": "paragraph",
+    "heading": "ECM Streamlined Authorization Requirements > Example 2: Street Medicine Provider eligibility for streamlined authorization:",
+    "text": "In a case where the MCP subsequently denies the ECM authorization, the MCP must reimburse the ECM Provider throughout the streamlined authorization timeframe up until the end of the day that the MCP makes an authorization determination and communicates the denial to the ECM Provider.",
+    "links": []
+   },
+   {
+    "id": "p109.s08",
+    "page": 109,
+    "kind": "paragraph",
+    "heading": "ECM Streamlined Authorization Requirements > Example 2: Street Medicine Provider eligibility for streamlined authorization:",
+    "text": "As a result, the streamlined authorization timeframe is 30 days or up to the date the MCP makes and communicates the authorization decision to the ECM Provider, whichever comes sooner.",
+    "links": []
+   },
+   {
+    "id": "p109.s09",
+    "page": 109,
+    "kind": "paragraph",
+    "heading": "ECM Streamlined Authorization Requirements > Example 2: Street Medicine Provider eligibility for streamlined authorization:",
+    "text": "MCPs should encourage ECM Providers to submit ECM referrals to MCPs as soon as possible and no later than five working days before the end of the 30 days to ensure MCPs have sufficient time to authorize ECM before the end of the streamlined authorization timeframe.",
+    "links": []
+   },
+   {
+    "id": "p109.s10",
+    "page": 109,
+    "kind": "paragraph",
+    "heading": "ECM Streamlined Authorization Requirements > Example 2: Street Medicine Provider eligibility for streamlined authorization:",
+    "text": "Services rendered during the 30-day streamlined timeframe remain reimbursable even if the MCP does not ultimately authorize the Member for ECM.",
+    "links": []
+   },
+   {
+    "id": "p109.s11",
+    "page": 109,
+    "kind": "paragraph",
+    "heading": "ECM Streamlined Authorization Requirements > Example 2: Street Medicine Provider eligibility for streamlined authorization:",
+    "text": "The two exceptions to the requirement for payment are:",
+    "links": []
+   },
+   {
+    "id": "p109.s12",
+    "page": 109,
+    "kind": "list_item",
+    "heading": "ECM Streamlined Authorization Requirements > Example 2: Street Medicine Provider eligibility for streamlined authorization:",
+    "text": "MCPs are not responsible for reimbursing for ECM services for individuals who are not Members of their Managed Care Plan during the time of ECM service delivery",
+    "links": []
+   },
+   {
+    "id": "p109.s13",
+    "page": 109,
+    "kind": "list_item",
+    "heading": "ECM Streamlined Authorization Requirements > Example 2: Street Medicine Provider eligibility for streamlined authorization:",
+    "text": "MCPs are not responsible for reimbursing for ECM services in cases when the MCP determines that a Member has an existing, open ECM authorization with another ECM Provider.",
+    "links": []
+   },
+   {
+    "id": "p109.s14",
+    "page": 109,
+    "kind": "list_item",
+    "heading": "ECM Streamlined Authorization Requirements > Example 2: Street Medicine Provider eligibility for streamlined authorization:",
+    "text": "DHCS allows for this exception in MCP payment to limit instances of payment for duplicative services.",
+    "links": []
+   },
+   {
+    "id": "p110.s01",
+    "page": 110,
+    "kind": "paragraph",
+    "heading": "ECM Streamlined Authorization Requirements > Example 2: Street Medicine Provider eligibility for streamlined authorization:",
+    "text": "To reduce the risk that ECM Providers are not reimbursed for services due to an existing ECM authorization, MCPs must make Members’ ECM authorization statuses accessible to ECM Providers via their Plan Portal or similar online system by January 1, 2025 to support ECM Providers in accessing a Member’s existing ECM authorization information.",
+    "links": []
+   },
+   {
+    "id": "p110.s02",
+    "page": 110,
+    "kind": "paragraph",
+    "heading": "ECM Streamlined Authorization Requirements > Example 2: Street Medicine Provider eligibility for streamlined authorization:",
+    "text": "As a best practice, an MCP may also provide a direct telephone line to a knowledgeable staff member at the Plan who can look up and verify a Member’s ECM authorization status for ECM Providers.",
+    "links": []
+   },
+   {
+    "id": "p110.s03",
+    "page": 110,
+    "kind": "paragraph",
+    "heading": "ECM Streamlined Authorization Requirements > Example 2: Street Medicine Provider eligibility for streamlined authorization:",
+    "text": "As another best practice, MCPs can also make ECM enrollment and assigned lead ECM care management information available via Qualified Health Information Organizations (QHIOs).",
+    "links": []
+   },
+   {
+    "id": "p110.s04",
+    "page": 110,
+    "kind": "paragraph",
+    "heading": "ECM Streamlined Authorization Requirements > Example 2: Street Medicine Provider eligibility for streamlined authorization:",
+    "text": "MCPs must train ECM Providers under streamlined authorization arrangements on how to review each Member’s existing authorization status for ECM to confirm the Member is not already authorized for ECM with another Provider.",
+    "links": []
+   },
+   {
+    "id": "p110.s05",
+    "page": 110,
+    "kind": "paragraph",
+    "heading": "ECM Streamlined Authorization Requirements > Example 2: Street Medicine Provider eligibility for streamlined authorization:",
+    "text": "Additionally, MCPs must train ECM Providers on best practices in asking Members about their enrollment in key programs that overlap with ECM and may result in a later authorization denial by the MCP (e.g. 1915(c) waivers, D-SNP enrollment).",
+    "links": []
+   },
+   {
+    "id": "p110.s06",
+    "page": 110,
+    "kind": "paragraph",
+    "heading": "ECM Streamlined Authorization Requirements > Example 2: Street Medicine Provider eligibility for streamlined authorization:",
+    "text": "In cases where the ECM Provider determines that the Member they would like to serve under streamlined authorization has an existing ECM authorization, the ECM Provider should consult with the Member and follow DHCS guidance on Member preference for ECM Provider assignment to work with the MCP and determine whether the ECM Provider for the Member should be changed (Section VIII of the ECM Policy Guide).",
+    "links": []
+   },
+   {
+    "id": "p110.s07",
+    "page": 110,
+    "kind": "paragraph",
+    "heading": "ECM Streamlined Authorization Requirements > Example 2: Street Medicine Provider eligibility for streamlined authorization:",
+    "text": "MCPs may not require ECM Providers under the ECM streamlined authorization policy to seek MCP authorization to conduct and bill for outreach efforts to identify new Members for ECM.",
+    "links": []
+   },
+   {
+    "id": "fn73",
+    "page": 106,
+    "kind": "footnote",
+    "heading": "footnote 73",
+    "text": "For Providers contracted to deliver both ECM and Community Supports, eligibility for ECM presumptive authorization does not impact Community Supports authorization processes",
+    "links": []
+   },
+   {
+    "id": "fn74",
+    "page": 106,
+    "kind": "footnote",
+    "heading": "footnote 74",
+    "text": "A Member who receives pre-release services must be presumptively/retroactively authorized to receive ECM services on the day of release or, if MCP enrollment is effectuated after release, on the day of MCP enrollment.",
+    "links": []
+   }
+  ]
+ }
+]

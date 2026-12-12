@@ -1,0 +1,33 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "The MCP coordinates with homeless outreach teams.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause says CalOptima Health coordinates with homeless outreach teams; the Street Medicine clauses concern reimbursement and provider contracting, not outreach coordination.",
+    "general": false
+   },
+   {
+    "element": "The MCP coordinates with other entities where families are known to be experiencing or at risk of homelessness.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "Clauses on accepting referrals and on child welfare outreach collaboration do not state coordination with entities where families are known to be experiencing or at risk of homelessness.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "The shown clauses define the homelessness Population of Focus, accept ECM requests from community entities, and cover Street Medicine reimbursement. None states that CalOptima Health coordinates with homeless outreach teams or other entities where families are known to be experiencing or at risk of homelessness. The natural place to add this is the Outreach and Engagement section (III.E) of GG.1354, which currently has outreach detail only for the child welfare population.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 9257,
+  "output_tokens": 401,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3614
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.02289
+}

@@ -1,0 +1,41 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "MCPs may restrict coverage of covered Medi-Cal benefits to in-Network Providers.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause states that CalOptima Health may restrict coverage to in-Network Providers; the clauses only describe when out-of-network services are provided.",
+    "general": false
+   },
+   {
+    "element": "The restriction to in-Network Providers does not apply when Medically Necessary services are not available in-Network.",
+    "status": "met",
+    "clause_id": "GG.1508:III.G",
+    "quote": "CalOptima Health or a Health Network shall provide Medically Necessary and Covered Services to a Member through an out-of-network Provider when CalOptima Health or the Health Network is unable to provide services within the network",
+    "note": "General clause for all Members and Covered Services; it requires out-of-network coverage of Medically Necessary services when they are unavailable in-network.",
+    "general": true
+   },
+   {
+    "element": "The restriction to in-Network Providers must be consistent with contractual requirements for covered Medi-Cal benefits.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "This follows from element 1, which is not stated; no clause states that an in-network restriction is applied consistent with contractual requirements.",
+    "general": false
+   }
+  ],
+  "verdict": "partial",
+  "explanation": "The policies (GG.1508, GG.1539, EE.1141) require out-of-network coverage of Medically Necessary services when the network cannot provide them. None states that CalOptima Health may restrict coverage to in-Network Providers, so the first and third elements are not met. GG.1508 or GG.1539 would be the natural place to add that statement.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 6296,
+  "output_tokens": 552,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3180
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01843
+}

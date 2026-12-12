@@ -1,0 +1,19 @@
+{
+ "parsed": {
+  "parts": [
+   {
+    "text": "The Member's hospice election must include, on the appropriate DHCS hospice election form: identification of the hospice Provider; the Member's or Authorized Representative's acknowledgement that care will be palliative rather than curative and that certain Medi-Cal benefits are waived; the effective date; the signature of the Member or Authorized Representative; and submission by the hospice Provider to the MCP within five calendar days.",
+    "role": "demand",
+    "of": 0
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 538,
+  "output_tokens": 615,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 977
+ },
+ "model": "haiku-5-5",
+ "cost_usd": 0.00037
+}

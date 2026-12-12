@@ -1,0 +1,19 @@
+{
+ "parsed": {
+  "parts": [
+   {
+    "text": "The P&P must state that MCPs remain proactive and vigilant regarding program integrity requirements, especially those addressing Fraud, Waste, and Abuse, as outlined in the MCP Contract and other policy guidance.",
+    "role": "demand",
+    "of": 0
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 333,
+  "output_tokens": 386,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 977
+ },
+ "model": "haiku-5-5",
+ "cost_usd": 0.00024
+}

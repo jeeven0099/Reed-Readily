@@ -1,0 +1,35 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "Effective January 1, 2025, CalOptima Health operationalizes the DHCS ECM Referral Standards for referrals from ECM Providers, healthcare providers, community partners and other entities",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause mentions the DHCS ECM Referral Standards; closed loop referral clauses (GG.1667, GG.1830) concern referrals out to community resources, not incoming ECM referral standards.",
+    "general": false
+   },
+   {
+    "element": "CalOptima Health updates existing ECM referral forms to align with the DHCS guidance",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause addresses ECM referral forms or updating them.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "The shown clauses do not state that CalOptima Health operationalizes the DHCS ECM Referral Standards or updates ECM referral forms. The January 1, 2025 closed loop referral clauses concern referring Members to community resources, which is a different obligation. The natural place to add this is GG.1354 (ECM Eligibility and Outreach) or GG.1356.",
+  "look_in": [
+   "GG.1354"
+  ]
+ },
+ "usage": {
+  "input_tokens": 4926,
+  "output_tokens": 401,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 2393
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.0141
+}

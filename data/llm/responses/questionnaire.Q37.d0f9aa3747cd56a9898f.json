@@ -1,0 +1,57 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "The hospice must designate an interdisciplinary group or groups to plan, provide, and/or supervise the care and services offered by the hospice provider.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause says the hospice must designate an interdisciplinary group; the clause on multi-disciplinary hospice services only lists services the hospice is responsible for.",
+    "general": false
+   },
+   {
+    "element": "A written plan of care must be established by the attending physician, the medical director or physician designee, and the interdisciplinary group before care is provided.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "The Plan of Care definition says a physician signs it, and an initial written Plan of Care is a document for General Inpatient Care, but no clause requires the attending physician, medical director and interdisciplinary group to establish it before care.",
+    "general": false
+   },
+   {
+    "element": "The plan of care must be reviewed and updated at the intervals specified in the plan of care by the attending physician, the medical director or physician designee, and the hospice interdisciplinary group.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause addresses review or updating of the plan of care.",
+    "general": false
+   },
+   {
+    "element": "MCPs must assure coordination of care between the MCP and hospice providers.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "The care coordination clause is permissive (may) and limited to conditions unrelated to the Terminal Illness, so it does not state an obligation to assure coordination with hospice providers.",
+    "general": false
+   },
+   {
+    "element": "MCPs must allow the hospice interdisciplinary team to professionally manage the care of the Member as outlined in law.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause states that the hospice interdisciplinary team may professionally manage the Member's care.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "GG.1503 covers hospice coverage, notification and payment, and mentions a Plan of Care only as a submission document or definition. It does not state the interdisciplinary group designation, plan of care establishment and review, mandatory care coordination, or the hospice team's management of care. GG.1503 is the natural place to add a section on provision of hospice services by the hospice interdisciplinary group.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 5528,
+  "output_tokens": 757,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3546
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01898
+}

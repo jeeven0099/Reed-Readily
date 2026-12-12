@@ -1,0 +1,49 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "California Community Transitions Lead Organizations",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause says CalOptima Health is strongly encouraged to contract with California Community Transitions Lead Organizations for this Population of Focus.",
+    "general": false
+   },
+   {
+    "element": "Affordable Housing Communities",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause mentions contracting with Affordable Housing Communities as priority ECM provider types.",
+    "general": false
+   },
+   {
+    "element": "Memory Care, Assisted Living, and Independent Living Organizations",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "Clauses cover Community Supports provider qualifications and eligibility, not strongly encouraged ECM contracting with these organizations.",
+    "general": false
+   },
+   {
+    "element": "Alzheimer's Association",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "The Alzheimer's Association is not mentioned in any clause.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "The clauses define how Nursing Facility Residents Transitioning to the Community are identified and set Community Supports provider qualifications. None states that CalOptima Health is strongly encouraged to contract with any of the priority ECM provider types. The natural place to add this is the ECM provider network or contracting policy, or GG.1354 itself.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 8632,
+  "output_tokens": 469,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3614
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.02232
+}

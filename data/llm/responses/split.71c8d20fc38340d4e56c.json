@@ -1,0 +1,15 @@
+{
+ "parsed": {
+  "parts": [
+   "The policy uses the term streamlined authorization for ECM, formerly called presumptive authorization, with unchanged underlying requirements."
+  ]
+ },
+ "usage": {
+  "input_tokens": 56,
+  "output_tokens": 53,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 544
+ },
+ "model": "haiku-5-5",
+ "cost_usd": 4e-05
+}

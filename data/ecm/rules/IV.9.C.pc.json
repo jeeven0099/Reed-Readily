@@ -1,0 +1,165 @@
+{
+ "part": "IV.9.C.pc",
+ "rules": [
+  {
+   "id": "IV.9.C.pc.1",
+   "part": "IV.9.C.pc",
+   "origin": "extract_rules.py",
+   "actor": "MCP",
+   "strength": "must",
+   "type": "pp_requirement",
+   "obligation": "MCPs must contract with ECM Providers specializing in each of the specific Populations of Focus, who have an existing footprint in the communities they serve.",
+   "question": "Does the P&P state that the MCP must contract with ECM Providers specializing in each of the specific Populations of Focus, who have an existing footprint in the communities they serve?",
+   "elements": [
+    "The MCP contracts with ECM Providers specializing in each of the specific Populations of Focus.",
+    "The contracted ECM Providers have an existing footprint in the communities they serve."
+   ],
+   "scope": "Birth Equity Population of Focus",
+   "dates": [],
+   "aliases": [
+    "ECM provider contracting",
+    "Enhanced Care Management providers",
+    "provider network"
+   ],
+   "sources": [
+    "p54.s01"
+   ]
+  },
+  {
+   "id": "IV.9.C.pc.2",
+   "part": "IV.9.C.pc",
+   "origin": "extract_rules.py",
+   "actor": "MCP",
+   "strength": "may",
+   "type": "pp_requirement",
+   "obligation": "There are no limitations on who can be an ECM Provider for the Birth Equity Population of Focus; natural fits include OB/GYNs, Family Medicine Physicians, Midwives, Doulas, Community Health Representatives (CHRs), or Promotoras.",
+   "question": "Does the P&P state that there are no limitations on who can be an ECM Provider for the Birth Equity Population of Focus?",
+   "elements": [
+    "The P&P states there are no limitations on who can be an ECM Provider for the Birth Equity Population of Focus."
+   ],
+   "scope": "Birth Equity Population of Focus",
+   "dates": [],
+   "aliases": [
+    "Birth Equity POF",
+    "pregnant and postpartum ECM provider types",
+    "CHW",
+    "community health worker"
+   ],
+   "sources": [
+    "p54.s04",
+    "p54.s05"
+   ]
+  },
+  {
+   "id": "IV.9.C.pc.3",
+   "part": "IV.9.C.pc",
+   "origin": "extract_rules.py",
+   "actor": "MCP",
+   "strength": "should",
+   "type": "pp_requirement",
+   "obligation": "Given the perinatal expertise of existing California programs supporting pregnant and postpartum individuals (home visiting programs, CPSP, BIH Program, PEI, Indian Health Program, AIMSS, county behavioral health programs, local WIC agencies, and CBOs supporting individuals experiencing intimate partner violence), MCPs should conduct outreach to these programs to encourage them to serve as an ECM Provider and support pregnant and postpartum individuals already receiving care through these programs in order to receive additional support, as needed, through ECM.",
+   "question": "Does the P&P state that the MCP should conduct outreach to existing California perinatal programs to encourage them to serve as ECM Providers for pregnant and postpartum individuals?",
+   "elements": [
+    "The MCP conducts outreach to existing California programs supporting pregnant and postpartum individuals (home visiting programs, CPSP, BIH Program, PEI, Indian Health Program, AIMSS, county behavioral health programs, local WIC agencies, CBOs supporting individuals experiencing intimate partner violence).",
+    "The outreach encourages these programs to serve as an ECM Provider for pregnant and postpartum individuals already receiving care through them."
+   ],
+   "scope": "Birth Equity Population of Focus",
+   "dates": [],
+   "aliases": [
+    "CPSP Comprehensive Perinatal Services Program",
+    "BIH Black Infant Health",
+    "PEI Perinatal Equity Initiative",
+    "AIMSS Access for Infants and Mothers",
+    "WIC",
+    "home visiting"
+   ],
+   "sources": [
+    "p54.s06",
+    "p54.s07",
+    "fn48",
+    "fn49"
+   ]
+  },
+  {
+   "id": "IV.9.C.pc.4",
+   "part": "IV.9.C.pc",
+   "origin": "extract_rules.py",
+   "actor": "MCP",
+   "strength": "must",
+   "type": "pp_requirement",
+   "obligation": "Members receiving doula services who also qualify for ECM are not precluded from receiving ECM as long as the MCP ensures that Providers do not receive duplicative reimbursement for the same services provided to the same Member.",
+   "question": "Does the P&P state that Members receiving doula services who also qualify for ECM are not precluded from receiving ECM, provided the MCP ensures Providers do not receive duplicative reimbursement for the same services provided to the same Member?",
+   "elements": [
+    "Members receiving doula services who also qualify for ECM are not precluded from receiving ECM.",
+    "The MCP ensures that Providers do not receive duplicative reimbursement for the same services provided to the same Member."
+   ],
+   "scope": "Members receiving Medi-Cal doula services who also qualify for ECM",
+   "dates": [],
+   "aliases": [
+    "doula benefit",
+    "duplicate payment",
+    "duplicative billing",
+    "program overlap"
+   ],
+   "sources": [
+    "p54.s10"
+   ]
+  },
+  {
+   "id": "IV.9.C.pc.5",
+   "part": "IV.9.C.pc",
+   "origin": "extract_rules.py",
+   "actor": "MCP",
+   "strength": "may",
+   "type": "pp_requirement",
+   "obligation": "Doulas, if eligible, are welcome to contract with MCPs as ECM Providers; doulas and ECM Care Coordinators are envisioned to have separate and distinct roles.",
+   "question": "Does the P&P state that doulas, if eligible, may contract with the MCP as ECM Providers?",
+   "elements": [
+    "Eligible doulas may contract with the MCP as ECM Providers."
+   ],
+   "scope": "Doulas under the Birth Equity Population of Focus",
+   "dates": [],
+   "aliases": [
+    "doula ECM Provider",
+    "ECM Care Coordinator"
+   ],
+   "sources": [
+    "p54.s12",
+    "p54.s13"
+   ]
+  }
+ ],
+ "rulings": [
+  {
+   "id": "p54.s02",
+   "ruling": "link_pointer",
+   "reason": "Cross-reference to Section VII."
+  },
+  {
+   "id": "p54.s03",
+   "ruling": "link_pointer",
+   "reason": "Cross-reference to ECM Provider Network section."
+  },
+  {
+   "id": "p54.s08",
+   "ruling": "link_pointer",
+   "reason": "Cross-reference to Program Overlaps and Exclusions section, continuing prior sentence."
+  },
+  {
+   "id": "p54.s09",
+   "ruling": "background",
+   "reason": "Context that DHCS introduced a doula benefit."
+  },
+  {
+   "id": "p54.s11",
+   "ruling": "background",
+   "reason": "Explains the difference between doula eligibility and ECM eligibility; no obligation."
+  },
+  {
+   "id": "p54.s14",
+   "ruling": "link_pointer",
+   "reason": "Points to the DHCS Doula Services webpage."
+  }
+ ],
+ "unresolved": []
+}

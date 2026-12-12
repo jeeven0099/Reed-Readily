@@ -1,0 +1,15 @@
+{
+ "parsed": {
+  "parts": [
+   "The MCP maintains clear instructions for making referrals to ECM on its public-facing webpage(s)."
+  ]
+ },
+ "usage": {
+  "input_tokens": 48,
+  "output_tokens": 44,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 544
+ },
+ "model": "haiku-5-5",
+ "cost_usd": 3e-05
+}

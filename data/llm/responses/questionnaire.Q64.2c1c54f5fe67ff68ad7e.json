@@ -1,0 +1,33 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "DHCS may inspect and audit MCP records, documents, and electronic systems at any time.",
+    "status": "met",
+    "clause_id": "HH.2022:II.C",
+    "quote": "Monitoring activities will include, but are not limited to, inspection and auditing of facilities, management systems and procedures, and books and records as deemed appropriate by the Director of DHCS, at any time, pursuant to 42 CFR 438.3(h).",
+    "note": "CalOptima Health's records are subject to DHCS inspection and audit at any time; electronic systems are covered in III.C, which makes computers and other electronic systems available to DHCS. The clause is for all authorized state and federal agencies, with DHCS named.",
+    "general": false
+   },
+   {
+    "element": "The inspection and audit by DHCS must be to ensure compliance with service delivery and/or claim payments.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "The clauses state monitoring for compliance with the DHCS contract and applicable laws, but do not state the purpose of ensuring compliance with service delivery and/or claim payments.",
+    "general": false
+   }
+  ],
+  "verdict": "partial",
+  "explanation": "HH.2022 says DHCS and other authorized agencies may inspect and audit CalOptima Health's books, records and electronic systems at any time. It does not state that the purpose is to ensure compliance with service delivery and/or claim payments; it refers only to contract and legal compliance in general. HH.2022 Record Retention and Access is the natural place to add that purpose.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 3980,
+  "output_tokens": 507,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3130
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01334
+}

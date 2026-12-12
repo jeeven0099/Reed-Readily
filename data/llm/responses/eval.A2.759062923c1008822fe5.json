@@ -1,0 +1,33 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "Effective January 1, 2025, the MCP operationalizes the DHCS ECM Referral Standards for referrals from ECM Providers, healthcare providers, community partners and other entities",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause mentions the DHCS ECM Referral Standards or processing ECM referrals from providers, community partners or other entities; the closed-loop referral clauses concern CalOptima Health referring Members out, not inbound ECM referrals."
+   },
+   {
+    "element": "The MCP updates existing ECM referral forms to align with the DHCS guidance",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause mentions ECM referral forms or updating them."
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "The shown clauses cover ECM authorization, provider network, training and closed-loop referrals out to community resources, but none addresses the DHCS ECM Referral Standards or updating ECM referral forms. The natural place to add this is GG.1356 (CalAIM Enhanced Care Management Administration) or GG.1354 (ECM Eligibility and Outreach).",
+  "look_in": [
+   "GG.1354"
+  ]
+ },
+ "usage": {
+  "input_tokens": 4926,
+  "output_tokens": 399,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1931
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01404
+}

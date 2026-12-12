@@ -1,0 +1,67 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "The P&P must state that hospice and palliative care is available for California Children's Services (CCS) eligible children.",
+    "status": "met",
+    "clause_id": "GG.1503:II.A",
+    "quote": "A Member who receives services under the Whole Child Model (WCM) program who elects Hospice Care services shall continue to receive Medically Necessary treatment services for any other California Children’s Services (CCS)-eligible Conditions; and",
+    "note": "Hospice is available to WCM/CCS Members who elect it, and GG.1550:III.B.2 makes palliative care the plan's responsibility for WCM CCS Members; the quoted clause covers hospice.",
+    "general": false
+   },
+   {
+    "element": "The P&P must state that MCPs should contact their respective CCS county office with questions regarding palliative or hospice services for eligible children.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause says CalOptima Health should contact the county CCS office with palliative/hospice questions; the shown clauses only cover eligibility referrals.",
+    "general": false
+   },
+   {
+    "element": "The P&P must state that MCPs must work with CCS to facilitate Continuity of Care, including maintaining established patient-provider relationships, to the greatest extent possible.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "GG.1101:II.B only says Continuity of Care is provided under GG.1325 for CCS Members transitioning in; it does not require working with CCS to maintain patient-provider relationships for hospice.",
+    "general": false
+   },
+   {
+    "element": "The P&P must state that hospice care, if elected for children with terminal illnesses, requires close consultation and coordination between the MCP, the local CCS program when applicable, and/or other caregivers.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause requires consultation and coordination among the plan, CCS program and caregivers for children's hospice care.",
+    "general": false
+   },
+   {
+    "element": "The P&P must state that hospice counseling services, including grief, bereavement, and spiritual counseling, may be necessary during the transition to hospice.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "The definition of Hospice Care lists counseling as a service, and the palliative clause mentions bereavement counseling, but neither says such counseling may be necessary during the transition for children.",
+    "general": false
+   },
+   {
+    "element": "The P&P must state that MCPs participating in the CCS Whole Child Model (WCM) Program must adhere to WCM program service coverage responsibilities, policies, and requirements as outlined in APL 24-015 and any subsequent APLs.",
+    "status": "conflict",
+    "clause_id": "GG.1101:II.C",
+    "quote": "including, but not limited to, All Plan Letter (APL) 21-005 (Revised): California Children’s Services Whole Child Model Program, or any superseding APL.",
+    "note": "The clause requires WCM compliance but cites APL 21-005 or a superseding APL, not APL 24-015, so it falls short of naming the required APL.",
+    "general": false
+   }
+  ],
+  "verdict": "conflict",
+  "explanation": "The policies confirm that WCM members who elect hospice keep CCS-condition treatment and that WCM palliative care is the plan's responsibility. They do not say the plan should contact the county CCS office about hospice or palliative questions, work with CCS on continuity of care, coordinate hospice with CCS and caregivers, or provide transition counseling. The WCM compliance clause cites APL 21-005 rather than APL 24-015. GG.1503 (hospice) is the natural place to add the missing pediatric hospice and CCS coordination language, and GG.1101 should be updated to cite APL 24-015.",
+  "look_in": [
+   "GG.1325"
+  ]
+ },
+ "usage": {
+  "input_tokens": 13677,
+  "output_tokens": 1224,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3614
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.03996
+}

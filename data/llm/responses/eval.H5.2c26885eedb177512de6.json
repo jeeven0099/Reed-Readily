@@ -1,0 +1,24 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "Members who elect hospice care remain entitled to curative treatment for conditions unrelated to their terminal illness",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "GG.1503 III.F.8 only says such services need the same prior authorization, which implies but does not state the entitlement, and II.N covers Medicare only, so neither states the Medi-Cal entitlement."
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "GG.1503 comes close but does not state the entitlement outright. One clause says services for conditions unrelated to the terminal illness need the same prior authorization as for members not in hospice, which implies they are covered. Another clause says members may still get unrelated services, but only through Medicare Part A and B or a Medicare plan, so it does not apply to Medi-Cal. Add an explicit sentence to GG.1503 (for example in Section II.C or II.N) that Medi-Cal members who elect hospice keep their entitlement to curative treatment for conditions unrelated to the terminal illness.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 4070,
+  "output_tokens": 959,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1931
+ },
+ "model": "opus-5-5",
+ "cost_usd": 0.03585
+}

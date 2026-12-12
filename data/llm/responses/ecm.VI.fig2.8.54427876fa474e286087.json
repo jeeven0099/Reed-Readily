@@ -1,0 +1,25 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "A Member in any other excluded program (e.g., a 1915(c) or CCT program) is enrolled in either ECM or the other program.",
+    "status": "met",
+    "clause_id": "GG.1354:III.A.2",
+    "quote": "A Member shall not be eligible for ECM while enrolled in the following programs:",
+    "note": "Members enrolled in excluded programs, including 1915(c) waivers and CCT MFTP (listed in the clause), are ineligible for ECM, so they are in either the other program or ECM, not both.",
+    "general": false
+   }
+  ],
+  "verdict": "covered",
+  "explanation": "GG.1354 section III.A.2 states that a Member enrolled in an excluded program is not eligible for ECM. The excluded programs named include 1915(c) waivers and California Community Transitions (CCT) Money Follows the Person. This gives the either/or rule the requirement asks for.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 5468,
+  "output_tokens": 300,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3546
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01429
+}

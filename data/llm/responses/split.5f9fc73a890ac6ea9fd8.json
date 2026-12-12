@@ -1,0 +1,17 @@
+{
+ "parsed": {
+  "parts": [
+   "For out-of-network hospice providers, the plan must ensure the hospice provider has Medicare certification before paying claims.",
+   "For out-of-network hospice providers, the plan must ensure the hospice provider is licensed by the California Department of Public Health (CDPH) before paying claims.",
+   "For out-of-network hospice providers, the plan must ensure the hospice provider has a National Provider Identifier before paying claims."
+  ]
+ },
+ "usage": {
+  "input_tokens": 91,
+  "output_tokens": 142,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 544
+ },
+ "model": "haiku-5-5",
+ "cost_usd": 9e-05
+}

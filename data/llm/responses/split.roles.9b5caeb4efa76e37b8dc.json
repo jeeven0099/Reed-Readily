@@ -1,0 +1,24 @@
+{
+ "parsed": {
+  "parts": [
+   {
+    "text": "The hospice Provider must submit the DHCS election form to DHCS for dual eligibles when a Member elects the Medicare hospice benefit.",
+    "role": "demand",
+    "of": 0
+   },
+   {
+    "text": "The hospice Provider must submit the DHCS election form to the Member's respective MCP, if the Member is enrolled in an MCP, for dual eligibles when a Member elects the Medicare hospice benefit.",
+    "role": "demand",
+    "of": 0
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 330,
+  "output_tokens": 157,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 977
+ },
+ "model": "haiku-5-5",
+ "cost_usd": 0.00012
+}

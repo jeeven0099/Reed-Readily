@@ -1,0 +1,29 @@
+{
+ "parsed": {
+  "parts": [
+   {
+    "text": "The P&P states the hospice Provider must reimburse the nursing facility for room and board at the rate negotiated between the hospice Provider and the facility.",
+    "role": "demand",
+    "of": 0
+   },
+   {
+    "text": "The P&P states hospice room and board payment to the facility must be at least 95 percent of the reimbursement the NF/SNF would have received from Medi-Cal or the MCP, less the Member's share of cost if applicable.",
+    "role": "demand",
+    "of": 0
+   },
+   {
+    "text": "The P&P states hospice payments to a nursing home for room and board must not exceed what would have been received directly from Medi-Cal or the MCP had the Member not been enrolled in hospice.",
+    "role": "demand",
+    "of": 0
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 423,
+  "output_tokens": 237,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 977
+ },
+ "model": "haiku-5-5",
+ "cost_usd": 0.00017
+}

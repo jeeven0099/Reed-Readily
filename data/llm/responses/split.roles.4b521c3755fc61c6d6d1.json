@@ -1,0 +1,24 @@
+{
+ "parsed": {
+  "parts": [
+   {
+    "text": "The P&P must state that the Medi-Cal FFS program does not permit prior authorization of hospice services, except for inpatient admissions.",
+    "role": "demand",
+    "of": 0
+   },
+   {
+    "text": "The P&P must state that MCPs adhere to the same utilization review standards required by federal law, 42 CFR 438.210(a).",
+    "role": "demand",
+    "of": 0
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 356,
+  "output_tokens": 612,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 977
+ },
+ "model": "haiku-5-5",
+ "cost_usd": 0.00035
+}

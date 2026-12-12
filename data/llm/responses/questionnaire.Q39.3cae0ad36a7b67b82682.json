@@ -1,0 +1,41 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "MCPs may pay more than, but not less than, the Medicare rate for hospice services.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "GG.1503:II.I only says CalOptima Health pays the standard Medi-Cal per diem; no clause states the 'may pay more, but not less than, the Medicare rate' floor.",
+    "general": false
+   },
+   {
+    "element": "The P&P states that Medicaid hospice payment rates for each federal fiscal year are printed in the Federal Register.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause mentions the Federal Register or annual federal fiscal year hospice rates.",
+    "general": false
+   },
+   {
+    "element": "The P&P includes these seven hospice revenue codes and their levels of care: 0552 routine home care (service intensity add-on rate); 0650 routine home care (high rate); 0652 continuous home care; 0655 inpatient respite care; 0656 general inpatient care (no respite)/hospice general care; 0657 physician services; 0659 routine home care (low rate).",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "GG.1503:II.A lists only codes 651, 652, 655, 656 and 658; codes 0552, 0650, 0657 and 0659 are missing and 651/658 are not on the required list.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "The hospice policy GG.1503 describes the standard Medi-Cal per diem, the high and low Routine Home Care rates, and a partial list of revenue codes. It does not state the Medicare-rate floor or the Federal Register publication of rates. Its revenue code list is incomplete and uses different codes (651, 658). GG.1503 or the payment policy FF.1003 would be the natural place to add these.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 7114,
+  "output_tokens": 607,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3180
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.02062
+}

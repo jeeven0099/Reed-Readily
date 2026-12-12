@@ -1,0 +1,38 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "ECM authorization decisions are made as soon as possible",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "The only 'as soon as' wording is tied to urgent requests in GG.1508, and no clause sets an as-soon-as-possible standard for ECM decisions generally."
+   },
+   {
+    "element": "Routine ECM authorizations are decided within five working days",
+    "status": "conflict",
+    "clause_id": "GG.1508:III.H.5.c",
+    "quote": "For routine (non-urgent) authorization requests, if CalOptima Health or a Health Network does not take action by approving, denying, deferring, or modifying services, on a written request for Prior Authorization of Covered Services within fourteen (14) calendar days after receipt, such request shall be deemed denied by default",
+    "note": "GG.1354 routes ECM requests through GG.1508, which allows 14 calendar days for routine requests instead of the required five working days."
+   },
+   {
+    "element": "Expedited ECM authorization requests are decided within 72 hours",
+    "status": "met",
+    "clause_id": "GG.1508:III.C.3",
+    "quote": "Such request is required to be decided within seventy-two (72) hours or as soon as the Member’s health condition requires.",
+    "note": "GG.1354 sends ECM requests to GG.1508, and GG.1508 requires urgent requests to be decided within 72 hours."
+   }
+  ],
+  "verdict": "conflict",
+  "explanation": "The ECM eligibility policy (GG.1354) says ECM requests are processed under GG.1500 and GG.1508 but sets no ECM-specific timeframe. GG.1508 meets the 72-hour standard for urgent requests. For routine requests, however, it allows 14 calendar days, which falls short of the five-working-day ECM standard, and no general as-soon-as-possible standard is stated. GG.1354 (Section II.H) should be updated to state the ECM-specific timeframes: as soon as possible, within five working days for routine requests and 72 hours for expedited requests. The timeframe tables in GG.1508 Attachments A and B were not shown and should be checked as well.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 6400,
+  "output_tokens": 1217,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1931
+ },
+ "model": "opus-5-5",
+ "cost_usd": 0.05033
+}

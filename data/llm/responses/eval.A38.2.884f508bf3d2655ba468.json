@@ -1,0 +1,45 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "When ECM is not authorized, the plan notifies the Member of the decision",
+    "status": "met",
+    "clause_id": "GG.1354:II.I",
+    "quote": "CalOptima Health shall provide notification of an ECM authorization decision to the requesting Provider and Member in accordance with CalOptima Health Policy GG.1507: Notification Requirements for Covered Services Requiring Prior Authorization.",
+    "note": "The ECM policy requires notice of ECM authorization decisions to the Member through the GG.1507 notice process."
+   },
+   {
+    "element": "When ECM is not authorized, the plan notifies the requesting individual or entity of the decision",
+    "status": "conflict",
+    "clause_id": "GG.1354:II.I",
+    "quote": "CalOptima Health shall provide notification of an ECM authorization decision to the requesting Provider and Member",
+    "note": "Notice goes only to a requesting 'Provider' (defined as licensed or certified), but GG.1354:II.F lets family members, caregivers, CBOs and other entities request ECM, so non-provider requesters are left out."
+   },
+   {
+    "element": "The NOA informs of the right to appeal",
+    "status": "met",
+    "clause_id": "GG.1507:III.A.2",
+    "quote": "The NOA and Coverage Decision Letter shall inform a Member of the Member’s right to file for an Appeal for services covered by Medi-Cal",
+    "note": "GG.1507, which the ECM policy points to for notices, requires the NOA to state the Member's appeal right."
+   },
+   {
+    "element": "The NOA explains the appeals process",
+    "status": "met",
+    "clause_id": "GG.1507:III.A.3.f",
+    "quote": "Include a “Your Rights” attachment that contains general information regarding the Member and Prescriber Practitioner’s or PCP’s standard and expedited Appeal rights, an explanation of the Appeal process, and instructions on how to submit an Appeal",
+    "note": "The NOA must carry an attachment explaining the appeal process and how to file."
+   }
+  ],
+  "verdict": "conflict",
+  "explanation": "GG.1354 sends ECM authorization decisions through the GG.1507 notice process, and GG.1507 requires the NOA to state the Member's appeal rights and explain the appeal process. However, GG.1354 only requires notice to the requesting 'Provider' and Member (III.F.3 even says 'and/or ... as appropriate'). ECM requests can also come from family members, caregivers, CBOs and other non-provider entities, so the policy does not clearly require that every requesting individual or entity be told of the denial and the appeal rights. GG.1354 II.I and III.F.3 should be revised to name 'the Member and the requesting individual or entity'.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 5432,
+  "output_tokens": 1731,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1931
+ },
+ "model": "opus-5-5",
+ "cost_usd": 0.05673
+}

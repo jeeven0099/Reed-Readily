@@ -1,0 +1,25 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "MCPs cannot require authorization for room and board for Members receiving hospice services and residing in a skilled nursing facility (SNF), nursing facility (NF), or intermediate care facility (ICF) as described in federal law.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "GG.1503:II.A makes CalOptima Health responsible for SNF room and board (Rev Code 658) for hospice Members but never says authorization is not required; GG.1804:II.A only lists conditions under which room and board is authorized for out-of-network facilities, which is not hospice-specific.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "The hospice policy (GG.1503) says CalOptima Health covers room and board for hospice Members in an LTC facility. It does not say that no authorization may be required for it. The nursing facility authorization policies (GG.1800, GG.1804) do not address hospice room and board. The natural place to add the statement is GG.1503, in the room and board coverage provision.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 11525,
+  "output_tokens": 351,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3614
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.02692
+}

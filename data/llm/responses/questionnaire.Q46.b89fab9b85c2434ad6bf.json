@@ -1,0 +1,33 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "The P&P must state that LTC members who elect the Medi-Cal hospice benefit are not disenrolled from the MCP.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause says LTC Members electing hospice stay enrolled; the only disenrollment clause (II.H) concerns moves outside Orange County.",
+    "general": false
+   },
+   {
+    "element": "The P&P must state that hospices bill MCPs using revenue code 0658 with facility type code 25, 26, 28, 65, 81, or 86.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "Clauses list hospice revenue codes (651, 652, 655, 656, 658) but never say 0658 is billed with facility type codes 25, 26, 28, 65, 81 or 86.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "GG.1503 covers hospice responsibility, room and board for LTC residents, and revenue codes at a general level. It does not state that LTC Members electing hospice remain enrolled, nor the six revenue code 0658 and facility type code combinations. GG.1503 is the natural place to add both statements.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 8205,
+  "output_tokens": 396,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3614
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.02073
+}

@@ -1,0 +1,108 @@
+{
+ "parsed": {
+  "rules": [
+   {
+    "actor": "MCP",
+    "strength": "should",
+    "type": "pp_requirement",
+    "obligation": "MCPs are strongly encouraged to offer the housing-related Community Supports to Members who enroll in ECM under the Individuals and Families Experiencing Homelessness Population of Focus.",
+    "question": "Does the P&P state that the MCP is strongly encouraged to offer housing-related Community Supports to Members enrolled in ECM under the Homelessness Population of Focus?",
+    "elements": [
+     "The MCP is strongly encouraged to offer the housing-related Community Supports to Members who enroll in ECM under the Individuals and Families Experiencing Homelessness Population of Focus."
+    ],
+    "scope": "Members enrolled in ECM under the Individuals and Families Experiencing Homelessness Population of Focus",
+    "dates": [],
+    "aliases": [
+     "housing Community Supports",
+     "housing-related Community Supports",
+     "Housing Trio"
+    ],
+    "sources": [
+     "p17.s08"
+    ]
+   },
+   {
+    "actor": "MCP",
+    "strength": "must",
+    "type": "pp_requirement",
+    "obligation": "When the MCP authorizes a Member for Transitional Rent, it must also authorize the Member for ECM.",
+    "question": "Does the P&P state that when the MCP authorizes a Member for Transitional Rent, it must also authorize the Member for ECM?",
+    "elements": [
+     "When the MCP authorizes a Member for Transitional Rent, the MCP also authorizes the Member for ECM."
+    ],
+    "scope": "Members authorized for Transitional Rent",
+    "dates": [],
+    "aliases": [
+     "automatic ECM authorization",
+     "Transitional Rent"
+    ],
+    "sources": [
+     "p18.s02",
+     "fn17"
+    ]
+   },
+   {
+    "actor": "MCP",
+    "strength": "must",
+    "type": "pp_requirement",
+    "obligation": "The MCP is required to ensure that the ECM Provider conducts weekly in-person outreach visits to the Member (in the context of Members authorized for Transitional Rent).",
+    "question": "Does the P&P state that the MCP must ensure the ECM Provider conducts weekly in-person outreach visits to the Member?",
+    "elements": [
+     "The MCP ensures that the ECM Provider conducts outreach visits to the Member.",
+     "The outreach visits are conducted weekly.",
+     "The outreach visits are conducted in person."
+    ],
+    "scope": "Members authorized for Transitional Rent, per the context of p18.s02 and fn17",
+    "dates": [],
+    "aliases": [
+     "ECM Provider outreach",
+     "weekly outreach"
+    ],
+    "sources": [
+     "p18.s03",
+     "fn17"
+    ]
+   }
+  ],
+  "rulings": [
+   {
+    "id": "p18.s01",
+    "ruling": "definition",
+    "reason": "Describes what Transitional Rent provides (up to six months of rental assistance) without imposing an obligation."
+   },
+   {
+    "id": "p18.s04",
+    "ruling": "background",
+    "reason": "Describes which Community Supports support long-term housing; no obligation."
+   },
+   {
+    "id": "p18.s05",
+    "ruling": "definition",
+    "reason": "Labels the Housing Trio and describes the services; no obligation."
+   },
+   {
+    "id": "p18.s06",
+    "ruling": "background",
+    "reason": "Describes Recuperative Care and Short-Term Post-Hospitalization Housing as recovery-focused housing; no obligation."
+   },
+   {
+    "id": "p18.s07",
+    "ruling": "background",
+    "reason": "Notes other Community Supports that may address needs depending on circumstances; no obligation or offering requirement is stated."
+   },
+   {
+    "id": "fn16",
+    "ruling": "link_pointer",
+    "reason": "Only points to the Community Supports Policy Guide for the service menu and definitions."
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 2066,
+  "output_tokens": 1284,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 2458
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01722
+}

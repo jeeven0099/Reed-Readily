@@ -1,0 +1,33 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "MCP works closely with the county behavioral health agency",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause says CalOptima Health works closely with the county behavioral health agency on ECM provider contracting; GG.1356:II.B.3 only names the County of Orange as a possible ECM Provider, and GG.1103 covers SMHS care coordination generally.",
+    "general": false
+   },
+   {
+    "element": "Purpose is to determine which sub-populations of children and youth are best served by a county behavioral health ECM Provider versus an alternative community-based provider",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause describes a joint determination of which child and youth sub-populations are best served by a county behavioral health ECM Provider versus a community-based provider.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "The policies list the County of Orange and community-based entities as possible ECM Providers, but none says CalOptima Health works with the county behavioral health agency to decide which children and youth sub-populations each provider type serves best. The natural place to add this is GG.1356 (ECM Administration), in the provider network development section.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 15822,
+  "output_tokens": 392,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3614
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.03593
+}

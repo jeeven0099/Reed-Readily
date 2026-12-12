@@ -1,0 +1,43 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "Reimburse through end of day denial is made and communicated to the ECM Provider",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause addresses streamlined authorization or reimbursing the ECM Provider for services through the day of denial; clauses only cover notification of denials.",
+    "general": false
+   },
+   {
+    "element": "Timeframe is 30 days or until decision made and communicated, whichever comes sooner",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause sets a 30-day streamlined authorization window for ECM; the 30-day references concern provider changes and retrospective drug requests.",
+    "general": false
+   },
+   {
+    "element": "Services during the 30-day timeframe remain reimbursable even if not ultimately authorized",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause states that services delivered before an authorization decision are reimbursable if the authorization is denied.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "The shown policies cover ECM authorization, notification of denials and continuity for MCP transitions, but none describes streamlined authorization or reimbursement of the ECM Provider through the day of denial. The natural place to add it is GG.1356 (ECM Administration), or GG.1354 where authorization is described.",
+  "look_in": [
+   "GG.1507"
+  ]
+ },
+ "usage": {
+  "input_tokens": 6524,
+  "output_tokens": 442,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3546
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01782
+}

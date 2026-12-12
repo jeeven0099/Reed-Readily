@@ -1,0 +1,33 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "For out-of-Network hospice Providers, the MCP should seek an agreement (e.g., single case agreement or letter of agreement) to cover hospice care services",
+    "status": "met",
+    "clause_id": "EE.1141:II.E",
+    "quote": "CalOptima Health shall execute a Single Case Agreement LOA with an out-of-network Provider where Medically Necessary, Covered Services to a Member are required as follows:",
+    "note": "General clause for all out-of-network Providers; hospice is not named, but it requires a single case agreement LOA for Medically Necessary Covered Services in listed circumstances.",
+    "general": true
+   },
+   {
+    "element": "Agreements with the out-of-Network hospice Provider require the Provider to submit necessary documentation so the MCP can ensure hospice services are provided in accordance with coverage policy, including Medical Necessity",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause shown requires an out-of-network provider agreement to obligate the provider to submit documentation for coverage policy or Medical Necessity review; GG.1503 Special Physician Services notification relates to a different matter and is not about agreements.",
+    "general": false
+   }
+  ],
+  "verdict": "partial",
+  "explanation": "EE.1141 requires CalOptima Health to execute a single case agreement LOA with out-of-network Providers in certain circumstances, which is a general clause covering hospice without naming it. None of the clauses shown says these agreements require the Provider to submit documentation so CalOptima Health can verify hospice services meet coverage policy and Medical Necessity. The natural place to add this is GG.1503 (hospice coverage) or EE.1141 (LOA terms).",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 4135,
+  "output_tokens": 562,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 2202
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01411
+}

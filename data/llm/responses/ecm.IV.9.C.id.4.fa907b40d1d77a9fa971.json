@@ -1,0 +1,129 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "The MCP partners with local programs serving pregnant and postpartum individuals to help with identification.",
+    "status": "met",
+    "clause_id": "GG.1354:III.B.11",
+    "quote": "c. Local programs serving pregnant and postpartum individuals;",
+    "note": "CalOptima Health shall identify Birth Equity Members using local programs serving pregnant and postpartum individuals as a source, which corresponds to partnering for identification.",
+    "general": false
+   },
+   {
+    "element": "Such programs include Comprehensive Perinatal Services Program (CPSP).",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "The identification clause (III.B.11) does not name CPSP; the CPSP list appears only in the outreach and co-enrollment clauses, not for identification.",
+    "general": false
+   },
+   {
+    "element": "Such programs include Black Infant Health (BIH) Program.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "BIH is not named in the identification clause.",
+    "general": false
+   },
+   {
+    "element": "Such programs include California Perinatal Equity Initiative (PEI).",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "PEI is not named in the identification clause.",
+    "general": false
+   },
+   {
+    "element": "Such programs include county First 5s.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause mentions First 5.",
+    "general": false
+   },
+   {
+    "element": "Such programs include Indian Health Program.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause mentions Indian Health Programs.",
+    "general": false
+   },
+   {
+    "element": "Such programs include American Indian Maternal Support Services (AIMSS).",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "AIMSS is not named in the identification clause.",
+    "general": false
+   },
+   {
+    "element": "Such programs include CDPH's California Home Visiting Program (CHVP).",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "CHVP is not named in the identification clause.",
+    "general": false
+   },
+   {
+    "element": "Such programs include CDSS' CalWorks Home Visiting Program (HVP).",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "HVP is not named in the identification clause.",
+    "general": false
+   },
+   {
+    "element": "Such programs include county behavioral health programs.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause names county behavioral health programs as identification partners.",
+    "general": false
+   },
+   {
+    "element": "Such programs include local Women, Infants, and Children (WIC) agencies.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "WIC appears only as a referral destination in GG.1701, not as an identification partner.",
+    "general": false
+   },
+   {
+    "element": "Such programs include local food banks.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause mentions food banks.",
+    "general": false
+   },
+   {
+    "element": "Such programs include local diaper banks.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause mentions diaper banks.",
+    "general": false
+   },
+   {
+    "element": "Such programs include CBOs supporting individuals experiencing intimate partner violence.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause mentions intimate partner violence CBOs.",
+    "general": false
+   }
+  ],
+  "verdict": "partial",
+  "explanation": "GG.1354 III.B.11 lists local programs serving pregnant and postpartum individuals as a source for identifying Birth Equity Members, which meets the general partnering element. None of the specific example programs (CPSP, BIH, PEI, First 5, WIC, food banks, etc.) is named for identification. The natural place to add them is GG.1354 III.B.11.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 11958,
+  "output_tokens": 1214,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3614
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.03642
+}

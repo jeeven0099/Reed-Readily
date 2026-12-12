@@ -1,0 +1,25 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "Eligible doulas may contract with the MCP as ECM Providers.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause says doulas may contract as ECM Providers; GG.1356:II.B lists FQHCs, CBOs, the County and Health Networks but not doulas, and GG.1707 covers Doula Services without ECM provider contracting.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "The ECM policies describe selecting ECM Providers by DHCS qualifications and list entity types, but none mentions doulas as eligible ECM Providers. The Doula Services policy (GG.1707) covers the doula benefit and training, not ECM contracting. The natural place to add this is GG.1356 (ECM Administration), section II.B on ECM Provider network.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 15654,
+  "output_tokens": 287,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3614
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.03454
+}

@@ -1,0 +1,3678 @@
+[
+ {
+  "id": "VIII.referrals.A3",
+  "part": "VIII.referrals",
+  "origin": "Run A item A3",
+  "actor": "MCP",
+  "strength": "must",
+  "type": "operational",
+  "obligation": "Effective January 1, 2025, all MCPs are required to operationalize guidance in the DHCS ECM Referral Standards (which standardize ECM referrals made to MCPs from ECM Providers, healthcare providers, community partners and other entities), including updating existing ECM referral forms to align with the guidance.",
+  "question": "Does the P&P state that, effective January 1, 2025, the MCP operationalizes the DHCS ECM Referral Standards for referrals from ECM Providers, healthcare providers, community partners and other entities, including updating existing ECM referral forms to align with the guidance?",
+  "elements": [
+   "Operationalize guidance in the ECM Referral Standards",
+   "Update existing ECM referral forms to align with the ECM Referral Standards"
+  ],
+  "scope": "ECM referrals made to MCPs from ECM Providers, healthcare providers, community partners, and other entities",
+  "dates": [
+   {
+    "label": "effective_from",
+    "value": "January 1, 2025"
+   }
+  ],
+  "aliases": [
+   "Universal ECM Referral Standards",
+   "ECM Referral Standards and Form Templates"
+  ],
+  "sources": [
+   "p99.s06",
+   "p99.s07"
+  ],
+  "tier": "gap",
+  "review_flags": []
+ },
+ {
+  "id": "VIII.referrals.A4",
+  "part": "VIII.referrals",
+  "origin": "Run A item A4",
+  "actor": "MCP",
+  "strength": "change",
+  "type": "pp_requirement",
+  "obligation": "The ECM Referral Standards build on and supersede the previous ECM Member Information Sharing Guidance for ECM referrals (the 'Potential ECM Member Referral File'), which will be eliminated.",
+  "question": "Does the P&P use the ECM Referral Standards for ECM referrals rather than the superseded 'Potential ECM Member Referral File' under the previous ECM Member Information Sharing Guidance?",
+  "elements": [
+   "The ECM Referral Standards build on and supersede the previous ECM Member Information Sharing Guidance for ECM referrals (the 'Potential ECM Member Referral File'), which will be eliminated."
+  ],
+  "scope": "",
+  "dates": [],
+  "aliases": [
+   "Potential ECM Member Referral File",
+   "ECM Member Information Sharing Guidance"
+  ],
+  "sources": [
+   "p99.s10"
+  ],
+  "tier": "gap",
+  "review_flags": []
+ },
+ {
+  "id": "VIII.referrals.A5",
+  "part": "VIII.referrals",
+  "origin": "Run A item A5",
+  "actor": "MCP",
+  "strength": "must_not",
+  "type": "pp_requirement",
+  "obligation": "MCPs may not require nor request community partners or ECM Providers to submit supplemental eligibility checklists, outreach authorization forms, ICD-10 codes, additional proof of homelessness, Treatment Authorization Request (TAR) forms, or other supplemental information beyond the information provided in the ECM Referral Standards to confirm eligibility and authorize ECM; the information outlined in the DHCS ECM Referral Standards is the only element MCPs can require to determine Member eligibility and authorize ECM.",
+  "question": "Does the P&P state that the MCP does not require or request community partners or ECM Providers to submit supplemental eligibility checklists, outreach authorization forms, ICD-10 codes, additional proof of homelessness, TAR forms, or other supplemental information beyond the ECM Referral Standards to confirm eligibility and authorize ECM?",
+  "elements": [
+   "Supplemental eligibility checklists",
+   "Outreach authorization forms",
+   "ICD-10 codes",
+   "Additional proof of homelessness",
+   "Treatment Authorization Request (TAR) forms",
+   "Other supplemental information beyond the ECM Referral Standards",
+   "Only ECM Referral Standards information may be required to determine eligibility and authorize ECM"
+  ],
+  "scope": "Requests to community partners or ECM Providers to confirm eligibility and authorize ECM",
+  "dates": [],
+  "aliases": [
+   "TAR"
+  ],
+  "sources": [
+   "p99.s12",
+   "p100.s02"
+  ],
+  "tier": "gap",
+  "review_flags": []
+ },
+ {
+  "id": "VIII.referrals.A6",
+  "part": "VIII.referrals",
+  "origin": "Run A item A6",
+  "actor": "MCP",
+  "strength": "may",
+  "type": "pp_requirement",
+  "obligation": "MCPs may collect additional Member information for the purposes of supporting Member outreach and care coordination as long as this is distinct from the eligibility and authorization determination and does not disrupt the timing of the eligibility and authorization determination.",
+  "question": "If the P&P provides for collecting additional Member information beyond the ECM Referral Standards, does it limit that collection to supporting outreach and care coordination, distinct from and not disrupting the timing of the eligibility and authorization determination?",
+  "elements": [
+   "Purpose limited to Member outreach and care coordination",
+   "Distinct from the eligibility and authorization determination",
+   "Does not disrupt timing of the eligibility and authorization determination"
+  ],
+  "scope": "",
+  "dates": [],
+  "aliases": [],
+  "sources": [
+   "p100.s03"
+  ],
+  "tier": "recommended",
+  "review_flags": []
+ },
+ {
+  "id": "VIII.referrals.A7",
+  "part": "VIII.referrals",
+  "origin": "Run A item A7",
+  "actor": "MCP",
+  "strength": "must",
+  "type": "external_reference",
+  "obligation": "The ECM Referral Standards are designed to align with Closed-Loop Referral (CLR); DHCS CLR Implementation Guidance, detailed in an addendum to the PHM Policy Guide updated in May 2025, details MCP requirements for tracking, supporting and monitoring referrals to ECM and Community Supports.",
+  "question": "Does the P&P address tracking, supporting and monitoring referrals to ECM and Community Supports consistent with the DHCS CLR Implementation Guidance (PHM Policy Guide addendum)?",
+  "elements": [
+   "Tracking referrals to ECM and Community Supports",
+   "Supporting referrals to ECM and Community Supports",
+   "Monitoring referrals to ECM and Community Supports"
+  ],
+  "scope": "",
+  "dates": [
+   {
+    "label": "as_of",
+    "value": "updated in May 2025"
+   }
+  ],
+  "aliases": [
+   "Closed-Loop Referral",
+   "CLR",
+   "closed-loop referrals"
+  ],
+  "sources": [
+   "p100.s04",
+   "p100.s05",
+   "p100.s06"
+  ],
+  "tier": "gap",
+  "review_flags": []
+ },
+ {
+  "id": "VIII.referrals.A8",
+  "part": "VIII.referrals",
+  "origin": "Run A item A8",
+  "actor": "MCP",
+  "strength": "expected",
+  "type": "pp_requirement",
+  "obligation": "The primary mechanism for Member identification for ECM should be referrals from the community; DHCS expects MCPs to source the majority of referrals for ECM from the community, i.e., from the MCP's network of providers (inclusive of PCPs and other clinical Providers, ECM and Community Supports Providers) and other community-based referral sources.",
+  "question": "Does the P&P state that community referrals are the primary mechanism for identifying Members for ECM and that the MCP sources the majority of ECM referrals from its provider network and other community-based referral sources?",
+  "elements": [
+   "Community referrals as primary identification mechanism",
+   "Majority of referrals sourced from the community (network providers incl. PCPs, other clinical Providers, ECM and Community Supports Providers, and other community-based referral sources)"
+  ],
+  "scope": "",
+  "dates": [],
+  "aliases": [
+   "community-based referrals"
+  ],
+  "sources": [
+   "p100.s07",
+   "p100.s10"
+  ],
+  "tier": "gap",
+  "review_flags": []
+ },
+ {
+  "id": "VIII.referrals.A9",
+  "part": "VIII.referrals",
+  "origin": "Run A item A9",
+  "actor": "MCP",
+  "strength": "must",
+  "type": "operational",
+  "obligation": "MCPs must inform Members and their families, guardians and caregivers, ECM Providers, Community Supports Providers, other Providers, and CBOs about ECM, the ECM Populations of Focus, and the process to request ECM.",
+  "question": "Does the P&P state that the MCP informs Members and their families, guardians and caregivers, ECM Providers, Community Supports Providers, other Providers, and CBOs about ECM, the ECM Populations of Focus, and the process to request ECM?",
+  "elements": [
+   "Audience: Members and their families, guardians and caregivers",
+   "Audience: ECM Providers",
+   "Audience: Community Supports Providers",
+   "Audience: other Providers",
+   "Audience: CBOs",
+   "Content: ECM",
+   "Content: ECM Populations of Focus",
+   "Content: process to request ECM"
+  ],
+  "scope": "",
+  "dates": [],
+  "aliases": [
+   "community-based organizations"
+  ],
+  "sources": [
+   "p100.s08"
+  ],
+  "tier": "gap",
+  "review_flags": []
+ },
+ {
+  "id": "VIII.referrals.A10",
+  "part": "VIII.referrals",
+  "origin": "Run A item A10",
+  "actor": "MCP",
+  "strength": "must",
+  "type": "pp_requirement",
+  "obligation": "MCPs must consider requests for ECM on behalf of Members from all of the entities described (Members and their families, guardians and caregivers, ECM Providers, Community Supports Providers, other Providers, and CBOs).",
+  "question": "Does the P&P state that the MCP considers requests for ECM on behalf of Members from Members and their families, guardians and caregivers, ECM Providers, Community Supports Providers, other Providers, and CBOs?",
+  "elements": [
+   "Members and their families, guardians and caregivers",
+   "ECM Providers",
+   "Community Supports Providers",
+   "Other Providers",
+   "CBOs"
+  ],
+  "scope": "",
+  "dates": [],
+  "aliases": [
+   "referrals"
+  ],
+  "sources": [
+   "p100.s09"
+  ],
+  "tier": "gap",
+  "review_flags": []
+ },
+ {
+  "id": "VIII.referrals.A11",
+  "part": "VIII.referrals",
+  "origin": "Run A item A11",
+  "actor": "MCP",
+  "strength": "expected",
+  "type": "pp_requirement",
+  "obligation": "Each MCP is expected to maintain and grow a strong process to receive and respond to referral requests, regardless of whether they originate from ECM Providers or from other entities.",
+  "question": "Does the P&P describe the MCP's process to receive and respond to ECM referral requests regardless of whether they originate from ECM Providers or other entities?",
+  "elements": [
+   "Each MCP is expected to maintain and grow a strong process to receive and respond to referral requests, regardless of whether they originate from ECM Providers or from other entities."
+  ],
+  "scope": "",
+  "dates": [],
+  "aliases": [],
+  "sources": [
+   "p100.s11"
+  ],
+  "tier": "gap",
+  "review_flags": []
+ },
+ {
+  "id": "VIII.referrals.A12",
+  "part": "VIII.referrals",
+  "origin": "Run A item A12",
+  "actor": "MCP",
+  "strength": "should",
+  "type": "operational",
+  "obligation": "MCPs should actively monitor sources of referrals for ECM, levels of Member engagement/acceptance of ECM, and improving overall referral and engagement patterns to improve ECM utilization among eligible Members; as part of this monitoring, MCPs should track referral source mix in pursuit of having a majority of ECM referrals originate from community-based sources, rather than from the MCP itself.",
+  "question": "Does the P&P state that the MCP monitors ECM referral sources, Member engagement/acceptance levels and referral and engagement patterns, including tracking referral source mix toward a majority of community-based referrals?",
+  "elements": [
+   "Monitor sources of referrals for ECM",
+   "Monitor levels of Member engagement/acceptance of ECM",
+   "Improve overall referral and engagement patterns",
+   "Track referral source mix in pursuit of a majority of community-based referrals rather than MCP-originated"
+  ],
+  "scope": "",
+  "dates": [],
+  "aliases": [
+   "key performance indicators"
+  ],
+  "sources": [
+   "p100.s14",
+   "p100.s15"
+  ],
+  "tier": "recommended",
+  "review_flags": []
+ },
+ {
+  "id": "VIII.referrals.A13",
+  "part": "VIII.referrals",
+  "origin": "Run A item A13",
+  "actor": "MCP",
+  "strength": "should",
+  "type": "pp_requirement",
+  "obligation": "The MCP should prioritize assignment of the Member to a provider that is already known and trusted by the Member; MCPs should actively assess which Members may have pre-existing relationships with certain ECM Providers and ensure that qualifying Members are assigned to those ECM Providers, independent of what the source of the referral is to ECM.",
+  "question": "Does the P&P state that the MCP assesses Members' pre-existing relationships with ECM Providers and prioritizes assigning Members to a provider already known and trusted by the Member, independent of the referral source?",
+  "elements": [
+   "Actively assess pre-existing Member relationships with ECM Providers",
+   "Prioritize assignment to provider known and trusted by the Member",
+   "Independent of referral source"
+  ],
+  "scope": "",
+  "dates": [],
+  "aliases": [],
+  "sources": [
+   "p100.s16",
+   "p112.s04"
+  ],
+  "tier": "recommended",
+  "review_flags": []
+ },
+ {
+  "id": "VIII.referrals.A14",
+  "part": "VIII.referrals",
+  "origin": "Run A item A14",
+  "actor": "MCP",
+  "strength": "must",
+  "type": "operational",
+  "obligation": "MCPs must have clear instructions for making referrals to ECM on their public-facing webpage(s).",
+  "question": "Does the P&P state that the MCP maintains clear instructions for making referrals to ECM on its public-facing webpage(s)?",
+  "elements": [
+   "MCPs must have clear instructions for making referrals to ECM on their public-facing webpage(s)."
+  ],
+  "scope": "",
+  "dates": [],
+  "aliases": [
+   "website"
+  ],
+  "sources": [
+   "p101.s01"
+  ],
+  "tier": "gap",
+  "review_flags": []
+ },
+ {
+  "id": "VIII.referrals.A15",
+  "part": "VIII.referrals",
+  "origin": "Run A item A15",
+  "actor": "MCP",
+  "strength": "must",
+  "type": "operational",
+  "obligation": "The MCP Evidence of Coverage Member Handbook and public-facing webpage(s) must include up to date Member- and provider-facing information about ECM, how to make a referral to ECM using the ECM Referral Standards, and how to request an assessment for ECM.",
+  "question": "Does the P&P state that the MCP's Evidence of Coverage Member Handbook and public-facing webpage(s) include up to date Member- and provider-facing information about ECM, how to make a referral using the ECM Referral Standards, and how to request an assessment for ECM?",
+  "elements": [
+   "Evidence of Coverage Member Handbook",
+   "Public-facing webpage(s)",
+   "Up to date Member- and provider-facing information about ECM",
+   "How to make a referral to ECM using the ECM Referral Standards",
+   "How to request an assessment for ECM"
+  ],
+  "scope": "",
+  "dates": [],
+  "aliases": [
+   "EOC",
+   "Member Handbook"
+  ],
+  "sources": [
+   "p101.s02"
+  ],
+  "tier": "gap",
+  "review_flags": []
+ },
+ {
+  "id": "VIII.referrals.A16",
+  "part": "VIII.referrals",
+  "origin": "Run A item A16",
+  "actor": "MCP",
+  "strength": "must",
+  "type": "operational",
+  "obligation": "MCPs must ensure that call center staff receive training on ECM and are prepared to either complete an ECM referral or efficiently route callers to MCP staff who can support a caller in completing a referral to ECM.",
+  "question": "Does the P&P state that the MCP trains call center staff on ECM so they can either complete an ECM referral or efficiently route callers to MCP staff who can support completing a referral?",
+  "elements": [
+   "Call center staff training on ECM",
+   "Prepared to complete an ECM referral or route callers to MCP staff who can support completing a referral"
+  ],
+  "scope": "",
+  "dates": [],
+  "aliases": [
+   "member services"
+  ],
+  "sources": [
+   "p101.s03"
+  ],
+  "tier": "gap",
+  "review_flags": []
+ },
+ {
+  "id": "VIII.referrals.A17",
+  "part": "VIII.referrals",
+  "origin": "Run A item A17",
+  "actor": "MCP",
+  "strength": "should",
+  "type": "operational",
+  "obligation": "MCPs are encouraged to work with other MCPs, PATH Collaborative Planning and Implementation (CPI) Facilitators and ECM Providers to improve community knowledge and awareness of ECM and educate key referral sources on pathways to making referrals to ECM using the ECM Referral Standards.",
+  "question": "Does the P&P describe the MCP working with other MCPs, PATH CPI Facilitators and ECM Providers to improve community awareness of ECM and educate key referral sources on making referrals using the ECM Referral Standards?",
+  "elements": [
+   "Work with other MCPs",
+   "Work with PATH CPI Facilitators",
+   "Work with ECM Providers",
+   "Educate key referral sources on referral pathways using the ECM Referral Standards"
+  ],
+  "scope": "",
+  "dates": [],
+  "aliases": [
+   "PATH CPI",
+   "Collaborative Planning and Implementation"
+  ],
+  "sources": [
+   "p101.s04"
+  ],
+  "tier": "recommended",
+  "review_flags": []
+ },
+ {
+  "id": "VIII.auth.A22",
+  "part": "VIII.auth",
+  "origin": "Run A item A22",
+  "actor": "MCP",
+  "strength": "must",
+  "type": "pp_requirement",
+  "obligation": "MCPs must implement streamlined authorization arrangements with the specific ECM Providers in their networks serving the specific Populations of Focus listed in Figure 5, for a subset of ECM Provider types each paired with a specific ECM POF.",
+  "question": "Does the P&P state that the MCP implements ECM streamlined authorization arrangements with each of the ECM Provider types paired with each Population of Focus in DHCS Figure 5?",
+  "elements": [
+   "POF 1 Adults & Children Experiencing Homelessness: Street Medicine Providers; Community Supports Providers of the Housing Trio (Housing Transition Navigation Services, Housing Deposits, Housing Tenancy and Sustaining Services); County-contracted and County-operated Specialty Behavioral Health Providers",
+   "POF 2 Adults & Children At Risk for Avoidable Hospital or ED Utilization: Primary Care Provider practices (including FQHCs, County-operated primary care, and other primary care)",
+   "POF 3 Adults & Children with Serious Mental Health and/or SUD Needs: County-contracted and County-operated Specialty Behavioral Health Providers",
+   "POF 5 Adults Living in the Community and At Risk for LTC Institutionalization: CCT Lead Organizations; Community Supports Providers of Nursing Facility Transition/Diversion to Assisted Living Facilities and Community Transition Services",
+   "POF 6 Adult SNF Residents Transitioning to the Community: CCT Lead Organizations; Community Supports Providers of Nursing Facility Transition/Diversion to Assisted Living Facilities and Community Transition Services",
+   "POF 7 Children & Youth Enrolled in CCS/CCS WCM: CCS Paneled Providers and Local Health Department CCS Programs",
+   "POF 8 Children & Youth Involved in Child Welfare: County-contracted and County-operated Specialty Behavioral Health Providers; High Fidelity Wraparound Providers; Health Care Program for Children in Foster Care Providers; DSS Offices; Foster Family Agencies; Transitional Housing Programs Current and Former Foster Youth; Children's Crisis Residential Programs",
+   "POF 9 Birth Equity: OB/GYN Practices; Midwifery Practices; Entities delivering BIH Program, PEI, Indian Health Program, AIMSS"
+  ],
+  "scope": "ECM Providers in the MCP's network serving the POFs in Figure 5",
+  "dates": [],
+  "aliases": [
+   "presumptive authorization",
+   "ECM presumptive authorization"
+  ],
+  "sources": [
+   "p103.s02",
+   "p105.s05",
+   "p105.s06",
+   "p106.t1.r01",
+   "p106.t1.r02",
+   "p106.t1.r03",
+   "p106.t1.r05",
+   "p106.t1.r06",
+   "p106.t1.r07",
+   "p106.t1.r08",
+   "p106.t1.r09"
+  ],
+  "tier": "gap",
+  "review_flags": []
+ },
+ {
+  "id": "VIII.auth.A23",
+  "part": "VIII.auth",
+  "origin": "Run A item A23",
+  "actor": "MCP",
+  "strength": "change",
+  "type": "pp_requirement",
+  "obligation": "In 2026, DHCS renamed 'presumptive authorization' to 'streamlined authorization'; the underlying streamlined authorization policy requirements did not change.",
+  "question": "Does the P&P use the term 'streamlined authorization' (formerly 'presumptive authorization') for ECM, with unchanged underlying requirements?",
+  "elements": [
+   "In 2026, DHCS renamed 'presumptive authorization' to 'streamlined authorization'; the underlying streamlined authorization policy requirements did not change."
+  ],
+  "scope": "",
+  "dates": [
+   {
+    "label": "renamed",
+    "value": "In 2026"
+   }
+  ],
+  "aliases": [
+   "presumptive authorization"
+  ],
+  "sources": [
+   "p103.s02",
+   "p103.s03",
+   "p103.s04"
+  ],
+  "tier": "gap",
+  "review_flags": []
+ },
+ {
+  "id": "VIII.auth.A24",
+  "part": "VIII.auth",
+  "origin": "Run A item A24",
+  "actor": "MCP",
+  "strength": "scope",
+  "type": "pp_requirement",
+  "obligation": "The streamlined authorization policy does not change existing requirements and authorities for MCPs to do full reviews of Members' ECM eligibility and make authorization decisions, and does not shift the authorization function to ECM Providers.",
+  "question": "Does the P&P state that, under streamlined authorization, the MCP retains responsibility for full reviews of Members' ECM eligibility and for making authorization decisions, without shifting the authorization function to ECM Providers?",
+  "elements": [
+   "MCP continues full reviews of ECM eligibility",
+   "MCP makes authorization decisions",
+   "Authorization function not shifted to ECM Providers"
+  ],
+  "scope": "ECM streamlined authorization",
+  "dates": [],
+  "aliases": [
+   "presumptive authorization"
+  ],
+  "sources": [
+   "p103.s03"
+  ],
+  "tier": "context",
+  "review_flags": []
+ },
+ {
+  "id": "VIII.auth.A25",
+  "part": "VIII.auth",
+  "origin": "Run A item A25",
+  "actor": "MCP",
+  "strength": "must",
+  "type": "pp_requirement",
+  "obligation": "ECM streamlined authorization is an arrangement between an MCP and an ECM Provider in its network that enables that ECM Provider to initiate ECM services for a Member during a 30 calendar day timeframe and be paid by the Member's MCP for ECM services delivered during the 30 days.",
+  "question": "Does the P&P state that under streamlined authorization the network ECM Provider may initiate ECM services for a Member during a 30 calendar day timeframe and be paid by the MCP for ECM services delivered during those 30 days?",
+  "elements": [
+   "ECM Provider may initiate ECM services",
+   "30 calendar day timeframe",
+   "MCP pays for ECM services delivered during the 30 days"
+  ],
+  "scope": "ECM streamlined authorization arrangements",
+  "dates": [
+   {
+    "label": "timeframe",
+    "value": "30 calendar days"
+   }
+  ],
+  "aliases": [
+   "presumptive authorization"
+  ],
+  "sources": [
+   "p103.s05",
+   "p105.s02"
+  ],
+  "tier": "gap",
+  "review_flags": []
+ },
+ {
+  "id": "VIII.streamlined.A26",
+  "part": "VIII.streamlined",
+  "origin": "Run A item A26",
+  "actor": "ECM Provider",
+  "strength": "must",
+  "type": "pp_requirement",
+  "obligation": "During the streamlined authorization period, the ECM Provider must submit the Member's referral information to the MCP for formal authorization to continue to receive reimbursement for services beyond the streamlined authorization timeframe.",
+  "question": "Does the P&P state that ECM Providers under streamlined authorization must submit the Member's referral information to the MCP for formal authorization during the streamlined authorization period in order to be reimbursed beyond that timeframe?",
+  "elements": [
+   "During the streamlined authorization period, the ECM Provider must submit the Member's referral information to the MCP for formal authorization to continue to receive reimbursement for services beyond the streamlined authorization timeframe."
+  ],
+  "scope": "ECM Providers under streamlined authorization",
+  "dates": [
+   {
+    "label": "deadline",
+    "value": "during the streamlined authorization period"
+   }
+  ],
+  "aliases": [
+   "presumptive authorization"
+  ],
+  "sources": [
+   "p105.s03"
+  ],
+  "tier": "gap",
+  "review_flags": []
+ },
+ {
+  "id": "VIII.streamlined.A27",
+  "part": "VIII.streamlined",
+  "origin": "Run A item A27",
+  "actor": "MCP",
+  "strength": "should",
+  "type": "pp_requirement",
+  "obligation": "MCPs should encourage ECM Providers to submit their referral for ECM to MCPs as soon as possible and no later than five working days before the end of the streamlined authorization period (the 30 days), to limit gaps in authorization and reimbursement and ensure MCPs have sufficient time to authorize ECM before the end of the streamlined authorization timeframe.",
+  "question": "Does the P&P state that the MCP encourages ECM Providers under streamlined authorization to submit ECM referrals as soon as possible and no later than five working days before the end of the 30-day streamlined authorization period?",
+  "elements": [
+   "MCPs should encourage ECM Providers to submit their referral for ECM to MCPs as soon as possible and no later than five working days before the end of the streamlined authorization period (the 30 days), to limit gaps in authorization and reimbursement and ensure MCPs have sufficient time to authorize ECM before the end of the streamlined authorization timeframe."
+  ],
+  "scope": "ECM Providers under streamlined authorization",
+  "dates": [
+   {
+    "label": "deadline",
+    "value": "no later than five working days before the end of the streamlined authorization period"
+   }
+  ],
+  "aliases": [
+   "presumptive authorization"
+  ],
+  "sources": [
+   "p105.s04",
+   "p109.s09"
+  ],
+  "tier": "recommended",
+  "review_flags": []
+ },
+ {
+  "id": "VIII.streamlined.A28",
+  "part": "VIII.streamlined",
+  "origin": "Run A item A28",
+  "actor": "MCP",
+  "strength": "scope",
+  "type": "pp_requirement",
+  "obligation": "ECM streamlined authorization applies only to entities that are already contracted ECM Providers with the MCP and does not extend to other entities referring Members to MCPs for ECM.",
+  "question": "Does the P&P limit ECM streamlined authorization to entities already contracted as ECM Providers with the MCP, and not other referring entities?",
+  "elements": [
+   "ECM streamlined authorization applies only to entities that are already contracted ECM Providers with the MCP and does not extend to other entities referring Members to MCPs for ECM."
+  ],
+  "scope": "ECM streamlined authorization",
+  "dates": [],
+  "aliases": [
+   "presumptive authorization"
+  ],
+  "sources": [
+   "p105.s01"
+  ],
+  "tier": "context",
+  "review_flags": []
+ },
+ {
+  "id": "VIII.streamlined.A29",
+  "part": "VIII.streamlined",
+  "origin": "Run A item A29",
+  "actor": "MCP",
+  "strength": "scope",
+  "type": "pp_requirement",
+  "obligation": "To fall under ECM streamlined authorization requirements, ECM Providers must be contracted in network with the Member's assigned MCP to provide ECM for the POF in Column 1 of Figure 5 and meet the provider type requirements in Column 2; MCPs are only required to implement streamlined authorization for an ECM Provider contracted to provide ECM for the specific POFs in Figure 5 (e.g., DHCS policy does not require the MCP to presumptively authorize a Member who meets eligibility only through a different POF).",
+  "question": "Does the P&P state that streamlined authorization requirements apply to ECM Providers contracted in network with the Member's MCP for the specific Figure 5 POF and meeting the paired provider type, and are not required for Members eligible only through a different POF?",
+  "elements": [
+   "Contracted in network with the Member's assigned MCP",
+   "Contracted to provide ECM for the POF in Column 1",
+   "Meets provider type in Column 2",
+   "Not required for Members eligible only through a different POF"
+  ],
+  "scope": "ECM streamlined authorization",
+  "dates": [],
+  "aliases": [
+   "presumptive authorization"
+  ],
+  "sources": [
+   "p105.s07",
+   "p108.s01",
+   "p109.s03"
+  ],
+  "tier": "context",
+  "review_flags": []
+ },
+ {
+  "id": "VIII.streamlined.A30",
+  "part": "VIII.streamlined",
+  "origin": "Run A item A30",
+  "actor": "MCP",
+  "strength": "may",
+  "type": "pp_requirement",
+  "obligation": "The DHCS-required pairings of ECM Providers and POFs for streamlined authorization are minimum requirements and do not limit MCPs from extending streamlined authorization arrangements to more ECM Providers or additional POFs; the MCP and ECM Provider can discuss options for expanding streamlined authorization authority beyond DHCS minimum requirements through agreements.",
+  "question": "If the MCP extends streamlined authorization beyond the DHCS-required pairings, does the P&P describe the additional ECM Providers or POFs covered through agreements with the ECM Provider?",
+  "elements": [
+   "Extend to more ECM Providers",
+   "Extend to additional POFs"
+  ],
+  "scope": "ECM streamlined authorization",
+  "dates": [],
+  "aliases": [
+   "presumptive authorization"
+  ],
+  "sources": [
+   "p109.s01",
+   "p109.s02",
+   "p109.s04"
+  ],
+  "tier": "recommended",
+  "review_flags": []
+ },
+ {
+  "id": "VIII.streamlined.A31",
+  "part": "VIII.streamlined",
+  "origin": "Run A item A31",
+  "actor": "MCP",
+  "strength": "scope",
+  "type": "pp_requirement",
+  "obligation": "Streamlined authorization requirements apply only to the initial ECM authorization for the Member, not subsequent renewals and re-authorizations.",
+  "question": "Does the P&P limit streamlined authorization to the initial ECM authorization, not subsequent renewals and re-authorizations?",
+  "elements": [
+   "Streamlined authorization requirements apply only to the initial ECM authorization for the Member, not subsequent renewals and re-authorizations."
+  ],
+  "scope": "ECM streamlined authorization",
+  "dates": [],
+  "aliases": [
+   "presumptive authorization"
+  ],
+  "sources": [
+   "p109.s05"
+  ],
+  "tier": "context",
+  "review_flags": []
+ },
+ {
+  "id": "VIII.streamlined.A32",
+  "part": "VIII.streamlined",
+  "origin": "Run A item A32",
+  "actor": "MCP",
+  "strength": "scope",
+  "type": "pp_requirement",
+  "obligation": "For Providers contracted to deliver both ECM and Community Supports, eligibility for ECM presumptive (streamlined) authorization does not impact Community Supports authorization processes.",
+  "question": "Does the P&P state that a Provider's eligibility for ECM streamlined authorization does not affect Community Supports authorization processes for Providers contracted for both ECM and Community Supports?",
+  "elements": [
+   "For Providers contracted to deliver both ECM and Community Supports, eligibility for ECM presumptive (streamlined) authorization does not impact Community Supports authorization processes."
+  ],
+  "scope": "Providers contracted to deliver both ECM and Community Supports",
+  "dates": [],
+  "aliases": [
+   "presumptive authorization"
+  ],
+  "sources": [
+   "fn73"
+  ],
+  "tier": "context",
+  "review_flags": []
+ },
+ {
+  "id": "VIII.streamlined.A33",
+  "part": "VIII.streamlined",
+  "origin": "Run A item A33",
+  "actor": "MCP",
+  "strength": "must",
+  "type": "external_reference",
+  "obligation": "For the Adults & Children Transitioning from Incarceration POF, existing DHCS guidance governs authorizations and warm handoffs to support Members receiving pre-release services in the JI POF (Section 13.3.d of the Policy and Operations Guide for Planning and Implementing the CalAIM Justice-Involved Initiative).",
+  "question": "Does the P&P state that ECM authorizations and warm handoffs for Members receiving pre-release services in the Justice-Involved POF follow Section 13.3.d of the CalAIM Justice-Involved Initiative Policy and Operations Guide?",
+  "elements": [
+   "For the Adults & Children Transitioning from Incarceration POF, existing DHCS guidance governs authorizations and warm handoffs to support Members receiving pre-release services in the JI POF (Section 13.3.d of the Policy and Operations Guide for Planning and Implementing the CalAIM Justice-Involved Initiative)."
+  ],
+  "scope": "Individuals Transitioning from Incarceration POF; Members receiving pre-release services",
+  "dates": [],
+  "aliases": [
+   "JI POF",
+   "Justice-Involved",
+   "Individuals Transitioning from Incarceration"
+  ],
+  "sources": [
+   "p106.t1.r04"
+  ],
+  "tier": "gap",
+  "review_flags": []
+ },
+ {
+  "id": "VIII.streamlined.A34",
+  "part": "VIII.streamlined",
+  "origin": "Run A item A34",
+  "actor": "MCP",
+  "strength": "must",
+  "type": "pp_requirement",
+  "obligation": "A Member who receives pre-release services must be presumptively/retroactively authorized to receive ECM services on the day of release or, if MCP enrollment is effectuated after release, on the day of MCP enrollment.",
+  "question": "Does the P&P state that a Member who received pre-release services is presumptively/retroactively authorized for ECM on the day of release or, if MCP enrollment is effectuated after release, on the day of MCP enrollment?",
+  "elements": [
+   "Authorized on the day of release",
+   "If MCP enrollment effectuated after release, authorized on the day of MCP enrollment"
+  ],
+  "scope": "Members who receive pre-release services (Justice-Involved POF)",
+  "dates": [
+   {
+    "label": "effective_from",
+    "value": "on the day of release or, if MCP enrollment is effectuated after release, on the day of MCP enrollment"
+   }
+  ],
+  "aliases": [
+   "presumptive authorization",
+   "retroactive authorization",
+   "JI POF"
+  ],
+  "sources": [
+   "fn74",
+   "p106.t1.r04"
+  ],
+  "tier": "gap",
+  "review_flags": []
+ },
+ {
+  "id": "VIII.auth.A35",
+  "part": "VIII.auth",
+  "origin": "Run A item A35",
+  "actor": "MCP",
+  "strength": "must",
+  "type": "pp_requirement",
+  "obligation": "For all Members authorized to receive ECM by their MCP, the initial authorization period will be 12 months and the reauthorization period will be 6 months.",
+  "question": "Does the P&P state that the initial ECM authorization period is 12 months and the reauthorization period is 6 months?",
+  "elements": [
+   "Initial authorization period: 12 months",
+   "Reauthorization period: 6 months"
+  ],
+  "scope": "",
+  "dates": [
+   {
+    "label": "initial_authorization_period",
+    "value": "12 months"
+   },
+   {
+    "label": "reauthorization_period",
+    "value": "6 months"
+   }
+  ],
+  "aliases": [],
+  "sources": [
+   "p103.s10"
+  ],
+  "tier": "gap",
+  "review_flags": []
+ },
+ {
+  "id": "VIII.auth.A36",
+  "part": "VIII.auth",
+  "origin": "Run A item A36",
+  "actor": "MCP",
+  "strength": "must_not",
+  "type": "pp_requirement",
+  "obligation": "MCPs may not impose additional requirements for authorization of ECM services beyond the Population of Focus eligibility criteria specified by DHCS; for example, MCPs may not withhold an authorization until a care plan has been completed.",
+  "question": "Does the P&P state that the MCP does not impose ECM authorization requirements beyond the DHCS Population of Focus eligibility criteria, including not withholding authorization until a care plan has been completed?",
+  "elements": [
+   "No additional requirements beyond DHCS POF eligibility criteria",
+   "Authorization not withheld until a care plan has been completed"
+  ],
+  "scope": "",
+  "dates": [],
+  "aliases": [],
+  "sources": [
+   "p103.s11",
+   "p103.s12"
+  ],
+  "tier": "gap",
+  "review_flags": []
+ },
+ {
+  "id": "VIII.auth.A37",
+  "part": "VIII.auth",
+  "origin": "Run A item A37",
+  "actor": "MCP",
+  "strength": "must",
+  "type": "pp_requirement",
+  "obligation": "For requests from Providers, other external entities, Members or family, the MCP must ensure that authorization or a decision not to authorize ECM occurs as soon as possible (i.e., within five working days for routine authorizations and within 72 hours for expedited requests), in accordance with Exhibit A, Attachment 5, Provision 3, Timeframes for Medical Authorization and APL 21-011; the ECM Referral Standards and streamlined authorization policy do not change these requirements.",
+  "question": "Does the P&P state that the MCP makes ECM authorization decisions as soon as possible, within five working days for routine authorizations and within 72 hours for expedited requests, per Exhibit A, Attachment 5, Provision 3 and APL 21-011?",
+  "elements": [
+   "Routine authorizations: within five working days",
+   "Expedited requests: within 72 hours"
+  ],
+  "scope": "ECM authorization requests from Providers, other external entities, Members or family",
+  "dates": [
+   {
+    "label": "deadline_routine",
+    "value": "within five working days"
+   },
+   {
+    "label": "deadline_expedited",
+    "value": "within 72 hours"
+   }
+  ],
+  "aliases": [
+   "APL 21-011"
+  ],
+  "sources": [
+   "p103.s07",
+   "p104.s01",
+   "p104.s02",
+   "p104.s03"
+  ],
+  "tier": "gap",
+  "review_flags": []
+ },
+ {
+  "id": "VIII.auth.A38",
+  "part": "VIII.auth",
+  "origin": "Run A item A38",
+  "actor": "MCP",
+  "strength": "scope",
+  "type": "pp_requirement",
+  "obligation": "Requirements for timely processing of ECM authorization requests apply in all cases, including requests for streamlined authorization; requests submitted individually or by batch, machine-readable file formats or alternative submission processes; and requests submitted by Members and their families, ECM Providers, a Community Partner, and other referring entities.",
+  "question": "Does the P&P apply the ECM authorization timeframes to all requests, including streamlined authorization requests, individual or batch submissions, machine-readable or alternative submission processes, and requests from Members and families, ECM Providers, Community Partners and other referring entities?",
+  "elements": [
+   "Requests for streamlined authorization",
+   "Requests submitted individually or by batch",
+   "Machine-readable file formats or alternative submission processes",
+   "Requests from Members and their families",
+   "Requests from ECM Providers",
+   "Requests from a Community Partner and other referring entities"
+  ],
+  "scope": "",
+  "dates": [],
+  "aliases": [
+   "presumptive authorization"
+  ],
+  "sources": [
+   "p104.s04"
+  ],
+  "tier": "context",
+  "review_flags": []
+ },
+ {
+  "id": "VIII.auth.A39",
+  "part": "VIII.auth",
+  "origin": "Run A item A39",
+  "actor": "MCP",
+  "strength": "must",
+  "type": "pp_requirement",
+  "obligation": "If the MCP does not authorize ECM, the MCP must ensure the Member and the requesting individual or entity (as applicable) who requested ECM on a Member's behalf are informed of the Member's right to appeal and the appeals process by way of the Notice of Action (NOA) process as described in Exhibit A, Attachment 13, Provision 8, Attachment 14, and APL 21-011.",
+  "question": "Does the P&P state that when ECM is not authorized, the MCP informs the Member and the requesting individual or entity of the Member's right to appeal and the appeals process through the NOA process per Exhibit A, Attachment 13, Provision 8, Attachment 14, and APL 21-011?",
+  "elements": [
+   "Member informed",
+   "Requesting individual or entity informed (as applicable)",
+   "Right to appeal and appeals process via NOA"
+  ],
+  "scope": "ECM not authorized",
+  "dates": [],
+  "aliases": [
+   "Notice of Action",
+   "NOA"
+  ],
+  "sources": [
+   "p104.s05"
+  ],
+  "tier": "gap",
+  "review_flags": []
+ },
+ {
+  "id": "VIII.auth.A40",
+  "part": "VIII.auth",
+  "origin": "Run A item A40",
+  "actor": "MCP",
+  "strength": "must",
+  "type": "pp_requirement",
+  "obligation": "For Members who were not authorized to receive ECM, the MCP must follow its standard Grievances and Appeals process outlined in Exhibit A, Attachment 14, Member Grievance and Appeal System, and APL 21-011.",
+  "question": "Does the P&P state that the MCP follows its standard Grievances and Appeals process (Exhibit A, Attachment 14 and APL 21-011) for Members not authorized to receive ECM?",
+  "elements": [
+   "For Members who were not authorized to receive ECM, the MCP must follow its standard Grievances and Appeals process outlined in Exhibit A, Attachment 14, Member Grievance and Appeal System, and APL 21-011."
+  ],
+  "scope": "Members not authorized to receive ECM",
+  "dates": [],
+  "aliases": [
+   "Member Grievance and Appeal System"
+  ],
+  "sources": [
+   "p104.s06"
+  ],
+  "tier": "gap",
+  "review_flags": []
+ },
+ {
+  "id": "VIII.auth.A41",
+  "part": "VIII.auth",
+  "origin": "Run A item A41",
+  "actor": "MCP",
+  "strength": "must",
+  "type": "pp_requirement",
+  "obligation": "To inform Members that ECM has been authorized, the MCP must follow its standard notice process outlined in Exhibit A, Attachment 13, Provision 8, and APL 21-011.",
+  "question": "Does the P&P state that the MCP informs Members that ECM has been authorized using its standard notice process per Exhibit A, Attachment 13, Provision 8 and APL 21-011?",
+  "elements": [
+   "To inform Members that ECM has been authorized, the MCP must follow its standard notice process outlined in Exhibit A, Attachment 13, Provision 8, and APL 21-011."
+  ],
+  "scope": "ECM authorized",
+  "dates": [],
+  "aliases": [],
+  "sources": [
+   "p104.s07"
+  ],
+  "tier": "gap",
+  "review_flags": []
+ },
+ {
+  "id": "VIII.streamlined.A42",
+  "part": "VIII.streamlined",
+  "origin": "Run A item A42",
+  "actor": "MCP",
+  "strength": "must",
+  "type": "pp_requirement",
+  "obligation": "MCPs must allow network ECM Providers under streamlined authorization to start billing for ECM services from the date the Member first receives ECM services.",
+  "question": "Does the P&P state that network ECM Providers under streamlined authorization may bill for ECM services from the date the Member first receives ECM services?",
+  "elements": [
+   "MCPs must allow network ECM Providers under streamlined authorization to start billing for ECM services from the date the Member first receives ECM services."
+  ],
+  "scope": "Network ECM Providers under streamlined authorization",
+  "dates": [
+   {
+    "label": "effective_from",
+    "value": "the date the Member first receives ECM services"
+   }
+  ],
+  "aliases": [
+   "presumptive authorization"
+  ],
+  "sources": [
+   "p109.s06"
+  ],
+  "tier": "gap",
+  "review_flags": []
+ },
+ {
+  "id": "VIII.streamlined.A43",
+  "part": "VIII.streamlined",
+  "origin": "Run A item A43",
+  "actor": "MCP",
+  "strength": "must",
+  "type": "pp_requirement",
+  "obligation": "Where the MCP subsequently denies the ECM authorization, the MCP must reimburse the ECM Provider throughout the streamlined authorization timeframe up until the end of the day that the MCP makes an authorization determination and communicates the denial to the ECM Provider; the streamlined authorization timeframe is 30 days or up to the date the MCP makes and communicates the authorization decision, whichever comes sooner; services rendered during the 30-day timeframe remain reimbursable even if the MCP does not ultimately authorize the Member.",
+  "question": "Does the P&P state that if the MCP denies ECM authorization, it reimburses the ECM Provider for services under streamlined authorization through the end of the day the denial is made and communicated (timeframe of 30 days or until the decision is communicated, whichever is sooner)?",
+  "elements": [
+   "Reimburse through end of day denial is made and communicated to the ECM Provider",
+   "Timeframe is 30 days or until decision made and communicated, whichever comes sooner",
+   "Services during the 30-day timeframe remain reimbursable even if not ultimately authorized"
+  ],
+  "scope": "ECM Providers under streamlined authorization",
+  "dates": [
+   {
+    "label": "ends",
+    "value": "30 days or up to the date the MCP makes and communicates the authorization decision, whichever comes sooner"
+   }
+  ],
+  "aliases": [
+   "presumptive authorization"
+  ],
+  "sources": [
+   "p109.s07",
+   "p109.s08",
+   "p109.s10"
+  ],
+  "tier": "gap",
+  "review_flags": []
+ },
+ {
+  "id": "VIII.streamlined.A44",
+  "part": "VIII.streamlined",
+  "origin": "Run A item A44",
+  "actor": "MCP",
+  "strength": "exempt",
+  "type": "pp_requirement",
+  "obligation": "Exception to the streamlined authorization payment requirement: MCPs are not responsible for reimbursing for ECM services for individuals who are not Members of their Managed Care Plan during the time of ECM service delivery.",
+  "question": "Does the P&P state that the MCP is not required to reimburse streamlined authorization ECM services for individuals who were not its Members at the time of service delivery?",
+  "elements": [
+   "Exception to the streamlined authorization payment requirement: MCPs are not responsible for reimbursing for ECM services for individuals who are not Members of their Managed Care Plan during the time of ECM service delivery."
+  ],
+  "scope": "Streamlined authorization reimbursement",
+  "dates": [],
+  "aliases": [
+   "presumptive authorization"
+  ],
+  "sources": [
+   "p109.s12"
+  ],
+  "tier": "context",
+  "review_flags": []
+ },
+ {
+  "id": "VIII.streamlined.A45",
+  "part": "VIII.streamlined",
+  "origin": "Run A item A45",
+  "actor": "MCP",
+  "strength": "exempt",
+  "type": "pp_requirement",
+  "obligation": "Exception to the streamlined authorization payment requirement: MCPs are not responsible for reimbursing for ECM services when the MCP determines that a Member has an existing, open ECM authorization with another ECM Provider.",
+  "question": "Does the P&P state that the MCP is not required to reimburse streamlined authorization ECM services when the Member has an existing, open ECM authorization with another ECM Provider?",
+  "elements": [
+   "Exception to the streamlined authorization payment requirement: MCPs are not responsible for reimbursing for ECM services when the MCP determines that a Member has an existing, open ECM authorization with another ECM Provider."
+  ],
+  "scope": "Streamlined authorization reimbursement",
+  "dates": [],
+  "aliases": [
+   "presumptive authorization"
+  ],
+  "sources": [
+   "p109.s13"
+  ],
+  "tier": "context",
+  "review_flags": []
+ },
+ {
+  "id": "VIII.streamlined.A46",
+  "part": "VIII.streamlined",
+  "origin": "Run A item A46",
+  "actor": "MCP",
+  "strength": "must",
+  "type": "operational",
+  "obligation": "MCPs must make Members' ECM authorization statuses accessible to ECM Providers via their Plan Portal or similar online system by January 1, 2025 to support ECM Providers in accessing a Member's existing ECM authorization information.",
+  "question": "Does the P&P state that the MCP makes Members' ECM authorization statuses accessible to ECM Providers via its Plan Portal or similar online system (by January 1, 2025)?",
+  "elements": [
+   "MCPs must make Members' ECM authorization statuses accessible to ECM Providers via their Plan Portal or similar online system by January 1, 2025 to support ECM Providers in accessing a Member's existing ECM authorization information."
+  ],
+  "scope": "",
+  "dates": [
+   {
+    "label": "deadline",
+    "value": "by January 1, 2025"
+   }
+  ],
+  "aliases": [
+   "provider portal"
+  ],
+  "sources": [
+   "p110.s01"
+  ],
+  "tier": "gap",
+  "review_flags": []
+ },
+ {
+  "id": "VIII.streamlined.A47",
+  "part": "VIII.streamlined",
+  "origin": "Run A item A47",
+  "actor": "MCP",
+  "strength": "may",
+  "type": "operational",
+  "obligation": "As a best practice, an MCP may also provide a direct telephone line to a knowledgeable staff member at the Plan who can look up and verify a Member's ECM authorization status for ECM Providers.",
+  "question": "Does the P&P describe a direct telephone line to knowledgeable MCP staff who can verify a Member's ECM authorization status for ECM Providers?",
+  "elements": [
+   "As a best practice, an MCP may also provide a direct telephone line to a knowledgeable staff member at the Plan who can look up and verify a Member's ECM authorization status for ECM Providers."
+  ],
+  "scope": "",
+  "dates": [],
+  "aliases": [],
+  "sources": [
+   "p110.s02"
+  ],
+  "tier": "recommended",
+  "review_flags": []
+ },
+ {
+  "id": "VIII.streamlined.A48",
+  "part": "VIII.streamlined",
+  "origin": "Run A item A48",
+  "actor": "MCP",
+  "strength": "may",
+  "type": "operational",
+  "obligation": "As another best practice, MCPs can also make ECM enrollment and assigned lead ECM care management information available via Qualified Health Information Organizations (QHIOs).",
+  "question": "Does the P&P describe making ECM enrollment and assigned Lead Care Manager information available via QHIOs?",
+  "elements": [
+   "As another best practice, MCPs can also make ECM enrollment and assigned lead ECM care management information available via Qualified Health Information Organizations (QHIOs)."
+  ],
+  "scope": "",
+  "dates": [],
+  "aliases": [
+   "QHIO",
+   "Qualified Health Information Organization"
+  ],
+  "sources": [
+   "p110.s03"
+  ],
+  "tier": "recommended",
+  "review_flags": []
+ },
+ {
+  "id": "VIII.streamlined.A49",
+  "part": "VIII.streamlined",
+  "origin": "Run A item A49",
+  "actor": "MCP",
+  "strength": "must",
+  "type": "operational",
+  "obligation": "MCPs must train ECM Providers under streamlined authorization arrangements on how to review each Member's existing authorization status for ECM to confirm the Member is not already authorized for ECM with another Provider.",
+  "question": "Does the P&P state that the MCP trains ECM Providers under streamlined authorization on how to review a Member's existing ECM authorization status to confirm the Member is not already authorized with another Provider?",
+  "elements": [
+   "MCPs must train ECM Providers under streamlined authorization arrangements on how to review each Member's existing authorization status for ECM to confirm the Member is not already authorized for ECM with another Provider."
+  ],
+  "scope": "ECM Providers under streamlined authorization arrangements",
+  "dates": [],
+  "aliases": [
+   "presumptive authorization"
+  ],
+  "sources": [
+   "p110.s04"
+  ],
+  "tier": "gap",
+  "review_flags": []
+ },
+ {
+  "id": "VIII.streamlined.A50",
+  "part": "VIII.streamlined",
+  "origin": "Run A item A50",
+  "actor": "MCP",
+  "strength": "must",
+  "type": "operational",
+  "obligation": "MCPs must train ECM Providers on best practices in asking Members about their enrollment in key programs that overlap with ECM and may result in a later authorization denial by the MCP (e.g., 1915(c) waivers, D-SNP enrollment).",
+  "question": "Does the P&P state that the MCP trains ECM Providers on best practices for asking Members about enrollment in programs that overlap with ECM (e.g., 1915(c) waivers, D-SNP enrollment)?",
+  "elements": [
+   "MCPs must train ECM Providers on best practices in asking Members about their enrollment in key programs that overlap with ECM and may result in a later authorization denial by the MCP (e.g., 1915(c) waivers, D-SNP enrollment)."
+  ],
+  "scope": "",
+  "dates": [],
+  "aliases": [
+   "D-SNP",
+   "1915(c) waiver"
+  ],
+  "sources": [
+   "p110.s05"
+  ],
+  "tier": "gap",
+  "review_flags": []
+ },
+ {
+  "id": "VIII.streamlined.A51",
+  "part": "VIII.streamlined",
+  "origin": "Run A item A51",
+  "actor": "ECM Provider",
+  "strength": "should",
+  "type": "pp_requirement",
+  "obligation": "Where the ECM Provider determines that the Member it would like to serve under streamlined authorization has an existing ECM authorization, the ECM Provider should consult with the Member and follow DHCS guidance on Member preference for ECM Provider assignment to work with the MCP and determine whether the Member's ECM Provider should be changed.",
+  "question": "Does the P&P state that when an ECM Provider under streamlined authorization finds the Member has an existing ECM authorization, it consults with the Member and works with the MCP, following Member-preference assignment guidance, to determine whether to change the ECM Provider?",
+  "elements": [
+   "Where the ECM Provider determines that the Member it would like to serve under streamlined authorization has an existing ECM authorization, the ECM Provider should consult with the Member and follow DHCS guidance on Member preference for ECM Provider assignment to work with the MCP and determine whether the Member's ECM Provider should be changed."
+  ],
+  "scope": "ECM Providers under streamlined authorization; Member with existing ECM authorization",
+  "dates": [],
+  "aliases": [
+   "presumptive authorization"
+  ],
+  "sources": [
+   "p110.s06"
+  ],
+  "tier": "recommended",
+  "review_flags": []
+ },
+ {
+  "id": "VIII.streamlined.A52",
+  "part": "VIII.streamlined",
+  "origin": "Run A item A52",
+  "actor": "MCP",
+  "strength": "must_not",
+  "type": "pp_requirement",
+  "obligation": "MCPs may not require ECM Providers under the ECM streamlined authorization policy to seek MCP authorization to conduct and bill for outreach efforts to identify new Members for ECM.",
+  "question": "Does the P&P state that the MCP does not require ECM Providers under streamlined authorization to seek MCP authorization to conduct and bill for outreach to identify new Members for ECM?",
+  "elements": [
+   "MCPs may not require ECM Providers under the ECM streamlined authorization policy to seek MCP authorization to conduct and bill for outreach efforts to identify new Members for ECM."
+  ],
+  "scope": "ECM Providers under streamlined authorization",
+  "dates": [],
+  "aliases": [
+   "presumptive authorization"
+  ],
+  "sources": [
+   "p110.s07"
+  ],
+  "tier": "gap",
+  "review_flags": []
+ },
+ {
+  "id": "IV.0.1",
+  "part": "IV.0",
+  "origin": "extract_rules.py",
+  "actor": "MCP",
+  "strength": "must",
+  "type": "pp_requirement",
+  "obligation": "To be eligible for ECM, a Member must be enrolled in a Medi-Cal Managed Care Plan and meet at least one of the ECM Populations of Focus definitions.",
+  "question": "Does the P&P state that, to be eligible for ECM, a Member must be enrolled in a Medi-Cal Managed Care Plan and meet at least one of the ECM Populations of Focus definitions?",
+  "elements": [
+   "The Member must be enrolled in a Medi-Cal Managed Care Plan to be eligible for ECM.",
+   "The Member must meet at least one of the ECM Populations of Focus definitions to be eligible for ECM."
+  ],
+  "scope": "All ECM Members",
+  "dates": [],
+  "aliases": [
+   "ECM eligibility",
+   "Enhanced Care Management eligibility",
+   "Populations of Focus",
+   "PoF"
+  ],
+  "sources": [
+   "p10.s02"
+  ],
+  "tier": "gap",
+  "review_flags": []
+ },
+ {
+  "id": "IV.0.2",
+  "part": "IV.0",
+  "origin": "extract_rules.py",
+  "actor": "MCP",
+  "strength": "must",
+  "type": "pp_requirement",
+  "obligation": "The MCP must recognize nine ECM Populations of Focus, with the age groups shown in the table: 1a Individuals Experiencing Homelessness: Adults without Dependent Children/Youth Living with Them Experiencing Homelessness (Adults); 1b Individuals Experiencing Homelessness: Homeless Families or Unaccompanied Children/Youth Experiencing Homelessness (Adults and Children & Youth); 2 Individuals At Risk for Avoidable Hospital or ED Utilization (Adults and Children & Youth); 3 Individuals with Serious Mental Health and/or SUD Needs (Adults and Children & Youth); 4 Individuals Transitioning from Incarceration (Adults and Children & Youth); 5 Adults Living in the Community and At Risk for LTC Institutionalization (Adults); 6 Adult Nursing Facility Residents Transitioning to the Community (Adults); 7 Children and Youth Enrolled in CCS or CCS WCM with Additional Needs Beyond the CCS Condition (Children & Youth); 8 Children and Youth Involved in Child Welfare (Children & Youth); 9 Birth Equity Population of Focus (Adults and Children & Youth).",
+  "question": "Does the P&P list the ECM Populations of Focus (1a, 1b, 2, 3, 4, 5, 6, 7, 8 and 9) and the age groups (Adults, Children & Youth) to which each applies?",
+  "elements": [
+   "Population 1a, Individuals Experiencing Homelessness: Adults without Dependent Children/Youth Living with Them Experiencing Homelessness, applies to Adults.",
+   "Population 1b, Individuals Experiencing Homelessness: Homeless Families or Unaccompanied Children/Youth Experiencing Homelessness, applies to Adults and Children & Youth.",
+   "Population 2, Individuals At Risk for Avoidable Hospital or ED Utilization, applies to Adults and Children & Youth.",
+   "Population 3, Individuals with Serious Mental Health and/or SUD Needs, applies to Adults and Children & Youth.",
+   "Population 4, Individuals Transitioning from Incarceration, applies to Adults and Children & Youth.",
+   "Population 5, Adults Living in the Community and At Risk for LTC Institutionalization, applies to Adults.",
+   "Population 6, Adult Nursing Facility Residents Transitioning to the Community, applies to Adults.",
+   "Population 7, Children and Youth Enrolled in CCS or CCS WCM with Additional Needs Beyond the CCS Condition, applies to Children & Youth.",
+   "Population 8, Children and Youth Involved in Child Welfare, applies to Children & Youth.",
+   "Population 9, Birth Equity Population of Focus, applies to Adults and Children & Youth."
+  ],
+  "scope": "ECM Populations of Focus",
+  "dates": [],
+  "aliases": [
+   "Populations of Focus",
+   "PoF",
+   "ECM eligibility criteria",
+   "Birth Equity PoF",
+   "CCS WCM",
+   "Whole Child Model"
+  ],
+  "sources": [
+   "p10.s02",
+   "p10.t1.r01",
+   "p10.t1.r02",
+   "p10.t1.r03",
+   "p10.t1.r04",
+   "p10.t1.r05",
+   "p10.t1.r06",
+   "p10.t1.r07",
+   "p10.t1.r08",
+   "p10.t1.r09",
+   "p10.t1.r10"
+  ],
+  "tier": "gap",
+  "review_flags": []
+ },
+ {
+  "id": "IV.0.3",
+  "part": "IV.0",
+  "origin": "extract_rules.py",
+  "actor": "MCP",
+  "strength": "change",
+  "type": "pp_requirement",
+  "obligation": "Population of Focus 2 is now named \"Individuals At Risk for Avoidable Hospital or ED Utilization\"; it was formerly named \"High Utilizers\". The MCP must use the current name.",
+  "question": "Does the P&P use the name \"Individuals At Risk for Avoidable Hospital or ED Utilization\" rather than the former name \"High Utilizers\"?",
+  "elements": [
+   "The MCP P&P refers to Population of Focus 2 as \"Individuals At Risk for Avoidable Hospital or ED Utilization\" instead of the former name \"High Utilizers\"."
+  ],
+  "scope": "Population of Focus 2",
+  "dates": [],
+  "aliases": [
+   "High Utilizers",
+   "High Utilizer",
+   "Avoidable Hospital or ED Utilization",
+   "At Risk for Avoidable Hospital or ED Utilization"
+  ],
+  "sources": [
+   "p10.t1.r03"
+  ],
+  "tier": "gap",
+  "review_flags": []
+ },
+ {
+  "id": "IV.0.4",
+  "part": "IV.0",
+  "origin": "extract_rules.py",
+  "actor": "MCP",
+  "strength": "scope",
+  "type": "pp_requirement",
+  "obligation": "Medi-Cal recipients with a Share of Cost, excluding long-term care share of cost, are excluded from managed care and are thus not eligible for ECM. This limits the eligibility rule that Members must be enrolled in a Medi-Cal Managed Care Plan.",
+  "question": "Does the P&P state that Medi-Cal recipients with a Share of Cost, excluding long-term care share of cost, are excluded from managed care and are thus not eligible for ECM?",
+  "elements": [
+   "Medi-Cal recipients with a Share of Cost, excluding long-term care share of cost, are excluded from managed care and thus not eligible for ECM."
+  ],
+  "scope": "Medi-Cal recipients with a Share of Cost, excluding long-term care share of cost",
+  "dates": [],
+  "aliases": [
+   "SOC",
+   "Share of Cost",
+   "Medi-Cal Share of Cost"
+  ],
+  "sources": [
+   "fn6"
+  ],
+  "tier": "context",
+  "review_flags": []
+ },
+ {
+  "id": "IV.1.A.1",
+  "part": "IV.1.A",
+  "origin": "extract_rules.py",
+  "actor": "MCP",
+  "strength": "must",
+  "type": "pp_requirement",
+  "obligation": "For Individuals and Families Experiencing Homelessness, applicable from January 2026 and onwards, the MCP must treat as eligible for ECM adults (whether or not they have dependent children/youth living with them) who are experiencing homelessness, defined as meeting one or more of the listed conditions, AND who have at least one complex physical, behavioral, or developmental need, with inability to successfully self-manage, for whom coordination of services would likely result in improved health outcomes and/or decreased utilization of high-cost services.",
+  "question": "Does the P&P state that the MCP must identify and authorize for ECM adults (whether or not they have dependent children/youth living with them) who are experiencing homelessness AND have at least one complex physical, behavioral, or developmental need, with inability to successfully self-manage, for whom coordination of services would likely result in improved health outcomes and/or decreased utilization of high-cost services?",
+  "elements": [
+   "The P&P applies the criteria to adults, whether or not they have dependent children/youth living with them.",
+   "The P&P requires that the adult is experiencing homelessness, defined as meeting one or more of the listed conditions.",
+   "The P&P requires that the adult has at least one complex physical, behavioral, or developmental need, with inability to successfully self-manage, for whom coordination of services would likely result in improved health outcomes and/or decreased utilization of high-cost services."
+  ],
+  "scope": "Adults in the Individuals and Families Experiencing Homelessness Population of Focus",
+  "dates": [
+   "Applicable from January 2026 and onwards"
+  ],
+  "aliases": [
+   "Homeless adults",
+   "Individuals Experiencing Homelessness POF",
+   "Population of Focus 1",
+   "POF 1"
+  ],
+  "sources": [
+   "p12.s03",
+   "p12.s04",
+   "p12.s05",
+   "p12.s06",
+   "p13.s01",
+   "p13.s02"
+  ],
+  "tier": "gap",
+  "review_flags": []
+ },
+ {
+  "id": "IV.1.A.2",
+  "part": "IV.1.A",
+  "origin": "extract_rules.py",
+  "actor": "MCP",
+  "strength": "must",
+  "type": "pp_requirement",
+  "obligation": "The MCP must define adult homelessness for ECM eligibility as meeting one or more of the following conditions: lacking a fixed, regular, and adequate nighttime residence; having a primary residence that is a public or private place not designed for or ordinarily used as a regular sleeping accommodation for human beings, including a car, park, abandoned building, bus or train station, airport, or camping ground; living in a supervised publicly or privately operated shelter designed to provide temporary living arrangements (including hotels and motels paid for by federal, state, or local government programs for low income individuals or by charitable organizations, congregate shelters, and transitional housing); exiting an institution into homelessness (regardless of length of stay in the institution); will imminently lose housing in next 30 days; fleeing domestic violence, dating violence, sexual assault, stalking, and other dangerous, traumatic, or life-threatening conditions relating to such violence. The imminent loss of housing timeframe is 30 days, extended from the 14 days in the HHS 42 CFR § 11302 definition.",
+  "question": "Does the P&P state that adults meet the homelessness criterion if they meet one or more of the listed conditions, including imminent loss of housing in the next 30 days?",
+  "elements": [
+   "The P&P includes lacking a fixed, regular, and adequate nighttime residence as a homelessness condition.",
+   "The P&P includes having a primary residence that is a public or private place not designed for or ordinarily used as a regular sleeping accommodation for human beings, including a car, park, abandoned building, bus or train station, airport, or camping ground.",
+   "The P&P includes living in a supervised publicly or privately operated shelter designed to provide temporary living arrangements (including hotels and motels paid for by federal, state, or local government programs for low income individuals or by charitable organizations, congregate shelters, and transitional housing).",
+   "The P&P includes exiting an institution into homelessness (regardless of length of stay in the institution).",
+   "The P&P includes will imminently lose housing in next 30 days (not 14 days).",
+   "The P&P includes fleeing domestic violence, dating violence, sexual assault, stalking, and other dangerous, traumatic, or life-threatening conditions relating to such violence.",
+   "The P&P states that meeting one or more of these conditions satisfies the homelessness criterion."
+  ],
+  "scope": "Adults in the Individuals and Families Experiencing Homelessness Population of Focus",
+  "dates": [
+   "Applicable from January 2026 and onwards"
+  ],
+  "aliases": [
+   "Definition of homelessness",
+   "HHS 42 CFR 11302 definition of homeless",
+   "imminent loss of housing",
+   "14 days"
+  ],
+  "sources": [
+   "p12.s06",
+   "p12.s07",
+   "p12.s08",
+   "p12.s09",
+   "p12.s10",
+   "p12.s11",
+   "p12.s12",
+   "fn8"
+  ],
+  "tier": "gap",
+  "review_flags": [
+   "month 'january' is not in the cited sentences",
+   "number 2026 is not in the cited sentences"
+  ]
+ },
+ {
+  "id": "IV.1.A.3",
+  "part": "IV.1.A",
+  "origin": "extract_rules.py",
+  "actor": "MCP",
+  "strength": "must",
+  "type": "pp_requirement",
+  "obligation": "The MCP must consider pregnant and postpartum individuals who are homeless as having met the definition of homelessness.",
+  "question": "Does the P&P state that pregnant and postpartum individuals who are homeless are considered to have met the homelessness definition?",
+  "elements": [
+   "The P&P states that pregnant and postpartum individuals who are homeless are considered to have met the homelessness definition."
+  ],
+  "scope": "Pregnant and postpartum individuals who are homeless",
+  "dates": [],
+  "aliases": [
+   "pregnant individuals",
+   "postpartum individuals"
+  ],
+  "sources": [
+   "fn9"
+  ],
+  "tier": "gap",
+  "review_flags": []
+ },
+ {
+  "id": "IV.1.A.4",
+  "part": "IV.1.A",
+  "origin": "extract_rules.py",
+  "actor": "MCP",
+  "strength": "must",
+  "type": "pp_requirement",
+  "obligation": "The MCP must treat Members authorized for Transitional Rent as eligible for the Individuals and Families Experiencing Homelessness ECM Population of Focus (for adults, and for children, youth, and families), as an alternative to meeting the other eligibility criteria.",
+  "question": "Does the P&P state that Members authorized for Transitional Rent qualify for the Individuals and Families Experiencing Homelessness ECM Population of Focus?",
+  "elements": [
+   "The P&P states that adult Members authorized for Transitional Rent qualify for this ECM Population of Focus.",
+   "The P&P states that children, youth, and families who are Members authorized for Transitional Rent qualify for this ECM Population of Focus."
+  ],
+  "scope": "Individuals and Families Experiencing Homelessness Population of Focus",
+  "dates": [],
+  "aliases": [
+   "Transitional Rent authorization",
+   "Community Supports Transitional Rent"
+  ],
+  "sources": [
+   "p13.s03",
+   "p13.s04",
+   "p14.s06",
+   "p14.s07"
+  ],
+  "tier": "gap",
+  "review_flags": []
+ },
+ {
+  "id": "IV.1.A.5",
+  "part": "IV.1.A",
+  "origin": "extract_rules.py",
+  "actor": "MCP",
+  "strength": "must",
+  "type": "pp_requirement",
+  "obligation": "Since July 2023 (in effect July 1, 2023, and onwards), the MCP must treat as eligible for ECM children, youth, and families with members under 21 years of age who either are experiencing homelessness as defined above in (a) under the modified HHS 42 CFR Section 11302 \"Homeless\" definition, OR meet the Clause (2) conditions (sharing housing, motels/hotels/trailer parks/camping grounds, emergency or transitional shelters, or abandoned in hospitals), modified from the 45 CFR 11434a McKinney-Vento definition of \"at risk of homelessness\".",
+  "question": "Does the P&P state that children, youth, and families with members under 21 years of age are eligible for ECM if they are experiencing homelessness as defined for adults or meet the modified McKinney-Vento Clause (2) conditions?",
+  "elements": [
+   "The P&P applies the criteria to children, youth, and families with members under 21 years of age.",
+   "The P&P states that those who are experiencing homelessness as defined in (a) under the modified HHS 42 CFR Section 11302 \"Homeless\" definition are eligible.",
+   "The P&P states that those who meet the Clause (2) conditions modified from the 45 CFR 11434a McKinney-Vento definition of \"at risk of homelessness\" are eligible.",
+   "The P&P states that children and youth are included in the Population of Focus eligibility criteria as of July 2023 (in effect July 1, 2023, and onwards)."
+  ],
+  "scope": "Children, youth, and families with members under 21 years of age in the Individuals and Families Experiencing Homelessness Population of Focus",
+  "dates": [
+   "July 1, 2023, and onwards"
+  ],
+  "aliases": [
+   "Homeless Families or Unaccompanied Children/Youth Experiencing Homelessness",
+   "unaccompanied children and youth",
+   "at risk of homelessness",
+   "McKinney-Vento"
+  ],
+  "sources": [
+   "p12.s02",
+   "p13.s07",
+   "p14.s01",
+   "p14.s02",
+   "p14.s03",
+   "p14.s04",
+   "p14.s05",
+   "p14.s06"
+  ],
+  "tier": "gap",
+  "review_flags": [
+   "number 2 is not in the cited sentences"
+  ]
+ },
+ {
+  "id": "IV.1.A.6",
+  "part": "IV.1.A",
+  "origin": "extract_rules.py",
+  "actor": "MCP",
+  "strength": "must",
+  "type": "pp_requirement",
+  "obligation": "For children, youth, and families with members under 21 years of age, the MCP must recognize as meeting the Clause (2) criterion: sharing the housing of other persons (i.e., couch surfing) due to loss of housing, economic hardship, or a similar reason; living in motels, hotels, trailer parks, or camping grounds due to the lack of alternative adequate accommodations; living in emergency or transitional shelters; or abandoned in hospitals (in hospital without a safe place to be discharged to), as modified from the 45 CFR 11434a McKinney-Vento Homeless Assistance Act definition of \"at risk of homelessness\".",
+  "question": "Does the P&P state that children, youth, and families with members under 21 meet the Clause (2) criterion if they are couch surfing, living in motels, hotels, trailer parks or camping grounds, living in emergency or transitional shelters, or abandoned in hospitals?",
+  "elements": [
+   "The P&P includes sharing the housing of other persons (i.e., couch surfing) due to loss of housing, economic hardship, or a similar reason.",
+   "The P&P includes living in motels, hotels, trailer parks, or camping grounds due to the lack of alternative adequate accommodations.",
+   "The P&P includes living in emergency or transitional shelters.",
+   "The P&P includes abandoned in hospitals (in hospital without a safe place to be discharged to)."
+  ],
+  "scope": "Children, youth, and families with members under 21 years of age",
+  "dates": [
+   "July 1, 2023, and onwards"
+  ],
+  "aliases": [
+   "couch surfing",
+   "at risk of homelessness",
+   "McKinney-Vento Clause (2)",
+   "abandoned in hospital"
+  ],
+  "sources": [
+   "p14.s05"
+  ],
+  "tier": "gap",
+  "review_flags": [
+   "month 'july' is not in the cited sentences",
+   "number 1 is not in the cited sentences",
+   "number 2 is not in the cited sentences",
+   "number 2023 is not in the cited sentences",
+   "'21 year' is not in the cited sentences",
+   "number 21 is not in the cited sentences"
+  ]
+ },
+ {
+  "id": "IV.1.A.7",
+  "part": "IV.1.A",
+  "origin": "extract_rules.py",
+  "actor": "MCP",
+  "strength": "exempt",
+  "type": "pp_requirement",
+  "obligation": "Children, youth, and families do not need to meet the additional \"complex physical, behavioral, or developmental need\" criterion that applies to adults; the MCP must not require it of them (limits the adult eligibility rule).",
+  "question": "Does the P&P state that children, youth, and families do not need to meet the complex physical, behavioral, or developmental need criterion required of adults?",
+  "elements": [
+   "The P&P states that children, youth, and families with members under 21 are not required to meet the complex physical, behavioral, or developmental need criterion that applies to adults."
+  ],
+  "scope": "Children, youth, and families with members under 21 years of age (exception to the adult complex-need criterion)",
+  "dates": [
+   "July 1, 2023, and onwards"
+  ],
+  "aliases": [
+   "complex need criteria",
+   "complex physical, behavioral, or developmental need"
+  ],
+  "sources": [
+   "p14.s09",
+   "p14.s10"
+  ],
+  "tier": "context",
+  "review_flags": [
+   "month 'july' is not in the cited sentences",
+   "number 1 is not in the cited sentences",
+   "number 2023 is not in the cited sentences",
+   "'21 year' is not in the cited sentences",
+   "number 21 is not in the cited sentences"
+  ]
+ },
+ {
+  "id": "IV.1.A.8",
+  "part": "IV.1.A",
+  "origin": "extract_rules.py",
+  "actor": "MCP",
+  "strength": "must_not",
+  "type": "pp_requirement",
+  "obligation": "No further criteria are required to be met to qualify for this ECM Population of Focus, and MCPs may not impose additional eligibility requirements for authorization of ECM.",
+  "question": "Does the P&P state that the MCP may not impose additional eligibility requirements for authorization of ECM beyond the Individuals and Families Experiencing Homelessness Population of Focus criteria?",
+  "elements": [
+   "The P&P states that no further criteria are required to qualify for this Population of Focus.",
+   "The P&P states that the MCP may not impose additional eligibility requirements for authorization of ECM."
+  ],
+  "scope": "Individuals and Families Experiencing Homelessness Population of Focus (adults, and children, youth, and families)",
+  "dates": [],
+  "aliases": [
+   "additional eligibility requirements",
+   "extra criteria"
+  ],
+  "sources": [
+   "p13.s05",
+   "p13.s06",
+   "p15.s01",
+   "p15.s02"
+  ],
+  "tier": "gap",
+  "review_flags": []
+ },
+ {
+  "id": "IV.1.A.9",
+  "part": "IV.1.A",
+  "origin": "extract_rules.py",
+  "actor": "MCP",
+  "strength": "must",
+  "type": "external_reference",
+  "obligation": "MCPs and Local Educational Agencies (LEAs) must enter into memoranda of understanding (MOUs), a requirement under the upcoming Medi-Cal Managed Care contract procurement going live in January 2024.",
+  "question": "Does the P&P state that the MCP must enter into an MOU with Local Educational Agencies (LEAs) as required by the Medi-Cal Managed Care contract?",
+  "elements": [
+   "The P&P states that the MCP must enter into a memorandum of understanding (MOU) with Local Educational Agencies (LEAs)."
+  ],
+  "scope": "MCPs and Local Educational Agencies",
+  "dates": [
+   "January 2024"
+  ],
+  "aliases": [
+   "MOU with LEAs",
+   "CDE partnership",
+   "California Department of Education",
+   "Local Educational Agency MOU"
+  ],
+  "sources": [
+   "p13.s11"
+  ],
+  "tier": "gap",
+  "review_flags": []
+ },
+ {
+  "id": "IV.1.C.cs.1",
+  "part": "IV.1.C.cs",
+  "origin": "extract_rules.py",
+  "actor": "MCP",
+  "strength": "should",
+  "type": "pp_requirement",
+  "obligation": "MCPs are strongly encouraged to offer the housing-related Community Supports to Members who enroll in ECM under the Individuals and Families Experiencing Homelessness Population of Focus.",
+  "question": "Does the P&P state that the MCP is strongly encouraged to offer housing-related Community Supports to Members enrolled in ECM under the Homelessness Population of Focus?",
+  "elements": [
+   "The MCP is strongly encouraged to offer the housing-related Community Supports to Members who enroll in ECM under the Individuals and Families Experiencing Homelessness Population of Focus."
+  ],
+  "scope": "Members enrolled in ECM under the Individuals and Families Experiencing Homelessness Population of Focus",
+  "dates": [],
+  "aliases": [
+   "housing Community Supports",
+   "housing-related Community Supports",
+   "Housing Trio"
+  ],
+  "sources": [
+   "p17.s08"
+  ],
+  "tier": "recommended",
+  "review_flags": []
+ },
+ {
+  "id": "IV.1.C.cs.2",
+  "part": "IV.1.C.cs",
+  "origin": "extract_rules.py",
+  "actor": "MCP",
+  "strength": "must",
+  "type": "pp_requirement",
+  "obligation": "When the MCP authorizes a Member for Transitional Rent, it must also authorize the Member for ECM.",
+  "question": "Does the P&P state that when the MCP authorizes a Member for Transitional Rent, it must also authorize the Member for ECM?",
+  "elements": [
+   "When the MCP authorizes a Member for Transitional Rent, the MCP also authorizes the Member for ECM."
+  ],
+  "scope": "Members authorized for Transitional Rent",
+  "dates": [],
+  "aliases": [
+   "automatic ECM authorization",
+   "Transitional Rent"
+  ],
+  "sources": [
+   "p18.s02",
+   "fn17"
+  ],
+  "tier": "gap",
+  "review_flags": []
+ },
+ {
+  "id": "IV.1.C.cs.3",
+  "part": "IV.1.C.cs",
+  "origin": "extract_rules.py",
+  "actor": "MCP",
+  "strength": "must",
+  "type": "pp_requirement",
+  "obligation": "The MCP is required to ensure that the ECM Provider conducts weekly in-person outreach visits to the Member (in the context of Members authorized for Transitional Rent).",
+  "question": "Does the P&P state that the MCP must ensure the ECM Provider conducts weekly in-person outreach visits to the Member?",
+  "elements": [
+   "The MCP ensures that the ECM Provider conducts outreach visits to the Member.",
+   "The outreach visits are conducted weekly.",
+   "The outreach visits are conducted in person."
+  ],
+  "scope": "Members authorized for Transitional Rent, per the context of p18.s02 and fn17",
+  "dates": [],
+  "aliases": [
+   "ECM Provider outreach",
+   "weekly outreach"
+  ],
+  "sources": [
+   "p18.s03",
+   "fn17"
+  ],
+  "tier": "gap",
+  "review_flags": []
+ },
+ {
+  "id": "IV.1.C.oe.1",
+  "part": "IV.1.C.oe",
+  "origin": "extract_rules.py",
+  "actor": "ECM Lead Care Manager",
+  "strength": "must",
+  "type": "pp_requirement",
+  "obligation": "ECM requires every ECM Lead Care Manager, including those serving Members experiencing homelessness, to engage with the Member in the community or at Provider locations.",
+  "question": "Does the P&P state that ECM Lead Care Managers must engage with the Member in the community or at Provider locations?",
+  "elements": [
+   "ECM Lead Care Managers engage with the Member in the community or at Provider locations."
+  ],
+  "scope": "All ECM Lead Care Managers, including for the Population of Focus of individuals and families experiencing homelessness",
+  "dates": [],
+  "aliases": [
+   "in-person engagement",
+   "community-based engagement",
+   "Lead Care Manager outreach"
+  ],
+  "sources": [
+   "p16.s01"
+  ],
+  "tier": "gap",
+  "review_flags": []
+ },
+ {
+  "id": "IV.1.C.oe.2",
+  "part": "IV.1.C.oe",
+  "origin": "extract_rules.py",
+  "actor": "MCP",
+  "strength": "should",
+  "type": "pp_requirement",
+  "obligation": "MCPs are strongly encouraged to conduct outreach for eligible ECM Members within family homeless shelters.",
+  "question": "Does the P&P state that the MCP is strongly encouraged to conduct outreach for eligible ECM Members within family homeless shelters?",
+  "elements": [
+   "The MCP conducts outreach for eligible ECM Members within family homeless shelters."
+  ],
+  "scope": "Eligible ECM Members who are families experiencing homelessness",
+  "dates": [],
+  "aliases": [
+   "family shelters",
+   "homeless shelter outreach"
+  ],
+  "sources": [
+   "p16.s05"
+  ],
+  "tier": "recommended",
+  "review_flags": []
+ },
+ {
+  "id": "IV.1.C.oe.3",
+  "part": "IV.1.C.oe",
+  "origin": "extract_rules.py",
+  "actor": "MCP",
+  "strength": "should",
+  "type": "pp_requirement",
+  "obligation": "MCPs are strongly encouraged to coordinate with homeless outreach teams and other entities where families are known to be experiencing or at risk of homelessness. Examples of such entities may include local housing and homelessness programs serving families or pregnant or postpartum people, Head Start, schools, local WIC agencies, diaper banks, food banks, county First 5s, and CBOs supporting pregnant and postpartum people or families experiencing intimate partner violence.",
+  "question": "Does the P&P state that the MCP is strongly encouraged to coordinate with homeless outreach teams and other entities where families are known to be experiencing or at risk of homelessness?",
+  "elements": [
+   "The MCP coordinates with homeless outreach teams.",
+   "The MCP coordinates with other entities where families are known to be experiencing or at risk of homelessness."
+  ],
+  "scope": "Families experiencing or at risk of homelessness",
+  "dates": [],
+  "aliases": [
+   "coordination with outreach teams",
+   "community partners for family homelessness"
+  ],
+  "sources": [
+   "p16.s05",
+   "p16.s06"
+  ],
+  "tier": "recommended",
+  "review_flags": []
+ },
+ {
+  "id": "IV.1.C.pc.1",
+  "part": "IV.1.C.pc",
+  "origin": "extract_rules.py",
+  "actor": "MCP",
+  "strength": "must",
+  "type": "pp_requirement",
+  "obligation": "MCPs must contract with ECM Providers specializing in each of the specific Populations of Focus, who have an existing footprint in the communities they serve.",
+  "question": "Does the P&P state that the MCP must contract with ECM Providers specializing in each of the specific Populations of Focus who have an existing footprint in the communities they serve?",
+  "elements": [
+   "MCP contracts with ECM Providers specializing in each of the specific Populations of Focus",
+   "The contracted ECM Providers have an existing footprint in the communities they serve"
+  ],
+  "scope": "Populations of Focus, including Individuals and Families Experiencing Homelessness",
+  "dates": [],
+  "aliases": [
+   "ECM Provider network",
+   "provider contracting",
+   "Enhanced Care Management providers",
+   "POF"
+  ],
+  "sources": [
+   "p18.s08"
+  ],
+  "tier": "gap",
+  "review_flags": []
+ },
+ {
+  "id": "IV.1.C.pc.2",
+  "part": "IV.1.C.pc",
+  "origin": "extract_rules.py",
+  "actor": "MCP",
+  "strength": "should",
+  "type": "pp_requirement",
+  "obligation": "MCPs are encouraged to contract with street medicine providers and other organizations specializing in serving individuals experiencing homelessness to serve as ECM Providers, provided they meet all other ECM Provider requirements.",
+  "question": "Does the P&P state that the MCP is encouraged to contract with street medicine providers and other organizations specializing in serving individuals experiencing homelessness to serve as ECM Providers, provided they meet all other ECM Provider requirements?",
+  "elements": [
+   "MCP is encouraged to contract with street medicine providers and other organizations specializing in serving individuals experiencing homelessness as ECM Providers",
+   "Such providers must meet all other ECM Provider requirements"
+  ],
+  "scope": "Individuals and Families Experiencing Homelessness Population of Focus",
+  "dates": [],
+  "aliases": [
+   "street medicine",
+   "homeless service providers"
+  ],
+  "sources": [
+   "p18.s09"
+  ],
+  "tier": "recommended",
+  "review_flags": []
+ },
+ {
+  "id": "IV.1.C.pc.3",
+  "part": "IV.1.C.pc",
+  "origin": "extract_rules.py",
+  "actor": "MCP",
+  "strength": "should",
+  "type": "pp_requirement",
+  "obligation": "MCPs are also encouraged to contract with housing providers that meet the needs of individuals from pregnancy through 12 months postpartum, including with family shelters, to ensure the individual has a safe place to live during pregnancy and through 12 months postpartum.",
+  "question": "Does the P&P state that the MCP is encouraged to contract with housing providers, including family shelters, that meet the needs of individuals from pregnancy through 12 months postpartum to ensure a safe place to live?",
+  "elements": [
+   "MCP is encouraged to contract with housing providers, including family shelters, that meet the needs of individuals from pregnancy through 12 months postpartum",
+   "Purpose is to ensure the individual has a safe place to live during pregnancy and through 12 months postpartum"
+  ],
+  "scope": "Individuals from pregnancy through 12 months postpartum experiencing homelessness",
+  "dates": [],
+  "aliases": [
+   "family shelters",
+   "postpartum housing",
+   "housing providers"
+  ],
+  "sources": [
+   "p18.s10"
+  ],
+  "tier": "recommended",
+  "review_flags": []
+ },
+ {
+  "id": "IV.1.C.pc.4",
+  "part": "IV.1.C.pc",
+  "origin": "extract_rules.py",
+  "actor": "MCP",
+  "strength": "should",
+  "type": "pp_requirement",
+  "obligation": "For homeless families, MCPs are strongly encouraged to work with ECM Providers to serve the family unit together through one ECM team, whenever possible and appropriate.",
+  "question": "Does the P&P state that, for homeless families, the MCP is strongly encouraged to work with ECM Providers to serve the family unit together through one ECM team whenever possible and appropriate?",
+  "elements": [
+   "MCP is strongly encouraged to work with ECM Providers to serve homeless families as a family unit through one ECM team, whenever possible and appropriate"
+  ],
+  "scope": "Homeless families",
+  "dates": [],
+  "aliases": [
+   "family unit",
+   "family ECM team",
+   "one ECM team"
+  ],
+  "sources": [
+   "p18.s13"
+  ],
+  "tier": "recommended",
+  "review_flags": []
+ },
+ {
+  "id": "IV.1.C.pc.5",
+  "part": "IV.1.C.pc",
+  "origin": "extract_rules.py",
+  "actor": "MCP",
+  "strength": "may",
+  "type": "pp_requirement",
+  "obligation": "MCPs may develop specific payment models (e.g., bundled rates) to reimburse ECM Providers for ECM delivered to a family.",
+  "question": "Does the P&P state that the MCP may develop specific payment models (e.g., bundled rates) to reimburse ECM Providers for ECM delivered to a family?",
+  "elements": [
+   "MCP may develop specific payment models, such as bundled rates, to reimburse ECM Providers for ECM delivered to a family"
+  ],
+  "scope": "ECM delivered to a family",
+  "dates": [],
+  "aliases": [
+   "bundled rates",
+   "family payment model",
+   "payment methodology"
+  ],
+  "sources": [
+   "p19.s01"
+  ],
+  "tier": "recommended",
+  "review_flags": []
+ },
+ {
+  "id": "IV.1.C.svc.1",
+  "part": "IV.1.C.svc",
+  "origin": "extract_rules.py",
+  "actor": "MCP and ECM Providers",
+  "strength": "should",
+  "type": "pp_requirement",
+  "obligation": "For the Individuals and Families Experiencing Homelessness Population of Focus, ECM should include addressing barriers to housing stability by connecting Members and their families to housing, health and social support resources.",
+  "question": "Does the P&P state that, for the Individuals and Families Experiencing Homelessness Population of Focus, ECM should include addressing barriers to housing stability by connecting Members and their families to housing, health and social support resources?",
+  "elements": [
+   "For the Individuals and Families Experiencing Homelessness Population of Focus, ECM should include addressing barriers to housing stability by connecting Members and their families to housing, health and social support resources."
+  ],
+  "scope": "Individuals and Families Experiencing Homelessness Population of Focus",
+  "dates": [],
+  "aliases": [
+   "housing stability",
+   "POF 1",
+   "homeless",
+   "housing navigation"
+  ],
+  "sources": [
+   "p17.s01"
+  ],
+  "tier": "recommended",
+  "review_flags": []
+ },
+ {
+  "id": "IV.1.C.svc.2",
+  "part": "IV.1.C.svc",
+  "origin": "extract_rules.py",
+  "actor": "MCP and ECM Providers",
+  "strength": "should",
+  "type": "operational",
+  "obligation": "Examples of applicable services to be included in ECM for the Individuals and Families Experiencing Homelessness Population of Focus include (but are not limited to): facilitating access to housing-related Community Supports to identify housing and preparing individuals to secure and/or maintain stable housing, including housing that meets the unique needs of pregnant and postpartum individuals and families; maintaining regular contact with Members to ensure there are not gaps in activities designed to address health and social service needs, and swiftly addressing any gaps to ensure progress toward regaining health and function; coordinating and collaborating with various health and social services providers, including Regional Centers and county First 5s, including sharing data (as appropriate) to facilitate better-coordinated whole-person care; supporting Member treatment adherence, including scheduling appointments, appointment reminders, coordinating transportation, ensuring connection to public benefits, identifying barriers to adherence and accompanying Members to appointments, as needed; and utilizing best practices such as Housing First, Harm Reduction, Progressive Engagement, Motivational Interviewing, and Trauma Informed Care.",
+  "question": "Does the P&P state that ECM for the Individuals and Families Experiencing Homelessness Population of Focus includes services such as facilitating access to housing-related Community Supports, maintaining regular contact with Members, coordinating with health and social services providers, supporting treatment adherence, and utilizing best practices such as Housing First, Harm Reduction, Progressive Engagement, Motivational Interviewing, and Trauma Informed Care?",
+  "elements": [
+   "ECM includes facilitating access to housing-related Community Supports to identify housing and preparing individuals to secure and/or maintain stable housing, including housing that meets the unique needs of pregnant and postpartum individuals and families.",
+   "ECM includes maintaining regular contact with Members to ensure there are not gaps in the activities designed to address an individual's health and social service needs, and swiftly addressing any gaps to ensure progress toward regaining health and function.",
+   "ECM includes coordinating and collaborating with various health and social services providers, including Regional Centers and county First 5s, including sharing data (as appropriate) to facilitate better-coordinated whole-person care.",
+   "ECM includes supporting Member treatment adherence, including scheduling appointments, appointment reminders, coordinating transportation, ensuring connection to public benefits, identifying barriers to adherence and accompanying Members to appointments, as needed.",
+   "ECM includes utilizing best practices such as Housing First, Harm Reduction, Progressive Engagement, Motivational Interviewing, and Trauma Informed Care."
+  ],
+  "scope": "Individuals and Families Experiencing Homelessness Population of Focus; the list of services is illustrative and not limited to these examples",
+  "dates": [],
+  "aliases": [
+   "housing-related Community Supports",
+   "treatment adherence",
+   "Trauma-Informed Care",
+   "care coordination",
+   "POF 1"
+  ],
+  "sources": [
+   "p17.s02",
+   "p17.s03",
+   "p17.s04",
+   "p17.s05",
+   "p17.s06",
+   "p17.s07"
+  ],
+  "tier": "recommended",
+  "review_flags": []
+ },
+ {
+  "id": "IV.3.C.pc.1",
+  "part": "IV.3.C.pc",
+  "origin": "extract_rules.py",
+  "actor": "MCP",
+  "strength": "must",
+  "type": "pp_requirement",
+  "obligation": "MCPs must contract with ECM Providers specializing in each of the specific Populations of Focus, who have an existing footprint in the communities they serve.",
+  "question": "Does the P&P state that the MCP must contract with ECM Providers specializing in each of the specific Populations of Focus who have an existing footprint in the communities they serve?",
+  "elements": [
+   "MCP contracts with ECM Providers specializing in each specific Population of Focus",
+   "The ECM Providers have an existing footprint in the communities they serve"
+  ],
+  "scope": "All Populations of Focus, including Individuals with Serious Mental Health and/or SUD Needs",
+  "dates": [],
+  "aliases": [
+   "ECM provider contracting",
+   "Enhanced Care Management provider network"
+  ],
+  "sources": [
+   "p30.s06"
+  ],
+  "tier": "gap",
+  "review_flags": []
+ },
+ {
+  "id": "IV.3.C.pc.2",
+  "part": "IV.3.C.pc",
+  "origin": "extract_rules.py",
+  "actor": "MCP",
+  "strength": "should",
+  "type": "operational",
+  "obligation": "MCPs should coordinate with county behavioral health agencies and providers to ensure continuity of care and non-duplication of care management services with ECM, because Members in this Population of Focus are likely also receiving SMHS through county MHPs and/or SUD services through DMC-ODS or DMC programs.",
+  "question": "Does the P&P state that the MCP coordinates with county behavioral health agencies and providers to ensure continuity of care and non-duplication of care management services with ECM?",
+  "elements": [
+   "MCP coordinates with county behavioral health agencies and providers",
+   "Coordination is to ensure continuity of care",
+   "Coordination is to ensure non-duplication of care management services with ECM"
+  ],
+  "scope": "Individuals with Serious Mental Health and/or SUD Needs Population of Focus",
+  "dates": [],
+  "aliases": [
+   "county MHP",
+   "SMHS",
+   "Specialty Mental Health Services",
+   "DMC-ODS",
+   "Drug Medi-Cal Organized Delivery System",
+   "DMC",
+   "behavioral health coordination"
+  ],
+  "sources": [
+   "p30.s07",
+   "p30.s08"
+  ],
+  "tier": "recommended",
+  "review_flags": []
+ },
+ {
+  "id": "IV.3.C.pc.3",
+  "part": "IV.3.C.pc",
+  "origin": "extract_rules.py",
+  "actor": "MCP",
+  "strength": "must",
+  "type": "pp_requirement",
+  "obligation": "Per the DHCS MCP contract, MCPs must prioritize contracting with county behavioral health agencies or their subcontracted providers to serve as ECM Providers, provided they agree and are able to coordinate all services needed by the Member, not just behavioral health services, and unless the Member (or their parent, guardian, or caretaker) desires a different ECM Provider.",
+  "question": "Does the P&P state that the MCP must prioritize contracting with county behavioral health agencies or their subcontracted providers to serve as ECM Providers, provided they agree and are able to coordinate all services needed by the Member (not just behavioral health services), and unless the Member (or parent, guardian, or caretaker) desires a different ECM Provider?",
+  "elements": [
+   "MCP prioritizes contracting with county behavioral health agencies or their subcontracted providers as ECM Providers",
+   "Priority applies provided they agree and are able to coordinate all services needed by the Member, not just behavioral health services",
+   "Priority does not apply where the Member (or their parent, guardian, or caretaker) desires a different ECM Provider"
+  ],
+  "scope": "Individuals with Serious Mental Health and/or SUD Needs Population of Focus",
+  "dates": [],
+  "aliases": [
+   "county behavioral health ECM Provider",
+   "prioritize county BH agencies as ECM Providers"
+  ],
+  "sources": [
+   "p30.s09"
+  ],
+  "tier": "gap",
+  "review_flags": []
+ },
+ {
+  "id": "IV.3.C.pc.4",
+  "part": "IV.3.C.pc",
+  "origin": "extract_rules.py",
+  "actor": "MCP",
+  "strength": "should",
+  "type": "pp_requirement",
+  "obligation": "When MCPs are not able to contract with the county behavioral health agency or its subcontracted provider as the ECM Provider, the ECM Provider for a Member in this population should have experience and expertise working with individuals with serious mental health needs and SUD, as well as the ability to adequately coordinate services across multiple delivery systems.",
+  "question": "Does the P&P state that, when the MCP cannot contract with the county behavioral health agency or its subcontracted provider, the ECM Provider for a Member in this population should have experience and expertise working with individuals with serious mental health needs and SUD and the ability to adequately coordinate services across multiple delivery systems?",
+  "elements": [
+   "ECM Provider has experience and expertise working with individuals with serious mental health needs and SUD",
+   "ECM Provider has the ability to adequately coordinate services across multiple delivery systems",
+   "Applies when the MCP is unable to contract with the county behavioral health agency or its subcontracted provider"
+  ],
+  "scope": "Individuals with Serious Mental Health and/or SUD Needs Population of Focus, when county behavioral health agency or its subcontractor is not contracted as ECM Provider",
+  "dates": [],
+  "aliases": [
+   "alternative ECM Provider",
+   "non-county ECM Provider"
+  ],
+  "sources": [
+   "p30.s12"
+  ],
+  "tier": "recommended",
+  "review_flags": []
+ },
+ {
+  "id": "IV.3.C.pc.5",
+  "part": "IV.3.C.pc",
+  "origin": "extract_rules.py",
+  "actor": "MCP",
+  "strength": "should",
+  "type": "operational",
+  "obligation": "MCPs are encouraged to contract with behavioral health providers and their care teams who meet the needs of individuals from pregnancy through 12 months postpartum.",
+  "question": "Does the P&P state that the MCP is encouraged to contract with behavioral health providers and their care teams who meet the needs of individuals from pregnancy through 12 months postpartum?",
+  "elements": [
+   "MCP contracts with behavioral health providers and their care teams who meet the needs of individuals from pregnancy through 12 months postpartum"
+  ],
+  "scope": "Individuals with Serious Mental Health and/or SUD Needs Population of Focus",
+  "dates": [],
+  "aliases": [
+   "postpartum behavioral health providers",
+   "perinatal behavioral health"
+  ],
+  "sources": [
+   "p30.s13"
+  ],
+  "tier": "recommended",
+  "review_flags": []
+ },
+ {
+  "id": "IV.3.C.pc.6",
+  "part": "IV.3.C.pc",
+  "origin": "extract_rules.py",
+  "actor": "MCP",
+  "strength": "should",
+  "type": "operational",
+  "obligation": "MCPs should work closely with the county behavioral health agency to determine which sub-populations of children and youth would best be served by a county behavioral health ECM Provider (e.g., those with ongoing mental health or SUD needs) versus an alternative community-based provider better poised to meet the underlying social and other needs of the Member (e.g., a dyadic services provider integrated with the Member's primary care clinic).",
+  "question": "Does the P&P state that the MCP should work closely with the county behavioral health agency to determine which sub-populations of children and youth are best served by a county behavioral health ECM Provider versus an alternative community-based provider?",
+  "elements": [
+   "MCP works closely with the county behavioral health agency",
+   "Purpose is to determine which sub-populations of children and youth are best served by a county behavioral health ECM Provider versus an alternative community-based provider"
+  ],
+  "scope": "Children and youth in the Individuals with Serious Mental Health and/or SUD Needs Population of Focus",
+  "dates": [],
+  "aliases": [
+   "children and youth ECM provider assignment",
+   "dyadic services provider"
+  ],
+  "sources": [
+   "p30.s15"
+  ],
+  "tier": "recommended",
+  "review_flags": []
+ },
+ {
+  "id": "IV.7.B.1",
+  "part": "IV.7.B",
+  "origin": "extract_rules.py",
+  "actor": "MCP",
+  "strength": "must_not",
+  "type": "pp_requirement",
+  "obligation": "MCPs may not impose additional eligibility requirements, beyond the Population of Focus criteria in the Guide, for authorization of ECM for Children and Youth Enrolled in CCS or CCS WCM with Additional Needs Beyond the CCS Condition. No further criteria are required to be met to qualify for this ECM Population of Focus.",
+  "question": "Does the P&P state that the MCP may not impose additional eligibility requirements for authorization of ECM for children and youth enrolled in CCS or CCS WCM with additional needs beyond the CCS condition, and that no further criteria are required to qualify?",
+  "elements": [
+   "The MCP does not impose additional eligibility requirements for authorization of ECM for this Population of Focus beyond the criteria stated in the Guide."
+  ],
+  "scope": "Population of Focus: Children and Youth Enrolled in CCS or CCS Whole Child Model (WCM) with Additional Needs Beyond the CCS Condition",
+  "dates": [],
+  "aliases": [
+   "California Children's Services",
+   "CCS WCM",
+   "Whole Child Model",
+   "additional eligibility criteria",
+   "POF 7"
+  ],
+  "sources": [
+   "p42.s07",
+   "p42.s08"
+  ],
+  "tier": "gap",
+  "review_flags": []
+ },
+ {
+  "id": "IV.9.C.id.1",
+  "part": "IV.9.C.id",
+  "origin": "extract_rules.py",
+  "actor": "MCP",
+  "strength": "must",
+  "type": "pp_requirement",
+  "obligation": "MCPs must work to identify eligible Members for the Birth Equity Population of Focus as soon as they become aware of a Member's pregnancy (e.g., through encounter data, Provider records or reports).",
+  "question": "Does the P&P state that the MCP must work to identify eligible Members for the Birth Equity Population of Focus as soon as it becomes aware of a Member's pregnancy?",
+  "elements": [
+   "The MCP works to identify eligible Members for the Birth Equity Population of Focus as soon as it becomes aware of a Member's pregnancy (e.g., from encounter data, Provider records or reports)."
+  ],
+  "scope": "Birth Equity Population of Focus",
+  "dates": [],
+  "aliases": [
+   "Birth Equity POF",
+   "pregnancy identification",
+   "pregnant and postpartum Members"
+  ],
+  "sources": [
+   "p51.s04"
+  ],
+  "tier": "gap",
+  "review_flags": []
+ },
+ {
+  "id": "IV.9.C.id.2",
+  "part": "IV.9.C.id",
+  "origin": "extract_rules.py",
+  "actor": "MCP",
+  "strength": "must",
+  "type": "pp_requirement",
+  "obligation": "MCPs must have strategies in place to support timely identification of a Member's pregnancy and not rely solely on claims and encounter data, which have significant lag time.",
+  "question": "Does the P&P state that the MCP must have strategies in place to support timely identification of a Member's pregnancy and not rely solely on claims and encounter data?",
+  "elements": [
+   "The MCP has strategies in place to support timely identification of a Member's pregnancy.",
+   "The MCP does not rely solely on claims and encounter data, which have significant lag time."
+  ],
+  "scope": "Birth Equity Population of Focus",
+  "dates": [],
+  "aliases": [
+   "pregnancy identification strategies",
+   "claims lag"
+  ],
+  "sources": [
+   "p51.s05"
+  ],
+  "tier": "gap",
+  "review_flags": []
+ },
+ {
+  "id": "IV.9.C.id.3",
+  "part": "IV.9.C.id",
+  "origin": "extract_rules.py",
+  "actor": "MCP",
+  "strength": "expected",
+  "type": "pp_requirement",
+  "obligation": "MCPs will be expected to leverage any data source available to them to identify pregnant and postpartum (up to 12 months) individuals who may experience health disparities with maternal morbidity and mortality (aligned with Clause (2)).",
+  "question": "Does the P&P state that the MCP is expected to leverage any available data source to identify pregnant and postpartum (up to 12 months) individuals who may experience health disparities with maternal morbidity and mortality?",
+  "elements": [
+   "The MCP leverages any data source available to it to identify pregnant and postpartum (up to 12 months) individuals who may experience health disparities with maternal morbidity and mortality."
+  ],
+  "scope": "Birth Equity Population of Focus; pregnant and postpartum (up to 12 months) individuals",
+  "dates": [],
+  "aliases": [
+   "data sources",
+   "race and ethnicity data",
+   "maternal morbidity and mortality disparities"
+  ],
+  "sources": [
+   "p51.s07"
+  ],
+  "tier": "gap",
+  "review_flags": []
+ },
+ {
+  "id": "IV.9.C.id.4",
+  "part": "IV.9.C.id",
+  "origin": "extract_rules.py",
+  "actor": "MCP",
+  "strength": "should",
+  "type": "pp_requirement",
+  "obligation": "MCPs should partner with local programs serving pregnant and postpartum individuals to help with identification, including CPSP, BIH Program, California PEI, county First 5s, Indian Health Program, AIMSS, CDPH's CHVP, CDSS' CalWORKs HVP, county behavioral health programs, local WIC agencies, local food banks, local diaper banks, and CBOs supporting individuals experiencing intimate partner violence.",
+  "question": "Does the P&P state that the MCP should partner with local programs serving pregnant and postpartum individuals to help with identification?",
+  "elements": [
+   "The MCP partners with local programs serving pregnant and postpartum individuals to help with identification.",
+   "Such programs include Comprehensive Perinatal Services Program (CPSP).",
+   "Such programs include Black Infant Health (BIH) Program.",
+   "Such programs include California Perinatal Equity Initiative (PEI).",
+   "Such programs include county First 5s.",
+   "Such programs include Indian Health Program.",
+   "Such programs include American Indian Maternal Support Services (AIMSS).",
+   "Such programs include CDPH's California Home Visiting Program (CHVP).",
+   "Such programs include CDSS' CalWORKs Home Visiting Program (HVP).",
+   "Such programs include county behavioral health programs.",
+   "Such programs include local Women, Infants, and Children (WIC) agencies.",
+   "Such programs include local food banks.",
+   "Such programs include local diaper banks.",
+   "Such programs include CBOs supporting individuals experiencing intimate partner violence."
+  ],
+  "scope": "Birth Equity Population of Focus",
+  "dates": [],
+  "aliases": [
+   "community partnerships",
+   "local perinatal programs"
+  ],
+  "sources": [
+   "p51.s08"
+  ],
+  "tier": "recommended",
+  "review_flags": []
+ },
+ {
+  "id": "IV.9.C.id.5",
+  "part": "IV.9.C.id",
+  "origin": "extract_rules.py",
+  "actor": "MCP",
+  "strength": "must",
+  "type": "pp_requirement",
+  "obligation": "As for all ECM Populations of Focus, MCPs must establish policies and procedures that allow network Providers to refer patients to the MCP for ECM if they suspect eligibility criteria are met.",
+  "question": "Does the P&P establish procedures that allow network Providers to refer patients to the MCP for ECM if they suspect eligibility criteria are met?",
+  "elements": [
+   "The MCP establishes policies and procedures that allow network Providers to refer patients to the MCP for ECM if they suspect eligibility criteria are met."
+  ],
+  "scope": "All ECM Populations of Focus, including Birth Equity",
+  "dates": [],
+  "aliases": [
+   "provider referral",
+   "network Provider referral to ECM"
+  ],
+  "sources": [
+   "p51.s09"
+  ],
+  "tier": "gap",
+  "review_flags": []
+ },
+ {
+  "id": "IV.9.C.id.6",
+  "part": "IV.9.C.id",
+  "origin": "extract_rules.py",
+  "actor": "MCP",
+  "strength": "should",
+  "type": "pp_requirement",
+  "obligation": "MCPs should specifically focus on establishing robust referral pathways with all maternity care providers, including midwives, doulas, and hospitals, to identify and refer eligible Members.",
+  "question": "Does the P&P state that the MCP should establish robust referral pathways with all maternity care providers, including midwives, doulas, and hospitals, to identify and refer eligible Members?",
+  "elements": [
+   "The MCP establishes robust referral pathways with all maternity care providers to identify and refer eligible Members.",
+   "The maternity care providers include midwives.",
+   "The maternity care providers include doulas.",
+   "The maternity care providers include hospitals."
+  ],
+  "scope": "Birth Equity Population of Focus",
+  "dates": [],
+  "aliases": [
+   "maternity care provider referrals",
+   "midwives",
+   "doulas"
+  ],
+  "sources": [
+   "p51.s10"
+  ],
+  "tier": "recommended",
+  "review_flags": []
+ },
+ {
+  "id": "IV.9.C.id.7",
+  "part": "IV.9.C.id",
+  "origin": "extract_rules.py",
+  "actor": "MCP",
+  "strength": "should",
+  "type": "pp_requirement",
+  "obligation": "MCPs should use ADT feed data to identify potentially eligible members in a timelier fashion; effective January 1, 2023, all MCPs are expected to use ADT feed data, when available, across their PHM Programs.",
+  "question": "Does the P&P state that the MCP should use ADT feed data, when available, to identify potentially eligible Members in a timelier fashion?",
+  "elements": [
+   "The MCP uses ADT feed data, when available, to identify potentially eligible members in a timelier fashion."
+  ],
+  "scope": "Birth Equity Population of Focus; across PHM Programs",
+  "dates": [
+   "Effective January 1, 2023"
+  ],
+  "aliases": [
+   "ADT feed",
+   "admission, discharge, transfer data",
+   "Population Health Management"
+  ],
+  "sources": [
+   "p51.s11"
+  ],
+  "tier": "recommended",
+  "review_flags": []
+ },
+ {
+  "id": "IV.9.C.id.8",
+  "part": "IV.9.C.id",
+  "origin": "extract_rules.py",
+  "actor": "MCP",
+  "strength": "right",
+  "type": "pp_requirement",
+  "obligation": "Members and their families may self-refer to ECM.",
+  "question": "Does the P&P state that Members and their families may self-refer to ECM?",
+  "elements": [
+   "Members and their families may self-refer to ECM."
+  ],
+  "scope": "ECM",
+  "dates": [],
+  "aliases": [
+   "self-referral",
+   "member self-referral"
+  ],
+  "sources": [
+   "p51.s12"
+  ],
+  "tier": "gap",
+  "review_flags": []
+ },
+ {
+  "id": "IV.9.C.pc.1",
+  "part": "IV.9.C.pc",
+  "origin": "extract_rules.py",
+  "actor": "MCP",
+  "strength": "must",
+  "type": "pp_requirement",
+  "obligation": "MCPs must contract with ECM Providers specializing in each of the specific Populations of Focus, who have an existing footprint in the communities they serve.",
+  "question": "Does the P&P state that the MCP must contract with ECM Providers specializing in each of the specific Populations of Focus, who have an existing footprint in the communities they serve?",
+  "elements": [
+   "The MCP contracts with ECM Providers specializing in each of the specific Populations of Focus.",
+   "The contracted ECM Providers have an existing footprint in the communities they serve."
+  ],
+  "scope": "Birth Equity Population of Focus",
+  "dates": [],
+  "aliases": [
+   "ECM provider contracting",
+   "Enhanced Care Management providers",
+   "provider network"
+  ],
+  "sources": [
+   "p54.s01"
+  ],
+  "tier": "gap",
+  "review_flags": []
+ },
+ {
+  "id": "IV.9.C.pc.2",
+  "part": "IV.9.C.pc",
+  "origin": "extract_rules.py",
+  "actor": "MCP",
+  "strength": "may",
+  "type": "pp_requirement",
+  "obligation": "There are no limitations on who can be an ECM Provider for the Birth Equity Population of Focus; natural fits include OB/GYNs, Family Medicine Physicians, Midwives, Doulas, Community Health Representatives (CHRs), or Promotoras.",
+  "question": "Does the P&P state that there are no limitations on who can be an ECM Provider for the Birth Equity Population of Focus?",
+  "elements": [
+   "The P&P states there are no limitations on who can be an ECM Provider for the Birth Equity Population of Focus."
+  ],
+  "scope": "Birth Equity Population of Focus",
+  "dates": [],
+  "aliases": [
+   "Birth Equity POF",
+   "pregnant and postpartum ECM provider types",
+   "CHW",
+   "community health worker"
+  ],
+  "sources": [
+   "p54.s04",
+   "p54.s05"
+  ],
+  "tier": "recommended",
+  "review_flags": []
+ },
+ {
+  "id": "IV.9.C.pc.3",
+  "part": "IV.9.C.pc",
+  "origin": "extract_rules.py",
+  "actor": "MCP",
+  "strength": "should",
+  "type": "pp_requirement",
+  "obligation": "Given the perinatal expertise of existing California programs supporting pregnant and postpartum individuals (home visiting programs, CPSP, BIH Program, PEI, Indian Health Program, AIMSS, county behavioral health programs, local WIC agencies, and CBOs supporting individuals experiencing intimate partner violence), MCPs should conduct outreach to these programs to encourage them to serve as an ECM Provider and support pregnant and postpartum individuals already receiving care through these programs in order to receive additional support, as needed, through ECM.",
+  "question": "Does the P&P state that the MCP should conduct outreach to existing California perinatal programs to encourage them to serve as ECM Providers for pregnant and postpartum individuals?",
+  "elements": [
+   "The MCP conducts outreach to existing California programs supporting pregnant and postpartum individuals (home visiting programs, CPSP, BIH Program, PEI, Indian Health Program, AIMSS, county behavioral health programs, local WIC agencies, CBOs supporting individuals experiencing intimate partner violence).",
+   "The outreach encourages these programs to serve as an ECM Provider for pregnant and postpartum individuals already receiving care through them."
+  ],
+  "scope": "Birth Equity Population of Focus",
+  "dates": [],
+  "aliases": [
+   "CPSP Comprehensive Perinatal Services Program",
+   "BIH Black Infant Health",
+   "PEI Perinatal Equity Initiative",
+   "AIMSS Access for Infants and Mothers",
+   "WIC",
+   "home visiting"
+  ],
+  "sources": [
+   "p54.s06",
+   "p54.s07",
+   "fn48",
+   "fn49"
+  ],
+  "tier": "recommended",
+  "review_flags": []
+ },
+ {
+  "id": "IV.9.C.pc.4",
+  "part": "IV.9.C.pc",
+  "origin": "extract_rules.py",
+  "actor": "MCP",
+  "strength": "must",
+  "type": "pp_requirement",
+  "obligation": "Members receiving doula services who also qualify for ECM are not precluded from receiving ECM as long as the MCP ensures that Providers do not receive duplicative reimbursement for the same services provided to the same Member.",
+  "question": "Does the P&P state that Members receiving doula services who also qualify for ECM are not precluded from receiving ECM, provided the MCP ensures Providers do not receive duplicative reimbursement for the same services provided to the same Member?",
+  "elements": [
+   "Members receiving doula services who also qualify for ECM are not precluded from receiving ECM.",
+   "The MCP ensures that Providers do not receive duplicative reimbursement for the same services provided to the same Member."
+  ],
+  "scope": "Members receiving Medi-Cal doula services who also qualify for ECM",
+  "dates": [],
+  "aliases": [
+   "doula benefit",
+   "duplicate payment",
+   "duplicative billing",
+   "program overlap"
+  ],
+  "sources": [
+   "p54.s10"
+  ],
+  "tier": "gap",
+  "review_flags": []
+ },
+ {
+  "id": "IV.9.C.pc.5",
+  "part": "IV.9.C.pc",
+  "origin": "extract_rules.py",
+  "actor": "MCP",
+  "strength": "may",
+  "type": "pp_requirement",
+  "obligation": "Doulas, if eligible, are welcome to contract with MCPs as ECM Providers; doulas and ECM Care Coordinators are envisioned to have separate and distinct roles.",
+  "question": "Does the P&P state that doulas, if eligible, may contract with the MCP as ECM Providers?",
+  "elements": [
+   "Eligible doulas may contract with the MCP as ECM Providers."
+  ],
+  "scope": "Doulas under the Birth Equity Population of Focus",
+  "dates": [],
+  "aliases": [
+   "doula ECM Provider",
+   "ECM Care Coordinator"
+  ],
+  "sources": [
+   "p54.s12",
+   "p54.s13"
+  ],
+  "tier": "recommended",
+  "review_flags": []
+ },
+ {
+  "id": "VI.fig2.1",
+  "part": "VI.fig2",
+  "origin": "extract_rules.py",
+  "actor": "MCP",
+  "strength": "must",
+  "type": "pp_requirement",
+  "obligation": "MCPs are ultimately responsible for ensuring non-duplication of services provided through ECM and any other program(s).",
+  "question": "Does the P&P state that the MCP is responsible for ensuring non-duplication of services provided through ECM and any other program(s)?",
+  "elements": [
+   "The MCP is responsible for ensuring non-duplication of services provided through ECM and any other program(s)."
+  ],
+  "scope": "",
+  "dates": [],
+  "aliases": [
+   "duplication of services",
+   "ECM overlaps",
+   "program overlaps"
+  ],
+  "sources": [
+   "p65.s01"
+  ],
+  "tier": "gap",
+  "review_flags": []
+ },
+ {
+  "id": "VI.fig2.2",
+  "part": "VI.fig2",
+  "origin": "extract_rules.py",
+  "actor": "MCP",
+  "strength": "should",
+  "type": "pp_requirement",
+  "obligation": "MCPs should regularly check available data feeds to evaluate which of their Members might be enrolled in other programs that provide care coordination.",
+  "question": "Does the P&P state that the MCP should regularly check available data feeds to evaluate which Members might be enrolled in other programs that provide care coordination?",
+  "elements": [
+   "The MCP regularly checks available data feeds to evaluate which of its Members might be enrolled in other programs that provide care coordination."
+  ],
+  "scope": "",
+  "dates": [],
+  "aliases": [
+   "data feeds",
+   "care coordination programs"
+  ],
+  "sources": [
+   "p65.s02"
+  ],
+  "tier": "recommended",
+  "review_flags": []
+ },
+ {
+  "id": "VI.fig2.3",
+  "part": "VI.fig2",
+  "origin": "extract_rules.py",
+  "actor": "MCP",
+  "strength": "should",
+  "type": "pp_requirement",
+  "obligation": "MCPs should establish processes and requirements to ensure ECM Providers ask Members about their participation in other programs as part of the in-person comprehensive assessment and care planning process.",
+  "question": "Does the P&P state that the MCP should establish processes and requirements to ensure ECM Providers ask Members about their participation in other programs as part of the in-person comprehensive assessment and care planning process?",
+  "elements": [
+   "The MCP establishes processes and requirements to ensure ECM Providers ask Members about their participation in other programs.",
+   "The ECM Providers ask this as part of the in-person comprehensive assessment and care planning process."
+  ],
+  "scope": "",
+  "dates": [],
+  "aliases": [
+   "comprehensive assessment",
+   "care plan",
+   "other program participation"
+  ],
+  "sources": [
+   "p65.s03"
+  ],
+  "tier": "recommended",
+  "review_flags": []
+ },
+ {
+  "id": "VI.fig2.4",
+  "part": "VI.fig2",
+  "origin": "extract_rules.py",
+  "actor": "MCP",
+  "strength": "must_not",
+  "type": "pp_requirement",
+  "obligation": "If ECM is being provided in addition to an existing care management program, the existing program must not be discontinued.",
+  "question": "Does the P&P state that when ECM is provided in addition to an existing care management program, the existing program must not be discontinued?",
+  "elements": [
+   "When ECM is provided in addition to an existing care management program, the existing program must not be discontinued."
+  ],
+  "scope": "Members receiving ECM in addition to an existing care management program",
+  "dates": [],
+  "aliases": [
+   "existing care management",
+   "duplicate care management"
+  ],
+  "sources": [
+   "p65.s04"
+  ],
+  "tier": "gap",
+  "review_flags": []
+ },
+ {
+  "id": "VI.fig2.5",
+  "part": "VI.fig2",
+  "origin": "extract_rules.py",
+  "actor": "MCP",
+  "strength": "must",
+  "type": "pp_requirement",
+  "obligation": "For Members in any of the six 1915(c) waiver programs, the Member may be enrolled in either ECM or the other program (not both): Multipurpose Senior Services Program (MSSP), Assisted Living Waiver (ALW), Home and Community-Based Alternatives (HCBA) Waiver, Medi-Cal Waiver Program (MCWP, formerly the HIV/AIDS Waiver), HCBS Waiver for Individuals with Developmental Disabilities (I/DD), and Self-Determination Program for Individuals with I/DD.",
+  "question": "Does the P&P state that Members in a 1915(c) waiver program (MSSP, ALW, HCBA, MCWP, HCBS Waiver for I/DD, Self-Determination Program for I/DD) are enrolled in either ECM or the waiver program?",
+  "elements": [
+   "A Member in MSSP is enrolled in either ECM or MSSP.",
+   "A Member in ALW is enrolled in either ECM or ALW.",
+   "A Member in the HCBA Waiver is enrolled in either ECM or HCBA.",
+   "A Member in the Medi-Cal Waiver Program (formerly the HIV/AIDS Waiver) is enrolled in either ECM or that program.",
+   "A Member in the HCBS Waiver for Individuals with I/DD is enrolled in either ECM or that waiver.",
+   "A Member in the Self-Determination Program for Individuals with I/DD is enrolled in either ECM or that program."
+  ],
+  "scope": "Members in 1915(c) waiver programs",
+  "dates": [],
+  "aliases": [
+   "1915(c) waivers",
+   "HIV/AIDS Waiver",
+   "MCWP",
+   "HCBA",
+   "MSSP",
+   "ALW",
+   "Self-Determination program"
+  ],
+  "sources": [
+   "p63.t1.r01",
+   "p63.t1.r02",
+   "p63.t1.r03",
+   "p63.t1.r04",
+   "p63.t1.r05",
+   "p63.t1.r06",
+   "p63.t1.r07",
+   "p65.s07"
+  ],
+  "tier": "gap",
+  "review_flags": []
+ },
+ {
+  "id": "VI.fig2.6",
+  "part": "VI.fig2",
+  "origin": "extract_rules.py",
+  "actor": "MCP",
+  "strength": "must",
+  "type": "pp_requirement",
+  "obligation": "A Member in MCP Complex Care Management (CCM), a service carved in to managed care, is enrolled in either ECM or CCM.",
+  "question": "Does the P&P state that a Member may be enrolled in either ECM or the MCP Complex Care Management (CCM) program?",
+  "elements": [
+   "A Member in the MCP Complex Care Management (CCM) program is enrolled in either ECM or CCM."
+  ],
+  "scope": "Members in MCP Complex Care Management",
+  "dates": [],
+  "aliases": [
+   "CCM",
+   "Complex Care Management",
+   "Managed Care Plan Complex Care Management"
+  ],
+  "sources": [
+   "p64.t1.r06"
+  ],
+  "tier": "gap",
+  "review_flags": []
+ },
+ {
+  "id": "VI.fig2.7",
+  "part": "VI.fig2",
+  "origin": "extract_rules.py",
+  "actor": "MCP",
+  "strength": "must",
+  "type": "pp_requirement",
+  "obligation": "A Member in California Community Transitions (CCT) Money Follows the Person (MFTP) is enrolled in either ECM or CCT.",
+  "question": "Does the P&P state that a Member may be enrolled in either ECM or California Community Transitions (CCT) Money Follows the Person?",
+  "elements": [
+   "A Member in California Community Transitions (CCT) Money Follows the Person is enrolled in either ECM or CCT."
+  ],
+  "scope": "Members in CCT Money Follows the Person",
+  "dates": [],
+  "aliases": [
+   "CCT",
+   "MFTP",
+   "Money Follows the Person",
+   "California Community Transitions"
+  ],
+  "sources": [
+   "p64.t1.r13"
+  ],
+  "tier": "gap",
+  "review_flags": []
+ },
+ {
+  "id": "VI.fig2.8",
+  "part": "VI.fig2",
+  "origin": "extract_rules.py",
+  "actor": "MCP",
+  "strength": "must",
+  "type": "pp_requirement",
+  "obligation": "A Member in any other excluded program (e.g., a 1915(c) or CCT program) is enrolled in either ECM or the other program.",
+  "question": "Does the P&P state that a Member in any other excluded program (e.g., 1915(c) or CCT) is enrolled in either ECM or the other program?",
+  "elements": [
+   "A Member in any other excluded program (e.g., a 1915(c) or CCT program) is enrolled in either ECM or the other program."
+  ],
+  "scope": "Dual-Eligible Members in any other excluded program",
+  "dates": [],
+  "aliases": [
+   "excluded programs",
+   "1915c",
+   "CCT"
+  ],
+  "sources": [
+   "p64.t1.r12"
+  ],
+  "tier": "gap",
+  "review_flags": [
+   "number 1915 is not in the cited sentences"
+  ]
+ },
+ {
+  "id": "VI.fig2.9",
+  "part": "VI.fig2",
+  "origin": "extract_rules.py",
+  "actor": "MCP",
+  "strength": "may",
+  "type": "pp_requirement",
+  "obligation": "For services carved out of managed care, a Member may be enrolled in both ECM and the other program: California Children's Services (CCS), Specialty Mental Health Services (SMHS) Targeted Case Management (TCM), SMHS Intensive Care Coordination for Children (ICC), Drug Medi-Cal Organized Delivery System (DMC-ODS) and Drug Medi-Cal (DMC) Care Coordination & Management Programs, Full Service Partnership (FSP), Health Care Program for Children in Foster Care (HCPCFC), In Home Supportive Services (IHSS), and Genetically Handicapped Person's Program (GHPP).",
+  "question": "Does the P&P state that Members may be enrolled in both ECM and CCS, SMHS TCM, SMHS ICC, DMC-ODS/DMC care coordination and management programs, FSP, HCPCFC, IHSS and GHPP?",
+  "elements": [
+   "A Member may be enrolled in both ECM and California Children's Services (CCS).",
+   "A Member may be enrolled in both ECM and SMHS Targeted Case Management (TCM).",
+   "A Member may be enrolled in both ECM and SMHS Intensive Care Coordination for Children (ICC).",
+   "A Member may be enrolled in both ECM and DMC-ODS and DMC Care Coordination & Management Programs.",
+   "A Member may be enrolled in both ECM and Full Service Partnership (FSP).",
+   "A Member may be enrolled in both ECM and the Health Care Program for Children in Foster Care (HCPCFC).",
+   "A Member may be enrolled in both ECM and In Home Supportive Services (IHSS).",
+   "A Member may be enrolled in both ECM and the Genetically Handicapped Person's Program (GHPP)."
+  ],
+  "scope": "Services carved out of managed care",
+  "dates": [],
+  "aliases": [
+   "carve-out services",
+   "CCS",
+   "SMHS TCM",
+   "ICC",
+   "DMC-ODS",
+   "FSP",
+   "HCPCFC",
+   "IHSS",
+   "GHPP"
+  ],
+  "sources": [
+   "p63.t1.r08",
+   "p63.t1.r10",
+   "p63.t1.r11",
+   "p63.t1.r12",
+   "p64.t1.r01",
+   "p64.t1.r02",
+   "p64.t1.r03",
+   "p64.t1.r04"
+  ],
+  "tier": "recommended",
+  "review_flags": []
+ },
+ {
+  "id": "VI.fig2.10",
+  "part": "VI.fig2",
+  "origin": "extract_rules.py",
+  "actor": "MCP",
+  "strength": "must_not",
+  "type": "pp_requirement",
+  "obligation": "A Member enrolled in county-based Targeted Case Management (TCM), a service carved out of managed care, is not eligible to enroll in ECM.",
+  "question": "Does the P&P state that Members in county-based Targeted Case Management (TCM) are not eligible to enroll in ECM?",
+  "elements": [
+   "A Member in county-based Targeted Case Management (TCM) is not eligible to enroll in ECM."
+  ],
+  "scope": "Members in county-based TCM",
+  "dates": [],
+  "aliases": [
+   "county TCM",
+   "targeted case management"
+  ],
+  "sources": [
+   "p63.t1.r09"
+  ],
+  "tier": "gap",
+  "review_flags": []
+ },
+ {
+  "id": "VI.fig2.11",
+  "part": "VI.fig2",
+  "origin": "extract_rules.py",
+  "actor": "MCP",
+  "strength": "may",
+  "type": "pp_requirement",
+  "obligation": "For services carved in to managed care, a Member may be enrolled in both ECM and the other program: CCS Whole Child Model (WCM) and Community-Based Adult Services (CBAS).",
+  "question": "Does the P&P state that Members may be enrolled in both ECM and CCS Whole Child Model (WCM) or CBAS?",
+  "elements": [
+   "A Member may be enrolled in both ECM and the CCS Whole Child Model (WCM).",
+   "A Member may be enrolled in both ECM and Community-Based Adult Services (CBAS)."
+  ],
+  "scope": "Services carved in to managed care",
+  "dates": [],
+  "aliases": [
+   "Whole Child Model",
+   "WCM",
+   "CBAS",
+   "Community-Based Adult Services"
+  ],
+  "sources": [
+   "p64.t1.r05",
+   "p64.t1.r07"
+  ],
+  "tier": "recommended",
+  "review_flags": []
+ },
+ {
+  "id": "VI.fig2.12",
+  "part": "VI.fig2",
+  "origin": "extract_rules.py",
+  "actor": "MCP",
+  "strength": "may",
+  "type": "pp_requirement",
+  "obligation": "A Dual-Eligible Member may be enrolled in both ECM and Medicare Advantage, or in both ECM and FFS Medicare.",
+  "question": "Does the P&P state that Dual-Eligible Members who are Medicare Advantage or FFS Medicare enrollees may be enrolled in both ECM and the Medicare program?",
+  "elements": [
+   "A Dual-Eligible Member who is a Medicare Advantage enrollee may be enrolled in both ECM and Medicare Advantage.",
+   "A Dual-Eligible Member who is an FFS Medicare enrollee may be enrolled in both ECM and FFS Medicare."
+  ],
+  "scope": "Dual-Eligible Members",
+  "dates": [],
+  "aliases": [
+   "Medicare Advantage",
+   "FFS Medicare",
+   "dual eligible"
+  ],
+  "sources": [
+   "p64.t1.r08",
+   "p64.t1.r09"
+  ],
+  "tier": "recommended",
+  "review_flags": []
+ },
+ {
+  "id": "VI.fig2.13",
+  "part": "VI.fig2",
+  "origin": "extract_rules.py",
+  "actor": "MCP",
+  "strength": "must_not",
+  "type": "pp_requirement",
+  "obligation": "Dual-Eligible Members enrolled in Fully Integrated Dual Eligible Special Needs Plans (FIDE-SNPs) or in the Program for All-Inclusive Care for the Elderly (PACE) are not eligible to enroll in ECM.",
+  "question": "Does the P&P state that Members enrolled in FIDE-SNPs or PACE are not eligible to enroll in ECM?",
+  "elements": [
+   "A Member enrolled in a Fully Integrated Dual Eligible Special Needs Plan (FIDE-SNP) is not eligible to enroll in ECM.",
+   "A Member enrolled in the Program for All-Inclusive Care for the Elderly (PACE) is not eligible to enroll in ECM."
+  ],
+  "scope": "Dual-Eligible Members",
+  "dates": [],
+  "aliases": [
+   "FIDE-SNP",
+   "PACE",
+   "Fully Integrated Dual Eligible Special Needs Plans"
+  ],
+  "sources": [
+   "p64.t1.r10",
+   "p64.t1.r11"
+  ],
+  "tier": "gap",
+  "review_flags": []
+ },
+ {
+  "id": "VI.fig2.14",
+  "part": "VI.fig2",
+  "origin": "extract_rules.py",
+  "actor": "MCP",
+  "strength": "must_not",
+  "type": "pp_requirement",
+  "obligation": "Members enrolled in the Family Mosaic Project or in Hospice are not eligible to enroll in ECM.",
+  "question": "Does the P&P state that Members enrolled in the Family Mosaic Project or Hospice are not eligible to enroll in ECM?",
+  "elements": [
+   "A Member enrolled in the Family Mosaic Project is not eligible to enroll in ECM.",
+   "A Member enrolled in Hospice is not eligible to enroll in ECM."
+  ],
+  "scope": "Members in Family Mosaic Project or Hospice",
+  "dates": [],
+  "aliases": [
+   "Family Mosaic Project",
+   "Hospice"
+  ],
+  "sources": [
+   "p64.t1.r14",
+   "p64.t1.r15"
+  ],
+  "tier": "gap",
+  "review_flags": []
+ },
+ {
+  "id": "VI.fig2.15",
+  "part": "VI.fig2",
+  "origin": "extract_rules.py",
+  "actor": "MCP",
+  "strength": "may",
+  "type": "pp_requirement",
+  "obligation": "A Member may be enrolled in both ECM and California Wrap Around, or in both ECM and Regional Center.",
+  "question": "Does the P&P state that Members may be enrolled in both ECM and California Wrap Around or Regional Center?",
+  "elements": [
+   "A Member may be enrolled in both ECM and California Wrap Around.",
+   "A Member may be enrolled in both ECM and Regional Center."
+  ],
+  "scope": "Other programs",
+  "dates": [],
+  "aliases": [
+   "Wraparound",
+   "Regional Center"
+  ],
+  "sources": [
+   "p64.t1.r16",
+   "p64.t1.r17"
+  ],
+  "tier": "recommended",
+  "review_flags": []
+ },
+ {
+  "id": "VI.fig2.16",
+  "part": "VI.fig2",
+  "origin": "extract_rules.py",
+  "actor": "MCP",
+  "strength": "may",
+  "type": "pp_requirement",
+  "obligation": "For programs serving pregnant and post-partum individuals, a Member may be enrolled in both ECM and the other program: Comprehensive Perinatal Services Program (CPSP), Black Infant Health (BIH) Program, California Perinatal Equity Initiative (PEI), Indian Health Program/American Indian Maternal Support Services (AIMSS), CHPH Home visiting program (CHVP), and CDSS CalWORKs Home Visiting Program (HVP).",
+  "question": "Does the P&P state that Members may be enrolled in both ECM and CPSP, BIH, PEI, AIMSS, CHVP and CalWORKs HVP?",
+  "elements": [
+   "A Member may be enrolled in both ECM and the Comprehensive Perinatal Services Program (CPSP).",
+   "A Member may be enrolled in both ECM and the Black Infant Health (BIH) Program.",
+   "A Member may be enrolled in both ECM and the California Perinatal Equity Initiative (PEI).",
+   "A Member may be enrolled in both ECM and the Indian Health Program/American Indian Maternal Support Services (AIMSS).",
+   "A Member may be enrolled in both ECM and the CHPH Home visiting program (CHVP).",
+   "A Member may be enrolled in both ECM and the CDSS CalWORKs Home Visiting Program (HVP)."
+  ],
+  "scope": "Programs serving pregnant and post-partum individuals",
+  "dates": [],
+  "aliases": [
+   "CPSP",
+   "BIH",
+   "PEI",
+   "AIMSS",
+   "CHVP",
+   "HVP",
+   "perinatal programs",
+   "home visiting"
+  ],
+  "sources": [
+   "p64.t1.r18",
+   "p64.t1.r19",
+   "p64.t1.r20",
+   "p64.t1.r21",
+   "p64.t1.r22",
+   "p64.t1.r23"
+  ],
+  "tier": "recommended",
+  "review_flags": []
+ },
+ {
+  "id": "VII.docsys.1",
+  "part": "VII.docsys",
+  "origin": "extract_rules.py",
+  "actor": "ECM Provider",
+  "strength": "must",
+  "type": "pp_requirement",
+  "obligation": "ECM Providers must use a care management documentation system or process that supports the documentation and integration of physical, behavioral, social service and administrative data and information from other entities to support the management and maintenance of a Member care plan that can be shared with other Providers and organizations involved in each Member's care.",
+  "question": "Does the P&P state that ECM Providers must use a care management documentation system or process that supports documentation and integration of physical, behavioral, social service and administrative data and information from other entities to support management and maintenance of a Member care plan that can be shared with other Providers and organizations involved in the Member's care?",
+  "elements": [
+   "ECM Providers must use a care management documentation system or process.",
+   "The system or process must support documentation and integration of physical, behavioral, social service and administrative data and information from other entities.",
+   "The system or process must support management and maintenance of a Member care plan that can be shared with other Providers and organizations involved in each Member's care."
+  ],
+  "scope": "ECM Providers",
+  "dates": [],
+  "aliases": [
+   "care management documentation system",
+   "CMDS",
+   "Certified Electronic Health Record Technology",
+   "CEHRT",
+   "EHR",
+   "care plan documentation"
+  ],
+  "sources": [
+   "p97.s06"
+  ],
+  "tier": "gap",
+  "review_flags": []
+ },
+ {
+  "id": "VII.docsys.2",
+  "part": "VII.docsys",
+  "origin": "extract_rules.py",
+  "actor": "MCP",
+  "strength": "may",
+  "type": "operational",
+  "obligation": "Care management documentation systems may include Certified Electronic Health Record Technology, or other documentation tools that can: document Member goals and goal attainment status; develop and assign care team tasks; define and support Member care coordination and care management needs; gather information from other sources to identify Member needs and support care team coordination and communication; and support notifications regarding Member health status and transitions in care (e.g., discharges from a hospital or long-term care facility, housing status).",
+  "question": "Does the P&P state that care management documentation systems may include Certified Electronic Health Record Technology or other documentation tools that can document Member goals and goal attainment status, develop and assign care team tasks, define and support Member care coordination and care management needs, gather information from other sources, and support notifications regarding Member health status and transitions in care?",
+  "elements": [
+   "Care management documentation systems may include Certified Electronic Health Record Technology or other documentation tools.",
+   "The tools can document Member goals and goal attainment status.",
+   "The tools can develop and assign care team tasks.",
+   "The tools can define and support Member care coordination and care management needs.",
+   "The tools can gather information from other sources to identify Member needs and support care team coordination and communication.",
+   "The tools can support notifications regarding Member health status and transitions in care (e.g., discharges from a hospital or long-term care facility, housing status)."
+  ],
+  "scope": "ECM Provider care management documentation systems",
+  "dates": [],
+  "aliases": [
+   "CEHRT",
+   "electronic health record",
+   "EHR",
+   "documentation tools"
+  ],
+  "sources": [
+   "p97.s07"
+  ],
+  "tier": "recommended",
+  "review_flags": []
+ },
+ {
+  "id": "VII.docsys.3",
+  "part": "VII.docsys",
+  "origin": "extract_rules.py",
+  "actor": "MCP",
+  "strength": "must_not",
+  "type": "pp_requirement",
+  "obligation": "MCPs may not require ECM Providers to utilize an MCP portal for documentation of ECM services.",
+  "question": "Does the P&P state that the MCP may not require ECM Providers to use an MCP portal for documentation of ECM services?",
+  "elements": [
+   "The MCP may not require ECM Providers to use an MCP portal for documentation of ECM services."
+  ],
+  "scope": "ECM Providers documenting ECM services",
+  "dates": [],
+  "aliases": [
+   "provider portal",
+   "MCP portal",
+   "portal requirement"
+  ],
+  "sources": [
+   "p97.s08",
+   "p97.s11"
+  ],
+  "tier": "gap",
+  "review_flags": []
+ },
+ {
+  "id": "VII.docsys.4",
+  "part": "VII.docsys",
+  "origin": "extract_rules.py",
+  "actor": "MCP",
+  "strength": "must",
+  "type": "pp_requirement",
+  "obligation": "MCPs must be able to accept data on documentation of ECM services when it is submitted in a standardized, machine-readable format.",
+  "question": "Does the P&P state that the MCP must be able to accept data on documentation of ECM services submitted in a standardized, machine-readable format?",
+  "elements": [
+   "The MCP must be able to accept data on documentation of ECM services submitted in a standardized, machine-readable format."
+  ],
+  "scope": "ECM services documentation",
+  "dates": [],
+  "aliases": [
+   "machine-readable data",
+   "standardized data submission",
+   "data exchange"
+  ],
+  "sources": [
+   "p97.s08"
+  ],
+  "tier": "gap",
+  "review_flags": []
+ },
+ {
+  "id": "VII.docsys.5",
+  "part": "VII.docsys",
+  "origin": "extract_rules.py",
+  "actor": "MCP",
+  "strength": "may",
+  "type": "pp_requirement",
+  "obligation": "MCPs may choose to offer access to their care management documentation system as an option for Providers.",
+  "question": "Does the P&P state that the MCP may choose to offer Providers access to the MCP's care management documentation system as an option?",
+  "elements": [
+   "The MCP may choose to offer Providers access to its care management documentation system as an option."
+  ],
+  "scope": "",
+  "dates": [],
+  "aliases": [
+   "MCP care management documentation system",
+   "optional access to MCP system"
+  ],
+  "sources": [
+   "p97.s09"
+  ],
+  "tier": "recommended",
+  "review_flags": []
+ },
+ {
+  "id": "VII.docsys.6",
+  "part": "VII.docsys",
+  "origin": "extract_rules.py",
+  "actor": "MCP",
+  "strength": "may",
+  "type": "pp_requirement",
+  "obligation": "MCPs may continue to use their portals to exchange Member information lists and authorization information, but should not otherwise require Providers to use the portal.",
+  "question": "Does the P&P state that the MCP may continue to use its portal to exchange Member information lists and authorization information, but should not otherwise require Providers to use the portal?",
+  "elements": [
+   "The MCP may continue to use its portal to exchange Member information lists and authorization information.",
+   "The MCP should not otherwise require Providers to use the portal."
+  ],
+  "scope": "MCP portals",
+  "dates": [],
+  "aliases": [
+   "MCP portal",
+   "provider portal",
+   "Member assignment lists",
+   "authorization"
+  ],
+  "sources": [
+   "p97.s11"
+  ],
+  "tier": "recommended",
+  "review_flags": []
+ },
+ {
+  "id": "VII.network.1",
+  "part": "VII.network",
+  "origin": "extract_rules.py",
+  "actor": "MCP",
+  "strength": "must_not",
+  "type": "pp_requirement",
+  "obligation": "MCPs may provide ECM in-house only in exceptional scenarios, and every such scenario must be approved by DHCS in advance (see the 'MCP Serving as ECM Provider' section).",
+  "question": "Does the P&P state that all exceptional scenarios in which the MCP will provide ECM in-house must be approved by DHCS in advance?",
+  "elements": [
+   "Any exceptional scenario in which the MCP provides ECM in-house must be approved by DHCS in advance."
+  ],
+  "scope": "MCP providing ECM in-house",
+  "dates": [],
+  "aliases": [
+   "MCP serving as ECM Provider",
+   "in-house ECM",
+   "Enhanced Care Management"
+  ],
+  "sources": [
+   "p89.s04"
+  ],
+  "tier": "gap",
+  "review_flags": []
+ },
+ {
+  "id": "VII.network.2",
+  "part": "VII.network",
+  "origin": "extract_rules.py",
+  "actor": "MCP",
+  "strength": "expected",
+  "type": "pp_requirement",
+  "obligation": "ECM is designed to be delivered by community-based ECM Providers that enter into contracts with MCPs.",
+  "question": "Does the P&P state that ECM is delivered by community-based ECM Providers that contract with the MCP?",
+  "elements": [
+   "ECM is delivered by community-based ECM Providers that enter into contracts with the MCP."
+  ],
+  "scope": "",
+  "dates": [],
+  "aliases": [
+   "Enhanced Care Management",
+   "ECM provider contracting",
+   "community-based providers"
+  ],
+  "sources": [
+   "p89.s03"
+  ],
+  "tier": "gap",
+  "review_flags": []
+ },
+ {
+  "id": "VII.network.3",
+  "part": "VII.network",
+  "origin": "extract_rules.py",
+  "actor": "MCP",
+  "strength": "may",
+  "type": "pp_requirement",
+  "obligation": "ECM Providers may include, but are not limited to, the listed entity types, plus other qualified Providers or entities not listed, as approved by DHCS.",
+  "question": "Does the P&P identify the types of entities that may serve as ECM Providers, including other qualified entities approved by DHCS?",
+  "elements": [
+   "Counties",
+   "County behavioral health Providers",
+   "PCPs or Specialist or Physician groups",
+   "FQHCs",
+   "Community Health Centers (CHCs)",
+   "CBOs",
+   "Hospitals or hospital-based Physician groups or clinics (including public hospitals and district and/or municipal public hospitals)",
+   "Rural Health Clinics (RHCs)",
+   "Indian Health Service Programs",
+   "Intimate partner violence and domestic violence shelters and organizations (including those serving pregnant and postpartum individuals and families)",
+   "Behavioral health entities",
+   "Community mental health centers",
+   "SUD treatment Providers",
+   "CBAS Providers",
+   "SNFs",
+   "Organizations serving individuals experiencing homelessness",
+   "Organizations serving justice-involved individuals",
+   "Organizations serving pregnant and postpartum individuals (including organizations and entities with perinatal expertise in home visiting, intimate partner violence, behavioral health, nutrition services (including local WIC agencies), and housing)",
+   "CCS Providers",
+   "Regional Centers",
+   "County First 5s",
+   "School-Based Health Centers",
+   "Other qualified Providers or entities not listed, as approved by DHCS"
+  ],
+  "scope": "ECM Provider network",
+  "dates": [],
+  "aliases": [
+   "ECM Provider types",
+   "eligible ECM providers",
+   "Federally Qualified Health Centers",
+   "Skilled Nursing Facilities",
+   "Community-Based Adult Services"
+  ],
+  "sources": [
+   "p89.s06",
+   "p89.s07",
+   "p89.s08",
+   "p89.s09",
+   "p89.s10",
+   "p89.s11",
+   "p89.s12",
+   "p89.s13",
+   "p89.s14",
+   "p89.s15",
+   "p89.s17",
+   "p89.s18",
+   "p89.s19",
+   "p89.s20",
+   "p90.s01",
+   "p90.s02",
+   "p90.s03",
+   "p90.s04",
+   "p90.s05",
+   "p90.s06",
+   "p90.s07",
+   "p90.s08",
+   "p90.s09"
+  ],
+  "tier": "recommended",
+  "review_flags": []
+ },
+ {
+  "id": "VII.network.4",
+  "part": "VII.network",
+  "origin": "extract_rules.py",
+  "actor": "MCP",
+  "strength": "must",
+  "type": "pp_requirement",
+  "obligation": "To ensure the needs of all ECM Populations of Focus are met, MCPs must contract with ECM Providers specializing in each of the specific Populations of Focus, who have an existing footprint in the communities they serve.",
+  "question": "Does the P&P state that the MCP must contract with ECM Providers specializing in each ECM Population of Focus who have an existing footprint in the communities they serve?",
+  "elements": [
+   "The MCP contracts with ECM Providers specializing in each of the specific ECM Populations of Focus.",
+   "The contracted ECM Providers have an existing footprint in the communities they serve."
+  ],
+  "scope": "ECM Populations of Focus",
+  "dates": [],
+  "aliases": [
+   "POF",
+   "Populations of Focus",
+   "ECM Provider network adequacy"
+  ],
+  "sources": [
+   "p90.s10"
+  ],
+  "tier": "gap",
+  "review_flags": []
+ },
+ {
+  "id": "VII.network.5",
+  "part": "VII.network",
+  "origin": "extract_rules.py",
+  "actor": "MCP",
+  "strength": "should",
+  "type": "pp_requirement",
+  "obligation": "MCPs are discouraged from relying on a single type of provider.",
+  "question": "Does the P&P discourage the MCP from relying on a single type of provider for its ECM network?",
+  "elements": [
+   "The MCP avoids relying on a single type of provider in its ECM Provider network."
+  ],
+  "scope": "ECM Provider network",
+  "dates": [],
+  "aliases": [
+   "provider diversity",
+   "diverse provider types"
+  ],
+  "sources": [
+   "p90.s11"
+  ],
+  "tier": "recommended",
+  "review_flags": []
+ },
+ {
+  "id": "VII.network.6",
+  "part": "VII.network",
+  "origin": "extract_rules.py",
+  "actor": "MCP",
+  "strength": "expected",
+  "type": "pp_requirement",
+  "obligation": "DHCS expects MCPs to work in close collaboration with, and prioritize contracting with, counties, including county behavioral health systems and counties in their role as payers and providers of services to children.",
+  "question": "Does the P&P state that the MCP will work in close collaboration with, and prioritize contracting with, counties, including county behavioral health systems and counties in their role as payers and providers of services to children?",
+  "elements": [
+   "The MCP works in close collaboration with counties, including county behavioral health systems and counties in their role as payers and providers of services to children.",
+   "The MCP prioritizes contracting with counties, including county behavioral health systems and counties in their role as payers and providers of services to children."
+  ],
+  "scope": "Counties and county behavioral health systems",
+  "dates": [],
+  "aliases": [
+   "county behavioral health",
+   "county partnership"
+  ],
+  "sources": [
+   "p90.s12"
+  ],
+  "tier": "gap",
+  "review_flags": []
+ },
+ {
+  "id": "VII.network.7",
+  "part": "VII.network",
+  "origin": "extract_rules.py",
+  "actor": "MCP",
+  "strength": "exempt",
+  "type": "pp_requirement",
+  "obligation": "ECM Providers do not have to have prior experience serving Medi-Cal MCP Members specifically.",
+  "question": "Does the P&P state that ECM Providers are not required to have prior experience serving Medi-Cal MCP Members specifically?",
+  "elements": [
+   "The MCP does not require ECM Providers to have prior experience serving Medi-Cal MCP Members specifically."
+  ],
+  "scope": "ECM Provider contracting; limits any experience criteria",
+  "dates": [],
+  "aliases": [
+   "prior Medi-Cal experience",
+   "provider experience requirement"
+  ],
+  "sources": [
+   "p90.s13"
+  ],
+  "tier": "context",
+  "review_flags": []
+ },
+ {
+  "id": "VII.network.8",
+  "part": "VII.network",
+  "origin": "extract_rules.py",
+  "actor": "MCP",
+  "strength": "should",
+  "type": "pp_requirement",
+  "obligation": "MCPs should determine what they deem 'sufficient experience' and should think creatively about how to engage Providers with POF-specific expertise.",
+  "question": "Does the P&P state that the MCP determines what it deems 'sufficient experience' and thinks creatively about engaging Providers with POF-specific expertise?",
+  "elements": [
+   "The MCP determines what it deems 'sufficient experience' for ECM Providers.",
+   "The MCP thinks creatively about how to engage Providers with POF-specific expertise."
+  ],
+  "scope": "ECM Provider selection",
+  "dates": [],
+  "aliases": [
+   "sufficient experience",
+   "provider qualifications",
+   "Population of Focus expertise"
+  ],
+  "sources": [
+   "p90.s14"
+  ],
+  "tier": "recommended",
+  "review_flags": []
+ },
+ {
+  "id": "VII.network.9",
+  "part": "VII.network",
+  "origin": "extract_rules.py",
+  "actor": "MCP",
+  "strength": "should",
+  "type": "pp_requirement",
+  "obligation": "DHCS strongly encourages MCPs to contract with priority provider types for Adults with Serious Mental Health and/or SUD Needs: County Departments of Behavioral Health; Community-Based Behavioral Health and MAT providers who also provide SMHS and/or DMC/DMC-ODS services; Perinatal Providers with an Expertise in Behavioral Health (e.g., Psychiatrists, Psychologists, Licensed Marriage and Family Therapists).",
+  "question": "Does the P&P state that the MCP is strongly encouraged to contract with priority provider types for the Adult Population of Focus with Serious Mental Health and/or SUD Needs?",
+  "elements": [
+   "County Departments of Behavioral Health",
+   "Community-Based Behavioral Health and Medication-Assisted Treatment (MAT) providers who also provide SMHS and/or DMC/DMC-ODS services",
+   "Perinatal Providers with an Expertise in Behavioral Health (e.g., Psychiatrists, Psychologists, Licensed Marriage and Family Therapists)"
+  ],
+  "scope": "Adults with Serious Mental Health and/or SUD Needs",
+  "dates": [],
+  "aliases": [
+   "priority provider types",
+   "SMI/SUD adults"
+  ],
+  "sources": [
+   "p90.s16",
+   "p91.t1.r01"
+  ],
+  "tier": "recommended",
+  "review_flags": []
+ },
+ {
+  "id": "VII.network.10",
+  "part": "VII.network",
+  "origin": "extract_rules.py",
+  "actor": "MCP",
+  "strength": "should",
+  "type": "pp_requirement",
+  "obligation": "DHCS strongly encourages MCPs to contract with priority provider types for Individuals and Families Experiencing Homelessness: Street Medicine providers; Homeless Navigation Centers; Transitional Housing for Homeless Youth; Homeless Shelters and Domestic Violence Shelters for Pregnant and Postpartum Individuals and Families.",
+  "question": "Does the P&P state that the MCP is strongly encouraged to contract with priority provider types for the Adult Population of Focus of Individuals and Families Experiencing Homelessness?",
+  "elements": [
+   "Street Medicine providers",
+   "Homeless Navigation Centers",
+   "Transitional Housing for Homeless Youth",
+   "Homeless Shelters and Domestic Violence Shelters for Pregnant and Postpartum Individuals and Families"
+  ],
+  "scope": "Individuals and Families Experiencing Homelessness (adult Populations of Focus)",
+  "dates": [],
+  "aliases": [
+   "priority provider types",
+   "homeless population"
+  ],
+  "sources": [
+   "p90.s16",
+   "p91.t1.r02"
+  ],
+  "tier": "recommended",
+  "review_flags": []
+ },
+ {
+  "id": "VII.network.11",
+  "part": "VII.network",
+  "origin": "extract_rules.py",
+  "actor": "MCP",
+  "strength": "should",
+  "type": "pp_requirement",
+  "obligation": "DHCS strongly encourages MCPs to contract with priority provider types for the Adult Birth Equity Population: Maternity Providers (e.g., OB/GYNs, Family Medicine Physicians, Midwives, CPSP Providers); Organizations with Care Teams that include Doulas, CHWs, and Promotoras; Home Visiting Providers; Dyadic Services Providers; Organizations that Provide Perinatal Behavioral Health Services with Care Teams that include Psychiatrists, Psychologists, and Licensed Marriage and Family Therapists; Local WIC Agencies.",
+  "question": "Does the P&P state that the MCP is strongly encouraged to contract with priority provider types for the Adult Birth Equity Population?",
+  "elements": [
+   "Maternity Providers (e.g., OB/GYNs, Family Medicine Physicians, Midwives, CPSP Providers)",
+   "Organizations with Care Teams that include Doulas, CHWs, and Promotoras",
+   "Home Visiting Providers",
+   "Dyadic Services Providers",
+   "Organizations that Provide Perinatal Behavioral Health Services with Care Teams that include Psychiatrists, Psychologists, and Licensed Marriage and Family Therapists",
+   "Local WIC Agencies"
+  ],
+  "scope": "Adult Birth Equity Population",
+  "dates": [],
+  "aliases": [
+   "priority provider types",
+   "birth equity",
+   "perinatal providers"
+  ],
+  "sources": [
+   "p90.s16",
+   "p91.t1.r03"
+  ],
+  "tier": "recommended",
+  "review_flags": []
+ },
+ {
+  "id": "VII.network.12",
+  "part": "VII.network",
+  "origin": "extract_rules.py",
+  "actor": "MCP",
+  "strength": "should",
+  "type": "pp_requirement",
+  "obligation": "DHCS strongly encourages MCPs to contract with priority provider types for Adult Nursing Facility Residents Transitioning to the Community: California Community Transitions Lead Organizations; Affordable Housing Communities; Memory Care, Assisted Living, and Independent Living Organizations; Alzheimer's Association.",
+  "question": "Does the P&P state that the MCP is strongly encouraged to contract with priority provider types for the Adult Population of Focus of Nursing Facility Residents Transitioning to the Community?",
+  "elements": [
+   "California Community Transitions Lead Organizations",
+   "Affordable Housing Communities",
+   "Memory Care, Assisted Living, and Independent Living Organizations",
+   "Alzheimer's Association"
+  ],
+  "scope": "Adult Nursing Facility Residents Transitioning to the Community",
+  "dates": [],
+  "aliases": [
+   "priority provider types",
+   "nursing facility transition",
+   "CCT Lead Organizations"
+  ],
+  "sources": [
+   "p90.s16",
+   "p91.t1.r04",
+   "p91.t1.r05"
+  ],
+  "tier": "recommended",
+  "review_flags": []
+ },
+ {
+  "id": "VII.network.13",
+  "part": "VII.network",
+  "origin": "extract_rules.py",
+  "actor": "MCP",
+  "strength": "should",
+  "type": "pp_requirement",
+  "obligation": "DHCS strongly encourages MCPs to contract with priority provider types for Adults Living in the Community and At Risk for LTC Institutionalization: CBAS Centers; Area Agencies on Aging; Home Health Agencies; Centers for Independent Living; Alzheimer's Association; Memory Care, Assisted Living, and Independent Living Organizations.",
+  "question": "Does the P&P state that the MCP is strongly encouraged to contract with priority provider types for Adults Living in the Community and At Risk for LTC Institutionalization?",
+  "elements": [
+   "CBAS Centers",
+   "Area Agencies on Aging",
+   "Home Health Agencies",
+   "Centers for Independent Living",
+   "Alzheimer's Association",
+   "Memory Care, Assisted Living, and Independent Living Organizations"
+  ],
+  "scope": "Adults Living in the Community and At Risk for LTC Institutionalization",
+  "dates": [],
+  "aliases": [
+   "priority provider types",
+   "long-term care institutionalization risk"
+  ],
+  "sources": [
+   "p90.s16",
+   "p91.t1.r06"
+  ],
+  "tier": "recommended",
+  "review_flags": []
+ },
+ {
+  "id": "VII.network.14",
+  "part": "VII.network",
+  "origin": "extract_rules.py",
+  "actor": "MCP",
+  "strength": "should",
+  "type": "pp_requirement",
+  "obligation": "DHCS strongly encourages MCPs to contract with priority provider types for Children with Serious Mental Health and/or SUD Needs (includes children with high ACEs scores): School-based clinics/BH providers; Public Health & Social Service Programs; CBOs serving children and families with social needs; County behavioral health services.",
+  "question": "Does the P&P state that the MCP is strongly encouraged to contract with priority provider types for the Children/Youth Population of Focus with Serious Mental Health and/or SUD Needs?",
+  "elements": [
+   "School-based clinics/BH providers",
+   "Public Health & Social Service Programs",
+   "CBOs serving children and families with social needs",
+   "County behavioral health services"
+  ],
+  "scope": "Children with Serious Mental Health and/or SUD Needs (includes children with high ACEs scores)",
+  "dates": [],
+  "aliases": [
+   "priority provider types",
+   "children behavioral health"
+  ],
+  "sources": [
+   "p90.s16",
+   "p92.t1.r01"
+  ],
+  "tier": "recommended",
+  "review_flags": []
+ },
+ {
+  "id": "VII.network.15",
+  "part": "VII.network",
+  "origin": "extract_rules.py",
+  "actor": "MCP",
+  "strength": "should",
+  "type": "pp_requirement",
+  "obligation": "DHCS strongly encourages MCPs to contract with priority provider types for Children and Youth Enrolled in California Children's Services (CCS): CCS paneled providers, including specialty care centers, and pediatric acute care hospitals.",
+  "question": "Does the P&P state that the MCP is strongly encouraged to contract with priority provider types for Children and Youth Enrolled in CCS?",
+  "elements": [
+   "CCS paneled providers, including specialty care centers, and pediatric acute care hospitals"
+  ],
+  "scope": "Children and Youth Enrolled in California Children's Services (CCS)",
+  "dates": [],
+  "aliases": [
+   "priority provider types",
+   "CCS paneled providers"
+  ],
+  "sources": [
+   "p90.s16",
+   "p92.t1.r02"
+  ],
+  "tier": "recommended",
+  "review_flags": []
+ },
+ {
+  "id": "VII.network.16",
+  "part": "VII.network",
+  "origin": "extract_rules.py",
+  "actor": "MCP",
+  "strength": "should",
+  "type": "pp_requirement",
+  "obligation": "DHCS strongly encourages MCPs to contract with priority provider types for Children and Youth At Risk for Avoidable Hospitalization or ED Use: School-based clinics; Medical providers depending on underlying reasons for ED utilization.",
+  "question": "Does the P&P state that the MCP is strongly encouraged to contract with priority provider types for Children and Youth At Risk for Avoidable Hospitalization or ED Use?",
+  "elements": [
+   "School-based clinics",
+   "Medical providers depending on underlying reasons for ED utilization"
+  ],
+  "scope": "Children and Youth At Risk for Avoidable Hospitalization or ED Use",
+  "dates": [],
+  "aliases": [
+   "priority provider types",
+   "emergency department use"
+  ],
+  "sources": [
+   "p90.s16",
+   "p92.t1.r03"
+  ],
+  "tier": "recommended",
+  "review_flags": []
+ },
+ {
+  "id": "VII.network.17",
+  "part": "VII.network",
+  "origin": "extract_rules.py",
+  "actor": "MCP",
+  "strength": "should",
+  "type": "pp_requirement",
+  "obligation": "DHCS strongly encourages MCPs to contract with priority provider types for Children and Youth Involved in Child Welfare: CBOs, Public Health & Social Service Programs: First 5, Help Me Grow, WIC, Black Infant Health Program, etc.",
+  "question": "Does the P&P state that the MCP is strongly encouraged to contract with priority provider types for Children and Youth Involved in Child Welfare?",
+  "elements": [
+   "CBOs, Public Health & Social Service Programs: First 5, Help Me Grow, WIC, Black Infant Health Program, etc."
+  ],
+  "scope": "Children and Youth Involved in Child Welfare",
+  "dates": [],
+  "aliases": [
+   "priority provider types",
+   "child welfare involved youth"
+  ],
+  "sources": [
+   "p90.s16",
+   "p92.t1.r04"
+  ],
+  "tier": "recommended",
+  "review_flags": []
+ },
+ {
+  "id": "VII.network.18",
+  "part": "VII.network",
+  "origin": "extract_rules.py",
+  "actor": "MCP",
+  "strength": "should",
+  "type": "pp_requirement",
+  "obligation": "DHCS strongly encourages MCPs to contract with priority provider types for the Children and Youth Birth Equity Population: Maternity Providers (e.g., OB/GYNs, Family Medicine Physicians, Midwives, CPSP Providers); Organizations with Care Teams that include Doulas, CHWs, and Promotoras; Home Visiting Providers; Dyadic Services Providers; Organizations that Provide Behavioral Health Services with Care Teams that include Psychiatrists, Psychologists, and Licensed Marriage and Family Therapists; Local WIC Agencies.",
+  "question": "Does the P&P state that the MCP is strongly encouraged to contract with priority provider types for the Children and Youth Birth Equity Population?",
+  "elements": [
+   "Maternity Providers (e.g., OB/GYNs, Family Medicine Physicians, Midwives, CPSP Providers)",
+   "Organizations with Care Teams that include Doulas, CHWs, and Promotoras",
+   "Home Visiting Providers",
+   "Dyadic Services Providers",
+   "Organizations that Provide Behavioral Health Services with Care Teams that include Psychiatrists, Psychologists, and Licensed Marriage and Family Therapists",
+   "Local WIC Agencies"
+  ],
+  "scope": "Children and Youth Birth Equity Population",
+  "dates": [],
+  "aliases": [
+   "priority provider types",
+   "birth equity",
+   "perinatal providers"
+  ],
+  "sources": [
+   "p90.s16",
+   "p92.t1.r05"
+  ],
+  "tier": "recommended",
+  "review_flags": []
+ }
+]

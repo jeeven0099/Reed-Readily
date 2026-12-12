@@ -1,0 +1,65 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "Maternity Providers (e.g., OB/GYNs, Family Medicine Physicians, Midwives, CPSP Providers)",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause says CalOptima Health is strongly encouraged to contract with maternity providers as ECM providers for this population; GG.1356:II.B lists only general ECM provider types and GG.1600 covers only a freestanding birth center for access.",
+    "general": false
+   },
+   {
+    "element": "Organizations with Care Teams that include Doulas, CHWs, and Promotoras",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause mentions contracting with organizations whose care teams include doulas, CHWs or promotoras.",
+    "general": false
+   },
+   {
+    "element": "Home Visiting Providers",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "GG.1354:III.E.9 mentions home visiting programs (HVP, CHVP) only for outreach and consultation, not as providers CalOptima Health is encouraged to contract with.",
+    "general": false
+   },
+   {
+    "element": "Dyadic Services Providers",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause mentions dyadic services providers.",
+    "general": false
+   },
+   {
+    "element": "Organizations that Provide Behavioral Health Services with Care Teams that include Psychiatrists, Psychologists, and Licensed Marriage and Family Therapists",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause addresses contracting with behavioral health organizations for the Birth Equity or Children and Youth population.",
+    "general": false
+   },
+   {
+    "element": "Local WIC Agencies",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause mentions WIC agencies.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "The policies describe ECM provider network development only in general terms (FQHCs, community clinics, CBOs, the County, Health Networks). They do not state that CalOptima Health is strongly encouraged to contract with any of the priority provider types for the Children and Youth Birth Equity Population. The natural place to add this is GG.1356, in the ECM provider network section.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 12471,
+  "output_tokens": 737,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3614
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.03267
+}

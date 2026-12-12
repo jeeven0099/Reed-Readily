@@ -1,0 +1,33 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "When ECM is not authorized, CalOptima Health informs the Member and the requesting individual or entity of the decision (notice to both)",
+    "status": "met",
+    "clause_id": "GG.1354:F.3",
+    "quote": "CalOptima Health shall notify the requesting Practitioner or Provider and/or Member or Member’s Authorized Representative, as appropriate, regarding any decision to deny, approve, modify, or delay an authorization request",
+    "note": "The policy requires notice of denial decisions to the requester and/or Member, though 'and/or' and 'as appropriate' make it less firm than notice to both."
+   },
+   {
+    "element": "The notice informs the Member of the right to appeal and the appeals process through the NOA process (Exhibit A, Att. 13, Prov. 8, Att. 14, APL 21-011)",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "GG.1510:II.M covers appeal rights in NOAs generally but is not tied to ECM denials, and the ECM clauses only point to GG.1507 for notification content, which is not shown."
+   }
+  ],
+  "verdict": "partial",
+  "explanation": "GG.1354 requires CalOptima Health to notify the requester and/or Member of ECM denial decisions, but it defers the notice content to GG.1507. The ECM policy itself does not state that the notice informs the Member of appeal rights and the appeals process. GG.1510 describes appeal rights in NOAs generally, but nothing shown ties it to ECM denials, so the natural place to add or confirm this is GG.1354 or GG.1507.",
+  "look_in": [
+   "GG.1507"
+  ]
+ },
+ "usage": {
+  "input_tokens": 3882,
+  "output_tokens": 537,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1931
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01333
+}

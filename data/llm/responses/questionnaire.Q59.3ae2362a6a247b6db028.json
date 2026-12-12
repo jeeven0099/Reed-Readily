@@ -1,0 +1,25 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "The P&P must state that MCPs remain proactive and vigilant regarding program integrity requirements, especially those addressing Fraud, Waste, and Abuse, as outlined in the MCP Contract and other policy guidance.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "Clauses set out zero tolerance, detection, training and compliance with contractual and sub-regulatory requirements, but none states that CalOptima Health must remain proactive and vigilant on program integrity requirements, especially FWA; clause II.C only requires compliance with laws and guidance, which is not the same.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "HH.1105 contains FWA detection, training, zero-tolerance and compliance-with-guidance provisions, but no clause states the proactive and vigilant program integrity reminder itself. Treating these clauses as equivalent would be an inference rather than a stated obligation. HH.1105 is the natural place to add an explicit statement, perhaps in Section II, referencing the MCP Contract and DHCS guidance.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 4466,
+  "output_tokens": 374,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3546
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01303
+}

@@ -1,0 +1,16 @@
+{
+ "parsed": {
+  "parts": [
+   "Policy requires that for dual eligible Members with both Medicare and Medi-Cal coverage, the plan ensures Medicare remains the primary payor for hospice care services.",
+   "Policy requires that the plan covers cost sharing for contracted services for dual eligible Members receiving hospice care."
+  ]
+ },
+ "usage": {
+  "input_tokens": 90,
+  "output_tokens": 104,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 544
+ },
+ "model": "haiku-5-5",
+ "cost_usd": 7e-05
+}

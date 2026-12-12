@@ -1,0 +1,33 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "The P&P states that Medicaid children who have elected hospice services, or for whom hospice services have been elected, may continue to receive services to treat their terminal illness.",
+    "status": "met",
+    "clause_id": "GG.1503:II.C",
+    "quote": "A Member younger than twenty-one (21) years of age, and certified by a physician as having a life expectancy of six (6) months or less, may elect to concurrently receive hospice services and palliative care in addition to curative treatment of the hospice-related diagnosis",
+    "note": "Members under 21 who elect hospice may concurrently receive curative treatment of the hospice-related (terminal) diagnosis, which matches continuing to receive services to treat the terminal illness.",
+    "general": false
+   },
+   {
+    "element": "The P&P states that this concurrent-care right applies under section 2302 of the Patient Protection and Affordable Care Act, effective March 23, 2010.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause cites section 2302 of the Affordable Care Act or the March 23, 2010 effective date.",
+    "general": false
+   }
+  ],
+  "verdict": "partial",
+  "explanation": "GG.1503 allows Members under 21 to receive hospice concurrently with curative treatment of the hospice-related diagnosis, which meets the substance of the concurrent-care right. None of the clauses cite ACA section 2302 or its March 23, 2010 effective date. If the regulator expects that citation, it could be added to GG.1503 section II.C.5.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 4808,
+  "output_tokens": 501,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3180
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01494
+}

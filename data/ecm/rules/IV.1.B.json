@@ -1,0 +1,37 @@
+{
+ "part": "IV.1.B",
+ "rules": [],
+ "rulings": [
+  {
+   "id": "p15.s03",
+   "ruling": "heading",
+   "reason": "Section heading introducing examples of eligible Members."
+  },
+  {
+   "id": "p15.s04",
+   "ruling": "example",
+   "reason": "Illustrates the Population of Focus definition; states no separate obligation."
+  },
+  {
+   "id": "p15.s05",
+   "ruling": "example",
+   "reason": "Illustrative example of an eligible Member facing imminent loss of housing; the eligibility criteria themselves are stated elsewhere."
+  },
+  {
+   "id": "p15.s06",
+   "ruling": "example",
+   "reason": "Illustrative example of an eligible youth; creates no independent requirement."
+  },
+  {
+   "id": "p15.s07",
+   "ruling": "example",
+   "reason": "Illustrative example of an eligible Member fleeing domestic violence; no independent obligation."
+  },
+  {
+   "id": "p15.s08",
+   "ruling": "example",
+   "reason": "Illustrative example of an eligible pregnant or postpartum Member experiencing homelessness; no independent obligation."
+  }
+ ],
+ "unresolved": []
+}

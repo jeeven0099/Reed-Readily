@@ -1,0 +1,16 @@
+{
+ "parsed": {
+  "parts": [
+   "Outpatient hospice services are initiated only after the attending physician or hospice medical director certifies that the Member has a terminal illness with a life expectancy of six months or less.",
+   "The Member must elect hospice services in lieu of curative care for the terminal illness before outpatient hospice services are initiated."
+  ]
+ },
+ "usage": {
+  "input_tokens": 102,
+  "output_tokens": 104,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 544
+ },
+ "model": "haiku-5-5",
+ "cost_usd": 7e-05
+}

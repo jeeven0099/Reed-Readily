@@ -1,0 +1,48 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "The MCP may require documentation of medical justification for continuous home care and/or respite home care.",
+    "status": "met",
+    "clause_id": "GG.1503:II.F.3",
+    "quote": "A Hospice Provider shall provide documentation to support these levels of care.",
+    "note": "The policy requires hospice providers to submit supporting documentation for Routine Home Care, Continuous Home Care and Respite Care, and the policy defines Validation as documentation supporting medical justification."
+   },
+   {
+    "element": "If documentation for continuous home care does not support that level of care or is inadequate, reimbursement may be reduced to routine home care.",
+    "status": "met",
+    "clause_id": "GG.1503:III.F.3",
+    "quote": "If medical justification is not included or is inadequate for Continuous Home Care or General Inpatient Care, a CalOptima Health Medical Director may modify the request to a lower Level of Care",
+    "note": "Missing or inadequate justification for Continuous Home Care allows a downgrade to a lower Level of Care, which in practice is Routine Home Care, though the clause does not name the Routine Home Care rate explicitly."
+   },
+   {
+    "element": "If documentation for respite home care does not support that level of care or is inadequate, reimbursement may be reduced to routine home care.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "The downgrade clauses cover only Continuous Home Care and General Inpatient Care; no shown clause allows reducing Respite Care to the Routine Home Care rate."
+   },
+   {
+    "element": "The hospice provider may submit an appeal for reconsideration of payment by including additional documentation of medical necessity for the higher level of care.",
+    "status": "met",
+    "clause_id": "GG.1503:III.F.3",
+    "quote": "A Hospice Provider shall have the right to appeal the Level of Care decision",
+    "note": "The hospice provider's right to appeal the level-of-care decision is stated, but the clause does not mention submitting additional medical-necessity documentation and instead points to GG.1510 for the appeal process."
+   }
+  ],
+  "verdict": "partial",
+  "explanation": "GG.1503 requires hospice providers to document Continuous Home Care and Respite Care. It lets the Medical Director lower the level of care when justification for Continuous Home Care is missing or inadequate, and it gives the provider a right to appeal. It does not extend the downgrade to Respite Care, and it does not say expressly that reimbursement drops to the Routine Home Care rate or that an appeal may include additional medical-necessity documentation; those details may sit in GG.1508 or GG.1510. Adding Respite Care and the Routine Home Care rate language to GG.1503 section III.F.3 would close the gap.",
+  "look_in": [
+   "GG.1510",
+   "GG.1508"
+  ]
+ },
+ "usage": {
+  "input_tokens": 5265,
+  "output_tokens": 1741,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1931
+ },
+ "model": "opus-5-5",
+ "cost_usd": 0.05627
+}

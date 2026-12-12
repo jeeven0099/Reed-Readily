@@ -1,0 +1,73 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "Supplemental eligibility checklists",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause says CalOptima Health does not require or request supplemental eligibility checklists from referring partners or ECM Providers.",
+    "general": false
+   },
+   {
+    "element": "Outreach authorization forms",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause prohibits requiring outreach authorization forms.",
+    "general": false
+   },
+   {
+    "element": "ICD-10 codes",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause says ICD-10 codes are not required for referral or authorization.",
+    "general": false
+   },
+   {
+    "element": "Additional proof of homelessness",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "The homelessness POF criteria are listed, but no clause says additional proof is not required.",
+    "general": false
+   },
+   {
+    "element": "Treatment Authorization Request (TAR) forms",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause states that TAR forms are not required for ECM.",
+    "general": false
+   },
+   {
+    "element": "Other supplemental information beyond the ECM Referral Standards",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause refers to ECM Referral Standards or bars other supplemental information; the clause on no further criteria concerns eligibility criteria, not information requested from referrers.",
+    "general": false
+   },
+   {
+    "element": "Only ECM Referral Standards information may be required to determine eligibility and authorize ECM",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "Clause II.G.1 bars further eligibility criteria beyond the POF criteria, but it does not limit the information or documentation that may be required from referrers, and ECM Referral Standards are not named; doubt whether it covers this, so not met.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "The policy says eligibility rests on the POF criteria and no further criteria are required, and it accepts referrals by fax, email or other electronic means. It never says CalOptima Health will not require or request checklists, outreach authorization forms, ICD-10 codes, extra proof of homelessness, TARs or other supplemental information from referring partners. The natural place to add this is GG.1354 Section III.F on referrals.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 6689,
+  "output_tokens": 761,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3546
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.02134
+}

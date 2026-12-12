@@ -1,0 +1,16 @@
+{
+ "parsed": {
+  "parts": [
+   "The policy states that the initial ECM authorization period is 12 months.",
+   "The policy states that the ECM reauthorization period is 6 months."
+  ]
+ },
+ "usage": {
+  "input_tokens": 43,
+  "output_tokens": 53,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 544
+ },
+ "model": "haiku-5-5",
+ "cost_usd": 4e-05
+}

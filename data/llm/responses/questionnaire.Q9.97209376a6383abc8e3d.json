@@ -1,0 +1,41 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "For out-of-Network hospice Providers, the MCP must ensure the hospice Provider has Medicare certification prior to payment of claims.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause requires verifying Medicare certification of an out-of-Network hospice Provider before paying claims; the clauses cover payment rates, notification and validation of care.",
+    "general": false
+   },
+   {
+    "element": "For out-of-Network hospice Providers, the MCP must ensure the hospice Provider is licensed by the California Department of Public Health (CDPH) prior to payment of claims.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause mentions CDPH licensure or checking it before claims payment.",
+    "general": false
+   },
+   {
+    "element": "For out-of-Network hospice Providers, the MCP must ensure the hospice Provider has a National Provider Identifier prior to payment of claims.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause mentions a National Provider Identifier or requires it before payment.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "The shown GG.1503 clauses address hospice payment rates, notification, validation and recertification, but say nothing about out-of-Network hospice Providers needing Medicare certification, CDPH licensure or an NPI before claims are paid. GG.1503 (Hospice Coverage, Notification and Validation Requirements) would be the natural place to add this requirement, or a claims/provider-validation policy.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 6455,
+  "output_tokens": 513,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3546
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01839
+}

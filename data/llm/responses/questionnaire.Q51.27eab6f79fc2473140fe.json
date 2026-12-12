@@ -1,0 +1,43 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "The MCP pays the room and board payment to the hospice Provider according to the rate outlined in the P&P, and the hospice is responsible for paying the nursing home.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "GG.1503:II.I says the Hospice Provider bills CalOptima Health for room and board, but no clause states the rate or that the hospice must pay the nursing home.",
+    "general": false
+   },
+   {
+    "element": "Eligibility for the Medi-Cal nursing home room and board payment is determined by the nursing home and the MCP.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause says who determines eligibility for the nursing home room and board payment.",
+    "general": false
+   },
+   {
+    "element": "The nursing home remains responsible for collecting the long-term care (LTC) share of cost, if applicable.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "FF.1003:III.E.3.a describes SOC handling in claims for facilities generally, but it is not about hospice room and board and does not state that the nursing home collects the SOC in the hospice context.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "GG.1503 says the hospice bills CalOptima Health for room and board for dual-eligible LTC residents. It does not say the hospice pays the nursing home, who determines room and board eligibility, or that the nursing home collects the share of cost. The natural place to add these points is GG.1503, Section II.I or III.C.",
+  "look_in": [
+   "FF.1003"
+  ]
+ },
+ "usage": {
+  "input_tokens": 4943,
+  "output_tokens": 508,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3130
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01528
+}

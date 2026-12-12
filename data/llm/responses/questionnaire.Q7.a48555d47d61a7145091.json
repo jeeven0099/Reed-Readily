@@ -1,0 +1,25 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "While Prior Authorization for hospice services is restricted based on the level of care, MCPs must review hospice documentation to avoid Fraud, Waste, and Abuse.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "Clauses restrict prior authorization by level of care and require providers to submit documentation, but none states that CalOptima Health must review it to avoid Fraud, Waste, and Abuse.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "GG.1503 says prior authorization is not required for Routine Home Care, Continuous Home Care and Respite Care, and that hospice providers must submit documentation to validate levels of care. It does not say CalOptima Health reviews that documentation to avoid Fraud, Waste, and Abuse; the fraud, waste and abuse purpose is never mentioned. GG.1503 (validation section) is the natural place to add a statement of the review duty and its FWA purpose.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 4622,
+  "output_tokens": 334,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3130
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.0129
+}

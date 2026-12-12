@@ -1,0 +1,25 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "A Member in any other excluded program (e.g., a 1915(c) or CCT program) is enrolled in either ECM or the other program.",
+    "status": "met",
+    "clause_id": "GG.1354:III.A.2",
+    "quote": "A Member shall not be eligible for ECM while enrolled in the following programs:",
+    "note": "The clause bars ECM while a Member is enrolled in the excluded programs, including 1915(c) waivers and CCT MFTP, so the Member is in either the other program or ECM, not both.",
+    "general": false
+   }
+  ],
+  "verdict": "covered",
+  "explanation": "GG.1354 section III.A.2 makes Members ineligible for ECM while enrolled in the excluded programs, which expressly include 1915(c) waivers and CCT MFTP. This is the either/or rule the requirement describes.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 11240,
+  "output_tokens": 279,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3614
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.02563
+}

@@ -1,0 +1,33 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "Hospice providers must submit the DHCS hospice election and addendum forms to the member's managed care plan.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "Clauses require submission of a Hospice Election Form (for LTC members and General Inpatient Care) with the HNVF, but none state that providers must submit the DHCS hospice election and addendum forms to the plan in general, and the addendum is not mentioned.",
+    "general": false
+   },
+   {
+    "element": "The DHCS hospice election and addendum forms must contain the necessary information and appropriate signatures.",
+    "status": "met",
+    "clause_id": "GG.1503:III.A",
+    "quote": "The Notice of Election or Revocation Statement is signed by the Member or Member’s Authorized Representative. The following must be included on the form:",
+    "note": "The policy requires the election/revocation notice to be signed and to include specified information, but it covers only the election form, not an addendum, and does not name the DHCS form.",
+    "general": false
+   }
+  ],
+  "verdict": "partial",
+  "explanation": "GG.1503 requires election forms to carry specified information and signatures and requires submission of a Hospice Election Form in certain situations (LTC members, General Inpatient Care). It does not state that hospice providers must submit the DHCS election and addendum forms to the plan, and the addendum is never mentioned. GG.1503 section III.F would be the natural place to add this.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 7416,
+  "output_tokens": 465,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3130
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.0198
+}

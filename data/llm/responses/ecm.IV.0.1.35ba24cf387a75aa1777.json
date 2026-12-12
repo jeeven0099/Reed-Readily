@@ -1,0 +1,33 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "The Member must be enrolled in a Medi-Cal Managed Care Plan to be eligible for ECM.",
+    "status": "met",
+    "clause_id": "GG.1354:III.A.1",
+    "quote": "To be eligible for ECM, a CalOptima Health Member must meet the following eligibility criteria and not be excluded per the criteria in Section III.A.2:",
+    "note": "A CalOptima Health Member is defined as a Medi-Cal beneficiary enrolled in the CalOptima Health program (GG.1354 'Member'), so enrollment is a precondition for ECM eligibility.",
+    "general": false
+   },
+   {
+    "element": "The Member must meet at least one of the ECM Populations of Focus definitions to be eligible for ECM.",
+    "status": "met",
+    "clause_id": "GG.1354:II.B",
+    "quote": "who meet criteria for at least one (1) of the POF described in Section III.A. of this Policy",
+    "note": "The policy ties ECM identification to meeting at least one POF, and III.A.1 lists the POF criteria as eligibility requirements.",
+    "general": false
+   }
+  ],
+  "verdict": "covered",
+  "explanation": "GG.1354 limits ECM eligibility to CalOptima Health Members, defined as enrolled Medi-Cal beneficiaries, who meet the Populations of Focus criteria in III.A. Both elements are stated.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 9968,
+  "output_tokens": 455,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3614
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.02485
+}

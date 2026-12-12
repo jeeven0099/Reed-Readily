@@ -1,0 +1,25 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "The MCP regularly checks available data feeds to evaluate which of its Members might be enrolled in other programs that provide care coordination.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "The clauses use data feeds (ADT, aid codes) and monthly stored data to identify Members who may be eligible for ECM, but none states that CalOptima Health checks data feeds to find Members already enrolled in other care coordination programs.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "GG.1354 describes using data feeds and monthly Member data to identify Members eligible for ECM, which is a different purpose from the requirement. No clause says CalOptima Health regularly checks data feeds to see which Members are enrolled in other programs that provide care coordination (the ECM overlap/non-duplication check). The natural place to add this is GG.1354, in the ECM eligibility and outreach section.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 14135,
+  "output_tokens": 317,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3614
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.0318
+}

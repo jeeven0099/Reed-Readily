@@ -1,0 +1,33 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "MCP informs Members and their families, guardians, and caregivers about ECM, the ECM Populations of Focus, and the process to request ECM",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "GG.1356:III.E covers informing Members and families only about the referral/request process, not about ECM itself or the Populations of Focus."
+   },
+   {
+    "element": "MCP informs ECM Providers, Community Supports Providers, other Providers, and CBOs about ECM, the ECM Populations of Focus, and the process to request ECM",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "GG.1356:III.D covers informing network Providers and CBOs only about the referral process and referral form, not about ECM or the Populations of Focus, and it does not name ECM or Community Supports Providers."
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "The policies say CalOptima Health informs Members, families, Providers and CBOs about the ECM referral process. None of the clauses shown says they are informed about ECM itself or the ECM Populations of Focus. The natural place to add this is GG.1356 (sections III.D and III.E), by adding ECM and Populations of Focus information and naming ECM and Community Supports Providers as audiences.",
+  "look_in": [
+   "GG.1354"
+  ]
+ },
+ "usage": {
+  "input_tokens": 4387,
+  "output_tokens": 434,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1931
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01331
+}

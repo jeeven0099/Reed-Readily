@@ -1,0 +1,41 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "The P&P applies the criteria to adults, whether or not they have dependent children/youth living with them.",
+    "status": "met",
+    "clause_id": "GG.1354:III.A.1.a",
+    "quote": "Individuals (Adults) experiencing Homelessness, that meets one or more of the following conditions:",
+    "note": "Criteria apply to adults experiencing homelessness with no condition tied to dependent children, so adults are covered whether or not children live with them.",
+    "general": false
+   },
+   {
+    "element": "The P&P requires that the adult is experiencing homelessness, defined as meeting one or more of the listed conditions.",
+    "status": "met",
+    "clause_id": "GG.1354:III.A.1.a",
+    "quote": "Individuals (Adults) experiencing Homelessness, that meets one or more of the following conditions:",
+    "note": "Clause requires homelessness defined by one or more conditions, listing lacking a fixed residence, unsheltered, shelter, exiting an institution, imminent loss of housing, and fleeing violence.",
+    "general": false
+   },
+   {
+    "element": "The P&P requires that the adult has at least one complex physical, behavioral, or developmental need, with inability to successfully self-manage, for whom coordination of services would likely result in improved health outcomes and/or decreased utilization of high-cost services.",
+    "status": "met",
+    "clause_id": "GG.1354:III.A.1.a",
+    "quote": "Have at least one (1) complex physical, behavioral, or developmental health need; and",
+    "note": "Together with the following items (unable to successfully manage their health; coordination would likely improve outcomes and/or decrease high-cost services) the clause states all parts of this element.",
+    "general": false
+   }
+  ],
+  "verdict": "covered",
+  "explanation": "GG.1354 section III.A.1.a states that adults experiencing homelessness meeting one or more listed conditions are eligible, and that they must also have a complex health need, be unable to self-manage, and be likely to benefit from coordination of services. All three elements are stated.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 6198,
+  "output_tokens": 647,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3546
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01922
+}

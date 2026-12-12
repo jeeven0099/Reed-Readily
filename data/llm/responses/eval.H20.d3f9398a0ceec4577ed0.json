@@ -1,0 +1,43 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "MCP may require documentation of medical justification for continuous home care and/or respite home care following general inpatient and continuous care",
+    "status": "conflict",
+    "clause_id": "GG.1503:II.F.3",
+    "quote": "CalOptima Health shall not require prior authorization for Hospice Care services under Routine Home Care, Continuous Home Care, and Respite Care levels of Hospice Care. A Hospice Provider shall provide documentation to support these levels of care.",
+    "note": "Documentation is required for continuous home care and respite care, but the clause is framed as the provider's duty and does not state the plan's ability to require medical justification after general inpatient care; it is not an equivalent statement.",
+    "general": false
+   },
+   {
+    "element": "If documentation does not support or is inadequate for continuous home care or respite care, reimbursement may be reduced to the routine home care rate",
+    "status": "conflict",
+    "clause_id": "GG.1503:III.F.3",
+    "quote": "If medical justification is not included or is inadequate for Continuous Home Care or General Inpatient Care, a CalOptima Health Medical Director may modify the request to a lower Level of Care",
+    "note": "Covers Continuous Home Care and General Inpatient Care, not Respite Care, and says a lower level of care rather than reduction of reimbursement to the routine home care rate.",
+    "general": false
+   },
+   {
+    "element": "Hospice provider may appeal for reconsideration of payment by submitting additional documentation of medical necessity for the increased level of care",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "The clause gives a right to appeal the Level of Care decision via other policies but does not state reconsideration of payment with additional medical necessity documentation; detail is in the referenced appeal policies, not shown.",
+    "general": false
+   }
+  ],
+  "verdict": "conflict",
+  "explanation": "GG.1503 lets the Medical Director lower the level of care when justification is missing, but only for Continuous Home Care and General Inpatient Care (not Respite Care), and it speaks of level of care rather than reduction of payment to the Routine Home Care rate. It requires provider documentation for CHC and respite but does not clearly state the plan's right to require medical justification as DHCS describes. The appeal right is mentioned, but the payment reconsideration with additional documentation is not stated. GG.1503 section III.F is the natural place to align the wording.",
+  "look_in": [
+   "GG.1510"
+  ]
+ },
+ "usage": {
+  "input_tokens": 5265,
+  "output_tokens": 786,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 2202
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01861
+}

@@ -1,0 +1,33 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "A Member enrolled in the Family Mosaic Project is not eligible to enroll in ECM.",
+    "status": "met",
+    "clause_id": "GG.1354:III.A.2",
+    "quote": "A Member shall not be eligible for ECM while enrolled in the following programs:",
+    "note": "Item f of the list names Family Mosaic Project Services as a program that makes a Member ineligible for ECM.",
+    "general": false
+   },
+   {
+    "element": "A Member enrolled in Hospice is not eligible to enroll in ECM.",
+    "status": "met",
+    "clause_id": "GG.1354:III.A.2",
+    "quote": "A Member shall not be eligible for ECM while enrolled in the following programs:",
+    "note": "Item d of the same list names Hospice as a program that makes a Member ineligible for ECM.",
+    "general": false
+   }
+  ],
+  "verdict": "covered",
+  "explanation": "GG.1354 section III.A.2 states that a Member enrolled in the listed programs is not eligible for ECM. The list includes both Family Mosaic Project Services and Hospice, so both elements are met.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 4489,
+  "output_tokens": 356,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3546
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01289
+}

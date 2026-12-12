@@ -1,0 +1,15 @@
+{
+ "parsed": {
+  "parts": [
+   "The policy must require the plan to obtain DHCS approval of the timing, delivery method, and wording of breach or unauthorized-disclosure notices before issuing them."
+  ]
+ },
+ "usage": {
+  "input_tokens": 60,
+  "output_tokens": 225,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 544
+ },
+ "model": "haiku-5-5",
+ "cost_usd": 0.00012
+}

@@ -1,0 +1,196 @@
+{
+ "parsed": {
+  "rules": [
+   {
+    "actor": "MCP",
+    "strength": "must",
+    "type": "pp_requirement",
+    "obligation": "MCPs must work to identify eligible Members for the Birth Equity Population of Focus as soon as they become aware of a Member's pregnancy (e.g., through encounter data, Provider records or reports).",
+    "question": "Does the P&P state that the MCP must work to identify eligible Members for the Birth Equity Population of Focus as soon as it becomes aware of a Member's pregnancy?",
+    "elements": [
+     "The MCP works to identify eligible Members for the Birth Equity Population of Focus as soon as it becomes aware of a Member's pregnancy (e.g., from encounter data, Provider records or reports)."
+    ],
+    "scope": "Birth Equity Population of Focus",
+    "dates": [],
+    "aliases": [
+     "Birth Equity POF",
+     "pregnancy identification",
+     "pregnant and postpartum Members"
+    ],
+    "sources": [
+     "p51.s04"
+    ]
+   },
+   {
+    "actor": "MCP",
+    "strength": "must",
+    "type": "pp_requirement",
+    "obligation": "MCPs must have strategies in place to support timely identification of a Member's pregnancy and not rely solely on claims and encounter data, which have significant lag time.",
+    "question": "Does the P&P state that the MCP must have strategies in place to support timely identification of a Member's pregnancy and not rely solely on claims and encounter data?",
+    "elements": [
+     "The MCP has strategies in place to support timely identification of a Member's pregnancy.",
+     "The MCP does not rely solely on claims and encounter data, which have significant lag time."
+    ],
+    "scope": "Birth Equity Population of Focus",
+    "dates": [],
+    "aliases": [
+     "pregnancy identification strategies",
+     "claims lag"
+    ],
+    "sources": [
+     "p51.s05"
+    ]
+   },
+   {
+    "actor": "MCP",
+    "strength": "expected",
+    "type": "pp_requirement",
+    "obligation": "MCPs will be expected to leverage any data source available to them to identify pregnant and postpartum (up to 12 months) individuals who may experience health disparities with maternal morbidity and mortality (aligned with Clause (2)).",
+    "question": "Does the P&P state that the MCP is expected to leverage any available data source to identify pregnant and postpartum (up to 12 months) individuals who may experience health disparities with maternal morbidity and mortality?",
+    "elements": [
+     "The MCP leverages any data source available to it to identify pregnant and postpartum (up to 12 months) individuals who may experience health disparities with maternal morbidity and mortality."
+    ],
+    "scope": "Birth Equity Population of Focus; pregnant and postpartum (up to 12 months) individuals",
+    "dates": [],
+    "aliases": [
+     "data sources",
+     "race and ethnicity data",
+     "maternal morbidity and mortality disparities"
+    ],
+    "sources": [
+     "p51.s07"
+    ]
+   },
+   {
+    "actor": "MCP",
+    "strength": "should",
+    "type": "pp_requirement",
+    "obligation": "MCPs should partner with local programs serving pregnant and postpartum individuals to help with identification, including CPSP, BIH Program, California PEI, county First 5s, Indian Health Program, AIMSS, CDPH's CHVP, CDSS' CalWORKs HVP, county behavioral health programs, local WIC agencies, local food banks, local diaper banks, and CBOs supporting individuals experiencing intimate partner violence.",
+    "question": "Does the P&P state that the MCP should partner with local programs serving pregnant and postpartum individuals to help with identification?",
+    "elements": [
+     "The MCP partners with local programs serving pregnant and postpartum individuals to help with identification.",
+     "Such programs include Comprehensive Perinatal Services Program (CPSP).",
+     "Such programs include Black Infant Health (BIH) Program.",
+     "Such programs include California Perinatal Equity Initiative (PEI).",
+     "Such programs include county First 5s.",
+     "Such programs include Indian Health Program.",
+     "Such programs include American Indian Maternal Support Services (AIMSS).",
+     "Such programs include CDPH's California Home Visiting Program (CHVP).",
+     "Such programs include CDSS' CalWORKs Home Visiting Program (HVP).",
+     "Such programs include county behavioral health programs.",
+     "Such programs include local Women, Infants, and Children (WIC) agencies.",
+     "Such programs include local food banks.",
+     "Such programs include local diaper banks.",
+     "Such programs include CBOs supporting individuals experiencing intimate partner violence."
+    ],
+    "scope": "Birth Equity Population of Focus",
+    "dates": [],
+    "aliases": [
+     "community partnerships",
+     "local perinatal programs"
+    ],
+    "sources": [
+     "p51.s08"
+    ]
+   },
+   {
+    "actor": "MCP",
+    "strength": "must",
+    "type": "pp_requirement",
+    "obligation": "As for all ECM Populations of Focus, MCPs must establish policies and procedures that allow network Providers to refer patients to the MCP for ECM if they suspect eligibility criteria are met.",
+    "question": "Does the P&P establish procedures that allow network Providers to refer patients to the MCP for ECM if they suspect eligibility criteria are met?",
+    "elements": [
+     "The MCP establishes policies and procedures that allow network Providers to refer patients to the MCP for ECM if they suspect eligibility criteria are met."
+    ],
+    "scope": "All ECM Populations of Focus, including Birth Equity",
+    "dates": [],
+    "aliases": [
+     "provider referral",
+     "network Provider referral to ECM"
+    ],
+    "sources": [
+     "p51.s09"
+    ]
+   },
+   {
+    "actor": "MCP",
+    "strength": "should",
+    "type": "pp_requirement",
+    "obligation": "MCPs should specifically focus on establishing robust referral pathways with all maternity care providers, including midwives, doulas, and hospitals, to identify and refer eligible Members.",
+    "question": "Does the P&P state that the MCP should establish robust referral pathways with all maternity care providers, including midwives, doulas, and hospitals, to identify and refer eligible Members?",
+    "elements": [
+     "The MCP establishes robust referral pathways with all maternity care providers to identify and refer eligible Members.",
+     "The maternity care providers include midwives.",
+     "The maternity care providers include doulas.",
+     "The maternity care providers include hospitals."
+    ],
+    "scope": "Birth Equity Population of Focus",
+    "dates": [],
+    "aliases": [
+     "maternity care provider referrals",
+     "midwives",
+     "doulas"
+    ],
+    "sources": [
+     "p51.s10"
+    ]
+   },
+   {
+    "actor": "MCP",
+    "strength": "should",
+    "type": "pp_requirement",
+    "obligation": "MCPs should use ADT feed data to identify potentially eligible members in a timelier fashion; effective January 1, 2023, all MCPs are expected to use ADT feed data, when available, across their PHM Programs.",
+    "question": "Does the P&P state that the MCP should use ADT feed data, when available, to identify potentially eligible Members in a timelier fashion?",
+    "elements": [
+     "The MCP uses ADT feed data, when available, to identify potentially eligible members in a timelier fashion."
+    ],
+    "scope": "Birth Equity Population of Focus; across PHM Programs",
+    "dates": [
+     "Effective January 1, 2023"
+    ],
+    "aliases": [
+     "ADT feed",
+     "admission, discharge, transfer data",
+     "Population Health Management"
+    ],
+    "sources": [
+     "p51.s11"
+    ]
+   },
+   {
+    "actor": "MCP",
+    "strength": "right",
+    "type": "pp_requirement",
+    "obligation": "Members and their families may self-refer to ECM.",
+    "question": "Does the P&P state that Members and their families may self-refer to ECM?",
+    "elements": [
+     "Members and their families may self-refer to ECM."
+    ],
+    "scope": "ECM",
+    "dates": [],
+    "aliases": [
+     "self-referral",
+     "member self-referral"
+    ],
+    "sources": [
+     "p51.s12"
+    ]
+   }
+  ],
+  "rulings": [
+   {
+    "id": "p51.s06",
+    "ruling": "background",
+    "reason": "States that DHCS and MCPs collect race and ethnicity data at multiple points; descriptive, imposes no obligation."
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 935,
+  "output_tokens": 2525,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 2458
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.02737
+}

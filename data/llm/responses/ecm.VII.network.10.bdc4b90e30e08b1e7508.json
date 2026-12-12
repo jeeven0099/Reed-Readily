@@ -1,0 +1,51 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "Street Medicine providers",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "GA.7110:II.E says CalOptima Health shall contract with a Street Medicine Provider, but it is not framed as a strong encouragement to contract with priority ECM provider types for the adult homelessness Population of Focus; no clause states that ECM priority-provider encouragement.",
+    "general": false
+   },
+   {
+    "element": "Homeless Navigation Centers",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause mentions Homeless Navigation Centers as a priority ECM provider type.",
+    "general": false
+   },
+   {
+    "element": "Transitional Housing for Homeless Youth",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "Transitional housing appears only in eligibility criteria, not as a provider type CalOptima Health is encouraged to contract with.",
+    "general": false
+   },
+   {
+    "element": "Homeless Shelters and Domestic Violence Shelters for Pregnant and Postpartum Individuals and Families",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "Shelters appear only in eligibility criteria; no clause addresses contracting with shelters as ECM providers.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "The shown clauses cover ECM eligibility and Street Medicine contracting, but none states that CalOptima Health is strongly encouraged to contract with priority ECM provider types for the adult homelessness Population of Focus. The Street Medicine policy requires contracting with qualifying Street Medicine providers under APL 24-001, which is a different obligation. The natural place to add this is the ECM provider network policy, likely GG.1356.",
+  "look_in": [
+   "GG.1356"
+  ]
+ },
+ "usage": {
+  "input_tokens": 7096,
+  "output_tokens": 582,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3614
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.02037
+}

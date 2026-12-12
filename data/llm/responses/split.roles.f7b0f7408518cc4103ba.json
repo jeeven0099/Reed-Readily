@@ -1,0 +1,29 @@
+{
+ "parsed": {
+  "parts": [
+   {
+    "text": "MCPs must provide hospice services to Members upon the Member's election to start and receive such care services.",
+    "role": "demand",
+    "of": 0
+   },
+   {
+    "text": "Hospice coverage is provided in benefit periods: two 90-day periods beginning on the date of hospice election, followed by unlimited 60-day periods.",
+    "role": "demand",
+    "of": 0
+   },
+   {
+    "text": "A benefit period starts on the day the Member receives hospice care and ends when the 90-day or 60-day period ends.",
+    "role": "demand",
+    "of": 0
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 355,
+  "output_tokens": 175,
+  "cache_creation_input_tokens": 977,
+  "cache_read_input_tokens": 0
+ },
+ "model": "haiku-5-5",
+ "cost_usd": 0.00025
+}

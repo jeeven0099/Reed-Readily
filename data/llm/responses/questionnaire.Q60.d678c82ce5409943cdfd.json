@@ -1,0 +1,49 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "The P&P must state that the MCP applies appropriate compliance review protocols and procedures to claim processing and Utilization Management systems upon receipt of a hospice election form or hospice claim.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "Clauses describe validation criteria for hospice notifications and required documents, but none states compliance review protocols applied to claim processing or UM systems upon receipt of an election form or claim.",
+    "general": false
+   },
+   {
+    "element": "The P&P must state that these protocols and procedures identify the Member as receiving hospice.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause states that review protocols identify the Member as receiving hospice; the validation criteria in III.A concern eligibility for coverage, not a system identification process.",
+    "general": false
+   },
+   {
+    "element": "The P&P must state that the protocols and procedures include informing the Member's PCP to notify them of the Member's election to hospice.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "The only PCP mention (II.L) concerns PCP-provided covered services unrelated to terminal illness; nothing about informing the PCP of hospice election.",
+    "general": false
+   },
+   {
+    "element": "The P&P must state that the protocols and procedures include adding any other system indicators to flag Members receiving hospice services.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause mentions system indicators or flags for Members receiving hospice.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "The shown clauses of GG.1503 cover hospice notification, validation documents and timeframes, but not compliance review protocols in claims/UM systems, PCP notification of hospice election, or system flags. The natural place to add this is GG.1503 (Section III, validation), or a claims/UM system policy.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 5005,
+  "output_tokens": 611,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3130
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01643
+}

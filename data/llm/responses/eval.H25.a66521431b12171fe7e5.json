@@ -1,0 +1,33 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "Upon Member election of hospice, MCP must ensure provision of, and payment for, the 12 listed hospice care services as provided by a hospice Provider",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "GG.1503:III.B lists many hospice services and II.I covers per diem payment, but none ties provision and payment to the member's election or lists all 12 services (e.g., physical/occupational/speech therapy, counseling, and medical social services are not all named), so this is not clearly met.",
+    "general": false
+   },
+   {
+    "element": "MCPs may require the Member to use an in-Network hospice Provider unless Medically Necessary services are not available in-Network",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause addresses requiring in-Network hospice providers or the exception when Medically Necessary services are unavailable in-Network.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "GG.1503 makes CalOptima Health and its Health Networks responsible for ensuring hospice care and paying the per diem. It lists some hospice provider services in III.B, but it does not set out the full list of 12 services as an election-triggered obligation, and it says nothing on in-Network hospice requirements or the exception. The natural place to add this is GG.1503, Section II or III.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 4150,
+  "output_tokens": 443,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 2393
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01297
+}

@@ -1,0 +1,33 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "The MCP works in close collaboration with counties, including county behavioral health systems and counties in their role as payers and providers of services to children.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "Clauses show only narrow collaboration (County CCS program meetings and MOU, outreach with County Specialty Mental Health staff as an optional activity); none states a general duty of close collaboration with counties and county behavioral health systems for ECM.",
+    "general": false
+   },
+   {
+    "element": "The MCP prioritizes contracting with counties, including county behavioral health systems and counties in their role as payers and providers of services to children.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause states that CalOptima Health prioritizes contracting with counties or county behavioral health systems as ECM providers.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "The shown policies mention county involvement only in narrow contexts (the CCS program MOU and quarterly meetings, and optional outreach with County Specialty Mental Health staff). None commits CalOptima Health to close collaboration with counties across ECM or to prioritize contracting with them. The natural place to add this is GG.1356 (ECM Administration), in the provider network and contracting provisions.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 17431,
+  "output_tokens": 427,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3614
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.03949
+}

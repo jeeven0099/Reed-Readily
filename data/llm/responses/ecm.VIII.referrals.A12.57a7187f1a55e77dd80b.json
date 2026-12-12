@@ -1,0 +1,49 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "Monitor sources of referrals for ECM",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause says CalOptima Health monitors or tracks the sources of ECM referrals; the tracking clauses in GG.1355 cover Community Supports referrals only.",
+    "general": false
+   },
+   {
+    "element": "Monitor levels of Member engagement/acceptance of ECM",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "GG.1356:III.G.10 collects ECM Provider-level data on outreach and engagement quarterly, but it does not state monitoring of Member engagement or acceptance levels of ECM, and the doubt is resolved as not met.",
+    "general": false
+   },
+   {
+    "element": "Improve overall referral and engagement patterns",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "GG.1356:III.G.10 addresses gaps in outreach and engagement with ECM Providers, but no clause addresses improving referral patterns or overall referral and engagement patterns.",
+    "general": false
+   },
+   {
+    "element": "Track referral source mix in pursuit of a majority of community-based referrals rather than MCP-originated",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause tracks the referral source mix or sets a goal of a majority of community-based referrals.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "The shown policies cover accepting ECM referrals and ECM Provider oversight, including quarterly trend data on outreach and engagement. None states that CalOptima Health monitors ECM referral sources, tracks the community-based versus plan-originated referral mix, or works to improve referral patterns. The natural place to add this is GG.1356 (ECM Administration), in the section III.G monitoring requirements.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 12643,
+  "output_tokens": 599,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3614
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.03164
+}

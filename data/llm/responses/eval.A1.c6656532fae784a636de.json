@@ -1,0 +1,45 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "Consider Members' health care utilization when identifying Members for ECM",
+    "status": "met",
+    "clause_id": "GG.1354:III.B.1",
+    "quote": "Healthcare utilization;",
+    "note": "The plan must consider healthcare utilization when identifying Members who may benefit from ECM."
+   },
+   {
+    "element": "Consider needs across physical, behavioral, developmental and oral health",
+    "status": "met",
+    "clause_id": "GG.1354:III.B.1",
+    "quote": "Physical, behavioral, developmental, and oral health care needs and risks",
+    "note": "All four health domains are listed as factors to consider."
+   },
+   {
+    "element": "Consider health risks and needs due to SDOH",
+    "status": "met",
+    "clause_id": "GG.1354:III.B.1",
+    "quote": "including those due to Social Drivers of Health (SDOH)",
+    "note": "Needs and risks due to SDOH are explicitly included."
+   },
+   {
+    "element": "Consider LTSS needs",
+    "status": "met",
+    "clause_id": "GG.1354:III.B.1",
+    "quote": "Long-Term Services and Supports (LTSS) needs.",
+    "note": "LTSS needs are listed as a factor to consider."
+   }
+  ],
+  "verdict": "covered",
+  "explanation": "GG.1354 section III.B.1 says CalOptima Health shall consider healthcare utilization, physical, behavioral, developmental and oral health needs and risks (including those due to SDOH), and LTSS needs when identifying Members who may benefit from ECM. One point to check: the clause refers to \"non-transitioning Members.\" This appears to follow DHCS's original framing for Members not transitioning from HHP/WPC. Confirm that wording is acceptable to DHCS or broaden it to all Members.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 4683,
+  "output_tokens": 965,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1931
+ },
+ "model": "opus-5-5",
+ "cost_usd": 0.03842
+}

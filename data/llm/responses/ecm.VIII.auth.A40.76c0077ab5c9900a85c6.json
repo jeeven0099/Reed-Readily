@@ -1,0 +1,25 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "For Members who were not authorized to receive ECM, the MCP must follow its standard Grievances and Appeals process outlined in Exhibit A, Attachment 14, Member Grievance and Appeal System, and APL 21-011.",
+    "status": "met",
+    "clause_id": "GG.1353:II.F",
+    "quote": "A Member or Provider shall be entitled to appeals and grievance procedures in accordance with CalOptima Health Policies HH.1101: CalOptima Health Provider Complaint, HH.1102: Member Grievance, GG.1510: Appeal Process, and HH.1108: State Hearing Process and Procedures, as applicable.",
+    "note": "The ECM policy entitles Members to the plan's standard grievance, appeal and State Hearing procedures; it does not name Exhibit A, Attachment 14 or APL 21-011, but states the same duty to follow the standard process.",
+    "general": false
+   }
+  ],
+  "verdict": "covered",
+  "explanation": "GG.1353 section II.F gives ECM Members the right to the plan's standard grievance, appeal and State hearing procedures. This is the same obligation as following the standard Grievances and Appeals process. The policy does not cite the contract exhibit or the APL by name, which the requirement does not demand.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 13572,
+  "output_tokens": 428,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3614
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.03179
+}

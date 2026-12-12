@@ -1,0 +1,24 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "Describe the data sources, beyond referrals, that the plan uses to identify Members for ECM",
+    "status": "met",
+    "clause_id": "GG.1354:III.B.2",
+    "quote": "On a monthly basis, CalOptima Health may also use the following stored Member data, as available, to identify Members appropriate for ECM:",
+    "note": "The clause goes on to list specific sources beyond referrals, including enrollment, encounter, claims, pharmacy, lab, ADT, HIE, Regional Center, child welfare, school, SDOH and other cross-sector data."
+   }
+  ],
+  "verdict": "covered",
+  "explanation": "GG.1354 lists a detailed set of data sources, beyond referrals, that CalOptima Health uses each month to identify Members for ECM. These include claims and encounter, pharmacy, lab, ADT, health information exchange, child welfare, school and SDOH data. The population-specific sections of GG.1354 add analysis of the plan's own data and ADT feeds alongside referrals. The list is framed as data the plan 'may' use 'as available', but the requirement only asks the policy to describe the sources, so the list satisfies it.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 4850,
+  "output_tokens": 663,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1931
+ },
+ "model": "opus-5-5",
+ "cost_usd": 0.03305
+}

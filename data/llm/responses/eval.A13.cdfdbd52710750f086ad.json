@@ -1,0 +1,24 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "The plan maintains clear instructions for making ECM referrals on its public-facing webpage(s).",
+    "status": "met",
+    "clause_id": "GG.1356:III.E",
+    "quote": "CalOptima Health shall inform Members, their family member(s), guardian, caregiver, and/or a Member’s authorized support person(s) about the referral process, including how to submit a request for ECM, through the CalOptima Health website",
+    "note": "The policy commits the plan to explain the ECM referral process, including how to submit a request, on its public website, which matches the requirement."
+   }
+  ],
+  "verdict": "covered",
+  "explanation": "GG.1356 says CalOptima Health uses its website to tell members and their supporters how the ECM referral process works and how to submit a request, and to tell providers and community organizations the same. GG.1354 adds that the ECM Referral form is posted on the public website. The policies do not use the word \"clear\" for the instructions. If DHCS expects that exact wording, a small edit to GG.1356 III.E would close the gap.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 3535,
+  "output_tokens": 647,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1931
+ },
+ "model": "opus-5-5",
+ "cost_usd": 0.02747
+}

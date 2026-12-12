@@ -1,0 +1,16 @@
+{
+ "parsed": {
+  "parts": [
+   "The policy states a Member or Authorized Representative may change the designated hospice Provider once in each benefit period.",
+   "The policy states that changing the designated hospice Provider from the original Provider is not a revocation of the hospice benefit."
+  ]
+ },
+ "usage": {
+  "input_tokens": 89,
+  "output_tokens": 82,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 544
+ },
+ "model": "haiku-5-5",
+ "cost_usd": 6e-05
+}

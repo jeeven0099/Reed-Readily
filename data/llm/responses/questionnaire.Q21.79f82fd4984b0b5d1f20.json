@@ -1,0 +1,41 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "Payment and/or hospice care services coverage may be denied if it is determined, based on documentation, that the hospice care services are not medically necessary.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause states that payment or hospice coverage may be denied on a determination, based on documentation, that hospice services are not medically necessary; clauses only list documents to submit (e.g., for General Inpatient Care).",
+    "general": false
+   },
+   {
+    "element": "Payment and/or hospice care services coverage may be denied if it is determined, based on documentation, that the Member is not terminally ill.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "Clauses require a Certification of Terminal Illness but none state that payment or coverage may be denied if the Member is found not terminally ill.",
+    "general": false
+   },
+   {
+    "element": "Liability for denied hospice care payment or services is placed on the hospice Provider.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause places liability on the hospice Provider for denied payment or services; the shown clause only assigns responsibility for providing terminal-illness-related services.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "The shown GG.1503 clauses describe notification, documentation and certification requirements for hospice, but none state that payment or coverage may be denied for lack of medical necessity or because the Member is not terminally ill, nor that liability falls on the hospice Provider. The natural place to add this is GG.1503, in the Hospice notification and validation section.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 8663,
+  "output_tokens": 514,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3614
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.02283
+}

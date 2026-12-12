@@ -1,0 +1,49 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "The P&P states a Member's voluntary election of hospice may be revoked or modified at any time during a benefit period.",
+    "status": "met",
+    "clause_id": "GG.1503:II.D",
+    "quote": "At any time during an election period, a Member may elect to revoke or modify Hospice Care.",
+    "note": "\"Election period\" corresponds to the benefit period; the clause states revocation or modification at any time during it.",
+    "general": false
+   },
+   {
+    "element": "To revoke hospice election, the Member or Authorized Representative must file a signed statement with the hospice Provider revoking the election for the remainder of that benefit period, including the effective date of revocation.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "GG.1503:II.D requires a signed statement filed with the Hospice Provider for the remainder of the election period, but does not state that it must include the effective date of revocation. III.A lists the effective date only for the election, not for the revocation.",
+    "general": false
+   },
+   {
+    "element": "The hospice Provider must submit the Member's signed hospice revocation statement to the Member's respective MCP within five calendar days.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause sets a five-calendar-day deadline for the hospice to submit the revocation statement to CalOptima Health; the 30-day notification clauses concern election and start of services.",
+    "general": false
+   },
+   {
+    "element": "The revocation effective date may not be retroactive.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause states that the revocation effective date may not be retroactive.",
+    "general": false
+   }
+  ],
+  "verdict": "partial",
+  "explanation": "GG.1503:II.D covers revocation or modification at any time and the signed statement filed with the Hospice Provider. It does not require the statement to include the effective date, does not give the five-calendar-day submission deadline to CalOptima Health, and does not bar a retroactive revocation date. These three points could be added to GG.1503 Section II.D.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 5752,
+  "output_tokens": 649,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3180
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01831
+}

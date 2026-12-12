@@ -1,0 +1,41 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "The P&P states that an MCP may require documentation of medical justification for continuous home care and/or respite home care following general inpatient and continuous care.",
+    "status": "met",
+    "clause_id": "GG.1503:II.F.3",
+    "quote": "A Hospice Provider shall provide documentation to support these levels of care.",
+    "note": "The clause requires hospice documentation to support Continuous Home Care and Respite Care (the 'these levels' listed with Routine Home Care), which covers the plan's ability to require medical justification documentation; it does not tie this to follow-on care after general inpatient care.",
+    "general": false
+   },
+   {
+    "element": "The P&P states that if the documentation does not support the continuous or respite home care level of care, or is inadequate, reimbursement may be reduced to the routine home care rate.",
+    "status": "conflict",
+    "clause_id": "GG.1503:III.F.3",
+    "quote": "If medical justification is not included or is inadequate for Continuous Home Care or General Inpatient Care, a CalOptima Health Medical Director may modify the request to a lower Level of Care",
+    "note": "The clause allows modification to an unspecified lower level of care, not a reduction to the routine home care rate, and does not address respite care or reimbursement, so it falls short of the requirement.",
+    "general": false
+   },
+   {
+    "element": "The P&P states that the hospice Provider may submit an appeal for reconsideration of payment by including additional documentation of medical necessity for the increased level of care.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "The clauses give the hospice a right to appeal the Level of Care decision but do not state that it may submit additional documentation of medical necessity for reconsideration of payment.",
+    "general": false
+   }
+  ],
+  "verdict": "conflict",
+  "explanation": "GG.1503 requires hospice documentation supporting Continuous Home Care and Respite Care, which covers the first element. For inadequate documentation it lets the Medical Director only 'modify to a lower Level of Care' (and the General Inpatient clause reduces to Routine Home Care, but only for that level), not the Routine Home Care rate for continuous or respite care, so it falls short. The appeal right exists but does not mention submitting additional documentation of medical necessity. GG.1503 section III.F is the natural place to revise.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 7086,
+  "output_tokens": 750,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3546
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.02203
+}

@@ -1,0 +1,16 @@
+{
+ "parsed": {
+  "parts": [
+   "The policy states that the MCP trains call center staff on Enhanced Care Management (ECM) so they can complete an ECM referral.",
+   "The policy states that the MCP trains call center staff on ECM so they can efficiently route callers to MCP staff who can support completing an ECM referral."
+  ]
+ },
+ "usage": {
+  "input_tokens": 63,
+  "output_tokens": 100,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 544
+ },
+ "model": "haiku-5-5",
+ "cost_usd": 6e-05
+}

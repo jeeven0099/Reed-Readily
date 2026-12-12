@@ -1,0 +1,45 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "MCP monitors ECM referral sources",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No shown clause says the plan monitors where ECM referrals come from; the referral-tracking clause in GG.1355 covers Community Supports, not ECM."
+   },
+   {
+    "element": "MCP monitors Member engagement/acceptance levels",
+    "status": "met",
+    "clause_id": "GG.1356:III.G.10",
+    "quote": "CalOptima Health shall collect and aggregate ECM Provider level data to identify trends in outreach, engagement, quality of care plans, and Member contact on a quarterly basis",
+    "note": "Quarterly trend analysis of outreach and engagement covers engagement levels, though 'acceptance' is not named explicitly."
+   },
+   {
+    "element": "MCP monitors ECM referral patterns",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "The quarterly trend analysis covers outreach, engagement, care plans and Member contact but not referral patterns."
+   },
+   {
+    "element": "MCP tracks referral source mix toward a majority of community-based referrals",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No shown clause mentions tracking the share of community-based referrals or any majority target."
+   }
+  ],
+  "verdict": "partial",
+  "explanation": "GG.1356 requires quarterly aggregation and analysis of ECM Provider data for trends in outreach and engagement, which addresses engagement monitoring. Nothing shown requires monitoring ECM referral sources or referral patterns, or tracking the referral source mix toward a majority of community-based referrals. These items would most naturally be added to GG.1356 Section III.G.10 alongside the existing quarterly data review.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 4362,
+  "output_tokens": 901,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1931
+ },
+ "model": "opus-5-5",
+ "cost_usd": 0.03585
+}

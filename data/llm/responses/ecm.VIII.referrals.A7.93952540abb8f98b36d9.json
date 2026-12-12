@@ -1,0 +1,43 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "Tracking referrals to ECM and Community Supports",
+    "status": "met",
+    "clause_id": "GG.1355:II.Q",
+    "quote": "CalOptima Health or the Health Network shall track CalOptima Health Community Supports referrals and will support Community Supports Provider access to systems and processes allowing them to track and manage referral and Member information.",
+    "note": "Clause requires tracking of Community Supports referrals; it does not address tracking of ECM referrals, so ECM tracking is not shown (GG.1356 III.C.7 covers only Community Supports referrals).",
+    "general": false
+   },
+   {
+    "element": "Supporting referrals to ECM and Community Supports",
+    "status": "met",
+    "clause_id": "GG.1355:II.Q",
+    "quote": "will support Community Supports Provider access to systems and processes allowing them to track and manage referral and Member information",
+    "note": "Clause supports Community Supports Providers in managing referrals; support for ECM referrals is not shown, and closed-loop referral detail is not stated.",
+    "general": false
+   },
+   {
+    "element": "Monitoring referrals to ECM and Community Supports",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause requires monitoring of referrals to ECM or Community Supports; clauses on monitoring concern ECM Provider performance feedback and DHCS reporting, and the closed-loop referral clause (GG.1830) is limited to IHSS and SSA.",
+    "general": false
+   }
+  ],
+  "verdict": "partial",
+  "explanation": "The policies require tracking of Community Supports referrals and support for Community Supports Providers' access to referral systems. They do not say how ECM referrals are tracked or supported, and no clause addresses monitoring referrals to ECM or Community Supports in line with the DHCS CLR guidance. The natural place to add this is GG.1356 (ECM Administration) or GG.1355 (Community Supports), covering both ECM and Community Supports closed-loop referral tracking, support and monitoring.",
+  "look_in": [
+   "GG.1667"
+  ]
+ },
+ "usage": {
+  "input_tokens": 16219,
+  "output_tokens": 662,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3614
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.03942
+}

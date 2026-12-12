@@ -1,0 +1,24 @@
+{
+ "parsed": {
+  "parts": [
+   {
+    "text": "Hospice services initiation requires certification by the attending physician and/or hospice medical director that the Member has a terminal illness with a life expectancy of six months or less.",
+    "role": "demand",
+    "of": 0
+   },
+   {
+    "text": "Hospice services initiation requires the Member's election of hospice services in lieu of curative care for the terminal illness.",
+    "role": "demand",
+    "of": 0
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 301,
+  "output_tokens": 129,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 977
+ },
+ "model": "haiku-5-5",
+ "cost_usd": 0.0001
+}

@@ -1,0 +1,25 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "During the streamlined authorization period, the ECM Provider must submit the Member's referral information to the MCP for formal authorization to continue to receive reimbursement for services beyond the streamlined authorization timeframe.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause addresses streamlined authorization or requires ECM Providers to submit referral information for formal authorization during that period to be reimbursed beyond it; the clauses shown cover general authorization and referral processing only.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "The shown policies cover ECM referrals, authorization periods and general prior authorization processing, but none describes a streamlined authorization period or requires ECM Providers to submit referral information for formal authorization within it to keep being reimbursed. The natural place to add this is GG.1356 (ECM Administration) or GG.1354 (Eligibility and Outreach).",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 6614,
+  "output_tokens": 318,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3546
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01676
+}

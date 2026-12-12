@@ -1,0 +1,41 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "Upon Member election of hospice services, MCPs must ensure provision of and payment for the 12 listed hospice care services provided by a hospice Provider: nursing, physical/occupational/speech therapy, medical social services, home health aide and homemaker services, medical supplies and appliances, drugs and biologicals, physician services, counseling (bereavement, grief, dietary, spiritual), 24-hour crisis continuous nursing, inpatient respite care, short-term inpatient pain or symptom care, and other palliative Medi-Cal items in the hospice plan of care.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "Clauses cover only some items (GG.1503:III.B lists services the Hospice Provider is responsible for; II.A lists revenue codes), and none states the full list of 12 services, such as physical/occupational/speech therapy, or other palliative items in the plan of care, with CalOptima Health ensuring provision and payment.",
+    "general": false
+   },
+   {
+    "element": "MCPs may require that the Member use an in-Network hospice Provider.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause states that CalOptima Health may require use of an in-Network hospice Provider.",
+    "general": false
+   },
+   {
+    "element": "The in-Network requirement may apply only unless Medically Necessary services are not available in-Network.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause addresses the exception when Medically Necessary hospice services are unavailable in-Network.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "GG.1503 describes CalOptima Health's responsibility for hospice care, lists some hospice provider responsibilities and sets per diem payment. However, it does not state the full list of 12 hospice services, nor does it address in-Network hospice requirements or the exception for unavailable Medically Necessary services. The natural place to add these is GG.1503, Section II.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 5530,
+  "output_tokens": 653,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3180
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01791
+}

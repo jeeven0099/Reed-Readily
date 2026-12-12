@@ -1,0 +1,24 @@
+{
+ "parsed": {
+  "parts": [
+   {
+    "text": "The P&P must state that hospice services are Covered Services under the MCP Contract.",
+    "role": "demand",
+    "of": 0
+   },
+   {
+    "text": "The P&P must state that hospice services are not categorized as Long-Term Care services, regardless of the Member's expected or actual length of stay in a nursing facility while receiving hospice care.",
+    "role": "demand",
+    "of": 0
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 337,
+  "output_tokens": 431,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 977
+ },
+ "model": "haiku-5-5",
+ "cost_usd": 0.00026
+}

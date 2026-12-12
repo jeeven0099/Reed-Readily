@@ -1,0 +1,15 @@
+{
+ "parsed": {
+  "parts": [
+   "The policies and procedures must require the enrollee advisory committee to convene at least once per quarter following its inaugural regular session."
+  ]
+ },
+ "usage": {
+  "input_tokens": 37,
+  "output_tokens": 49,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 544
+ },
+ "model": "haiku-5-5",
+ "cost_usd": 3e-05
+}

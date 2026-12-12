@@ -1,0 +1,57 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "The P&P states that a hospice day billed at the routine home care level in the first 60 days of a hospice election is paid at the high routine home care rate.",
+    "status": "met",
+    "clause_id": "GG.1503:II.J",
+    "quote": "Routine Home Care high rate: defined as day one (1) to sixty (60) of an episode; and",
+    "note": "Clause pays the Routine Home Care high rate for days 1-60 of an episode, matching the first 60 days of election.",
+    "general": false
+   },
+   {
+    "element": "The P&P states that a hospice day billed at the routine home care level on day 61 or later of the hospice election is paid at the low routine home care rate.",
+    "status": "met",
+    "clause_id": "GG.1503:II.J",
+    "quote": "Routine Home Care low rate: defined as day sixty-one (61) and beyond.",
+    "note": "Clause sets the low Routine Home Care rate for day 61 and beyond.",
+    "general": false
+   },
+   {
+    "element": "The P&P states that for a hospice Member discharged and readmitted within 60 days of discharge, hospice days continue to follow the routine home care rates, with the first 60 days paid at the high rate and day 61 or later at the low rate.",
+    "status": "met",
+    "clause_id": "GG.1503:II.J",
+    "quote": "For a Member who is discharged and readmitted to hospice within sixty (60) calendar days of that discharge, the Member’s hospice days will continue to follow the patient",
+    "note": "Days follow the Member on readmission within 60 days and count toward high or low rate determination, which together with the high/low definitions in the same clause gives the required result.",
+    "general": false
+   },
+   {
+    "element": "The P&P states that when a hospice Member is discharged for more than 60 days and later makes a new hospice election, the 60-day window resets and days are paid at the routine home care high rate upon the new admission.",
+    "status": "met",
+    "clause_id": "GG.1503:II.J",
+    "quote": "a new election to Hospice will initiate a reset of the Member’s sixty (60) calendar day window and it is considered at the Routine Home Care high rate upon the new Hospice election.",
+    "note": "Clause states the reset and high rate on new election after more than 60 days discharged.",
+    "general": false
+   },
+   {
+    "element": "The P&P states that routine home care days during the last seven days of a hospice election ending with the patient discharged due to death are eligible for a service intensity add-on payment.",
+    "status": "met",
+    "clause_id": "GG.1503:II.F.5",
+    "quote": "The days occurred during the last seven (7) days of life and the Member expired;",
+    "note": "Clause lets the provider request SIA for Routine Home Care days in the last seven days of life when the Member expired (discharge due to death).",
+    "general": false
+   }
+  ],
+  "verdict": "covered",
+  "explanation": "GG.1503 section II.J sets the high rate for days 1-60 and the low rate from day 61. It also covers readmission within 60 days and the reset after more than 60 days. Section II.F.5 makes Routine Home Care days in the last seven days of life eligible for the service intensity add-on when the Member expires.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 6361,
+  "output_tokens": 994,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3546
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.02302
+}

@@ -1,0 +1,33 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "The P&P defines \"terminally ill\" as an individual having a medical prognosis that their life expectancy is six months or less if the illness runs its normal course.",
+    "status": "met",
+    "clause_id": "GG.1503:def:Terminally Ill",
+    "quote": "A medical prognosis certified by a physician is that a Member’s life expectancy is six (6) months or less if the Terminal Illness runs its normal course.",
+    "note": "The definition of \"Terminally Ill\" states a life expectancy of six months or less if the illness runs its normal course; \"Member\" corresponds to \"individual\".",
+    "general": false
+   },
+   {
+    "element": "The P&P requires that the physician certification specify that the individual's prognosis is for a life expectancy of six months or less if the terminal illness runs its normal course.",
+    "status": "met",
+    "clause_id": "GG.1503:II.C",
+    "quote": "A hospice physician (and attending physician, if any) certifies the Member’s illness is terminal (life expectancy is six (6) months or less if the disease is to run its normal course);",
+    "note": "The Medi-Cal eligibility requirement is that the physician certifies the illness is terminal, with life expectancy of six months or less if it runs its normal course.",
+    "general": false
+   }
+  ],
+  "verdict": "covered",
+  "explanation": "GG.1503 defines \"Terminally Ill\" with the six-month prognosis if the illness runs its normal course. It also requires physician certification of that six-month life expectancy as a Medi-Cal hospice eligibility requirement.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 6934,
+  "output_tokens": 505,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3546
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01927
+}

@@ -1,0 +1,39 @@
+{
+ "parsed": {
+  "parts": [
+   {
+    "text": "The hospice must designate an interdisciplinary group or groups to plan, provide, and/or supervise the care and services offered by the hospice provider.",
+    "role": "demand",
+    "of": 0
+   },
+   {
+    "text": "A written plan of care must be established by the attending physician, the medical director or physician designee, and the interdisciplinary group before care is provided.",
+    "role": "demand",
+    "of": 0
+   },
+   {
+    "text": "The plan of care must be reviewed and updated at the intervals specified in the plan of care by the attending physician, the medical director or physician designee, and the hospice interdisciplinary group.",
+    "role": "demand",
+    "of": 0
+   },
+   {
+    "text": "MCPs must assure coordination of care between the MCP and hospice providers.",
+    "role": "demand",
+    "of": 0
+   },
+   {
+    "text": "MCPs must allow the hospice interdisciplinary team to professionally manage the care of the Member as outlined in law.",
+    "role": "demand",
+    "of": 0
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 579,
+  "output_tokens": 298,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 977
+ },
+ "model": "haiku-5-5",
+ "cost_usd": 0.00022
+}

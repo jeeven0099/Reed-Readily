@@ -1,0 +1,41 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "Upon Member election of hospice, the MCP must ensure provision of the 12 listed hospice care services as provided by a hospice Provider",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "GG.1503:III.B lists many hospice services and II.A says CalOptima Health ensures hospice care, but no clause ties provision to election or lists all 12 required services (e.g., it omits the full list), so this is not clearly met.",
+    "general": false
+   },
+   {
+    "element": "Upon Member election of hospice, the MCP must ensure payment for the hospice care services",
+    "status": "met",
+    "clause_id": "GG.1503:II.I",
+    "quote": "shall pay the standard per diem set by Medi-Cal to all Hospice Providers for Medi-Cal primary Members",
+    "note": "Clause states payment duty to hospice providers for Medi-Cal primary Members, though it does not tie it explicitly to election or the 12 services.",
+    "general": true
+   },
+   {
+    "element": "MCPs may require the Member to use an in-Network hospice Provider, unless Medically Necessary services are not available in-Network",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause addresses requiring use of an in-Network hospice Provider or the exception when services are unavailable in-Network.",
+    "general": false
+   }
+  ],
+  "verdict": "partial",
+  "explanation": "GG.1503 makes CalOptima Health and its Health Networks responsible for ensuring hospice care and paying the Medi-Cal per diem to hospice providers. It does not set out the 12 required hospice services as a complete list tied to election, and says nothing about requiring an in-Network hospice provider or the exception when Medically Necessary services are not available in-Network. GG.1503 is the natural place to add both points.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 4150,
+  "output_tokens": 585,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 2202
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01437
+}

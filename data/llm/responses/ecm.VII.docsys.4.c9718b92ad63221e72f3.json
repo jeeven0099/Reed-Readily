@@ -1,0 +1,25 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "The MCP must be able to accept data on documentation of ECM services submitted in a standardized, machine-readable format.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "Clauses require CalOptima Health to receive and process Encounters and supplemental reports from ECM Providers, but none says it must accept ECM documentation data in a standardized, machine-readable format.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "GG.1356 III.C says CalOptima Health must be able to receive and process Encounters and supplemental reports from ECM Providers. GG.1356 III.H.1.b says it converts Encounter data into national standards for DHCS submission. Neither states that it must accept ECM documentation data in a standardized, machine-readable format. The natural place to add this is GG.1356 III.C, the information technology capabilities list.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 5083,
+  "output_tokens": 300,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3546
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01352
+}

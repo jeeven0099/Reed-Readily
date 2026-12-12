@@ -1,0 +1,38 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "General inpatient care may be required for procedures necessary for pain control or acute or chronic symptom management that cannot appropriately be provided in other settings",
+    "status": "met",
+    "clause_id": "GG.1503:III.E",
+    "quote": "Medi-Cal primary Members may be admitted for General Inpatient Care for any one (1) or more of the reasons specified below:",
+    "note": "The clause lists pain control (including treatment beyond what can be attained at home) and management of symptoms as admission reasons for General Inpatient Care, though it does not cite the Medicare Benefit Policy Manual or use the word 'chronic'."
+   },
+   {
+    "element": "Skilled nursing care may be needed by a Member whose home support has broken down, making it no longer appropriate to furnish needed care in the home",
+    "status": "conflict",
+    "clause_id": "GG.1503:III.E",
+    "quote": "Collapse of family support resulting from the disease process which requires intensive skilled care in other than the home environment",
+    "note": "The policy covers home-support breakdown only when it results from the disease process, which is narrower than the Medicare standard of any breakdown of home support."
+   },
+   {
+    "element": "General inpatient care under the hospice benefit is not equivalent to a hospital level of care under the Medicare hospital benefit",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause states this distinction."
+   }
+  ],
+  "verdict": "conflict",
+  "explanation": "GG.1503 lists pain control and symptom management as reasons for General Inpatient Care, which broadly meets the first element, though it does not reference Medicare Benefit Policy Manual Chapter 9, section 40.1.5. Its home-support provision is limited to a collapse of family support caused by the disease process, which is narrower than the Medicare language covering any breakdown of home support. No clause states that hospice General Inpatient Care is not equivalent to a hospital level of care. GG.1503 Section III.E is the natural place to broaden the home-support language and add the missing statement and Medicare citation.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 4474,
+  "output_tokens": 1480,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1931
+ },
+ "model": "opus-5-5",
+ "cost_usd": 0.04788
+}

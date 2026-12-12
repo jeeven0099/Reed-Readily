@@ -1,0 +1,25 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "Where the ECM Provider determines that the Member it would like to serve under streamlined authorization has an existing ECM authorization, the ECM Provider should consult with the Member and follow DHCS guidance on Member preference for ECM Provider assignment to work with the MCP and determine whether the Member's ECM Provider should be changed.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause addresses streamlined authorization or an ECM Provider that finds an existing authorization, consults the Member and works with CalOptima Health on whether to change providers; GG.1356:II.D (honor Member choice) and GG.1354:II.N (Member-requested change) are related but do not state this obligation.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "The policies say CalOptima Health honors Member choice in ECM Provider assignment and lets Members request a provider change at any time. None describes the streamlined authorization scenario, where an ECM Provider finds an existing authorization, consults the Member, and works with CalOptima Health on whether to change providers. The natural place to add this is GG.1356 (ECM Administration) or GG.1354 (Eligibility and Outreach).",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 15965,
+  "output_tokens": 410,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3614
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.03639
+}

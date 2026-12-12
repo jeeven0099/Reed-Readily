@@ -1,0 +1,41 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "MCPs may restrict coverage of covered Medi-Cal benefits to in-Network Providers.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause states that CalOptima Health may restrict coverage to in-Network Providers; clauses only address when out-of-network care is provided.",
+    "general": false
+   },
+   {
+    "element": "The restriction to in-Network Providers does not apply when Medically Necessary services are not available in-Network.",
+    "status": "met",
+    "clause_id": "EE.1141:III.C.1",
+    "quote": "CalOptima Health shall arrange for Medically Necessary, Covered Services to a Member through an out-of-network Provider when CalOptima Health is unable to provide services in the contracted Network",
+    "note": "Requires out-of-network coverage of Medically Necessary Covered Services when the network cannot provide them; general clause for all Covered Services, not Medi-Cal hospice only.",
+    "general": true
+   },
+   {
+    "element": "The restriction to in-Network Providers must be consistent with contractual requirements for covered Medi-Cal benefits.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause states an in-Network restriction or that it must be consistent with contractual requirements for covered Medi-Cal benefits.",
+    "general": false
+   }
+  ],
+  "verdict": "partial",
+  "explanation": "The policies require out-of-network coverage of Medically Necessary Covered Services when the network cannot provide them (EE.1141, GG.1508, GG.1539). None states that CalOptima Health may restrict coverage to in-Network Providers or ties that restriction to contractual requirements. The natural place to add this is GG.1508 or GG.1539.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 4616,
+  "output_tokens": 562,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3130
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01516
+}

@@ -1,0 +1,25 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "The P&P states that members who elect hospice care are entitled to curative treatment for conditions unrelated to their terminal illness.",
+    "status": "met",
+    "clause_id": "GG.1503:III.F.8",
+    "quote": "Medically Necessary Covered Services for conditions not related to a Member’s Terminal Illness that are provided to a Member receiving Hospice Care services shall require the same prior authorizations as required for a Member not receiving Hospice Care services.",
+    "note": "Confirms Members receiving hospice keep Covered Services for conditions unrelated to the Terminal Illness (same prior authorization as non-hospice Members), which corresponds to curative treatment for unrelated conditions, though it does not use the word 'curative' or 'entitled'.",
+    "general": true
+   }
+  ],
+  "verdict": "covered",
+  "explanation": "GG.1503:III.F.8 states that Medically Necessary Covered Services for conditions unrelated to the Terminal Illness continue for Members in hospice and are authorized on the same basis as for other Members. This addresses unrelated-condition treatment, although it is worded through prior authorization rather than as an explicit entitlement to curative treatment. Adding an explicit statement of entitlement to curative treatment for unrelated conditions in GG.1503 would make the citation stronger.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 5240,
+  "output_tokens": 440,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3180
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.0152
+}

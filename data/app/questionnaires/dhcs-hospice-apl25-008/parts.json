@@ -1,0 +1,1015 @@
+{
+ "Does the P&P state that under existing Contract requirements and state law, MCPs are required to provide hospice services upon Member election to start and receive such care services? Hospice coverage is provided in benefit periods: Two 90-day periods, beginning on the date of hospice election; followed by unlimited 60-day periods. A benefit period starts the day the Member receives hospice care and ends when the 90-day or 60-day period ends.": [
+  {
+   "text": "MCPs must provide hospice services to Members upon the Member's election to start and receive such care services.",
+   "role": "demand",
+   "of": 0
+  },
+  {
+   "text": "Hospice coverage is provided in benefit periods: two 90-day periods beginning on the date of hospice election, followed by unlimited 60-day periods.",
+   "role": "demand",
+   "of": 0
+  },
+  {
+   "text": "A benefit period starts on the day the Member receives hospice care and ends when the 90-day or 60-day period ends.",
+   "role": "demand",
+   "of": 0
+  }
+ ],
+ "Does the P&P state that Members who qualify for and elect to receive hospice care services remain enrolled in an MCP while receiving such services?": [
+  {
+   "text": "Members who qualify for and elect to receive hospice care services remain enrolled in the managed care plan while receiving such services.",
+   "role": "demand",
+   "of": 0
+  }
+ ],
+ "Does the P&P state that to avoid problems caused by late referrals, MCP P&Ps should clarify and detail how Members may access hospice care services in a timely manner, preferably within 24 hours of the request from in-Network hospice Providers?": [
+  {
+   "text": "MCP P&Ps should clarify and detail how Members may access hospice care services in a timely manner.",
+   "role": "demand",
+   "of": 0
+  },
+  {
+   "text": "The timely access process should preferably allow access within 24 hours of the request from in-Network hospice Providers.",
+   "role": "detail",
+   "of": 1
+  }
+ ],
+ "Does the P&P state MCPs may restrict coverage to in-Network Providers, unless Medically Necessary services are not available in-Network, consistent with contractual requirements for covered Medi-Cal benefits?": [
+  {
+   "text": "MCPs may restrict coverage of covered Medi-Cal benefits to in-Network Providers.",
+   "role": "demand",
+   "of": 0
+  },
+  {
+   "text": "The restriction to in-Network Providers does not apply when Medically Necessary services are not available in-Network.",
+   "role": "demand",
+   "of": 0
+  },
+  {
+   "text": "The restriction to in-Network Providers must be consistent with contractual requirements for covered Medi-Cal benefits.",
+   "role": "follows",
+   "of": 1
+  }
+ ],
+ "Does the P&P state Members who elect hospice care are entitled to curative treatment for conditions unrelated to their terminal illness?": [
+  {
+   "text": "The P&P states that members who elect hospice care are entitled to curative treatment for conditions unrelated to their terminal illness.",
+   "role": "demand",
+   "of": 0
+  }
+ ],
+ "Does the P&P state that for out-of-Network hospice Providers, the MCP should seek an agreement, such as a single case agreement or a letter of agreement, to cover hospice care services, and that agreements with the out-of-Network hospice Provider require the Provider to submit necessary documentation for the MCP to ensure that hospice services are provided in accordance with coverage policy, including Medical Necessity?": [
+  {
+   "text": "For out-of-Network hospice Providers, the MCP should seek an agreement, such as a single case agreement or a letter of agreement, to cover hospice care services.",
+   "role": "demand",
+   "of": 0
+  },
+  {
+   "text": "Agreements with out-of-Network hospice Providers require the Provider to submit necessary documentation for the MCP to ensure hospice services are provided in accordance with coverage policy, including Medical Necessity.",
+   "role": "demand",
+   "of": 0
+  }
+ ],
+ "Does the P&P state that while Prior Authorization for hospice services is restricted, based on the level of care, MCPs are required to review documentation to avoid Fraud, Waste, and Abuse?": [
+  {
+   "text": "While Prior Authorization for hospice services is restricted based on the level of care, MCPs must review hospice documentation to avoid Fraud, Waste, and Abuse.",
+   "role": "demand",
+   "of": 0
+  }
+ ],
+ "Does the P&P state that to avoid possible delays in hospice care services while the MCP processes requests from out-of-Network hospice Providers, MCP P&Ps should clarify and detail how Members may access hospice care services in a timely manner after the MCP confirms qualifications and/or agreement with the out-of-Network hospice Provider, or transfer to an in-Network hospice Provider?": [
+  {
+   "text": "The P&P states that, to avoid delays in hospice care while the MCP processes requests from out-of-Network hospice Providers, Members must be told how to access hospice care in a timely manner.",
+   "role": "demand",
+   "of": 0
+  },
+  {
+   "text": "The P&P describes how Members access hospice care timely after the MCP confirms qualifications or agreement with the out-of-Network hospice Provider.",
+   "role": "detail",
+   "of": 1
+  },
+  {
+   "text": "The P&P describes how Members access hospice care timely when they transfer to an in-Network hospice Provider.",
+   "role": "detail",
+   "of": 1
+  }
+ ],
+ "Does the P&P state that for out-of-Network hospice Providers, MCPs must ensure the hospice Provider has Medicare certification, is licensed by the California Department of Public Health (CDPH), and has a National Provider Identifier prior to payments of claims?": [
+  {
+   "text": "For out-of-Network hospice Providers, the MCP must ensure the hospice Provider has Medicare certification prior to payment of claims.",
+   "role": "demand",
+   "of": 0
+  },
+  {
+   "text": "For out-of-Network hospice Providers, the MCP must ensure the hospice Provider is licensed by the California Department of Public Health (CDPH) prior to payment of claims.",
+   "role": "demand",
+   "of": 0
+  },
+  {
+   "text": "For out-of-Network hospice Providers, the MCP must ensure the hospice Provider has a National Provider Identifier prior to payment of claims.",
+   "role": "demand",
+   "of": 0
+  }
+ ],
+ "Does the P&P state that requirements for the initiation of outpatient hospice services include a certification by the attending physician and/or the hospice medical director that a Member has a terminal illness with a life expectancy of six months or less, and the Member’s election of hospice services in lieu of curative care for the terminal illness?": [
+  {
+   "text": "Hospice services initiation requires certification by the attending physician and/or hospice medical director that the Member has a terminal illness with a life expectancy of six months or less.",
+   "role": "demand",
+   "of": 0
+  },
+  {
+   "text": "Hospice services initiation requires the Member's election of hospice services in lieu of curative care for the terminal illness.",
+   "role": "demand",
+   "of": 0
+  }
+ ],
+ "Does the P&P state that election of hospice care occurs when the Member or Authorized Representative voluntarily files an election statement with the hospice Provider, and that the hospice Provider is responsible for the coordination of hospice services and must submit the appropriate Department of Health Care Services’ (DHCS) election form (Medi-Cal Hospice Program Election Notice) to the Member’s respective MCP within five calendar days of certification and election of hospice care?": [
+  {
+   "text": "Election of hospice care occurs when the Member or Authorized Representative voluntarily files an election statement with the hospice Provider.",
+   "role": "demand",
+   "of": 0
+  },
+  {
+   "text": "The hospice Provider is responsible for coordinating hospice services.",
+   "role": "demand",
+   "of": 0
+  },
+  {
+   "text": "The hospice Provider must submit the DHCS Medi-Cal Hospice Program Election Notice to the Member's MCP within five calendar days of certification and election of hospice care.",
+   "role": "demand",
+   "of": 0
+  }
+ ],
+ "Does the P&P state that in instances where the hospice Provider does not timely submit the election form to the MCP, the MCP is not obligated to cover and pay for the days of hospice care from the hospice admission date to the date the election form is submitted to, and accepted by the MCP, and that these non-covered days are a hospice Provider’s liability, and the hospice Provider cannot bill the Member for them?": [
+  {
+   "text": "The hospice Provider must submit the DHCS election form to the Member's MCP within five calendar days of certification and election of hospice care.",
+   "role": "demand",
+   "of": 0
+  },
+  {
+   "text": "If the hospice Provider does not timely submit the election form, the MCP is not obligated to cover and pay for hospice days from the hospice admission date to the date the form is submitted to and accepted by the MCP.",
+   "role": "demand",
+   "of": 0
+  },
+  {
+   "text": "The non-covered hospice days are the hospice Provider's liability.",
+   "role": "follows",
+   "of": 2
+  },
+  {
+   "text": "The hospice Provider cannot bill the Member for the non-covered hospice days.",
+   "role": "demand",
+   "of": 0
+  }
+ ],
+ "Does the P&P state DHCS and MCPs may conduct medical and site reviews, such as prepayment review, and/or request additional information as part of its claims processing and Utilization Management functions regarding a Member’s certification and election, including supporting documentation?": [
+  {
+   "text": "The P&P states that DHCS may conduct medical and site reviews, such as prepayment review, regarding a Member's hospice certification and election.",
+   "role": "demand",
+   "of": 0
+  },
+  {
+   "text": "The P&P states that MCPs may conduct medical and site reviews, such as prepayment review, regarding a Member's hospice certification and election.",
+   "role": "demand",
+   "of": 0
+  },
+  {
+   "text": "The P&P states that DHCS and MCPs may request additional information, including supporting documentation, as part of claims processing and Utilization Management regarding a Member's hospice certification and election.",
+   "role": "demand",
+   "of": 0
+  }
+ ],
+ "Does the P&P state that a hospice Provider must obtain written certification of terminal illness for each hospice benefit period? For the initial 90-day benefit period, the hospice Provider must obtain written certification statements from the medical director of the hospice, the physician designee (as defined in 42 CFR 418.3), or the physician member of the hospice interdisciplinary group; as well as the Member's attending physician (generally the Member’s Primary Care Physician and/or referring physician), if the Member has an attending physician. For subsequent benefit periods, the certification must be done by the medical director of the hospice, the physician designee, or the physician member of the hospice interdisciplinary group.": [
+  {
+   "text": "The hospice Provider must obtain written certification of terminal illness for each hospice benefit period.",
+   "role": "demand",
+   "of": 0
+  },
+  {
+   "text": "For the initial 90-day benefit period, written certification must be obtained from the hospice medical director, the physician designee (as defined in 42 CFR 418.3), or the physician member of the hospice interdisciplinary group.",
+   "role": "detail",
+   "of": 1
+  },
+  {
+   "text": "For the initial 90-day benefit period, written certification must also be obtained from the Member's attending physician, if the Member has an attending physician.",
+   "role": "detail",
+   "of": 2
+  },
+  {
+   "text": "For subsequent benefit periods, written certification must be done by the hospice medical director, the physician designee, or the physician member of the hospice interdisciplinary group.",
+   "role": "detail",
+   "of": 1
+  }
+ ],
+ "Does the P&P state that “terminally ill” means that an individual has a medical prognosis that their life expectancy is six months or less if the illness runs its normal course and that federal law requires that the physician certification must specify that the individual's prognosis is for a life expectancy of six months or less if the terminal illness runs its normal course?": [
+  {
+   "text": "The P&P defines \"terminally ill\" as an individual having a medical prognosis that their life expectancy is six months or less if the illness runs its normal course.",
+   "role": "demand",
+   "of": 0
+  },
+  {
+   "text": "The P&P requires that the physician certification specify that the individual's prognosis is for a life expectancy of six months or less if the terminal illness runs its normal course.",
+   "role": "demand",
+   "of": 0
+  }
+ ],
+ "Does the P&P state MCPs must not deny hospice care to Members certified as terminally ill?": [
+  {
+   "text": "MCPs must not deny hospice care to Members certified as terminally ill.",
+   "role": "demand",
+   "of": 0
+  }
+ ],
+ "Does the P&P state guidance provided by the Centers for Medicare & Medicaid Services (CMS) for reference by hospice Providers and MCPs in determining terminal status is not wholly restrictive and/or inclusive for MCP Members to receive hospice care services? And that the guidelines are a tool and are not exclusive to determining eligibility for hospice care and do not replace a physician’s professional judgement, as some Members may not meet these guidelines, yet still have a life expectancy of six months or less?": [
+  {
+   "text": "The P&P states that CMS guidance for determining terminal status is for reference by hospice Providers and MCPs and is not wholly restrictive and/or inclusive for Members to receive hospice care.",
+   "role": "demand",
+   "of": 0
+  },
+  {
+   "text": "The P&P states that the CMS guidelines are a tool, are not exclusive to determining hospice eligibility, and do not replace a physician's professional judgment.",
+   "role": "demand",
+   "of": 0
+  },
+  {
+   "text": "The P&P states that Members may not meet the CMS guidelines yet still have a life expectancy of six months or less and may be eligible for hospice care.",
+   "role": "follows",
+   "of": 2
+  }
+ ],
+ "Does the P&P state only general inpatient care is subject to Prior Authorization regardless of whether the services are to be rendered by an in-Network or out-of-Network Provider, and that the five listed documents must be submitted to the MCP for Prior Authorization of general inpatient care? Also, MCPs must not require Prior Authorization for routine home care, continuous home care and respite care, or hospice physician services?": [
+  {
+   "text": "Only general inpatient care is subject to Prior Authorization, regardless of whether services are rendered by an in-Network or out-of-Network Provider.",
+   "role": "demand",
+   "of": 0
+  },
+  {
+   "text": "For Prior Authorization of general inpatient care, the Member must submit to the MCP: a written prescription signed by the attending physician, justification for the general inpatient level of care, a copy of the certification of terminal condition, a copy of the written initial plan of care, and a copy of the signed election form.",
+   "role": "demand",
+   "of": 0
+  },
+  {
+   "text": "MCPs must not require Prior Authorization for routine home care, continuous home care, respite care, or hospice physician services.",
+   "role": "demand",
+   "of": 0
+  }
+ ],
+ "Does the P&P state hospices must notify the MCP of general inpatient care placements that occur after normal business hours on the next business day?": [
+  {
+   "text": "Hospices must notify the MCP of general inpatient care placements that occur after normal business hours.",
+   "role": "demand",
+   "of": 0
+  },
+  {
+   "text": "The notification of after-hours general inpatient care placements must be made on the next business day.",
+   "role": "detail",
+   "of": 1
+  }
+ ],
+ "Does the P&P state an MCP may require documentation of medical justification for continuous home care and/or respite home care following the provision of general inpatient and continuous care, and that if the documentation does not support the continuous home care or respite home care levels of care, or if the documentation included is inadequate, reimbursement may be reduced to the rate for routine home care? Also, the hospice Provider may submit an appeal for reconsideration of payment by including additional documentation of the medical necessity for the increased level of care?": [
+  {
+   "text": "The P&P states that an MCP may require documentation of medical justification for continuous home care and/or respite home care following general inpatient and continuous care.",
+   "role": "demand",
+   "of": 0
+  },
+  {
+   "text": "The P&P states that if the documentation does not support the continuous or respite home care level of care, or is inadequate, reimbursement may be reduced to the routine home care rate.",
+   "role": "demand",
+   "of": 0
+  },
+  {
+   "text": "The P&P states that the hospice Provider may submit an appeal for reconsideration of payment by including additional documentation of medical necessity for the increased level of care.",
+   "role": "demand",
+   "of": 0
+  }
+ ],
+ "Does the P&P state payment and/or hospice care services coverage may be denied if it is determined, based on documentation, that the hospice care services are not medically necessary or the Member is not terminally ill, with liability placed on the hospice Provider?": [
+  {
+   "text": "Payment and/or hospice care services coverage may be denied if it is determined, based on documentation, that the hospice care services are not medically necessary.",
+   "role": "demand",
+   "of": 0
+  },
+  {
+   "text": "Payment and/or hospice care services coverage may be denied if it is determined, based on documentation, that the Member is not terminally ill.",
+   "role": "demand",
+   "of": 0
+  },
+  {
+   "text": "Liability for denied hospice care payment or services is placed on the hospice Provider.",
+   "role": "demand",
+   "of": 0
+  }
+ ],
+ "Does the P&P state MCP procedures must facilitate Member election of hospice care services by engaging in practices that avoid unnecessary delays and complications, as well as placing appropriate safeguards to validate Member elections and to prevent Fraud, Waste, and Abuse as outlined in the APL?": [
+  {
+   "text": "MCP procedures must facilitate Member election of hospice care services by avoiding unnecessary delays and complications.",
+   "role": "demand",
+   "of": 0
+  },
+  {
+   "text": "MCP procedures must place appropriate safeguards to validate Member elections of hospice care services.",
+   "role": "demand",
+   "of": 0
+  },
+  {
+   "text": "MCP procedures must place appropriate safeguards to prevent Fraud, Waste, and Abuse in Member elections of hospice care services.",
+   "role": "demand",
+   "of": 0
+  }
+ ],
+ "Does the P&P state the Member’s election of hospice care services must include the five listed elements on the appropriate DHCS hospice election form?": [
+  {
+   "text": "The Member's hospice election must include, on the appropriate DHCS hospice election form: identification of the hospice Provider; the Member's or Authorized Representative's acknowledgement that care will be palliative rather than curative and that certain Medi-Cal benefits are waived; the effective date; the signature of the Member or Authorized Representative; and submission by the hospice Provider to the MCP within five calendar days.",
+   "role": "demand",
+   "of": 0
+  }
+ ],
+ "Does the P&P state a Member may elect to receive hospice care during one or more of the following periods: (1) an initial 90-day period; (2) a subsequent 90-day period; or (3) an unlimited number of subsequent 60-day periods?": [
+  {
+   "text": "The P&P states a Member may elect to receive hospice care during an initial 90-day period.",
+   "role": "demand",
+   "of": 0
+  },
+  {
+   "text": "The P&P states a Member may elect to receive hospice care during a subsequent 90-day period.",
+   "role": "demand",
+   "of": 0
+  },
+  {
+   "text": "The P&P states a Member may elect to receive hospice care during an unlimited number of subsequent 60-day periods.",
+   "role": "demand",
+   "of": 0
+  }
+ ],
+ "Does the P&P state that upon Member election of hospice services, MCPs must ensure provision of, and payment for, the 12 listed hospice care services as provided by a hospice Provider, and that MCPs may require that the Member use an in-Network hospice Provider, unless Medically Necessary services are not available in-Network?": [
+  {
+   "text": "Upon Member election of hospice services, MCPs must ensure provision of and payment for the 12 listed hospice care services provided by a hospice Provider: nursing, physical/occupational/speech therapy, medical social services, home health aide and homemaker services, medical supplies and appliances, drugs and biologicals, physician services, counseling (bereavement, grief, dietary, spiritual), 24-hour crisis continuous nursing, inpatient respite care, short-term inpatient pain or symptom care, and other palliative Medi-Cal items in the hospice plan of care.",
+   "role": "demand",
+   "of": 0
+  },
+  {
+   "text": "MCPs may require that the Member use an in-Network hospice Provider.",
+   "role": "demand",
+   "of": 0
+  },
+  {
+   "text": "The in-Network requirement may apply only unless Medically Necessary services are not available in-Network.",
+   "role": "detail",
+   "of": 2
+  }
+ ],
+ "Does the P&P further state physician services include: (1) general supervisory services of the hospice medical director; and (2) participation in the establishment of plans of care, supervision of care and services, periodic review and updating of plans of care, and establishment of governing policies by the physician of the hospice interdisciplinary team? Also, physician services not described above must be billed to the MCP separately and include services of the Member’s attending physician or consulting physician(s) if they are not an employee of the hospice or providing services under arrangements with the hospice? Additionally, physician visits by a hospice-employed physician, medical director, or consultant are billable separately to the MCP? Does the P&P note that palliative items or services in the context of Medi-Cal hospice benefits are defined separately from the services referenced in Medi-Cal Palliative Care, as defined in APL 18-020, or subsequent APLs?": [
+  {
+   "text": "The P&P must state that physician services include general supervisory services of the hospice medical director.",
+   "role": "demand",
+   "of": 0
+  },
+  {
+   "text": "The P&P must state that physician services include participation by the hospice interdisciplinary team physician in establishing plans of care, supervising care and services, periodically reviewing and updating plans of care, and establishing governing policies.",
+   "role": "demand",
+   "of": 0
+  },
+  {
+   "text": "The P&P must state that physician services not described above must be billed separately to the MCP.",
+   "role": "demand",
+   "of": 0
+  },
+  {
+   "text": "The P&P must state that the separately billed services include services of the Member's attending or consulting physicians who are not hospice employees or providing services under arrangement with the hospice.",
+   "role": "detail",
+   "of": 3
+  },
+  {
+   "text": "The P&P must state that physician visits by a hospice-employed physician, medical director, or consultant are billable separately to the MCP.",
+   "role": "demand",
+   "of": 0
+  },
+  {
+   "text": "The P&P must state that palliative items or services in the context of Medi-Cal hospice benefits are defined separately from the services referenced in Medi-Cal Palliative Care under APL 18-020 or subsequent APLs.",
+   "role": "demand",
+   "of": 0
+  }
+ ],
+ "Does the P&P state a Member’s voluntary election may be revoked or modified at any time during a benefit period, and that to revoke the election of hospice care, the Member or Authorized Representative must file a signed statement with the hospice Provider revoking the individual election for the remainder of that benefit period, including the effective date of the revocation? Also, the hospice Provider must submit the MCP Member’s signed hospice revocation statement to the Member’s respective MCP within five calendar days, and the revocation effective date may not be retroactive?": [
+  {
+   "text": "The P&P states a Member's voluntary election of hospice may be revoked or modified at any time during a benefit period.",
+   "role": "demand",
+   "of": 0
+  },
+  {
+   "text": "To revoke hospice election, the Member or Authorized Representative must file a signed statement with the hospice Provider revoking the election for the remainder of that benefit period, including the effective date of revocation.",
+   "role": "demand",
+   "of": 0
+  },
+  {
+   "text": "The hospice Provider must submit the Member's signed hospice revocation statement to the Member's respective MCP within five calendar days.",
+   "role": "demand",
+   "of": 0
+  },
+  {
+   "text": "The revocation effective date may not be retroactive.",
+   "role": "demand",
+   "of": 0
+  }
+ ],
+ "Does the P&P state that at any time after revocation, or a discharge by the hospice for cause, a Member may execute a new election, if they meet hospice coverage eligibility requirements, and that if the Member is still eligible, and makes a hospice election, and is readmitted to the same or different hospice Provider, the 90/90/unlimited 60-day benefit periods of care restart?": [
+  {
+   "text": "The P&P states that after revocation or a discharge by the hospice for cause, a Member may execute a new hospice election at any time if they meet hospice coverage eligibility requirements.",
+   "role": "demand",
+   "of": 0
+  },
+  {
+   "text": "The P&P states that if a Member who is still eligible makes a hospice election and is readmitted to the same or different hospice Provider, the 90/90/unlimited 60-day benefit periods of care restart.",
+   "role": "demand",
+   "of": 0
+  }
+ ],
+ "Does the P&P state that if the Member re-elects hospice care, the hospice Provider must submit a new hospice election form to the Member’s respective MCP?": [
+  {
+   "text": "If the Member re-elects hospice care, the hospice Provider must submit a new hospice election form to the Member's respective MCP.",
+   "role": "demand",
+   "of": 0
+  }
+ ],
+ "Does the P&P state a Member or Authorized Representative may change the designation of a hospice Provider once in each benefit period from the original hospice Provider with which the election was made, and that this change of the designated hospice Provider is not a revocation of the hospice benefit?": [
+  {
+   "text": "A Member or Authorized Representative may change the designation of a hospice Provider once in each benefit period from the original hospice Provider with which the election was made.",
+   "role": "demand",
+   "of": 0
+  },
+  {
+   "text": "A change of the designated hospice Provider is not a revocation of the hospice benefit.",
+   "role": "demand",
+   "of": 0
+  }
+ ],
+ "Does the P&P include the four listed special considerations in hospice election MCPs are required or expected to adhere to?": [
+  {
+   "text": "The P&P addresses out-of-Network hospice elections by having the MCP consider each Member's individual case, and either immediately contract with the hospice Provider or refer the Member to an in-Network provider.",
+   "role": "demand",
+   "of": 0
+  },
+  {
+   "text": "The P&P requires the MCP to allow a Member receiving hospice at MCP enrollment to request Continuity of Care, and to consider entering an agreement with the established hospice Provider when a change of hospice would be disruptive or not in the Member's best interest.",
+   "role": "demand",
+   "of": 0
+  },
+  {
+   "text": "The P&P states that MCPs remain responsible for providing or paying all Medi-Cal covered services not related to the terminal illness, including those of the Member's Primary Care Physician, while hospice care is initiated or continued in a home or clinical setting.",
+   "role": "demand",
+   "of": 0
+  },
+  {
+   "text": "The P&P states that Members who move their legal residence out of the service area must disenroll from the MCP.",
+   "role": "demand",
+   "of": 0
+  },
+  {
+   "text": "The P&P requires hospice Providers to give transferring Members a signed transfer summary covering diagnosis, pain treatment and management, medications, treatments, dietary requirements, rehabilitation potential, known allergies, and treatment plan, and requires a change in designated hospice upon new MCP enrollment, limited to once per benefit period.",
+   "role": "demand",
+   "of": 0
+  }
+ ],
+ "Does the P&P include the face-to-face encounter requirements and criteria (and may include a reference to the Medi-Cal provider manual)?": [
+  {
+   "text": "The P&P includes the face-to-face encounter requirements and criteria for hospice care.",
+   "role": "demand",
+   "of": 0
+  },
+  {
+   "text": "The P&P may include a reference to the Medi-Cal provider manual for face-to-face encounter requirements.",
+   "role": "detail",
+   "of": 1
+  }
+ ],
+ "Does the P&P state MCPs must instruct staff, Subcontractors, Downstream Subcontractors, Network Providers, other programs, and out-of-Network Providers of the importance of timely recognition of a Member’s eligibility for hospice care services and their election of hospice care services, and that once a Member has elected hospice care services, MCP Network Providers and case management staff must work closely with hospice Providers to facilitate the transfer of services for the Member from those directed toward cure and/or prolongation of life, to those directed toward palliation? Also, ongoing Care Coordination must be provided to ensure that services necessary to diagnose, treat, and follow-up on conditions unrelated to the terminal illness continue to be provided, or are initiated as necessary?": [
+  {
+   "text": "The P&P must state that MCPs instruct staff, Subcontractors, Downstream Subcontractors, Network Providers, other programs, and out-of-Network Providers on the importance of timely recognition of a Member's eligibility for hospice care services and election of hospice care services.",
+   "role": "demand",
+   "of": 0
+  },
+  {
+   "text": "The P&P must state that once a Member elects hospice care services, MCP Network Providers and case management staff work closely with hospice Providers to transfer the Member's services from cure and/or life-prolonging services to palliative services.",
+   "role": "demand",
+   "of": 0
+  },
+  {
+   "text": "The P&P must state that ongoing Care Coordination ensures services necessary to diagnose, treat, and follow up on conditions unrelated to the terminal illness continue to be provided or are initiated as necessary.",
+   "role": "demand",
+   "of": 0
+  }
+ ],
+ "Does the P&P state under the Early and Periodic Screening, Diagnostic, and Treatment benefit, children receiving hospice care services for a terminal illness and life expectancy of six months or less may receive additional services than are available for adults? That in addition to hospice care services, children and families may benefit from receiving palliative care services? Children are eligible for hospice care under the same criteria as adults (a physician certifies the Member as having a life expectancy of six months or less), although children under 21 years of age also may elect to receive concurrent curative treatment of the hospice related diagnosis and concurrent palliative care (P&P may note reference to Medi-Cal provider manual)?": [
+  {
+   "text": "Children receiving hospice care for a terminal illness with a life expectancy of six months or less may receive additional services under the EPSDT benefit than are available to adults.",
+   "role": "demand",
+   "of": 0
+  },
+  {
+   "text": "Children and families may receive palliative care services in addition to hospice care services.",
+   "role": "demand",
+   "of": 0
+  },
+  {
+   "text": "Children are eligible for hospice care under the same criteria as adults, requiring a physician to certify a life expectancy of six months or less.",
+   "role": "demand",
+   "of": 0
+  },
+  {
+   "text": "Children under 21 years of age may elect to receive concurrent curative treatment of the hospice-related diagnosis and concurrent palliative care.",
+   "role": "demand",
+   "of": 0
+  },
+  {
+   "text": "The P&P may refer to the Medi-Cal Provider Manual on Hospice Care for policy guidance.",
+   "role": "detail",
+   "of": 3
+  }
+ ],
+ "Does the P&P state hospice and palliative care is available for California Children’s Services (CCS) eligible children (P&P may reference CCS Numbered Letter (NL): 12-1119 and NL: 06- 1011), and that MCPs should contact their respective CCS county office with questions regarding palliative/hospice services for eligible children? Also, MCPs must work with CCS to facilitate Continuity of Care, including maintaining established patient-provider relationships, to the greatest extent possible? Further, hospice care, if elected, for children with terminal illnesses requires close consultation and coordination between the MCP, the local CCS program (when applicable), and/or other caregivers? Additionally, hospice counseling services, including grief, bereavement, and spiritual, may be necessary during this transition? And MCPs participating in the CCS Whole Child Model (WCM) Program as a WCM MCP must adhere to program service coverage responsibilities, policies, and requirements, as outlined in APL 24-015, and any subsequent APLs?": [
+  {
+   "text": "The P&P must state that hospice and palliative care is available for California Children's Services (CCS) eligible children.",
+   "role": "demand",
+   "of": 0
+  },
+  {
+   "text": "The P&P must state that MCPs should contact their respective CCS county office with questions regarding palliative or hospice services for eligible children.",
+   "role": "demand",
+   "of": 0
+  },
+  {
+   "text": "The P&P must state that MCPs must work with CCS to facilitate Continuity of Care, including maintaining established patient-provider relationships, to the greatest extent possible.",
+   "role": "demand",
+   "of": 0
+  },
+  {
+   "text": "The P&P must state that hospice care, if elected for children with terminal illnesses, requires close consultation and coordination between the MCP, the local CCS program when applicable, and/or other caregivers.",
+   "role": "demand",
+   "of": 0
+  },
+  {
+   "text": "The P&P must state that hospice counseling services, including grief, bereavement, and spiritual counseling, may be necessary during the transition to hospice.",
+   "role": "demand",
+   "of": 0
+  },
+  {
+   "text": "The P&P must state that MCPs participating in the CCS Whole Child Model (WCM) Program must adhere to WCM program service coverage responsibilities, policies, and requirements as outlined in APL 24-015 and any subsequent APLs.",
+   "role": "demand",
+   "of": 0
+  }
+ ],
+ "Does the P&P state that Under section 2302 of the Patient Protection and Affordable Care Act, effective March 23, 2010, Medicaid children who have elected to receive hospice services, or for whom hospice services have been elected, may continue to receive services to treat their terminal illness?": [
+  {
+   "text": "The P&P states that Medicaid children who have elected hospice services, or for whom hospice services have been elected, may continue to receive services to treat their terminal illness.",
+   "role": "demand",
+   "of": 0
+  },
+  {
+   "text": "The P&P states that this concurrent-care right applies under section 2302 of the Patient Protection and Affordable Care Act, effective March 23, 2010.",
+   "role": "detail",
+   "of": 1
+  }
+ ],
+ "Does the P&P state that due to the highly specialized services provided by hospices, federal law mandates that the hospice designate an interdisciplinary group(s) to plan, provide, and/or supervise the care and services offered by the hospice Provider? Also, a written plan of care must be established by the attending physician, the medical director or physician designee, and the interdisciplinary group prior to providing care, and that the plan of care is then reviewed and updated at intervals specified in the plan of care by the attending physician, the medical director or physician designee, and the interdisciplinary group of the hospice? And MCPs must assure coordination of care between MCP and hospice Providers, and allow for the hospice interdisciplinary team to professionally manage the care of the Member as outlined in law?": [
+  {
+   "text": "The hospice must designate an interdisciplinary group or groups to plan, provide, and/or supervise the care and services offered by the hospice provider.",
+   "role": "demand",
+   "of": 0
+  },
+  {
+   "text": "A written plan of care must be established by the attending physician, the medical director or physician designee, and the interdisciplinary group before care is provided.",
+   "role": "demand",
+   "of": 0
+  },
+  {
+   "text": "The plan of care must be reviewed and updated at the intervals specified in the plan of care by the attending physician, the medical director or physician designee, and the hospice interdisciplinary group.",
+   "role": "demand",
+   "of": 0
+  },
+  {
+   "text": "MCPs must assure coordination of care between the MCP and hospice providers.",
+   "role": "demand",
+   "of": 0
+  },
+  {
+   "text": "MCPs must allow the hospice interdisciplinary team to professionally manage the care of the Member as outlined in law.",
+   "role": "demand",
+   "of": 0
+  }
+ ],
+ "Does the P&P state Medi-Cal program payments for hospice services are based upon the level of care provided so that hospice Providers may group services into the listed revenue codes as outlined in the Medi-Cal Provider Manual? And that the Medicaid hospice rates for hospices’ four levels of care are calculated based on the annual hospice rates established under Medicare, and that these rates are authorized by federal law, which also provides for an annual increase in payment rates for hospice care services? And MCPs must update their rates annually to coincide with changes to the Medicare rates?": [
+  {
+   "text": "Medi-Cal hospice payments are based on the level of care provided, so providers may group services into these revenue codes per the Medi-Cal Provider Manual: Routine home care service intensity add-on (0552); Routine home care high rate (0650); Continuous home care (0652); Inpatient respite care (0655); General inpatient care no respite (0656); Physician services (0657); Routine home care low rate (0659).",
+   "role": "demand",
+   "of": 0
+  },
+  {
+   "text": "Medicaid hospice rates for the four levels of hospice care are calculated based on the annual hospice rates established under Medicare.",
+   "role": "demand",
+   "of": 0
+  },
+  {
+   "text": "The Medicare-based hospice rates are authorized by federal law, which also provides for an annual increase in hospice care payment rates.",
+   "role": "detail",
+   "of": 2
+  },
+  {
+   "text": "MCPs must update their hospice rates annually to coincide with changes to the Medicare hospice rates.",
+   "role": "demand",
+   "of": 0
+  }
+ ],
+ "Does the P&P state MCPs may pay more, but not less than, the Medicare rate for hospice services, and that the Medicaid hospice payment rates for each federal fiscal year are printed in the Federal Register? Does the P&P include the seven listed revenue codes and their corresponding level of care?": [
+  {
+   "text": "MCPs may pay more than, but not less than, the Medicare rate for hospice services.",
+   "role": "demand",
+   "of": 0
+  },
+  {
+   "text": "The P&P states that Medicaid hospice payment rates for each federal fiscal year are printed in the Federal Register.",
+   "role": "demand",
+   "of": 0
+  },
+  {
+   "text": "The P&P includes these seven hospice revenue codes and their levels of care: 0552 routine home care (service intensity add-on rate); 0650 routine home care (high rate); 0652 continuous home care; 0655 inpatient respite care; 0656 general inpatient care (no respite)/hospice general care; 0657 physician services; 0659 routine home care (low rate).",
+   "role": "demand",
+   "of": 0
+  }
+ ],
+ "Does the P&P state a hospice day billed at the routine home care level in the first 60 days of a hospice election is paid at the high routine home care rate? That a hospice day billed at the routine home care level on day 61 or later of the hospice election is paid at the low routine home care rate? And for a hospice Member that is discharged and readmitted to hospice services within 60 days of the discharge, the hospice days will continue to follow the Member at the routine home care rates outlined above (i.e. the first 60 days paid at the high routine home care rate and day 61 or later paid at the low routine home care rate)? Also, if the hospice Member is discharged from hospice care for more than 60 days, a new election to hospice will initiate a reset of the Member’s 60-day window, paid at the routine home care high rate upon the new admission? Additionally, routine home care days that occur during the last seven days of a hospice election ending with a patient discharged due to death are eligible for a service intensity add-on payment?": [
+  {
+   "text": "The P&P states that a hospice day billed at the routine home care level in the first 60 days of a hospice election is paid at the high routine home care rate.",
+   "role": "demand",
+   "of": 0
+  },
+  {
+   "text": "The P&P states that a hospice day billed at the routine home care level on day 61 or later of the hospice election is paid at the low routine home care rate.",
+   "role": "demand",
+   "of": 0
+  },
+  {
+   "text": "The P&P states that for a hospice Member discharged and readmitted within 60 days of discharge, hospice days continue to follow the routine home care rates, with the first 60 days paid at the high rate and day 61 or later at the low rate.",
+   "role": "demand",
+   "of": 0
+  },
+  {
+   "text": "The P&P states that when a hospice Member is discharged for more than 60 days and later makes a new hospice election, the 60-day window resets and days are paid at the routine home care high rate upon the new admission.",
+   "role": "demand",
+   "of": 0
+  },
+  {
+   "text": "The P&P states that routine home care days during the last seven days of a hospice election ending with the patient discharged due to death are eligible for a service intensity add-on payment.",
+   "role": "demand",
+   "of": 0
+  }
+ ],
+ "Does the P&P state MCPs must pay inpatient rates (general or respite) for the date of admission and all subsequent inpatient days, except the day on which a Member is discharged? And for the day of discharge, MCPs must pay the appropriate home care rate (routine or continuous) unless the Member dies as an inpatient? And that if the Member dies while an inpatient, the MCP must pay the inpatient rate (general or respite) for the discharge day?": [
+  {
+   "text": "MCPs must pay inpatient rates (general or respite) for the date of admission and all subsequent inpatient days, except the day on which a Member is discharged.",
+   "role": "demand",
+   "of": 0
+  },
+  {
+   "text": "For the day of discharge, MCPs must pay the appropriate home care rate (routine or continuous) unless the Member dies as an inpatient.",
+   "role": "demand",
+   "of": 0
+  },
+  {
+   "text": "If the Member dies while an inpatient, MCPs must pay the inpatient rate (general or respite) for the discharge day.",
+   "role": "demand",
+   "of": 0
+  }
+ ],
+ "Does the P&P state that pursuant to the MCP Contract, hospice services are Covered Services and are not categorized as Long-Term Care (LTC) services regardless of the Member’s expected or actual length of stay in a nursing facility (NF) while also receiving hospice care?": [
+  {
+   "text": "The P&P must state that hospice services are Covered Services under the MCP Contract.",
+   "role": "demand",
+   "of": 0
+  },
+  {
+   "text": "The P&P must state that hospice services are not categorized as Long-Term Care services, regardless of the Member's expected or actual length of stay in a nursing facility while receiving hospice care.",
+   "role": "demand",
+   "of": 0
+  }
+ ],
+ "Does the P&P state MCPs cannot require authorization for room and board for Members receiving hospice services and residing in a skilled nursing facility (SNF)/NF or intermediate care facility (ICF) as described in federal law?": [
+  {
+   "text": "MCPs cannot require authorization for room and board for Members receiving hospice services and residing in a skilled nursing facility (SNF), nursing facility (NF), or intermediate care facility (ICF) as described in federal law.",
+   "role": "demand",
+   "of": 0
+  }
+ ],
+ "Does the P&P state a Member who is a resident of a SNF or ICF may elect hospice care, and that payment from the MCP will be provided to the hospice for hospice care services (at the appropriate level of care)?": [
+  {
+   "text": "A Member who is a resident of a skilled nursing facility (SNF) or intermediate care facility (ICF) may elect hospice care.",
+   "role": "demand",
+   "of": 0
+  },
+  {
+   "text": "The MCP will provide payment to the hospice for hospice care services at the appropriate level of care for such a Member.",
+   "role": "demand",
+   "of": 0
+  }
+ ],
+ "Does the P&P state the hospice Provider must reimburse the facility for the room and board at the rate negotiated between the hospice Provider and facility? That payment for the room and board component must be equal to at least 95 percent of the reimbursement the NF/SNF would have been reimbursed by Medi-Cal or the MCP, less the Member’s share of cost, if applicable? That payments by a hospice Provider to a nursing home for room and board must not exceed what would have been received directly from Medi-Cal or the MCP if the Member had not been enrolled in hospice?": [
+  {
+   "text": "The P&P states the hospice Provider must reimburse the nursing facility for room and board at the rate negotiated between the hospice Provider and the facility.",
+   "role": "demand",
+   "of": 0
+  },
+  {
+   "text": "The P&P states hospice room and board payment to the facility must be at least 95 percent of the reimbursement the NF/SNF would have received from Medi-Cal or the MCP, less the Member's share of cost if applicable.",
+   "role": "demand",
+   "of": 0
+  },
+  {
+   "text": "The P&P states hospice payments to a nursing home for room and board must not exceed what would have been received directly from Medi-Cal or the MCP had the Member not been enrolled in hospice.",
+   "role": "demand",
+   "of": 0
+  }
+ ],
+ "Does the P&P state LTC Members who elect the Medi-Cal hospice benefit are not disenrolled from the MCP, and that hospices will bill the MCPs using the six listed revenue (and facility type) codes?": [
+  {
+   "text": "The P&P must state that LTC members who elect the Medi-Cal hospice benefit are not disenrolled from the MCP.",
+   "role": "demand",
+   "of": 0
+  },
+  {
+   "text": "The P&P must state that hospices bill MCPs using revenue code 0658 with facility type code 25, 26, 28, 65, 81, or 86.",
+   "role": "demand",
+   "of": 0
+  }
+ ],
+ "Does the P&P state that for all Members with both Medicare and Medi-Cal coverage (dual eligibles), MCPs must ensure that Medicare remains the primary payor for the hospice care services, and MCPs must cover cost sharing for contracted services?": [
+  {
+   "text": "For all Members with both Medicare and Medi-Cal coverage (dual eligibles), MCPs must ensure that Medicare remains the primary payor for hospice care services.",
+   "role": "demand",
+   "of": 0
+  },
+  {
+   "text": "For dual eligible Members, MCPs must cover cost sharing for contracted services.",
+   "role": "demand",
+   "of": 0
+  }
+ ],
+ "Does the P&P state that for dually eligible SNF residents, in accordance with Medicare policy (may reference Medicare Benefit Policy Manual, Chapter 9 section 20.3) payment for room and board must be made directly to the hospice Provider? That the room and board charge billed to the MCP as the hospice benefit under Medicare does not cover room and board? And that following payment from Medicare, the hospice Provider then bills the MCP for the Medicare co-payment amount; however, the total reimbursed amount cannot exceed the Medicare rate? And for Medicare Members entitled to only Medicare Part B, benefits will be billed directly to the MCP? And no Medicare denial will be required?": [
+  {
+   "text": "For dually eligible SNF residents receiving hospice, payment for room and board must be made directly to the hospice Provider in accordance with Medicare policy.",
+   "role": "demand",
+   "of": 0
+  },
+  {
+   "text": "The hospice benefit billed to the MCP under Medicare does not cover room and board charges for dually eligible SNF residents.",
+   "role": "demand",
+   "of": 0
+  },
+  {
+   "text": "After Medicare payment, the hospice Provider bills the MCP for the Medicare co-payment amount, with total reimbursement not exceeding the Medicare rate.",
+   "role": "demand",
+   "of": 0
+  },
+  {
+   "text": "For Medicare Members entitled only to Medicare Part B, hospice benefits are billed directly to the MCP.",
+   "role": "demand",
+   "of": 0
+  },
+  {
+   "text": "No Medicare denial is required before the MCP pays hospice claims for Medicare Members entitled only to Part B.",
+   "role": "demand",
+   "of": 0
+  }
+ ],
+ "Does the P&P state MCPs cannot require authorization for the hospice Provider to bill the MCP for the room and board covered by Medi-Cal while the patient is receiving hospice services under Medicare? Additionally, MCPs cannot require a copy of an Explanation of Benefits, Remittance Advice, or denial letter from Medicare to accompany room and board claims?": [
+  {
+   "text": "MCPs cannot require authorization for the hospice Provider to bill the MCP for room and board covered by Medi-Cal while the patient is receiving hospice services under Medicare.",
+   "role": "demand",
+   "of": 0
+  },
+  {
+   "text": "MCPs cannot require a copy of an Explanation of Benefits, Remittance Advice, or denial letter from Medicare to accompany room and board claims.",
+   "role": "demand",
+   "of": 0
+  }
+ ],
+ "Does the P&P state the hospice Provider must submit the DHCS election form to both DHCS and the Member’s respective MCP (if enrolled in an MCP) for dual eligibles when a Member elects the Medicare hospice benefit?": [
+  {
+   "text": "The hospice Provider must submit the DHCS election form to DHCS for dual eligibles when a Member elects the Medicare hospice benefit.",
+   "role": "demand",
+   "of": 0
+  },
+  {
+   "text": "The hospice Provider must submit the DHCS election form to the Member's respective MCP, if the Member is enrolled in an MCP, for dual eligibles when a Member elects the Medicare hospice benefit.",
+   "role": "demand",
+   "of": 0
+  }
+ ],
+ "Does the P&P state the MCP will then pay the room and board payment to the hospice Provider according to the rate as previously outlined, and the hospice must be responsible for paying the nursing home? That the eligibility for the Medi-Cal nursing home room and board payment continues to be determined by the nursing home and the MCP, and that the nursing home continues to remain responsible to collect the LTC share of cost, if applicable?": [
+  {
+   "text": "The MCP pays the room and board payment to the hospice Provider according to the rate outlined in the P&P, and the hospice is responsible for paying the nursing home.",
+   "role": "demand",
+   "of": 0
+  },
+  {
+   "text": "Eligibility for the Medi-Cal nursing home room and board payment is determined by the nursing home and the MCP.",
+   "role": "demand",
+   "of": 0
+  },
+  {
+   "text": "The nursing home remains responsible for collecting the long-term care (LTC) share of cost, if applicable.",
+   "role": "demand",
+   "of": 0
+  }
+ ],
+ "Does the P&P state that if hospice services, including room and board services, are covered by a recipient’s Other Health Coverage insurance, MCPs must ensure hospice Providers bill the Other Health Coverage prior to billing Medi-Cal, and that a copy of the Explanation of Benefits, Remittance Advice, or denial letter must accompany each Medi-Cal claim for services?": [
+  {
+   "text": "If hospice services, including room and board services, are covered by a recipient's Other Health Coverage insurance, MCPs must ensure hospice Providers bill the Other Health Coverage prior to billing Medi-Cal.",
+   "role": "demand",
+   "of": 0
+  },
+  {
+   "text": "A copy of the Explanation of Benefits, Remittance Advice, or denial letter must accompany each Medi-Cal claim for hospice services.",
+   "role": "demand",
+   "of": 0
+  }
+ ],
+ "Does the P&P state hospice Providers must use Revenue Code 0657 when billing for physician services for pain and symptom management related to a Member’s terminal condition and provided by a physician employed by, or under arrangements made by, the hospice Provider, and that MCPs are required to reimburse Revenue Code 0657, which is limited to one visit-per-day, per-Member?": [
+  {
+   "text": "Hospice Providers must use Revenue Code 0657 when billing for physician services for pain and symptom management related to a Member's terminal condition.",
+   "role": "demand",
+   "of": 0
+  },
+  {
+   "text": "The physician providing those services must be employed by, or under arrangements made by, the hospice Provider.",
+   "role": "detail",
+   "of": 1
+  },
+  {
+   "text": "MCPs must reimburse Revenue Code 0657 for these hospice physician services.",
+   "role": "demand",
+   "of": 0
+  },
+  {
+   "text": "Reimbursement under Revenue Code 0657 is limited to one visit per day per Member.",
+   "role": "detail",
+   "of": 3
+  }
+ ],
+ "Does the P&P state that consulting/special physician services Revenue Code 0657 may be billed only for physician services to manage symptoms that cannot be remedied by the Member’s attending physician because of one of the two listed circumstances?": [
+  {
+   "text": "Consulting/special physician services under Revenue Code 0657 may be billed only for physician services to manage symptoms that the attending physician cannot remedy.",
+   "role": "demand",
+   "of": 0
+  },
+  {
+   "text": "Such consulting/special physician services may be billed only when the attending physician cannot remedy the symptoms due to immediate need.",
+   "role": "detail",
+   "of": 1
+  },
+  {
+   "text": "Such consulting/special physician services may be billed only when the attending physician cannot remedy the symptoms because the attending physician does not have the required special skills.",
+   "role": "detail",
+   "of": 1
+  }
+ ],
+ "Does the P&P state that the Medi-Cal Fee-For-Service (FFS) program does not permit Prior Authorization of hospice services, except for inpatient admissions, as outlined in state law; therefore, MCPs adhere to the same Utilization Review standards as required by federal law?": [
+  {
+   "text": "The P&P must state that the Medi-Cal FFS program does not permit prior authorization of hospice services, except for inpatient admissions.",
+   "role": "demand",
+   "of": 0
+  },
+  {
+   "text": "The P&P must state that MCPs adhere to the same utilization review standards required by federal law, 42 CFR 438.210(a).",
+   "role": "demand",
+   "of": 0
+  }
+ ],
+ "Does the P&P state hospice Providers must submit the DHCS hospice election and addendum forms containing the necessary information and appropriate signatures to the Member’s respective MCP, as previously outlined?": [
+  {
+   "text": "Hospice providers must submit the DHCS hospice election and addendum forms to the member's managed care plan.",
+   "role": "demand",
+   "of": 0
+  },
+  {
+   "text": "The DHCS hospice election and addendum forms must contain the necessary information and appropriate signatures.",
+   "role": "detail",
+   "of": 1
+  }
+ ],
+ "Does the P&P state that per Medicare policy (Medicare Benefit Policy Manual (Chapter 9) section 40.1.5), general inpatient care may be required for procedures necessary for pain control or acute or chronic symptom management that cannot appropriately be provided in other settings? And that skilled nursing care may be needed by a Member whose home support has broken down, making it no longer appropriate to furnish needed care in the home setting? Also, general inpatient care under the hospice benefit is not equivalent to a hospital level of care under the Medicare hospital benefit? (P&P may include examples provided in APL)": [
+  {
+   "text": "General inpatient care may be required for procedures necessary for pain control or acute or chronic symptom management that cannot appropriately be provided in other settings.",
+   "role": "demand",
+   "of": 0
+  },
+  {
+   "text": "Skilled nursing care may be needed by a Member whose home support has broken down, making it no longer appropriate to furnish needed care in the home setting.",
+   "role": "demand",
+   "of": 0
+  },
+  {
+   "text": "General inpatient care under the hospice benefit is not equivalent to a hospital level of care under the Medicare hospital benefit.",
+   "role": "demand",
+   "of": 0
+  }
+ ],
+ "Does the P&P include the five listed services not covered by a hospice Provider?": [
+  {
+   "text": "The P&P must state that hospice providers do not cover these services: private pay room and board or residential care; acute inpatient hospitalization unrelated to the terminal illness; Level A or Level B NF for unrelated issues; physician services not related to the terminal illness or not provided by hospice employees or under a hospice arrangement; and other necessary services for conditions unrelated to the terminal illness.",
+   "role": "demand",
+   "of": 0
+  }
+ ],
+ "Does the P&P state MCPs are reminded to remain proactive and vigilant regarding program integrity requirements, especially those that address Fraud, Waste, and Abuse, as outlined in the MCP Contract and other policy guidance?": [
+  {
+   "text": "The P&P must state that MCPs remain proactive and vigilant regarding program integrity requirements, especially those addressing Fraud, Waste, and Abuse, as outlined in the MCP Contract and other policy guidance.",
+   "role": "demand",
+   "of": 0
+  }
+ ],
+ "Does the P&P state DHCS expects MCPs to apply appropriate compliance review protocols and procedures regarding claim processing and Utilization Management systems upon receipt of a hospice election form and/or hospice claim to identify a Member as receiving hospice, and that protocols and procedures also include informing the Member’s PCP to notify them of the Member’s election to hospice and adding any other system indicators to flag Members receiving hospice services?": [
+  {
+   "text": "The P&P must state that the MCP applies appropriate compliance review protocols and procedures to claim processing and Utilization Management systems upon receipt of a hospice election form or hospice claim.",
+   "role": "demand",
+   "of": 0
+  },
+  {
+   "text": "The P&P must state that these protocols and procedures identify the Member as receiving hospice.",
+   "role": "follows",
+   "of": 1
+  },
+  {
+   "text": "The P&P must state that the protocols and procedures include informing the Member's PCP to notify them of the Member's election to hospice.",
+   "role": "demand",
+   "of": 0
+  },
+  {
+   "text": "The P&P must state that the protocols and procedures include adding any other system indicators to flag Members receiving hospice services.",
+   "role": "demand",
+   "of": 0
+  }
+ ],
+ "Does the P&P state DHCS places an indicator in the Medi-Cal Eligibility Data System to designate Members in FFS receiving hospice services, and that as such, DHCS expects MCPs to initiate the same system changes when their Members have been designated as hospice with a “900” restricted services code as indicated in the eligibility files provided by DHCS to the MCPs?": [
+  {
+   "text": "The P&P states that MCPs must add a system indicator flagging Members who have been designated as hospice, when the Member has a \"900\" restricted services code in the DHCS eligibility files.",
+   "role": "demand",
+   "of": 0
+  },
+  {
+   "text": "The P&P states that MCPs must examine documentation received from the hospice provider to determine the Member's qualification to receive hospice.",
+   "role": "demand",
+   "of": 0
+  }
+ ],
+ "Does the P&P state MCPs must examine documentation received from the hospice Provider to determine the qualification of the Member to receive hospice, and that if appropriate, MCPs should request additional documentation for such a determination, to confirm proper and appropriate claim payments and service authorizations are made, and not based on fraudulent submissions?": [
+  {
+   "text": "The plan must examine documentation received from the hospice provider to determine the Member's qualification to receive hospice.",
+   "role": "demand",
+   "of": 0
+  },
+  {
+   "text": "If appropriate, the plan must request additional documentation to determine the Member's qualification for hospice.",
+   "role": "demand",
+   "of": 0
+  },
+  {
+   "text": "The plan must request additional documentation so that claim payments and service authorizations are proper and not based on fraudulent submissions.",
+   "role": "follows",
+   "of": 2
+  }
+ ],
+ "Does the P&P acknowledge MCPs are still contractually obligated to report complete, accurate, reasonable, and timely submission of Encounter Data, and that DHCS requests, in particular, MCPs provide data for the referring Provider (attending physician), rendering Provider (hospice Provider), and the starting day of service data fields to assist DHCS in its program integrity activities?": [
+  {
+   "text": "The P&P must acknowledge that MCPs remain contractually obligated to report complete, accurate, reasonable, and timely submission of Encounter Data.",
+   "role": "demand",
+   "of": 0
+  },
+  {
+   "text": "The P&P must state that MCPs provide the referring Provider (attending physician) data field in Encounter Data to assist DHCS in program integrity activities.",
+   "role": "demand",
+   "of": 0
+  },
+  {
+   "text": "The P&P must state that MCPs provide the rendering Provider (hospice Provider) data field in Encounter Data to assist DHCS in program integrity activities.",
+   "role": "demand",
+   "of": 0
+  },
+  {
+   "text": "The P&P must state that MCPs provide the starting day of service data field in Encounter Data to assist DHCS in program integrity activities.",
+   "role": "demand",
+   "of": 0
+  }
+ ],
+ "Does the P&P state that at any time, DHCS may inspect and audit MCP records, documents, and electronic systems to ensure compliance with service delivery and/or claim payments?": [
+  {
+   "text": "DHCS may inspect and audit MCP records, documents, and electronic systems at any time.",
+   "role": "demand",
+   "of": 0
+  },
+  {
+   "text": "The inspection and audit by DHCS must be to ensure compliance with service delivery and/or claim payments.",
+   "role": "detail",
+   "of": 1
+  }
+ ]
+}

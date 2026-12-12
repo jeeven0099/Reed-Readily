@@ -1,0 +1,41 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "The MCP pays the room and board payment to the hospice Provider according to the rate outlined in the P&P, and the hospice is responsible for paying the nursing home.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "GG.1503:II.I says the Hospice Provider bills CalOptima Health for room and board for dual-eligible LTC members, but no clause states that CalOptima Health pays at a stated rate or that the hospice must pay the nursing home.",
+    "general": false
+   },
+   {
+    "element": "Eligibility for the Medi-Cal nursing home room and board payment is determined by the nursing home and the MCP.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause states that the nursing home and CalOptima Health determine eligibility for the room and board payment.",
+    "general": false
+   },
+   {
+    "element": "The nursing home remains responsible for collecting the long-term care (LTC) share of cost, if applicable.",
+    "status": "met",
+    "clause_id": "FF.1003:III.E~w1",
+    "quote": "the facility will subtract those amounts from a Member’s SOC and collect the remaining SOC amount owned.",
+    "note": "General clause for SNFs and other LTC facilities: the facility collects the member's SOC (share of cost); hospice is not named, but it covers the nursing home's SOC role.",
+    "general": true
+   }
+  ],
+  "verdict": "partial",
+  "explanation": "The policies show that the nursing home facility handles share-of-cost collection. GG.1503 says the hospice bills CalOptima Health for room and board for dual-eligible LTC members, but it does not say CalOptima Health pays at the stated rate or that the hospice must pay the nursing home. Nothing says the nursing home and CalOptima Health determine eligibility for the room and board payment. GG.1503 (hospice) is the natural place to add both statements.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 8263,
+  "output_tokens": 614,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3180
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.02298
+}

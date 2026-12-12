@@ -1,0 +1,25 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "CBOs, Public Health & Social Service Programs: First 5, Help Me Grow, WIC, Black Infant Health Program, etc.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause says CalOptima Health is strongly encouraged to contract with CBOs or public health and social service programs as ECM providers for Children and Youth Involved in Child Welfare; GG.1354:III.E.8.b only mentions collaboration in outreach, not contracting.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "The shown policies cover ECM eligibility and outreach for Children and Youth Involved in Child Welfare, including collaboration with community-based organizations for outreach. None says the plan is strongly encouraged to contract with priority ECM provider types such as CBOs or public health and social service programs (First 5, Help Me Grow, WIC, Black Infant Health). The natural place to add it is the ECM provider network or contracting policy.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 6898,
+  "output_tokens": 342,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3614
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01758
+}

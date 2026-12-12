@@ -1,0 +1,33 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "ECM authorization decisions for routine requests are made as soon as possible and within five working days",
+    "status": "conflict",
+    "clause_id": "GG.1508:III.H.5.c",
+    "quote": "within fourteen (14) calendar days after receipt, such request shall be deemed denied by default",
+    "note": "General clause for all Covered Services; ECM is not named, and it allows 14 calendar days for routine requests rather than 5 working days.",
+    "general": true
+   },
+   {
+    "element": "ECM authorization decisions for expedited requests are made within 72 hours",
+    "status": "met",
+    "clause_id": "GG.1508:III.C.3",
+    "quote": "Such request is required to be decided within seventy-two (72) hours or as soon as the Member’s health condition requires.",
+    "note": "General clause for urgent authorization requests; ECM is not named, but GG.1354:II.H routes ECM requests through GG.1508.",
+    "general": true
+   }
+  ],
+  "verdict": "conflict",
+  "explanation": "ECM requests are processed under GG.1500 and GG.1508 (per GG.1354:II.H). GG.1508 meets the 72-hour standard for urgent requests. For routine requests it allows 14 calendar days, longer than the required 5 working days. Add an ECM-specific 5-working-day routine timeframe to GG.1354 or GG.1508, and check the GG.1508 Attachment A timeframes table, which was not shown.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 6400,
+  "output_tokens": 880,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 2393
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.02184
+}

@@ -1,0 +1,74 @@
+{
+ "parsed": {
+  "rules": [
+   {
+    "actor": "MCP",
+    "strength": "must_not",
+    "type": "pp_requirement",
+    "obligation": "MCPs may not impose additional eligibility requirements, beyond the Population of Focus criteria in the Guide, for authorization of ECM for Children and Youth Enrolled in CCS or CCS WCM with Additional Needs Beyond the CCS Condition. No further criteria are required to be met to qualify for this ECM Population of Focus.",
+    "question": "Does the P&P state that the MCP may not impose additional eligibility requirements for authorization of ECM for children and youth enrolled in CCS or CCS WCM with additional needs beyond the CCS condition, and that no further criteria are required to qualify?",
+    "elements": [
+     "The MCP does not impose additional eligibility requirements for authorization of ECM for this Population of Focus beyond the criteria stated in the Guide."
+    ],
+    "scope": "Population of Focus: Children and Youth Enrolled in CCS or CCS Whole Child Model (WCM) with Additional Needs Beyond the CCS Condition",
+    "dates": [],
+    "aliases": [
+     "California Children's Services",
+     "CCS WCM",
+     "Whole Child Model",
+     "additional eligibility criteria",
+     "POF 7"
+    ],
+    "sources": [
+     "p42.s07",
+     "p42.s08"
+    ]
+   }
+  ],
+  "rulings": [
+   {
+    "id": "p42.s04",
+    "ruling": "lead_in",
+    "reason": "Connector 'AND' linking the eligibility criteria; no standalone obligation."
+   },
+   {
+    "id": "p42.s09",
+    "ruling": "heading",
+    "reason": "Section heading for examples."
+   },
+   {
+    "id": "p42.s10",
+    "ruling": "example",
+    "reason": "Example of an eligible Member; adds no obligation beyond the definition."
+   },
+   {
+    "id": "p42.s11",
+    "ruling": "example",
+    "reason": "Example of an eligible Member; adds no obligation beyond the definition."
+   },
+   {
+    "id": "p42.s12",
+    "ruling": "example",
+    "reason": "Example of an eligible Member; adds no obligation beyond the definition."
+   },
+   {
+    "id": "p42.s13",
+    "ruling": "example",
+    "reason": "Example of an eligible Member; adds no obligation beyond the definition."
+   },
+   {
+    "id": "p42.s14",
+    "ruling": "example",
+    "reason": "Continuation of the toddler example; illustrative only."
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 814,
+  "output_tokens": 742,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 2458
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.00929
+}

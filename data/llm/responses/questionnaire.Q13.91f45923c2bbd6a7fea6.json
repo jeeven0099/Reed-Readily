@@ -1,0 +1,41 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "The P&P states that DHCS may conduct medical and site reviews, such as prepayment review, regarding a Member's hospice certification and election.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "The DHCS site reviews in GG.1608 cover PCP sites (FSR/MRR), not hospice certification and election, and no clause states DHCS may conduct prepayment or medical review on it.",
+    "general": false
+   },
+   {
+    "element": "The P&P states that MCPs may conduct medical and site reviews, such as prepayment review, regarding a Member's hospice certification and election.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "FF.2001 requires pre-payment and post-payment claims review procedures in general, but it does not mention medical or site reviews, hospice, or a Member's certification and election, and it sets a duty to maintain procedures rather than stating the permission.",
+    "general": false
+   },
+   {
+    "element": "The P&P states that DHCS and MCPs may request additional information, including supporting documentation, as part of claims processing and Utilization Management regarding a Member's hospice certification and election.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "The additional-information clauses concern PA deferrals for drugs (GG.1401) and PCP site reviews (GG.1608), not claims or UM requests about hospice certification and election or DHCS requests.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "The policies mention general pre-payment and post-payment claims review and site reviews of PCP sites, but nothing about medical or site reviews, or requests for supporting documentation, concerning a Member's hospice certification and election. The natural place to add this is the claims processing policy (FF.2001) or a hospice-specific UM or claims policy.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 8905,
+  "output_tokens": 597,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3180
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.0241
+}

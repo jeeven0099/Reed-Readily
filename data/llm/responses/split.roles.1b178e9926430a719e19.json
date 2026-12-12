@@ -1,0 +1,34 @@
+{
+ "parsed": {
+  "parts": [
+   {
+    "text": "Medi-Cal hospice payments are based on the level of care provided, so providers may group services into these revenue codes per the Medi-Cal Provider Manual: Routine home care service intensity add-on (0552); Routine home care high rate (0650); Continuous home care (0652); Inpatient respite care (0655); General inpatient care no respite (0656); Physician services (0657); Routine home care low rate (0659).",
+    "role": "demand",
+    "of": 0
+   },
+   {
+    "text": "Medicaid hospice rates for the four levels of hospice care are calculated based on the annual hospice rates established under Medicare.",
+    "role": "demand",
+    "of": 0
+   },
+   {
+    "text": "The Medicare-based hospice rates are authorized by federal law, which also provides for an annual increase in hospice care payment rates.",
+    "role": "detail",
+    "of": 2
+   },
+   {
+    "text": "MCPs must update their hospice rates annually to coincide with changes to the Medicare hospice rates.",
+    "role": "demand",
+    "of": 0
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 617,
+  "output_tokens": 728,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 977
+ },
+ "model": "haiku-5-5",
+ "cost_usd": 0.00044
+}

@@ -1,0 +1,25 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "The MCP avoids relying on a single type of provider in its ECM Provider network.",
+    "status": "met",
+    "clause_id": "GG.1356:II.B",
+    "quote": "CalOptima Health shall develop an ECM provider network that includes:",
+    "note": "The clause requires the ECM network to include several provider types (ECM Providers specializing by POF, FQHCs, Community Clinics and CBOs, the County of Orange, and Health Networks), so the network is not built on one provider type.",
+    "general": false
+   }
+  ],
+  "verdict": "covered",
+  "explanation": "GG.1356 II.B requires CalOptima Health to build its ECM provider network from several provider types: POF-specialized ECM Providers, FQHCs, clinics and CBOs, the County of Orange, and Health Networks. That requirement keeps the network from depending on a single provider type. No express statement discourages reliance on one type, but the mandated mix has the same effect.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 20089,
+  "output_tokens": 314,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3614
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.04368
+}

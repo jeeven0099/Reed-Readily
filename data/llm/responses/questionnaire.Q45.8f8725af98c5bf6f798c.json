@@ -1,0 +1,41 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "The P&P states the hospice Provider must reimburse the nursing facility for room and board at the rate negotiated between the hospice Provider and the facility.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "GG.1503:II.I says the Hospice Provider bills CalOptima Health for room and board but nothing states that the hospice Provider must pay the facility at a negotiated rate.",
+    "general": false
+   },
+   {
+    "element": "The P&P states hospice room and board payment to the facility must be at least 95 percent of the reimbursement the NF/SNF would have received from Medi-Cal or the MCP, less the Member's share of cost if applicable.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause states the 95 percent minimum or the share-of-cost deduction for hospice payments to the facility.",
+    "general": false
+   },
+   {
+    "element": "The P&P states hospice payments to a nursing home for room and board must not exceed what would have been received directly from Medi-Cal or the MCP had the Member not been enrolled in hospice.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause sets this payment ceiling for hospice payments to a nursing home.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "The hospice policy GG.1503 covers CalOptima Health's responsibility for room and board and says the hospice bills CalOptima Health for it, along with standard per diem payments. It does not say the hospice Provider must pay the facility at a negotiated rate, pay at least 95 percent of the NF/SNF rate, or stay within the amount Medi-Cal or the MCP would have paid. GG.1503 section II or III would be the natural place to add this.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 4749,
+  "output_tokens": 578,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3180
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.0156
+}

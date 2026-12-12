@@ -1,0 +1,25 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "The MCP may choose to offer Providers access to its care management documentation system as an option.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "GG.1356:III.G.1.j requires ECM Providers to use their own care management documentation system, and no clause says CalOptima Health may offer Providers access to its own system as an option.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "The ECM policy GG.1356 requires ECM Providers to use a care management documentation system and describes what it may include. It does not say CalOptima Health may offer Providers access to its own system as an option. GG.1356, section III.G, is the natural place to add this.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 7060,
+  "output_tokens": 234,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3614
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01682
+}

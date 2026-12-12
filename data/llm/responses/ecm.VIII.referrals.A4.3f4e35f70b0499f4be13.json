@@ -1,0 +1,25 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "The ECM Referral Standards build on and supersede the previous ECM Member Information Sharing Guidance for ECM referrals (the 'Potential ECM Member Referral File'), which will be eliminated.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause mentions the ECM Referral Standards, the superseded 'Potential ECM Member Referral File', or its elimination; GG.1354 only says CalOptima Health accepts referrals by fax, email or other electronic means and makes an ECM Referral form available.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "The policies describe how referrals are accepted (an ECM Referral form, fax, email, electronic means) and how eligible Members are listed monthly to ECM Providers. None of them mention the DHCS ECM Referral Standards or say that the Potential ECM Member Referral File is replaced or eliminated. The natural place to add this is GG.1354 (ECM Eligibility and Outreach), in the referral section III.F.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 14262,
+  "output_tokens": 357,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3614
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.03246
+}

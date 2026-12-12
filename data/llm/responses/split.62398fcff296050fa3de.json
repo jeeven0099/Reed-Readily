@@ -1,0 +1,16 @@
+{
+ "parsed": {
+  "parts": [
+   "The MCP makes ECM authorization decisions as soon as possible, within five working days for routine authorizations.",
+   "The MCP makes ECM authorization decisions within 72 hours for expedited authorization requests."
+  ]
+ },
+ "usage": {
+  "input_tokens": 90,
+  "output_tokens": 76,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 544
+ },
+ "model": "haiku-5-5",
+ "cost_usd": 5e-05
+}

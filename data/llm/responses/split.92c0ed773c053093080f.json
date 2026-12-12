@@ -1,0 +1,17 @@
+{
+ "parsed": {
+  "parts": [
+   "The P&P states that the MCP monitors Enhanced Care Management referral sources.",
+   "The P&P states that the MCP monitors Member engagement and acceptance levels for Enhanced Care Management.",
+   "The P&P states that the MCP monitors referral and engagement patterns, including tracking referral source mix toward a majority of community-based referrals."
+  ]
+ },
+ "usage": {
+  "input_tokens": 74,
+  "output_tokens": 120,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 544
+ },
+ "model": "haiku-5-5",
+ "cost_usd": 7e-05
+}

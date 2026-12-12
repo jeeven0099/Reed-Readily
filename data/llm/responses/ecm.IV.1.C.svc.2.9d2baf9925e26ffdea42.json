@@ -1,0 +1,57 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "ECM includes facilitating access to housing-related Community Supports to identify housing and preparing individuals to secure and/or maintain stable housing, including housing that meets the unique needs of pregnant and postpartum individuals and families.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "GG.1353 III.B.2.g only says the ECM Provider determines appropriate services, such as housing support, and refers Members; it does not state facilitating access to housing-related Community Supports to identify housing, preparing individuals to secure or keep housing, or the needs of pregnant and postpartum individuals.",
+    "general": false
+   },
+   {
+    "element": "ECM includes maintaining regular contact with Members to ensure there are not gaps in the activities designed to address an individual's health and social service needs, and swiftly addressing any gaps to ensure progress toward regaining health and function.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "GG.1353 III.B.2.c requires regular contact with Members to organize care plan activities, but does not state ensuring no gaps in activities or swiftly addressing gaps to restore health and function.",
+    "general": false
+   },
+   {
+    "element": "ECM includes coordinating and collaborating with various health and social services providers, including Regional Centers and county First 5s, including sharing data (as appropriate) to facilitate better-coordinated whole-person care.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "GG.1353 III.B.2.c covers coordination with the care team and social services providers, but Regional Centers, county First 5s and data sharing for this Population of Focus are not mentioned.",
+    "general": false
+   },
+   {
+    "element": "ECM includes supporting Member treatment adherence, including scheduling appointments, appointment reminders, coordinating transportation, ensuring connection to public benefits, identifying barriers to adherence and accompanying Members to appointments, as needed.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "GG.1353 III.B.2.c.iv lists scheduling, reminders, transportation, accompaniment and barriers, but does not mention ensuring connection to public benefits, which this element lists.",
+    "general": false
+   },
+   {
+    "element": "ECM includes utilizing best practices such as Housing First, Harm Reduction, Progressive Engagement, Motivational Interviewing, and Trauma Informed Care.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause names these best practices.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "The ECM core service components in GG.1353 partly overlap with what is asked, including regular contact, coordination with the care team, and appointment, reminder, transportation and accompaniment support. None of the five elements is fully stated, and the policy does not tie them to the Homelessness Population of Focus. Missing items include housing-access detail, gap closing, Regional Centers and First 5s, public benefits connection, and the named best practices. GG.1353 is the natural place to add them.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 13483,
+  "output_tokens": 995,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3614
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.03728
+}

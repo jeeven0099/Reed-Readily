@@ -1,0 +1,25 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "The MCP establishes policies and procedures that allow network Providers to refer patients to the MCP for ECM if they suspect eligibility criteria are met.",
+    "status": "met",
+    "clause_id": "GG.1354:II.E",
+    "quote": "CalOptima Health shall accept requests for ECM for a Member from the following types of Providers:",
+    "note": "Clause requires CalOptima Health to accept ECM requests from Health Networks, ECM Providers and other Providers in its contracted network (network Providers); GG.1354:III.F adds the mechanics (referral form, electronic submission, eligibility review). The clause does not use the words 'suspect eligibility', but it lets Providers request ECM without any confirmed-eligibility precondition.",
+    "general": false
+   }
+  ],
+  "verdict": "covered",
+  "explanation": "GG.1354 requires CalOptima Health to accept ECM requests and referrals from contracted network Providers, Health Networks and other Providers. It also sets out the process: a referral form on the website, submission by fax or email, and CalOptima Health's review against Population of Focus criteria. The policy does not say 'suspected eligibility', but nothing limits referrals to confirmed eligibility, so the requirement is met.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 14303,
+  "output_tokens": 412,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3614
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.03309
+}

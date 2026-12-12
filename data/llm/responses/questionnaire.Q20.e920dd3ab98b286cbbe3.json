@@ -1,0 +1,44 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "The P&P states that an MCP may require documentation of medical justification for continuous home care and/or respite home care following general inpatient and continuous care.",
+    "status": "met",
+    "clause_id": "GG.1503:II.F.3",
+    "quote": "A Hospice Provider shall provide documentation to support these levels of care.",
+    "note": "Requires hospice documentation supporting Routine, Continuous Home Care and Respite Care levels; this is a stricter 'shall' standard than the permissive 'may', though it does not mention following inpatient care.",
+    "general": false
+   },
+   {
+    "element": "The P&P states that if the documentation does not support the continuous or respite home care level of care, or is inadequate, reimbursement may be reduced to the routine home care rate.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "GG.1503:III.F.3 allows lowering the level of care when documentation is inadequate for Continuous Home Care or General Inpatient Care, but only to an unspecified 'lower Level of Care', not Routine Home Care, and it omits Respite; II.F.4 names Routine Home Care but only for General Inpatient Care.",
+    "general": false
+   },
+   {
+    "element": "The P&P states that the hospice Provider may submit an appeal for reconsideration of payment by including additional documentation of medical necessity for the increased level of care.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "Clauses give the Hospice Provider a right to appeal the Level of Care decision via other policies, but do not state that the appeal may include additional documentation of medical necessity or concern reconsideration of payment.",
+    "general": false
+   }
+  ],
+  "verdict": "partial",
+  "explanation": "GG.1503 requires hospice documentation to support Continuous Home Care and Respite Care, so the first element is met. It lets the Medical Director lower the level of care for inadequate documentation and gives a right to appeal, but it does not say reimbursement may be reduced to the Routine Home Care rate for Continuous Home Care or Respite Care. It also does not say the appeal may include additional documentation of medical necessity. GG.1503 section III.F.3 is the natural place to add this, with detail possibly in GG.1510.",
+  "look_in": [
+   "GG.1510",
+   "GG.1508"
+  ]
+ },
+ "usage": {
+  "input_tokens": 5817,
+  "output_tokens": 737,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3130
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01932
+}

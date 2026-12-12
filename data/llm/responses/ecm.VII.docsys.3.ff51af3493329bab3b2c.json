@@ -1,0 +1,25 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "The MCP may not require ECM Providers to use an MCP portal for documentation of ECM services.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "GG.1356:III.G.1.j requires ECM Providers to use a care management documentation system but says nothing about not requiring use of an MCP portal; the weekly return file via secure FTP is a reporting requirement, not a portal prohibition.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "The policies require ECM Providers to use their own care management documentation system and to submit weekly return files by secure FTP. None of the clauses says CalOptima Health will not require ECM Providers to use a CalOptima Health portal to document ECM services. The natural place to add this is GG.1356, in the section on ECM Provider documentation systems (III.G.1.j).",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 5750,
+  "output_tokens": 292,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3546
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01477
+}

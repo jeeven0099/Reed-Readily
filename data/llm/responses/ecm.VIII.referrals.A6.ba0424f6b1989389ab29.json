@@ -1,0 +1,43 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "Purpose limited to Member outreach and care coordination",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause addresses collecting additional Member information beyond the ECM Referral Standards or limits such collection to outreach and care coordination.",
+    "general": false
+   },
+   {
+    "element": "Distinct from the eligibility and authorization determination",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "GG.1354:II.G bases eligibility on POF criteria with no further criteria, but does not say additional information is collected separately from the determination.",
+    "general": false
+   },
+   {
+    "element": "Does not disrupt timing of the eligibility and authorization determination",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause says collecting additional information must not delay or disrupt the eligibility and authorization determination; GG.1354:II.H only points to GG.1500 and GG.1508 for processing.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "The shown policies say nothing about collecting Member information beyond the ECM Referral Standards. GG.1354 says eligibility rests on POF criteria and no further criteria are required, but this does not limit additional collection to outreach and care coordination or protect determination timing. The natural place to add this is GG.1354 (Eligibility and Outreach), possibly with GG.1508 for referral processing.",
+  "look_in": [
+   "GG.1508"
+  ]
+ },
+ "usage": {
+  "input_tokens": 9135,
+  "output_tokens": 467,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3614
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.0233
+}

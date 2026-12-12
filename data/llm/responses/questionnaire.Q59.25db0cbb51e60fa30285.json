@@ -1,0 +1,25 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "The P&P must state that MCPs remain proactive and vigilant regarding program integrity requirements, especially those addressing Fraud, Waste, and Abuse, as outlined in the MCP Contract and other policy guidance.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "Clauses set a zero-tolerance policy, training, detection and compliance with contractual and sub-regulatory requirements, but none states that CalOptima Health must remain proactive and vigilant regarding program integrity requirements.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "HH.1105 states a zero-tolerance stance, detection and training duties, and compliance with contractual and sub-regulatory guidance. None of these states the reminder to remain proactive and vigilant on program integrity and FWA requirements under the Contract and other guidance. The natural place to add it is HH.1105 (Fraud, Waste, and Abuse Detection), possibly with a hospice-specific reference.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 6558,
+  "output_tokens": 346,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3614
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01694
+}

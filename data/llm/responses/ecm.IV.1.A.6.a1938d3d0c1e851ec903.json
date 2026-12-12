@@ -1,0 +1,49 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "The P&P includes sharing the housing of other persons (i.e., couch surfing) due to loss of housing, economic hardship, or a similar reason.",
+    "status": "met",
+    "clause_id": "GG.1354:III.A.1.b",
+    "quote": "Sharing the housing of other persons (i.e., couch surfing) due to loss of housing, economic hardship, or a similar reason;",
+    "note": "Clause lists couch surfing for Children, Youth, and Families with members under 21 in the Homeless POF.",
+    "general": false
+   },
+   {
+    "element": "The P&P includes living in motels, hotels, trailer parks, or camping grounds due to the lack of alternative adequate accommodations.",
+    "status": "met",
+    "clause_id": "GG.1354:III.A.1.b",
+    "quote": "are living in motels, hotels, trailer parks, or camping grounds due to the lack of alternative adequate accommodations;",
+    "note": "Same clause names these living situations with the same reason for families with members under 21.",
+    "general": false
+   },
+   {
+    "element": "The P&P includes living in emergency or transitional shelters.",
+    "status": "met",
+    "clause_id": "GG.1354:III.A.1.b",
+    "quote": "are living in emergency or transitional shelters;",
+    "note": "Clause expressly includes emergency or transitional shelters for the under-21 family group.",
+    "general": false
+   },
+   {
+    "element": "The P&P includes abandoned in hospitals (in hospital without a safe place to be discharged to).",
+    "status": "met",
+    "clause_id": "GG.1354:III.A.1.b",
+    "quote": "or abandoned in hospitals.",
+    "note": "Clause lists abandoned in hospitals; the parenthetical gloss is not separately stated but the term matches.",
+    "general": false
+   }
+  ],
+  "verdict": "covered",
+  "explanation": "GG.1354 section III.A.1.b.ii lists all four living situations (couch surfing, motels/hotels/trailer parks/camping grounds, emergency or transitional shelters, abandoned in hospitals) as qualifying for children, youth, and families with members under 21 in the Homeless POF.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 7202,
+  "output_tokens": 677,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3546
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.02153
+}

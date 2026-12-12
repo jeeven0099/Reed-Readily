@@ -1,0 +1,33 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "Authorized on the day of release",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause addresses pre-release services or presumptive/retroactive ECM authorization on the day of release.",
+    "general": false
+   },
+   {
+    "element": "If MCP enrollment effectuated after release, authorized on the day of MCP enrollment",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause addresses authorization on the day of MCP enrollment for Members who received pre-release services; the only transition clause covers Members moving from other MCPs.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "The shown policies do not mention pre-release services or presumptive/retroactive ECM authorization on the release date or MCP enrollment date. GG.1354 III.D covers automatic authorization only for Members transitioning from other MCPs, not for those leaving incarceration. The natural place to add this is GG.1354 (ECM Eligibility and Outreach).",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 6267,
+  "output_tokens": 336,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3546
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01625
+}

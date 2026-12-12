@@ -1,0 +1,16 @@
+{
+ "parsed": {
+  "parts": [
+   "Policy states the MCP does not impose Enhanced Care Management authorization requirements beyond the DHCS Population of Focus eligibility criteria.",
+   "Policy states the MCP does not withhold Enhanced Care Management authorization until a care plan has been completed."
+  ]
+ },
+ "usage": {
+  "input_tokens": 71,
+  "output_tokens": 95,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 544
+ },
+ "model": "haiku-5-5",
+ "cost_usd": 6e-05
+}

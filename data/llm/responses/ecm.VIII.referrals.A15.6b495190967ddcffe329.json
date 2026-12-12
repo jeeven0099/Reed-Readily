@@ -1,0 +1,59 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "Evidence of Coverage Member Handbook",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "Handbook clauses (GG.1508, DD.2005) cover distribution and availability but say nothing about ECM content in the Member Handbook.",
+    "general": false
+   },
+   {
+    "element": "Public-facing webpage(s)",
+    "status": "met",
+    "clause_id": "GG.1356:III.E",
+    "quote": "through the CalOptima Health website, Member orientation presentations, and communication with CalOptima Health representatives",
+    "note": "The CalOptima Health website is a public-facing webpage used to inform about ECM referral and requests.",
+    "general": false
+   },
+   {
+    "element": "Up to date Member- and provider-facing information about ECM",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "Clauses say Members and Providers are informed about referral and ECM, but none requires the information to be up to date.",
+    "general": false
+   },
+   {
+    "element": "How to make a referral to ECM using the ECM Referral Standards",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "Clauses inform Members and Providers about the referral process and the ECM Referral form, but do not mention the DHCS ECM Referral Standards or place this content in the Handbook.",
+    "general": false
+   },
+   {
+    "element": "How to request an assessment for ECM",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "Clauses cover how to submit an ECM request, not how to request an assessment for ECM.",
+    "general": false
+   }
+  ],
+  "verdict": "partial",
+  "explanation": "The policies say CalOptima Health informs Members and Providers about the ECM referral process through its website, which meets the webpage element. Nothing says the Member Handbook/EOC includes ECM information, that the information is kept up to date, that the ECM Referral Standards are used, or how to request an ECM assessment. The natural place to add this is GG.1356 (ECM Administration), with a cross-reference in DD.2005 (Member Informing Materials).",
+  "look_in": [
+   "DD.2005"
+  ]
+ },
+ "usage": {
+  "input_tokens": 6685,
+  "output_tokens": 663,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3546
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.02035
+}

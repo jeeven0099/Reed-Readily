@@ -1,0 +1,29 @@
+{
+ "parsed": {
+  "parts": [
+   {
+    "text": "MCPs may restrict coverage of covered Medi-Cal benefits to in-Network Providers.",
+    "role": "demand",
+    "of": 0
+   },
+   {
+    "text": "The restriction to in-Network Providers does not apply when Medically Necessary services are not available in-Network.",
+    "role": "demand",
+    "of": 0
+   },
+   {
+    "text": "The restriction to in-Network Providers must be consistent with contractual requirements for covered Medi-Cal benefits.",
+    "role": "follows",
+    "of": 1
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 264,
+  "output_tokens": 162,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 977
+ },
+ "model": "haiku-5-5",
+ "cost_usd": 0.00012
+}

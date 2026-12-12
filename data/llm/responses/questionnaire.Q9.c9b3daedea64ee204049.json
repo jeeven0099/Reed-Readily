@@ -1,0 +1,41 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "For out-of-Network hospice Providers, the MCP must ensure the hospice Provider has Medicare certification prior to payment of claims.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause requires CalOptima Health to confirm Medicare certification of an out-of-Network hospice Provider before paying claims; GG.1503:II.I only addresses the per diem payment.",
+    "general": false
+   },
+   {
+    "element": "For out-of-Network hospice Providers, the MCP must ensure the hospice Provider is licensed by the California Department of Public Health (CDPH) prior to payment of claims.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause requires verification of CDPH licensure of an out-of-Network hospice Provider before claims payment.",
+    "general": false
+   },
+   {
+    "element": "For out-of-Network hospice Providers, the MCP must ensure the hospice Provider has a National Provider Identifier prior to payment of claims.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "The NPI definition in AA.1000 only says what an NPI is; no clause requires an NPI check before paying out-of-Network hospice claims.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "The shown hospice policy (GG.1503) covers notification, validation, per diem rates and responsibilities, but says nothing about out-of-Network hospice Providers. It also contains no pre-payment check for Medicare certification, CDPH licensure or an NPI. The natural place to add this is GG.1503, or the claims payment policy for out-of-Network Providers.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 9762,
+  "output_tokens": 546,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3614
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.02535
+}

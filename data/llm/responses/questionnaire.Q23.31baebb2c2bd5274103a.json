@@ -1,0 +1,25 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "The Member's hospice election must include, on the appropriate DHCS hospice election form: identification of the hospice Provider; the Member's or Authorized Representative's acknowledgement that care will be palliative rather than curative and that certain Medi-Cal benefits are waived; the effective date; the signature of the Member or Authorized Representative; and submission by the hospice Provider to the MCP within five calendar days.",
+    "status": "conflict",
+    "clause_id": "GG.1503:III.F~w1",
+    "quote": "A Hospice Provider shall submit Notification of Hospice election immediately and no later than thirty (30) calendar days after start of services.",
+    "note": "The first four items are stated in III.A.2 (provider identification, palliative and waiver acknowledgement, effective date, signature), but the policy allows 30 calendar days for hospice submission rather than the required five, and no clause names the DHCS election form or addendum.",
+    "general": false
+   }
+  ],
+  "verdict": "conflict",
+  "explanation": "GG.1503 III.A.2 lists the provider identification, the palliative/waiver acknowledgement, the effective date and the signature as required content of the election form. However, it does not name the DHCS hospice election form and addendum, and III.F.1 gives hospice providers up to 30 calendar days to submit notification instead of five calendar days. GG.1503 should be revised to require submission of the DHCS form and addendum within five calendar days.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 7396,
+  "output_tokens": 476,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3180
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01987
+}

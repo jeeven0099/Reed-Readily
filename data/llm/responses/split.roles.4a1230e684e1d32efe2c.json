@@ -1,0 +1,19 @@
+{
+ "parsed": {
+  "parts": [
+   {
+    "text": "If the Member re-elects hospice care, the hospice Provider must submit a new hospice election form to the Member's respective MCP.",
+    "role": "demand",
+    "of": 0
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 295,
+  "output_tokens": 67,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 977
+ },
+ "model": "haiku-5-5",
+ "cost_usd": 7e-05
+}

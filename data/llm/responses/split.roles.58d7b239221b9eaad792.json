@@ -1,0 +1,19 @@
+{
+ "parsed": {
+  "parts": [
+   {
+    "text": "MCPs must not deny hospice care to Members certified as terminally ill.",
+    "role": "demand",
+    "of": 0
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 230,
+  "output_tokens": 50,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 977
+ },
+ "model": "haiku-5-5",
+ "cost_usd": 6e-05
+}

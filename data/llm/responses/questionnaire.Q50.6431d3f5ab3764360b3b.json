@@ -1,0 +1,33 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "The hospice Provider must submit the DHCS election form to DHCS for dual eligibles when a Member elects the Medicare hospice benefit.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause requires the hospice Provider to submit the DHCS election form to DHCS for dual eligibles; the clauses only cover notification and documents sent to CalOptima Health or its Health Networks for Medi-Cal primary Members.",
+    "general": false
+   },
+   {
+    "element": "The hospice Provider must submit the DHCS election form to the Member's respective MCP, if the Member is enrolled in an MCP, for dual eligibles when a Member elects the Medicare hospice benefit.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "The submission duties shown (III.F.1, III.F.9, III.D) apply to Medi-Cal primary Members or LTC facility residents and do not address dual eligibles electing the Medicare hospice benefit or the DHCS election form.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "GG.1503 requires hospice Providers to send notification and election documents to CalOptima Health for Medi-Cal primary Members, including those in LTC facilities. It does not state that for dual eligibles electing the Medicare hospice benefit, the Provider must submit the DHCS election form to both DHCS and the Member's MCP. GG.1503 is the natural place to add this, probably in a section on dual eligible Members.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 9203,
+  "output_tokens": 506,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3614
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.02383
+}

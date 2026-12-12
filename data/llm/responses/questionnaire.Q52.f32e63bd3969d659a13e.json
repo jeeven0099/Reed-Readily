@@ -1,0 +1,33 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "If hospice services, including room and board services, are covered by a recipient's Other Health Coverage insurance, MCPs must ensure hospice Providers bill the Other Health Coverage prior to billing Medi-Cal.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause requires hospice Providers to bill Other Health Coverage before Medi-Cal; GG.1503:II.I only covers billing Medicare for dual-eligible LTC Members and billing CalOptima Health for room and board, which is not the same requirement.",
+    "general": false
+   },
+   {
+    "element": "A copy of the Explanation of Benefits, Remittance Advice, or denial letter must accompany each Medi-Cal claim for hospice services.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause mentions an Explanation of Benefits, Remittance Advice or denial letter accompanying hospice claims.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "GG.1503 describes who pays for hospice services and the Medicare/Medi-Cal split for dual-eligible LTC Members, but it does not require hospice Providers to bill Other Health Coverage first. It also does not require an EOB, Remittance Advice or denial letter to accompany claims. GG.1503, the hospice policy, is the natural place to add both requirements.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 10551,
+  "output_tokens": 464,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3614
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.0261
+}

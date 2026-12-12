@@ -1,0 +1,27 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "The MCP trains call center staff on ECM so they can complete an ECM referral or efficiently route callers to MCP staff who can support completing a referral",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause says call center staff are trained on ECM; GG.1356 training covers ECM Providers, GG.1356:III.E only lists Customer Service staff as a channel for informing Members, and GG.1325:II.Q covers Continuity of Care training, not ECM.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "The shown policies describe ECM training for ECM Providers and say Customer Service staff communicate the referral process to Members. None requires CalOptima Health to train call center staff on ECM to complete referrals or route callers. The call center training clause in GG.1325 is limited to Continuity of Care. The natural place to add this is GG.1356 (ECM Administration), possibly alongside EE.1103 on training.",
+  "look_in": [
+   "EE.1103"
+  ]
+ },
+ "usage": {
+  "input_tokens": 3656,
+  "output_tokens": 338,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 2393
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01093
+}

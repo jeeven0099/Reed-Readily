@@ -1,0 +1,25 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "The P&P states that pregnant and postpartum individuals who are homeless are considered to have met the homelessness definition.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "The homelessness eligibility clauses (GG.1354:III.A.1.a and b) list conditions and never say that pregnant or postpartum individuals experiencing homelessness are considered to meet the definition; pregnancy appears only in Birth Equity and perinatal clauses.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "The ECM eligibility policy GG.1354 sets out the homelessness criteria for adults and for families and youth. It says nothing about pregnant or postpartum individuals being deemed to meet the homelessness definition. The natural place to add this is the Homeless POF eligibility section in GG.1354 (III.A.1.a).",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 5806,
+  "output_tokens": 300,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3546
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01497
+}

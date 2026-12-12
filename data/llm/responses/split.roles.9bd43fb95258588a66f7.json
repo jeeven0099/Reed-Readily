@@ -1,0 +1,19 @@
+{
+ "parsed": {
+  "parts": [
+   {
+    "text": "MCPs cannot require authorization for room and board for Members receiving hospice services and residing in a skilled nursing facility (SNF), nursing facility (NF), or intermediate care facility (ICF) as described in federal law.",
+    "role": "demand",
+    "of": 0
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 320,
+  "output_tokens": 359,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 977
+ },
+ "model": "haiku-5-5",
+ "cost_usd": 0.00022
+}

@@ -1,0 +1,25 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "A Member in the MCP Complex Care Management (CCM) program is enrolled in either ECM or CCM.",
+    "status": "met",
+    "clause_id": "GG.1667:III.E.3",
+    "quote": "Members cannot be enrolled in ECM and CCM at the same time.",
+    "note": "The clause bars simultaneous enrollment in ECM and CCM, which means a Member is enrolled in either ECM or CCM.",
+    "general": false
+   }
+  ],
+  "verdict": "covered",
+  "explanation": "GG.1667 states that Members cannot be enrolled in ECM and CCM at the same time, which matches the requirement that a Member is in either ECM or CCM.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 4743,
+  "output_tokens": 228,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3546
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01212
+}

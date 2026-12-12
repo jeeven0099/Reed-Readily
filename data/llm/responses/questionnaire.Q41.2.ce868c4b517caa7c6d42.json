@@ -1,0 +1,41 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "MCPs must pay inpatient rates (general or respite) for the date of admission and all subsequent inpatient days, except the day on which a Member is discharged.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause says inpatient (general or respite) rates are paid for the admission date and subsequent days excluding the discharge day; GG.1503 III.D and III.E only cover approval and reasons for General Inpatient Care.",
+    "general": false
+   },
+   {
+    "element": "For the day of discharge, MCPs must pay the appropriate home care rate (routine or continuous) unless the Member dies as an inpatient.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "GG.1503:II.J sets Routine Home Care high and low rates by episode day but does not say the home care rate is paid for the day of discharge.",
+    "general": false
+   },
+   {
+    "element": "If the Member dies while an inpatient, MCPs must pay the inpatient rate (general or respite) for the discharge day.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause addresses payment of the inpatient rate on the discharge day when a hospice Member dies as an inpatient; GG.1810:II.I concerns nursing facility bed holds only.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "The hospice policy GG.1503 covers Routine Home Care rate tiers, the standard per diem, and approval criteria for General Inpatient Care. It does not state how the admission day, the discharge day, or a death during an inpatient stay is paid. The natural place to add this day-of-admission and discharge-day payment rule is GG.1503, in the hospice payment section near II.I and II.J.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 5265,
+  "output_tokens": 575,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3130
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01659
+}

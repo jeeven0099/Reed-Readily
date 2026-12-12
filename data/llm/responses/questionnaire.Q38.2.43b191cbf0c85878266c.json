@@ -1,0 +1,49 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "Medi-Cal hospice payments are based on the level of care provided, so providers may group services into these revenue codes per the Medi-Cal Provider Manual: Routine home care service intensity add-on (0552); Routine home care high rate (0650); Continuous home care (0652); Inpatient respite care (0655); General inpatient care no respite (0656); Physician services (0657); Routine home care low rate (0659).",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "Clauses set rates and notification by level of care and mention codes 0657, 651, 652, 655, 656, but none states that payment is based on level of care so providers group services into the full list of revenue codes per the Provider Manual (0552, 0650, 0659 are not listed).",
+    "general": false
+   },
+   {
+    "element": "Medicaid hospice rates for the four levels of hospice care are calculated based on the annual hospice rates established under Medicare.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause says the hospice rates are calculated from the annual Medicare hospice rates; clauses refer only to the Medi-Cal standard per diem.",
+    "general": false
+   },
+   {
+    "element": "The Medicare-based hospice rates are authorized by federal law, which also provides for an annual increase in hospice care payment rates.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause mentions federal authorization of the rates or an annual federal increase.",
+    "general": false
+   },
+   {
+    "element": "MCPs must update their hospice rates annually to coincide with changes to the Medicare hospice rates.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "The fee schedule clauses require monthly updates from the DHCS file, not an annual update tied to Medicare hospice rate changes, and do not name hospice.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "GG.1503 covers hospice payment of the Medi-Cal per diem, the Routine Home Care high and low rates, and levels of care, and FF.1002 covers fee schedule updates from DHCS. Neither states that rates are based on annual Medicare hospice rates, authorized by federal law, or updated annually to match Medicare changes, nor does either set out the full revenue code grouping. GG.1503 section III, or a hospice reimbursement section in FF.1002, would be the natural place to add this.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 16270,
+  "output_tokens": 790,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3614
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.0408
+}

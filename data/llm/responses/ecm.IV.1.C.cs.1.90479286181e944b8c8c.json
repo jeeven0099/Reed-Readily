@@ -1,0 +1,25 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "The MCP is strongly encouraged to offer the housing-related Community Supports to Members who enroll in ECM under the Individuals and Families Experiencing Homelessness Population of Focus.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause says CalOptima Health is strongly encouraged to offer housing-related Community Supports to ECM Members in the Homelessness POF; GG.1353 and GG.1355 only say ECM Providers determine appropriate services including housing support, and that Community Supports should be integrated with ECM when appropriate.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "The policies describe the Homelessness POF eligibility criteria, require ECM Providers to coordinate and refer Members to Community Supports such as housing support, and say Community Supports should be integrated with ECM when appropriate. None states that the plan is strongly encouraged to offer housing-related Community Supports to Members enrolled in ECM under the Homelessness POF. The natural place to add it is GG.1355 (CalAIM Community Supports), or GG.1354 in the Homelessness POF section.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 11343,
+  "output_tokens": 393,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3614
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.02698
+}

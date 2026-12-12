@@ -1,0 +1,17 @@
+{
+ "parsed": {
+  "parts": [
+   "Policy requires that documented advance care planning conversations with a qualified clinician address advance directives, including POLST, when counseling the beneficiary.",
+   "Policy requires that documented advance care planning conversations address advance directives, including POLST, when counseling a relative of the beneficiary.",
+   "Policy requires that documented advance care planning conversations address advance directives, including POLST, when counseling an authorized decision-maker."
+  ]
+ },
+ "usage": {
+  "input_tokens": 65,
+  "output_tokens": 141,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 544
+ },
+ "model": "haiku-5-5",
+ "cost_usd": 8e-05
+}

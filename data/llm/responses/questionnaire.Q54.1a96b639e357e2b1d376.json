@@ -1,0 +1,41 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "Consulting/special physician services under Revenue Code 0657 may be billed only for physician services to manage symptoms that the attending physician cannot remedy.",
+    "status": "met",
+    "clause_id": "GG.1503:def:Special Physician Services",
+    "quote": "services to manage symptoms that cannot be remedied by the Member’s Hospice attending physician because of one of the following",
+    "note": "The definition limits Special Physician Services to symptom management the hospice attending physician cannot remedy and ties Code 0657 billing to them; it is hospice-specific, which is the context of 0657.",
+    "general": false
+   },
+   {
+    "element": "Such consulting/special physician services may be billed only when the attending physician cannot remedy the symptoms due to immediate need.",
+    "status": "conflict",
+    "clause_id": "GG.1503:II.K",
+    "quote": "Immediate need; and",
+    "note": "The clause requires immediate need AND lack of special skills, which is narrower than the APL's 'or' alternatives, so it would deny billing where only one circumstance applies.",
+    "general": false
+   },
+   {
+    "element": "Such consulting/special physician services may be billed only when the attending physician cannot remedy the symptoms because the attending physician does not have the required special skills.",
+    "status": "conflict",
+    "clause_id": "GG.1503:II.K",
+    "quote": "The Hospice attending physician does not have the required special skills.",
+    "note": "The clause joins this with immediate need by 'and', making both mandatory rather than either one being sufficient as the APL provides.",
+    "general": false
+   }
+  ],
+  "verdict": "conflict",
+  "explanation": "GG.1503 limits Special Physician Services (Code 0657) to symptoms the hospice attending physician cannot remedy, which matches the first element. However, both GG.1503:II.K and its definition join the two circumstances with 'and', whereas the APL lists them as alternatives ('or'). This makes the policy stricter than the APL and in conflict with it, so GG.1503 should be revised to say 'or'.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 16824,
+  "output_tokens": 649,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3614
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.0405
+}

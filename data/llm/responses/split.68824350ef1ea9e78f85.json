@@ -1,0 +1,16 @@
+{
+ "parsed": {
+  "parts": [
+   "Upon a Member's election of hospice services, the plan must ensure provision of and payment for the 12 listed hospice care services furnished by a hospice Provider.",
+   "The plan may require the Member to use an in-Network hospice Provider unless Medically Necessary hospice services are not available in-Network."
+  ]
+ },
+ "usage": {
+  "input_tokens": 108,
+  "output_tokens": 104,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 544
+ },
+ "model": "haiku-5-5",
+ "cost_usd": 7e-05
+}

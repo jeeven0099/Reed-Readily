@@ -1,0 +1,335 @@
+{
+ "part": "IV.1.A",
+ "rules": [
+  {
+   "id": "IV.1.A.1",
+   "part": "IV.1.A",
+   "origin": "extract_rules.py",
+   "actor": "MCP",
+   "strength": "must",
+   "type": "pp_requirement",
+   "obligation": "For Individuals and Families Experiencing Homelessness, applicable from January 2026 and onwards, the MCP must treat as eligible for ECM adults (whether or not they have dependent children/youth living with them) who are experiencing homelessness, defined as meeting one or more of the listed conditions, AND who have at least one complex physical, behavioral, or developmental need, with inability to successfully self-manage, for whom coordination of services would likely result in improved health outcomes and/or decreased utilization of high-cost services.",
+   "question": "Does the P&P state that the MCP must identify and authorize for ECM adults (whether or not they have dependent children/youth living with them) who are experiencing homelessness AND have at least one complex physical, behavioral, or developmental need, with inability to successfully self-manage, for whom coordination of services would likely result in improved health outcomes and/or decreased utilization of high-cost services?",
+   "elements": [
+    "The P&P applies the criteria to adults, whether or not they have dependent children/youth living with them.",
+    "The P&P requires that the adult is experiencing homelessness, defined as meeting one or more of the listed conditions.",
+    "The P&P requires that the adult has at least one complex physical, behavioral, or developmental need, with inability to successfully self-manage, for whom coordination of services would likely result in improved health outcomes and/or decreased utilization of high-cost services."
+   ],
+   "scope": "Adults in the Individuals and Families Experiencing Homelessness Population of Focus",
+   "dates": [
+    "Applicable from January 2026 and onwards"
+   ],
+   "aliases": [
+    "Homeless adults",
+    "Individuals Experiencing Homelessness POF",
+    "Population of Focus 1",
+    "POF 1"
+   ],
+   "sources": [
+    "p12.s03",
+    "p12.s04",
+    "p12.s05",
+    "p12.s06",
+    "p13.s01",
+    "p13.s02"
+   ]
+  },
+  {
+   "id": "IV.1.A.2",
+   "part": "IV.1.A",
+   "origin": "extract_rules.py",
+   "actor": "MCP",
+   "strength": "must",
+   "type": "pp_requirement",
+   "obligation": "The MCP must define adult homelessness for ECM eligibility as meeting one or more of the following conditions: lacking a fixed, regular, and adequate nighttime residence; having a primary residence that is a public or private place not designed for or ordinarily used as a regular sleeping accommodation for human beings, including a car, park, abandoned building, bus or train station, airport, or camping ground; living in a supervised publicly or privately operated shelter designed to provide temporary living arrangements (including hotels and motels paid for by federal, state, or local government programs for low income individuals or by charitable organizations, congregate shelters, and transitional housing); exiting an institution into homelessness (regardless of length of stay in the institution); will imminently lose housing in next 30 days; fleeing domestic violence, dating violence, sexual assault, stalking, and other dangerous, traumatic, or life-threatening conditions relating to such violence. The imminent loss of housing timeframe is 30 days, extended from the 14 days in the HHS 42 CFR § 11302 definition.",
+   "question": "Does the P&P state that adults meet the homelessness criterion if they meet one or more of the listed conditions, including imminent loss of housing in the next 30 days?",
+   "elements": [
+    "The P&P includes lacking a fixed, regular, and adequate nighttime residence as a homelessness condition.",
+    "The P&P includes having a primary residence that is a public or private place not designed for or ordinarily used as a regular sleeping accommodation for human beings, including a car, park, abandoned building, bus or train station, airport, or camping ground.",
+    "The P&P includes living in a supervised publicly or privately operated shelter designed to provide temporary living arrangements (including hotels and motels paid for by federal, state, or local government programs for low income individuals or by charitable organizations, congregate shelters, and transitional housing).",
+    "The P&P includes exiting an institution into homelessness (regardless of length of stay in the institution).",
+    "The P&P includes will imminently lose housing in next 30 days (not 14 days).",
+    "The P&P includes fleeing domestic violence, dating violence, sexual assault, stalking, and other dangerous, traumatic, or life-threatening conditions relating to such violence.",
+    "The P&P states that meeting one or more of these conditions satisfies the homelessness criterion."
+   ],
+   "scope": "Adults in the Individuals and Families Experiencing Homelessness Population of Focus",
+   "dates": [
+    "Applicable from January 2026 and onwards"
+   ],
+   "aliases": [
+    "Definition of homelessness",
+    "HHS 42 CFR 11302 definition of homeless",
+    "imminent loss of housing",
+    "14 days"
+   ],
+   "sources": [
+    "p12.s06",
+    "p12.s07",
+    "p12.s08",
+    "p12.s09",
+    "p12.s10",
+    "p12.s11",
+    "p12.s12",
+    "fn8"
+   ]
+  },
+  {
+   "id": "IV.1.A.3",
+   "part": "IV.1.A",
+   "origin": "extract_rules.py",
+   "actor": "MCP",
+   "strength": "must",
+   "type": "pp_requirement",
+   "obligation": "The MCP must consider pregnant and postpartum individuals who are homeless as having met the definition of homelessness.",
+   "question": "Does the P&P state that pregnant and postpartum individuals who are homeless are considered to have met the homelessness definition?",
+   "elements": [
+    "The P&P states that pregnant and postpartum individuals who are homeless are considered to have met the homelessness definition."
+   ],
+   "scope": "Pregnant and postpartum individuals who are homeless",
+   "dates": [],
+   "aliases": [
+    "pregnant individuals",
+    "postpartum individuals"
+   ],
+   "sources": [
+    "fn9"
+   ]
+  },
+  {
+   "id": "IV.1.A.4",
+   "part": "IV.1.A",
+   "origin": "extract_rules.py",
+   "actor": "MCP",
+   "strength": "must",
+   "type": "pp_requirement",
+   "obligation": "The MCP must treat Members authorized for Transitional Rent as eligible for the Individuals and Families Experiencing Homelessness ECM Population of Focus (for adults, and for children, youth, and families), as an alternative to meeting the other eligibility criteria.",
+   "question": "Does the P&P state that Members authorized for Transitional Rent qualify for the Individuals and Families Experiencing Homelessness ECM Population of Focus?",
+   "elements": [
+    "The P&P states that adult Members authorized for Transitional Rent qualify for this ECM Population of Focus.",
+    "The P&P states that children, youth, and families who are Members authorized for Transitional Rent qualify for this ECM Population of Focus."
+   ],
+   "scope": "Individuals and Families Experiencing Homelessness Population of Focus",
+   "dates": [],
+   "aliases": [
+    "Transitional Rent authorization",
+    "Community Supports Transitional Rent"
+   ],
+   "sources": [
+    "p13.s03",
+    "p13.s04",
+    "p14.s06",
+    "p14.s07"
+   ]
+  },
+  {
+   "id": "IV.1.A.5",
+   "part": "IV.1.A",
+   "origin": "extract_rules.py",
+   "actor": "MCP",
+   "strength": "must",
+   "type": "pp_requirement",
+   "obligation": "Since July 2023 (in effect July 1, 2023, and onwards), the MCP must treat as eligible for ECM children, youth, and families with members under 21 years of age who either are experiencing homelessness as defined above in (a) under the modified HHS 42 CFR Section 11302 \"Homeless\" definition, OR meet the Clause (2) conditions (sharing housing, motels/hotels/trailer parks/camping grounds, emergency or transitional shelters, or abandoned in hospitals), modified from the 45 CFR 11434a McKinney-Vento definition of \"at risk of homelessness\".",
+   "question": "Does the P&P state that children, youth, and families with members under 21 years of age are eligible for ECM if they are experiencing homelessness as defined for adults or meet the modified McKinney-Vento Clause (2) conditions?",
+   "elements": [
+    "The P&P applies the criteria to children, youth, and families with members under 21 years of age.",
+    "The P&P states that those who are experiencing homelessness as defined in (a) under the modified HHS 42 CFR Section 11302 \"Homeless\" definition are eligible.",
+    "The P&P states that those who meet the Clause (2) conditions modified from the 45 CFR 11434a McKinney-Vento definition of \"at risk of homelessness\" are eligible.",
+    "The P&P states that children and youth are included in the Population of Focus eligibility criteria as of July 2023 (in effect July 1, 2023, and onwards)."
+   ],
+   "scope": "Children, youth, and families with members under 21 years of age in the Individuals and Families Experiencing Homelessness Population of Focus",
+   "dates": [
+    "July 1, 2023, and onwards"
+   ],
+   "aliases": [
+    "Homeless Families or Unaccompanied Children/Youth Experiencing Homelessness",
+    "unaccompanied children and youth",
+    "at risk of homelessness",
+    "McKinney-Vento"
+   ],
+   "sources": [
+    "p12.s02",
+    "p13.s07",
+    "p14.s01",
+    "p14.s02",
+    "p14.s03",
+    "p14.s04",
+    "p14.s05",
+    "p14.s06"
+   ]
+  },
+  {
+   "id": "IV.1.A.6",
+   "part": "IV.1.A",
+   "origin": "extract_rules.py",
+   "actor": "MCP",
+   "strength": "must",
+   "type": "pp_requirement",
+   "obligation": "For children, youth, and families with members under 21 years of age, the MCP must recognize as meeting the Clause (2) criterion: sharing the housing of other persons (i.e., couch surfing) due to loss of housing, economic hardship, or a similar reason; living in motels, hotels, trailer parks, or camping grounds due to the lack of alternative adequate accommodations; living in emergency or transitional shelters; or abandoned in hospitals (in hospital without a safe place to be discharged to), as modified from the 45 CFR 11434a McKinney-Vento Homeless Assistance Act definition of \"at risk of homelessness\".",
+   "question": "Does the P&P state that children, youth, and families with members under 21 meet the Clause (2) criterion if they are couch surfing, living in motels, hotels, trailer parks or camping grounds, living in emergency or transitional shelters, or abandoned in hospitals?",
+   "elements": [
+    "The P&P includes sharing the housing of other persons (i.e., couch surfing) due to loss of housing, economic hardship, or a similar reason.",
+    "The P&P includes living in motels, hotels, trailer parks, or camping grounds due to the lack of alternative adequate accommodations.",
+    "The P&P includes living in emergency or transitional shelters.",
+    "The P&P includes abandoned in hospitals (in hospital without a safe place to be discharged to)."
+   ],
+   "scope": "Children, youth, and families with members under 21 years of age",
+   "dates": [
+    "July 1, 2023, and onwards"
+   ],
+   "aliases": [
+    "couch surfing",
+    "at risk of homelessness",
+    "McKinney-Vento Clause (2)",
+    "abandoned in hospital"
+   ],
+   "sources": [
+    "p14.s05"
+   ]
+  },
+  {
+   "id": "IV.1.A.7",
+   "part": "IV.1.A",
+   "origin": "extract_rules.py",
+   "actor": "MCP",
+   "strength": "exempt",
+   "type": "pp_requirement",
+   "obligation": "Children, youth, and families do not need to meet the additional \"complex physical, behavioral, or developmental need\" criterion that applies to adults; the MCP must not require it of them (limits the adult eligibility rule).",
+   "question": "Does the P&P state that children, youth, and families do not need to meet the complex physical, behavioral, or developmental need criterion required of adults?",
+   "elements": [
+    "The P&P states that children, youth, and families with members under 21 are not required to meet the complex physical, behavioral, or developmental need criterion that applies to adults."
+   ],
+   "scope": "Children, youth, and families with members under 21 years of age (exception to the adult complex-need criterion)",
+   "dates": [
+    "July 1, 2023, and onwards"
+   ],
+   "aliases": [
+    "complex need criteria",
+    "complex physical, behavioral, or developmental need"
+   ],
+   "sources": [
+    "p14.s09",
+    "p14.s10"
+   ]
+  },
+  {
+   "id": "IV.1.A.8",
+   "part": "IV.1.A",
+   "origin": "extract_rules.py",
+   "actor": "MCP",
+   "strength": "must_not",
+   "type": "pp_requirement",
+   "obligation": "No further criteria are required to be met to qualify for this ECM Population of Focus, and MCPs may not impose additional eligibility requirements for authorization of ECM.",
+   "question": "Does the P&P state that the MCP may not impose additional eligibility requirements for authorization of ECM beyond the Individuals and Families Experiencing Homelessness Population of Focus criteria?",
+   "elements": [
+    "The P&P states that no further criteria are required to qualify for this Population of Focus.",
+    "The P&P states that the MCP may not impose additional eligibility requirements for authorization of ECM."
+   ],
+   "scope": "Individuals and Families Experiencing Homelessness Population of Focus (adults, and children, youth, and families)",
+   "dates": [],
+   "aliases": [
+    "additional eligibility requirements",
+    "extra criteria"
+   ],
+   "sources": [
+    "p13.s05",
+    "p13.s06",
+    "p15.s01",
+    "p15.s02"
+   ]
+  },
+  {
+   "id": "IV.1.A.9",
+   "part": "IV.1.A",
+   "origin": "extract_rules.py",
+   "actor": "MCP",
+   "strength": "must",
+   "type": "external_reference",
+   "obligation": "MCPs and Local Educational Agencies (LEAs) must enter into memoranda of understanding (MOUs), a requirement under the upcoming Medi-Cal Managed Care contract procurement going live in January 2024.",
+   "question": "Does the P&P state that the MCP must enter into an MOU with Local Educational Agencies (LEAs) as required by the Medi-Cal Managed Care contract?",
+   "elements": [
+    "The P&P states that the MCP must enter into a memorandum of understanding (MOU) with Local Educational Agencies (LEAs)."
+   ],
+   "scope": "MCPs and Local Educational Agencies",
+   "dates": [
+    "January 2024"
+   ],
+   "aliases": [
+    "MOU with LEAs",
+    "CDE partnership",
+    "California Department of Education",
+    "Local Educational Agency MOU"
+   ],
+   "sources": [
+    "p13.s11"
+   ]
+  }
+ ],
+ "rulings": [
+  {
+   "id": "p11.s15",
+   "ruling": "heading",
+   "reason": "Section heading."
+  },
+  {
+   "id": "p12.s01",
+   "ruling": "background",
+   "reason": "Historical statement of when the Population of Focus went live in 2022."
+  },
+  {
+   "id": "fn7",
+   "ruling": "background",
+   "reason": "Historical note on eligibility of children and youth from 2022 until June 30, 2023."
+  },
+  {
+   "id": "p13.s08",
+   "ruling": "rationale",
+   "reason": "Explains the purpose of the modifications for children and youth."
+  },
+  {
+   "id": "p13.s09",
+   "ruling": "rationale",
+   "reason": "Explains the source of the modified children and youth definition."
+  },
+  {
+   "id": "p13.s10",
+   "ruling": "background",
+   "reason": "Notes CDE uses a similar definition of homelessness; no obligation."
+  },
+  {
+   "id": "p13.s12",
+   "ruling": "heading",
+   "reason": "Sub-heading for children and youth criteria."
+  },
+  {
+   "id": "p14.s08",
+   "ruling": "heading",
+   "reason": "Heading for notes on the (b) definition."
+  },
+  {
+   "id": "p14.s11",
+   "ruling": "rationale",
+   "reason": "Explains why Clause (2) is included in the Population of Focus."
+  },
+  {
+   "id": "fn10",
+   "ruling": "link_pointer",
+   "reason": "Points to Community Supports Policy Guide for Transitional Rent guidance."
+  },
+  {
+   "id": "fn12",
+   "ruling": "link_pointer",
+   "reason": "Points to Community Supports Policy Guide for Transitional Rent guidance."
+  },
+  {
+   "id": "fn11",
+   "ruling": "link_pointer",
+   "reason": "Points to the McKinney-Vento Homeless Assistance Act."
+  },
+  {
+   "id": "fn13",
+   "ruling": "link_pointer",
+   "reason": "Points to the McKinney-Vento Homeless Assistance Act."
+  }
+ ],
+ "unresolved": []
+}

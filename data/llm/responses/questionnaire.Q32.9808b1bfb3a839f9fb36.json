@@ -1,0 +1,33 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "The P&P includes the face-to-face encounter requirements and criteria for hospice care.",
+    "status": "met",
+    "clause_id": "GG.1503:III.F.5",
+    "quote": "Face-to-face encounter with Member is required to determine eligibility and must be performed by hospice physician or hospice nurse practitioner employed by the Hospice Provider;",
+    "note": "The hospice policy states the face-to-face encounter requirement, who must perform it, and the nurse practitioner attestation criteria, plus recertification timing for transfers in III.F.6.",
+    "general": false
+   },
+   {
+    "element": "The P&P may include a reference to the Medi-Cal provider manual for face-to-face encounter requirements.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause refers to the Medi-Cal Provider Manual: Hospice Care; this is optional (\"may\") so it does not reduce coverage of the main requirement.",
+    "general": false
+   }
+  ],
+  "verdict": "covered",
+  "explanation": "GG.1503 section III.F states the hospice face-to-face encounter requirement, who must perform it, the nurse practitioner attestation content, and timing when a Member transfers hospices. The optional reference to the Medi-Cal Provider Manual does not appear in the clauses shown, but it is permissive and not required.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 6294,
+  "output_tokens": 441,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3546
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01735
+}

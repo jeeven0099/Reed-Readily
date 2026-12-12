@@ -1,0 +1,33 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "The MCP establishes processes and requirements to ensure ECM Providers ask Members about their participation in other programs.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause requires ECM Providers to ask Members about participation in other programs; the assessment and care plan clauses cover needs, LTSS referral questions and community services but not other-program participation or non-duplication.",
+    "general": false
+   },
+   {
+    "element": "The ECM Providers ask this as part of the in-person comprehensive assessment and care planning process.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "The comprehensive assessment and CMP are described, but no clause says the assessment includes asking Members about participation in other programs.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "The ECM policies require a comprehensive assessment and care management plan, with in-person engagement as the primary mode. None of them directs ECM Providers to ask Members about their participation in other programs, and none addresses non-duplication or overlap. GG.1353 (ECM Service Delivery), in the comprehensive assessment section, would be the natural place to add this.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 10277,
+  "output_tokens": 385,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3614
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.02477
+}

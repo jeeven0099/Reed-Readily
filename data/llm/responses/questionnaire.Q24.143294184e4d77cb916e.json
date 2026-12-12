@@ -1,0 +1,41 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "The P&P states a Member may elect to receive hospice care during an initial 90-day period.",
+    "status": "met",
+    "clause_id": "GG.1503:II.D",
+    "quote": "A Member may elect to receive hospice benefits for two (2) election periods consisting of ninety (90) calendar days each and an unlimited number of subsequent periods of sixty (60) calendar days each.",
+    "note": "Two 90-day election periods include the initial 90-day period.",
+    "general": false
+   },
+   {
+    "element": "The P&P states a Member may elect to receive hospice care during a subsequent 90-day period.",
+    "status": "met",
+    "clause_id": "GG.1503:II.D",
+    "quote": "A Member may elect to receive hospice benefits for two (2) election periods consisting of ninety (90) calendar days each and an unlimited number of subsequent periods of sixty (60) calendar days each.",
+    "note": "The second of the two 90-day election periods is the subsequent 90-day period.",
+    "general": false
+   },
+   {
+    "element": "The P&P states a Member may elect to receive hospice care during an unlimited number of subsequent 60-day periods.",
+    "status": "met",
+    "clause_id": "GG.1503:II.D",
+    "quote": "A Member may elect to receive hospice benefits for two (2) election periods consisting of ninety (90) calendar days each and an unlimited number of subsequent periods of sixty (60) calendar days each.",
+    "note": "Clause states an unlimited number of subsequent 60-day periods.",
+    "general": false
+   }
+  ],
+  "verdict": "covered",
+  "explanation": "GG.1503 section II.D states that a Member may elect hospice benefits for two 90-day election periods followed by an unlimited number of 60-day periods, which matches all three parts of the requirement.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 7670,
+  "output_tokens": 569,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3614
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.02139
+}

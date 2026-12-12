@@ -1,0 +1,34 @@
+{
+ "parsed": {
+  "parts": [
+   {
+    "text": "The hospice Provider must submit the DHCS election form to the Member's MCP within five calendar days of certification and election of hospice care.",
+    "role": "demand",
+    "of": 0
+   },
+   {
+    "text": "If the hospice Provider does not timely submit the election form, the MCP is not obligated to cover and pay for hospice days from the hospice admission date to the date the form is submitted to and accepted by the MCP.",
+    "role": "demand",
+    "of": 0
+   },
+   {
+    "text": "The non-covered hospice days are the hospice Provider's liability.",
+    "role": "follows",
+    "of": 2
+   },
+   {
+    "text": "The hospice Provider cannot bill the Member for the non-covered hospice days.",
+    "role": "demand",
+    "of": 0
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 488,
+  "output_tokens": 229,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 977
+ },
+ "model": "haiku-5-5",
+ "cost_usd": 0.00017
+}

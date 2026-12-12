@@ -1,0 +1,33 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "A Member or Authorized Representative may change the designation of a hospice Provider once in each benefit period (election period)",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "II.D says a change between Hospice Providers is not a revocation but gives no once-per-period limit; II.H's 'once per election period' covers only members moving out of county, not changes generally.",
+    "general": false
+   },
+   {
+    "element": "A change of the designated hospice Provider is not a revocation of the hospice benefit",
+    "status": "met",
+    "clause_id": "GG.1503:II.D",
+    "quote": "A change from one designated Hospice Provider to another is not considered a revocation of the hospice election.",
+    "note": "States the change is not a revocation of the hospice election, which matches the requirement.",
+    "general": false
+   }
+  ],
+  "verdict": "partial",
+  "explanation": "GG.1503 II.D states that changing from one designated Hospice Provider to another is not a revocation. No clause says a Member or Authorized Representative may change the designated Provider once per benefit period in general; the 'once per election period' limit in II.H applies only to Members who move out of county. GG.1503 II.D or II.G would be the natural place to add the once-per-benefit-period rule.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 5378,
+  "output_tokens": 403,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 2393
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01503
+}

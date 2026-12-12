@@ -1,0 +1,35 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "For out-of-Network hospice Providers, the MCP should seek an agreement, such as a single case agreement or a letter of agreement, to cover hospice care services.",
+    "status": "met",
+    "clause_id": "EE.1141:II.E",
+    "quote": "CalOptima Health shall execute a Single Case Agreement LOA with an out-of-network Provider where Medically Necessary, Covered Services to a Member are required as follows:",
+    "note": "General clause for all out-of-network Providers; hospice is not named. It requires a single case agreement LOA where access, network adequacy or continuity of care needs exist, which is at least as strong as seeking an agreement.",
+    "general": true
+   },
+   {
+    "element": "Agreements with out-of-Network hospice Providers require the Provider to submit necessary documentation for the MCP to ensure hospice services are provided in accordance with coverage policy, including Medical Necessity.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause states that agreements with out-of-network hospice Providers require the Provider to submit documentation to show services meet coverage policy and Medical Necessity; the Special Physician Services notification clause concerns a different matter.",
+    "general": false
+   }
+  ],
+  "verdict": "partial",
+  "explanation": "EE.1141 requires CalOptima Health to execute a single case agreement LOA with out-of-network Providers in the listed circumstances, which covers the first element in general terms. No shown clause says such agreements require hospice Providers to submit documentation so CalOptima Health can verify coverage policy and Medical Necessity. The natural place to add this is GG.1503 (hospice coverage) or EE.1141.",
+  "look_in": [
+   "GG.1503"
+  ]
+ },
+ "usage": {
+  "input_tokens": 4563,
+  "output_tokens": 557,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3130
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01501
+}

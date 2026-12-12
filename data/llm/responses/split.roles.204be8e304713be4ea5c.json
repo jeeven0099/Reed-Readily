@@ -1,0 +1,29 @@
+{
+ "parsed": {
+  "parts": [
+   {
+    "text": "MCPs may pay more than, but not less than, the Medicare rate for hospice services.",
+    "role": "demand",
+    "of": 0
+   },
+   {
+    "text": "The P&P states that Medicaid hospice payment rates for each federal fiscal year are printed in the Federal Register.",
+    "role": "demand",
+    "of": 0
+   },
+   {
+    "text": "The P&P includes these seven hospice revenue codes and their levels of care: 0552 routine home care (service intensity add-on rate); 0650 routine home care (high rate); 0652 continuous home care; 0655 inpatient respite care; 0656 general inpatient care (no respite)/hospice general care; 0657 physician services; 0659 routine home care (low rate).",
+    "role": "demand",
+    "of": 0
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 395,
+  "output_tokens": 839,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 977
+ },
+ "model": "haiku-5-5",
+ "cost_usd": 0.00047
+}

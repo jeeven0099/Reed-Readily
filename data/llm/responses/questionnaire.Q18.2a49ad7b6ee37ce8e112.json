@@ -1,0 +1,43 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "Only general inpatient care is subject to Prior Authorization, regardless of whether services are rendered by an in-Network or out-of-Network Provider.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause says that only general inpatient care is subject to Prior Authorization for hospice; the clauses on hospital admission and general authorization do not state this limit or the in-/out-of-network point.",
+    "general": false
+   },
+   {
+    "element": "For Prior Authorization of general inpatient care, the Member must submit to the MCP: a written prescription signed by the attending physician, justification for the general inpatient level of care, a copy of the certification of terminal condition, a copy of the written initial plan of care, and a copy of the signed election form.",
+    "status": "met",
+    "clause_id": "GG.1503:III.D",
+    "quote": "Physician orders for General Inpatient Care signed by the Member’s attending hospice physician;",
+    "note": "The clause lists all five documents: physician orders signed by the attending physician, clinical documentation of Medical Necessity (justification), Certification of Terminal Illness, initial written Plan of Care and Hospice Election Form; the Hospice Provider submits them, which is the plan's process for the Member's documents.",
+    "general": false
+   },
+   {
+    "element": "MCPs must not require Prior Authorization for routine home care, continuous home care, respite care, or hospice physician services.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause states that routine home care, continuous home care, respite care or hospice physician services do not need Prior Authorization; GG.1503:II.F.4 only mentions reducing the level of care to Routine Home Care.",
+    "general": false
+   }
+  ],
+  "verdict": "partial",
+  "explanation": "GG.1503 lists the documents a hospice provider must submit for General Inpatient Care, which matches the five required documents. The policies shown do not state that only general inpatient care needs Prior Authorization, nor that routine home care, continuous home care, respite care and hospice physician services need none. GG.1503 is the natural place to add both statements.",
+  "look_in": [
+   "GG.1503"
+  ]
+ },
+ "usage": {
+  "input_tokens": 7130,
+  "output_tokens": 690,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3180
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.02148
+}

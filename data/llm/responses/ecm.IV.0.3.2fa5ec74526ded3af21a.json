@@ -1,0 +1,25 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "The MCP P&P refers to Population of Focus 2 as \"Individuals At Risk for Avoidable Hospital or ED Utilization\" instead of the former name \"High Utilizers\".",
+    "status": "conflict",
+    "clause_id": "GG.1354:III.A.1.c",
+    "quote": "Individuals At Risk for Avoidable Hospital or emergency department utilization (formerly Adult high utilizers)",
+    "note": "The eligibility clause uses the new name and notes the former one, but GG.1354 III.B.4 and III.E.3 still call this population the \"high utilizer POF\", so the former name remains in use.",
+    "general": false
+   }
+  ],
+  "verdict": "conflict",
+  "explanation": "GG.1354 III.A.1.c and II.A, and the POF definitions, use the new name \"Individuals At Risk for Avoidable Hospital or emergency department utilization\". However, GG.1354 III.B.4 and III.E.3 still call the population the \"high utilizer POF\"/\"high-utilizer POF\", which is the former name. Those sections of GG.1354 should be updated to the new name.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 10219,
+  "output_tokens": 382,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3614
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.02462
+}

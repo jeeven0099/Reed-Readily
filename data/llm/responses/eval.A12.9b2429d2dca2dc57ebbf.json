@@ -1,0 +1,38 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "The MCP assesses Members' pre-existing relationships with ECM Providers.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No shown clause says CalOptima Health checks for an existing relationship between a Member and an ECM Provider; GG.1356:II.D only says Member choice is honored, which is not the same as assessing prior relationships."
+   },
+   {
+    "element": "The MCP prioritizes assigning the Member to an ECM Provider the Member already knows and trusts.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "The only existing-relationship language (DD.2006b) covers CHCN PCP assignment, not ECM Provider assignment, so it does not meet this ECM requirement."
+   },
+   {
+    "element": "This prioritization applies regardless of the referral source.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause ties ECM Provider assignment to existing relationships independent of who made the referral."
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "The ECM policies say CalOptima Health honors Member choice when assigning ECM Providers. They do not say the plan assesses existing Member–ECM Provider relationships or gives priority to a known, trusted provider regardless of referral source. The existing-relationship language in DD.2006b applies only to PCP assignment in CHCN. The natural place to add this is the ECM Provider assignment section of GG.1356, next to the Member-choice statement in Section II.D, or the referral and assignment provisions of GG.1354.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 4162,
+  "output_tokens": 682,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1931
+ },
+ "model": "opus-5-5",
+ "cost_usd": 0.03067
+}

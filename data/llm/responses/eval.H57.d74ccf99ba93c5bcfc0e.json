@@ -1,0 +1,41 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "General inpatient care may be required for procedures necessary for pain control or acute or chronic symptom management that cannot appropriately be provided in other settings",
+    "status": "met",
+    "clause_id": "GG.1503:III.E",
+    "quote": "Need more aggressive treatment to control pain than can be attained in a home setting; or",
+    "note": "Medi-Cal members may be admitted to General Inpatient Care for pain control and symptom management when that cannot be achieved at home; the Medicare Benefit Policy Manual is not cited but the substance matches.",
+    "general": false
+   },
+   {
+    "element": "Skilled nursing care may be needed by a Member whose home support has broken down, making it no longer appropriate to furnish care in the home setting",
+    "status": "met",
+    "clause_id": "GG.1503:III.E",
+    "quote": "Collapse of family support resulting from the disease process which requires intensive skilled care in other than the home environment; and",
+    "note": "Collapse of family support requiring skilled care outside the home matches the home-support-breakdown criterion, although skilled nursing care is not named specifically.",
+    "general": false
+   },
+   {
+    "element": "General inpatient care under the hospice benefit is not equivalent to a hospital level of care under the Medicare hospital benefit",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause states that hospice general inpatient care differs from a hospital level of care under the Medicare hospital benefit.",
+    "general": false
+   }
+  ],
+  "verdict": "partial",
+  "explanation": "GG.1503 section III.E lists pain control, symptom management and collapse of family support as reasons for General Inpatient Care, which covers the first two elements in substance. None of the clauses states that hospice general inpatient care is not equivalent to a hospital level of care under the Medicare hospital benefit, and the Medicare Benefit Policy Manual is not cited. The natural place to add this statement is GG.1503, near section III.E.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 4474,
+  "output_tokens": 628,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 2202
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01545
+}

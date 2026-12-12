@@ -1,0 +1,49 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "The P&P must state that the MCP applies appropriate compliance review protocols and procedures to claim processing and Utilization Management systems upon receipt of a hospice election form or hospice claim.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "Clauses cover hospice notification and validation documents, but none states compliance review protocols applied to claim processing or UM systems on receipt of an election form or claim.",
+    "general": false
+   },
+   {
+    "element": "The P&P must state that these protocols and procedures identify the Member as receiving hospice.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause says the protocols or systems identify a Member as receiving hospice; this follows from element 1, which is not met.",
+    "general": false
+   },
+   {
+    "element": "The P&P must state that the protocols and procedures include informing the Member's PCP to notify them of the Member's election to hospice.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause requires CalOptima Health to inform the PCP of the Member's hospice election; the PCP is mentioned only in relation to covered services unrelated to the Terminal Illness.",
+    "general": false
+   },
+   {
+    "element": "The P&P must state that the protocols and procedures include adding any other system indicators to flag Members receiving hospice services.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause mentions system indicators or flags for Members receiving hospice.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "GG.1503 describes hospice notification, validation and documentation requirements, but it does not state any compliance review protocols for claim processing or UM systems on receipt of an election form or claim. It also does not require informing the PCP of the hospice election or flagging hospice Members in systems. The natural place to add this is GG.1503 Section III.F, or the plan's FWA/compliance policy.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 10789,
+  "output_tokens": 626,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3614
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.0282
+}

@@ -1,0 +1,52 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "A hospice day billed at the routine home care level in the first 60 days of election is paid at the high routine home care rate",
+    "status": "met",
+    "clause_id": "GG.1503:II.J",
+    "quote": "Routine Home Care high rate: defined as day one (1) to sixty (60) of an episode; and",
+    "note": "Clause sets the high RHC rate for days 1-60."
+   },
+   {
+    "element": "A routine home care day on day 61 or later is paid at the low routine home care rate",
+    "status": "met",
+    "clause_id": "GG.1503:II.J",
+    "quote": "Routine Home Care low rate: defined as day sixty-one (61) and beyond.",
+    "note": "Clause sets the low RHC rate for day 61 onward."
+   },
+   {
+    "element": "For a Member discharged and readmitted within 60 days, hospice days continue to follow the Member for determining the high or low rate",
+    "status": "met",
+    "clause_id": "GG.1503:II.J",
+    "quote": "For a Member who is discharged and readmitted to hospice within sixty (60) calendar days of that discharge, the Member’s hospice days will continue to follow the patient",
+    "note": "Clause states days follow the Member on readmission within 60 days and count toward the high/low rate determination."
+   },
+   {
+    "element": "For a Member discharged for more than 60 days, a new election resets the 60-day window and is paid at the high rate",
+    "status": "met",
+    "clause_id": "GG.1503:II.J",
+    "quote": "a new election to Hospice will initiate a reset of the Member’s sixty (60) calendar day window and it is considered at the Routine Home Care high rate upon the new Hospice election.",
+    "note": "Reset and high rate on new election are stated."
+   },
+   {
+    "element": "Routine home care days in the last seven days of a hospice election ending in death are eligible for a service intensity add-on payment",
+    "status": "met",
+    "clause_id": "GG.1503:II.F.5",
+    "quote": "The days occurred during the last seven (7) days of life and the Member expired;",
+    "note": "SIA can be requested for RHC days in the last seven days of life when the Member expired."
+   }
+  ],
+  "verdict": "covered",
+  "explanation": "GG.1503 section II.J sets the high rate for days 1-60, the low rate from day 61, continuity on readmission within 60 days, and the reset after a gap of more than 60 days. GG.1503 II.F.5 covers SIA eligibility for Routine Home Care days in the last seven days of life when the Member dies.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 4951,
+  "output_tokens": 797,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1931
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01807
+}

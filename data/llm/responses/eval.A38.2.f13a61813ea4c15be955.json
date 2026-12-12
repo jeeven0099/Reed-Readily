@@ -1,0 +1,33 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "When ECM is not authorized (denied), the plan informs the Member of the right to appeal and the appeals process through the NOA process",
+    "status": "met",
+    "clause_id": "GG.1507:III.A.2",
+    "quote": "The NOA and Coverage Decision Letter shall inform a Member of the Member’s right to file for an Appeal for services covered by Medi-Cal, or an Independent Review for services covered by Medicare, upon receiving a notification of denial, delay, modification, reduction, suspension, or termination of Covered Services.",
+    "note": "General clause for all Covered Services; ECM is not named, but the NOA must inform the Member of appeal rights on denial, and GG.1507:III.A.3.f adds an explanation of the appeal process.",
+    "general": true
+   },
+   {
+    "element": "The plan also informs the requesting individual or entity (e.g., the Provider or referring entity) of the right to appeal and the appeals process",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "GG.1354 requires notice to the requesting Provider, but only by reference to GG.1507, and no shown clause states that the requesting individual or entity is told of appeal rights and process; the requesting entity could also be a CBO or other non-Provider.",
+    "general": false
+   }
+  ],
+  "verdict": "partial",
+  "explanation": "The policies require the NOA to tell the Member of the right to appeal, and GG.1507 includes a Your Rights attachment explaining the appeal process, which applies to ECM denials through GG.1354. However, no shown clause says the requesting individual or entity is informed of appeal rights and process, so this is only partly covered. GG.1354 (ECM Eligibility and Outreach) would be the natural place to add that statement explicitly.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 4883,
+  "output_tokens": 578,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 2393
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01579
+}

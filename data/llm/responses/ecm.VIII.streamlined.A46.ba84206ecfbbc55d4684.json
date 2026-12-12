@@ -1,0 +1,25 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "MCPs must make Members' ECM authorization statuses accessible to ECM Providers via their Plan Portal or similar online system by January 1, 2025 to support ECM Providers in accessing a Member's existing ECM authorization information.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause says CalOptima Health makes ECM authorization statuses visible to ECM Providers through a portal or similar online system; GG.1356:II.E only mentions a centralized authorization system and daily secured exchange of Member information, and GG.1354:III.B.12 only covers a secure FTP list of potentially eligible Members.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "The policies describe centralized ECM authorization, daily secured exchange of Member information, and a monthly secure FTP list of potentially eligible Members. None says ECM Providers can view Members' ECM authorization statuses through a Plan Portal or similar online system. The natural place to add this is GG.1356 (CalAIM Enhanced Care Management Administration), alongside the centralized authorization provision.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 12861,
+  "output_tokens": 380,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3614
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.02988
+}

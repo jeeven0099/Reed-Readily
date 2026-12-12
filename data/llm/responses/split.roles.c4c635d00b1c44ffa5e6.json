@@ -1,0 +1,29 @@
+{
+ "parsed": {
+  "parts": [
+   {
+    "text": "MCP procedures must facilitate Member election of hospice care services by avoiding unnecessary delays and complications.",
+    "role": "demand",
+    "of": 0
+   },
+   {
+    "text": "MCP procedures must place appropriate safeguards to validate Member elections of hospice care services.",
+    "role": "demand",
+    "of": 0
+   },
+   {
+    "text": "MCP procedures must place appropriate safeguards to prevent Fraud, Waste, and Abuse in Member elections of hospice care services.",
+    "role": "demand",
+    "of": 0
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 592,
+  "output_tokens": 170,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 977
+ },
+ "model": "haiku-5-5",
+ "cost_usd": 0.00015
+}

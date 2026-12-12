@@ -1,0 +1,31 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "Under streamlined authorization, a network ECM Provider may initiate ECM services for a Member during a 30 calendar day timeframe",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause mentions streamlined authorization or a 30-day window in which ECM Providers may initiate ECM before authorization; the 30-day references shown concern ECM Provider changes and PCP assignment."
+   },
+   {
+    "element": "The MCP pays the ECM Provider for ECM services delivered during those 30 days",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "FF.4002 describes monthly billing and supplemental payment only for Members already authorized for ECM, not payment for services delivered during a 30-day streamlined authorization period."
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "The ECM policies describe centralized authorization, 12-month initial and 6-month reauthorization periods, and MCP-transition continuity of care. None of them describe streamlined authorization under which a network ECM Provider may start ECM for up to 30 calendar days and be paid for those services. The natural place to add this is GG.1356 (ECM Administration) or GG.1354 (Eligibility and Outreach), with a matching payment provision in FF.4002.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 5071,
+  "output_tokens": 431,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1931
+ },
+ "model": "opus-5-5",
+ "cost_usd": 0.02929
+}

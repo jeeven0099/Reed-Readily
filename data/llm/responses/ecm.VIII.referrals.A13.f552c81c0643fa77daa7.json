@@ -1,0 +1,41 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "Actively assess pre-existing Member relationships with ECM Providers",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No ECM clause says CalOptima Health assesses or checks a Member's existing relationships with ECM Providers; the PCP-assignment clauses in DD.2006b concern primary care, not ECM.",
+    "general": false
+   },
+   {
+    "element": "Prioritize assignment to provider known and trusted by the Member",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "GG.1356:II.D only says Member choice is honored; it does not say a known and trusted provider is prioritized, and the PCP continuity clauses do not cover ECM Providers.",
+    "general": false
+   },
+   {
+    "element": "Independent of referral source",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause says the relationship-based assignment applies regardless of who made the referral; GG.1354:II.F only lists who may request ECM.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "The ECM policies say CalOptima Health honors Member choice in assigning ECM Providers and accepts referrals from many sources. They do not say it assesses pre-existing relationships with ECM Providers, prioritizes a known and trusted provider, or does so regardless of referral source. The PCP continuity language in DD.2006b covers primary care only. GG.1356 (ECM Administration) or GG.1354 (Eligibility and Outreach) would be the natural place to add this.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 11208,
+  "output_tokens": 506,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3614
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.02784
+}

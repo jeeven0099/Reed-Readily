@@ -1,0 +1,33 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "Hospices must notify the MCP of general inpatient care placements that occur after normal business hours.",
+    "status": "met",
+    "clause_id": "GG.1503:II.F.3",
+    "quote": "Notification required within one (1) business day but no more than seven (7) calendar days of start of service.",
+    "note": "The General Inpatient Care row requires hospice notification of placements; it is not limited to after-hours placements, but it covers them as a general rule.",
+    "general": true
+   },
+   {
+    "element": "The notification of after-hours general inpatient care placements must be made on the next business day.",
+    "status": "conflict",
+    "clause_id": "GG.1503:II.F.3",
+    "quote": "Notification required within one (1) business day but no more than seven (7) calendar days of start of service.",
+    "note": "The clause allows notification up to seven calendar days after start of service, which is weaker than the next-business-day requirement; it also does not address after-hours placements specifically.",
+    "general": true
+   }
+  ],
+  "verdict": "conflict",
+  "explanation": "GG.1503 requires hospice notification for General Inpatient Care within one business day, but also lets it be made up to seven calendar days after the start of service. That outer limit is weaker than DHCS's next-business-day rule for after-hours placements. The policy never mentions after-hours placements. GG.1503 section II.F is the place to fix this, by stating next-business-day notification for after-hours placements and removing the seven-day outer limit.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 5096,
+  "output_tokens": 467,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3546
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01522
+}

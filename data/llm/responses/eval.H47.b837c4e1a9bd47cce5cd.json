@@ -1,0 +1,31 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "For dual eligible Members, Medicare remains the primary payor for hospice care services",
+    "status": "met",
+    "clause_id": "FF.2003:III.F.3",
+    "quote": "If a Member has Medicare Part A and Part B, a Provider shall submit a claim to Medicare, the primary payer.",
+    "note": "The Coordination of Benefits policy makes Medicare primary for Members with Medicare, and FF.2003:III.F.1.d lists hospice care as a Medicare Part A covered service; GG.1503:II.A.1 also shows hospice for dual eligible Members billed to Original Medicare."
+   },
+   {
+    "element": "The MCP covers Medicare cost sharing for contracted services",
+    "status": "met",
+    "clause_id": "FF.2003:III.F.3",
+    "quote": "CalOptima Health or a Health Network, as a secondary payer, shall pay the amount billed for the Medicare co-insurance or annual deductibles for Medicare Part A, Medicare Part B, or Medicare Part A and Part B coverage.",
+    "note": "The plan, as secondary payer, pays Medicare co-insurance and deductibles, which is the required cost sharing."
+   }
+  ],
+  "verdict": "covered",
+  "explanation": "FF.2003 (Coordination of Benefits) makes Medicare the primary payer for Members with Medicare and lists hospice as a Part A service. It also commits CalOptima Health and its Health Networks to pay Medicare co-insurance and deductibles as secondary payer. The hospice policy GG.1503 only states Medicare billing explicitly for dual Members in LTC facilities and in its program table. Consider adding a general dual-eligible statement to GG.1503 so the hospice policy can be cited on its own.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 3811,
+  "output_tokens": 1328,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1931
+ },
+ "model": "opus-5-5",
+ "cost_usd": 0.04219
+}

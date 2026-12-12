@@ -1,0 +1,25 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "MCPs may not require ECM Providers under the ECM streamlined authorization policy to seek MCP authorization to conduct and bill for outreach efforts to identify new Members for ECM.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause addresses streamlined authorization or says ECM Providers need no MCP authorization to conduct and bill for outreach to identify new Members; GG.1354:III.E.1 covers outreach only to Members already authorized for ECM.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "The shown policies cover ECM eligibility, referrals, authorization and outreach to authorized Members, but say nothing about streamlined authorization or about ECM Providers conducting and billing outreach to identify new Members without MCP authorization. The natural place to add this is GG.1354 (ECM Eligibility and Outreach), possibly with GG.1353 on service delivery.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 5296,
+  "output_tokens": 326,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3546
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01421
+}

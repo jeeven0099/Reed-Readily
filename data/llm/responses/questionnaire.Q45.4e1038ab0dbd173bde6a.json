@@ -1,0 +1,41 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "The P&P states the hospice Provider must reimburse the nursing facility for room and board at the rate negotiated between the hospice Provider and the facility.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "GG.1503:II.I says the Hospice Provider bills CalOptima Health for room and board for dual Members in LTC; no clause says the hospice pays the facility at a negotiated rate.",
+    "general": false
+   },
+   {
+    "element": "The P&P states hospice room and board payment to the facility must be at least 95 percent of the reimbursement the NF/SNF would have received from Medi-Cal or the MCP, less the Member's share of cost if applicable.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause states the 95 percent minimum or the share-of-cost deduction for hospice payments to the facility.",
+    "general": false
+   },
+   {
+    "element": "The P&P states hospice payments to a nursing home for room and board must not exceed what would have been received directly from Medi-Cal or the MCP had the Member not been enrolled in hospice.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause caps hospice payments to the nursing home at what Medi-Cal or the plan would have paid directly.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "GG.1503 covers CalOptima Health's responsibility for room and board and how the hospice bills for it. It does not say that the hospice pays the facility at a negotiated rate, that the payment is at least 95 percent of the NF/SNF rate, or that it cannot exceed what Medi-Cal or the plan would have paid. The natural place to add this is GG.1503, in the LTC reimbursement section (III.C).",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 9353,
+  "output_tokens": 582,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3180
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.02484
+}

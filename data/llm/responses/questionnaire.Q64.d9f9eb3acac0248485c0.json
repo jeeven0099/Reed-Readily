@@ -1,0 +1,33 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "DHCS may inspect and audit MCP records, documents, and electronic systems at any time.",
+    "status": "met",
+    "clause_id": "HH.2022:III.C",
+    "quote": "CalOptima Health shall retain and make available all of its premises, facilities, equipment, contracts, books, documents, records, encounter data (for a period of at least ten (10) years and in accordance with CalOptima Health’s Document Retention Schedule), computers and other electronic systems pertaining to the goods and services provided to Members, to any authorized state and federal agencies or contractors for inspections, evaluations, examinations or copying, monitoring and auditing",
+    "note": "Records, documents and electronic systems are made available to DHCS (listed as an authorized agency) for inspection and auditing; HH.2022:II.C adds 'at any time' for inspection and auditing of books and records, and III.A gives access 'at any time during normal business hours'.",
+    "general": false
+   },
+   {
+    "element": "The inspection and audit by DHCS must be to ensure compliance with service delivery and/or claim payments.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "HH.2022:II.C ties monitoring to compliance with the DHCS Contract and laws generally, and III.C refers to records 'pertaining to the goods and services provided to Members', but neither states the purpose of ensuring compliance with service delivery and/or claim payments; doubt whether this is the same, so not met.",
+    "general": false
+   }
+  ],
+  "verdict": "partial",
+  "explanation": "HH.2022 requires CalOptima Health to make records, documents and electronic systems available to DHCS for inspection and audit, and allows monitoring at any time. It does not state that the audit purpose is to ensure compliance with service delivery and/or claim payments. HH.2022 (Record Retention and Access) is the natural place to add that wording.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 4855,
+  "output_tokens": 617,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3546
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01623
+}

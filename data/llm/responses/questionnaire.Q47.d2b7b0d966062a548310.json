@@ -1,0 +1,33 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "For all Members with both Medicare and Medi-Cal coverage (dual eligibles), MCPs must ensure that Medicare remains the primary payor for hospice care services.",
+    "status": "met",
+    "clause_id": "FF.2003:III.F",
+    "quote": "A Provider shall submit a claim for a Member who is eligible for both Medicare and Medi-Cal to Medicare prior to billing CalOptima Health or a Health Network.",
+    "note": "General clause for all dual-eligible Member claims (hospice not named) making Medicare billed first; GG.1503 also shows Medicare billed for hospice services for dual Members in LTC and not CalOptima Health's responsibility for OneCare/COD-A duals.",
+    "general": true
+   },
+   {
+    "element": "For dual eligible Members, MCPs must cover cost sharing for contracted services.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "FF.2003 requires CalOptima Health to pay Medicare co-insurance and deductibles as secondary payer, but this is for Medicare Part A/B claims generally and does not state cost sharing for contracted services or hospice; the Medi-Cal hospice clauses do not state it either, so the doubt is resolved as not met.",
+    "general": false
+   }
+  ],
+  "verdict": "partial",
+  "explanation": "The Coordination of Benefits policy makes Medicare the primary payer by requiring providers to bill Medicare first for dual-eligible Members, which meets the first element. No clause clearly states that CalOptima Health covers cost sharing for contracted hospice services; FF.2003 covers Medicare co-insurance and deductibles generally for Part A and B claims, but does not tie it to contracted services. GG.1503 (hospice) would be the natural place to add an explicit statement on dual-eligible cost sharing.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 5927,
+  "output_tokens": 608,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3546
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01829
+}

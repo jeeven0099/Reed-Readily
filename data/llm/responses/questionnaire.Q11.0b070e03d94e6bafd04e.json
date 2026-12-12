@@ -1,0 +1,41 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "Election of hospice care occurs when the Member or Authorized Representative voluntarily files an election statement with the hospice Provider.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "Clauses say the Member or Authorized Representative signs a statement choosing hospice (II.C.4) and a revocation statement is filed with the Hospice Provider (II.D), but none states that election occurs when a voluntary election statement is filed with the hospice Provider.",
+    "general": false
+   },
+   {
+    "element": "The hospice Provider is responsible for coordinating hospice services.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "III.B makes the Hospice Provider responsible for services related to the Terminal Illness, but no clause says it is responsible for coordinating hospice services.",
+    "general": false
+   },
+   {
+    "element": "The hospice Provider must submit the DHCS Medi-Cal Hospice Program Election Notice to the Member's MCP within five calendar days of certification and election of hospice care.",
+    "status": "conflict",
+    "clause_id": "GG.1503:III.F~w1",
+    "quote": "A Hospice Provider shall submit Notification of Hospice election immediately and no later than thirty (30) calendar days after start of services.",
+    "note": "The policy allows 30 calendar days from start of services for notification of election, which is weaker than the five calendar days from certification and election, and the DHCS Medi-Cal Hospice Program Election Notice is not named.",
+    "general": false
+   }
+  ],
+  "verdict": "conflict",
+  "explanation": "The policy has hospice election and notification provisions but does not state that election occurs on filing of the election statement with the hospice Provider, or that the hospice Provider coordinates services. Its 30-day notification window conflicts with the five-calendar-day requirement for the DHCS Election Notice. GG.1503 section III.F would be the place to correct the timeframe and add the missing statements.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 8124,
+  "output_tokens": 632,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3180
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.02289
+}

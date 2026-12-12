@@ -1,0 +1,17 @@
+{
+ "parsed": {
+  "parts": [
+   "Plan must track disclosures of protected health information across all communication formats.",
+   "Policy lists exceptions to disclosure tracking for treatment, payment, and healthcare operations disclosures.",
+   "Policy lists exceptions to disclosure tracking for disclosures made to the beneficiary or authorized by the beneficiary."
+  ]
+ },
+ "usage": {
+  "input_tokens": 78,
+  "output_tokens": 112,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 544
+ },
+ "model": "haiku-5-5",
+ "cost_usd": 7e-05
+}

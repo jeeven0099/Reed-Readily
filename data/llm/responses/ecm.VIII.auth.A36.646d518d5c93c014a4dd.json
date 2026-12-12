@@ -1,0 +1,36 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "No additional requirements beyond DHCS POF eligibility criteria",
+    "status": "met",
+    "clause_id": "GG.1354:II.G",
+    "quote": "CalOptima health shall base eligibility on the specific ECM POF criteria and no further criteria shall be required.",
+    "note": "The clause bars further criteria beyond the POF criteria, which matches the demand of no additional requirements.",
+    "general": false
+   },
+   {
+    "element": "Authorization not withheld until a care plan has been completed",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause says authorization is not withheld pending a completed care plan; GG.1354:II.G only addresses eligibility criteria, and the care plan is mentioned only in a training clause.",
+    "general": false
+   }
+  ],
+  "verdict": "partial",
+  "explanation": "GG.1354 II.G says eligibility rests on the ECM POF criteria with no further criteria required, which covers the first element. No clause states that authorization will not be held until a care plan is completed. The natural place to add this is GG.1354 II.G, or the authorization process in GG.1500/GG.1508.",
+  "look_in": [
+   "GG.1508",
+   "GG.1500"
+  ]
+ },
+ "usage": {
+  "input_tokens": 10562,
+  "output_tokens": 382,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3614
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.02531
+}

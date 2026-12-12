@@ -1,0 +1,45 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "Inform Members and their families, guardians and caregivers about the process to request ECM",
+    "status": "met",
+    "clause_id": "GG.1356:III.E",
+    "quote": "CalOptima Health shall inform Members, their family member(s), guardian, caregiver, and/or a Member’s authorized support person(s) about the referral process, including how to submit a request for ECM",
+    "note": "The clause names the member-side audiences and covers how to request ECM."
+   },
+   {
+    "element": "Inform ECM Providers, Community Supports Providers, other Providers and CBOs about the process to request ECM",
+    "status": "met",
+    "clause_id": "GG.1356:III.D",
+    "quote": "CalOptima Health shall inform CalOptima Health network Providers and community-based organizations about the referral process and the CalOptima Health ECM Referral form",
+    "note": "This covers network Providers and CBOs; ECM and Community Supports Providers are not named separately but fall within network Providers, which the analyst may want to make explicit."
+   },
+   {
+    "element": "Inform ECM Providers about ECM and the ECM Populations of Focus",
+    "status": "met",
+    "clause_id": "GG.1356:III.F",
+    "quote": "Training on the CalAIM POF, Social Determinants of Health, trauma informed care, health literacy, culturally competent communication, and data sharing requirements.",
+    "note": "Required ECM Provider training covers the Populations of Focus, and item 1 of the same clause covers an ECM program overview."
+   },
+   {
+    "element": "Inform Members/families/guardians/caregivers, Community Supports Providers, other Providers and CBOs about ECM itself and the ECM Populations of Focus",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "For these audiences, the communication clauses address only the referral process; none says they are informed about what ECM is or who the Populations of Focus are."
+   }
+  ],
+  "verdict": "partial",
+  "explanation": "GG.1356 requires CalOptima Health to tell members and their families, network Providers and CBOs how to request ECM, and to train ECM Providers on the ECM program and Populations of Focus. However, no clause says that members, families, Community Supports Providers, other Providers or CBOs are informed about ECM itself or the ECM Populations of Focus. GG.1356 Sections III.D and III.E are the natural places to add this content.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 4387,
+  "output_tokens": 1327,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1931
+ },
+ "model": "opus-5-5",
+ "cost_usd": 0.04447
+}

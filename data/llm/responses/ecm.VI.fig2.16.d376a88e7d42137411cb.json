@@ -1,0 +1,65 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "A Member may be enrolled in both ECM and the Comprehensive Perinatal Services Program (CPSP).",
+    "status": "met",
+    "clause_id": "GG.1354:III.A.4",
+    "quote": "CalOptima Health Members enrolled in the following programs may also be enrolled in ECM, if services are not duplicated:",
+    "note": "The list under item p includes CPSP, so members in CPSP may also be enrolled in ECM, provided services are not duplicated.",
+    "general": false
+   },
+   {
+    "element": "A Member may be enrolled in both ECM and the Black Infant Health (BIH) Program.",
+    "status": "met",
+    "clause_id": "GG.1354:III.A.4",
+    "quote": "CalOptima Health Members enrolled in the following programs may also be enrolled in ECM, if services are not duplicated:",
+    "note": "BIH is listed under item p (Pregnant and Postpartum Individuals), so dual enrollment is permitted without duplication of services.",
+    "general": false
+   },
+   {
+    "element": "A Member may be enrolled in both ECM and the California Perinatal Equity Initiative (PEI).",
+    "status": "met",
+    "clause_id": "GG.1354:III.A.4",
+    "quote": "CalOptima Health Members enrolled in the following programs may also be enrolled in ECM, if services are not duplicated:",
+    "note": "PEI is listed under item p, so dual enrollment is permitted without duplication of services.",
+    "general": false
+   },
+   {
+    "element": "A Member may be enrolled in both ECM and the Indian Health Program/American Indian Maternal Support Services (AIMSS).",
+    "status": "met",
+    "clause_id": "GG.1354:III.A.4",
+    "quote": "CalOptima Health Members enrolled in the following programs may also be enrolled in ECM, if services are not duplicated:",
+    "note": "AIMSS is listed under item p (American Indian Maternal Support Services), so dual enrollment is permitted without duplication of services.",
+    "general": false
+   },
+   {
+    "element": "A Member may be enrolled in both ECM and the CHPH Home visiting program (CHVP).",
+    "status": "met",
+    "clause_id": "GG.1354:III.A.4",
+    "quote": "CalOptima Health Members enrolled in the following programs may also be enrolled in ECM, if services are not duplicated:",
+    "note": "The CDPH California Home Visiting Program (CHVP) is listed under item p, so dual enrollment is permitted without duplication of services.",
+    "general": false
+   },
+   {
+    "element": "A Member may be enrolled in both ECM and the CDSS CalWORKs Home Visiting Program (HVP).",
+    "status": "met",
+    "clause_id": "GG.1354:III.A.4",
+    "quote": "CalOptima Health Members enrolled in the following programs may also be enrolled in ECM, if services are not duplicated:",
+    "note": "The CDSS CalWorks Home Visiting Program (HVP) is listed under item p, so dual enrollment is permitted without duplication of services.",
+    "general": false
+   }
+  ],
+  "verdict": "covered",
+  "explanation": "GG.1354 section III.A.4 says Members in the listed programs may also be enrolled in ECM if services are not duplicated. Item p lists CPSP, BIH, PEI, AIMSS, CHVP and CalWORKs HVP. GG.1354 III.E.9 also refers to Members enrolled in these programs as well as in ECM.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 11854,
+  "output_tokens": 1097,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3614
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.03504
+}

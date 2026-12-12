@@ -1,0 +1,33 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "Authorized on the day of release",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause says a Member who received pre-release services is presumptively or retroactively authorized for ECM on the day of release; the clauses on transfers between MCPs and general authorization do not address this.",
+    "general": false
+   },
+   {
+    "element": "If MCP enrollment effectuated after release, authorized on the day of MCP enrollment",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause provides for authorization on the day of MCP enrollment when enrollment takes effect after release from incarceration or pre-release services.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "The shown ECM policies cover eligibility, authorization periods, and automatic authorization for Members moving from another MCP. None says that a Member who received pre-release services is presumptively authorized for ECM on the day of release or on the day of MCP enrollment. The natural place to add this is GG.1354 (ECM Eligibility and Outreach), in the section on authorization of the transitioning-from-incarceration Population of Focus.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 16482,
+  "output_tokens": 378,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3614
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.03711
+}

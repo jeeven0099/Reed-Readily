@@ -1,0 +1,41 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "Election of hospice care occurs when the Member or Authorized Representative voluntarily files an election statement with the hospice Provider",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "GG.1503:II.C.4 and II.D mention signing a statement choosing hospice and filing a revocation statement with the Hospice Provider, but no clause states that election occurs by voluntarily filing an election statement with the hospice Provider.",
+    "general": false
+   },
+   {
+    "element": "The hospice Provider is responsible for coordination of hospice services",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "The clause on Hospice Provider responsibility lists responsibility for services related to the Terminal Illness but does not state responsibility for coordination of hospice services.",
+    "general": false
+   },
+   {
+    "element": "The hospice Provider must submit the DHCS Medi-Cal Hospice Program Election Notice to the Member's MCP within five calendar days of certification and election",
+    "status": "conflict",
+    "clause_id": "GG.1503:III.F.1",
+    "quote": "A Hospice Provider shall submit Notification of Hospice election immediately and no later than thirty (30) calendar days after start of services.",
+    "note": "The policy allows 30 calendar days after start of services for notification, which is longer than the required five calendar days, and does not name the DHCS Election Notice form.",
+    "general": false
+   }
+  ],
+  "verdict": "conflict",
+  "explanation": "The policy requires a signed election statement and gives hospice Providers up to 30 calendar days after start of services to notify CalOptima Health, rather than five calendar days from certification and election. It does not name the DHCS Medi-Cal Hospice Program Election Notice, and does not state that the hospice Provider coordinates hospice services. GG.1503 section III.F.1 is the natural place to correct the timeline and add the form and coordination language.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 4585,
+  "output_tokens": 618,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 2202
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01557
+}

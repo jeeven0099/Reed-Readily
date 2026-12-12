@@ -1,0 +1,25 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "If the Member re-elects hospice care, the hospice Provider must submit a new hospice election form to the Member's respective MCP.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause says that a Hospice Provider must submit a new election form when a Member re-elects hospice; III.F.1 covers notification of election after start of services and III.F.9 covers election forms for LTC facility Members only, neither addressing re-election.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "GG.1503 requires Hospice Providers to submit notification of election and, in some cases, the Hospice Election Form (LTC facility Members, General Inpatient Care). None of these clauses addresses re-election after revocation or requires a new election form to CalOptima Health in that situation. The natural place to add it is GG.1503 section II.D or III.F, alongside the revocation and notification provisions.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 5729,
+  "output_tokens": 315,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3546
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01496
+}

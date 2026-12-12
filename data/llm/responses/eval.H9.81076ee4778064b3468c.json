@@ -1,0 +1,38 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "For out-of-network hospice Providers, ensure the hospice has Medicare certification prior to claims payment",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause addresses out-of-network hospice Providers or requires verifying Medicare certification before paying claims."
+   },
+   {
+    "element": "For out-of-network hospice Providers, ensure the hospice is licensed by CDPH prior to claims payment",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause mentions CDPH licensure verification for hospice Providers."
+   },
+   {
+    "element": "For out-of-network hospice Providers, ensure the hospice has a National Provider Identifier prior to claims payment",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause mentions an NPI requirement for hospice Providers before claims payment."
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "GG.1503 covers hospice payment rates, election, certification of terminal illness and face-to-face recertification, but none of the shown clauses addresses out-of-network hospice Providers. Nothing requires verifying Medicare certification, CDPH licensure or an NPI before paying claims. GG.1503 is the natural place to add this, likely next to the payment provisions in section II.I–J.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 4580,
+  "output_tokens": 438,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1931
+ },
+ "model": "opus-5-5",
+ "cost_usd": 0.02747
+}

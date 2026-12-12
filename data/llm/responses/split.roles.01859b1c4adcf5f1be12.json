@@ -1,0 +1,29 @@
+{
+ "parsed": {
+  "parts": [
+   {
+    "text": "Payment and/or hospice care services coverage may be denied if it is determined, based on documentation, that the hospice care services are not medically necessary.",
+    "role": "demand",
+    "of": 0
+   },
+   {
+    "text": "Payment and/or hospice care services coverage may be denied if it is determined, based on documentation, that the Member is not terminally ill.",
+    "role": "demand",
+    "of": 0
+   },
+   {
+    "text": "Liability for denied hospice care payment or services is placed on the hospice Provider.",
+    "role": "demand",
+    "of": 0
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 264,
+  "output_tokens": 171,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 977
+ },
+ "model": "haiku-5-5",
+ "cost_usd": 0.00012
+}

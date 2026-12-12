@@ -1,0 +1,59 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "Evidence of Coverage Member Handbook",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "Clauses address Member Handbook distribution generally but none says the Handbook includes ECM information, referral or assessment-request content.",
+    "general": false
+   },
+   {
+    "element": "Public-facing webpage(s)",
+    "status": "met",
+    "clause_id": "GG.1356:III.E",
+    "quote": "through the CalOptima Health website, Member orientation presentations, and communication with CalOptima Health representatives",
+    "note": "The CalOptima Health website is a stated channel for informing about ECM referral and request.",
+    "general": false
+   },
+   {
+    "element": "Up to date Member- and provider-facing information about ECM",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "Clauses inform Members and Providers about the referral process, but none requires the information to be kept up to date or covers general ECM information on the webpage or Handbook.",
+    "general": false
+   },
+   {
+    "element": "How to make a referral to ECM using the ECM Referral Standards",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "Clauses cover informing about the referral process and the ECM Referral form, but none refers to the ECM Referral Standards or says how to refer using them.",
+    "general": false
+   },
+   {
+    "element": "How to request an assessment for ECM",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "Clauses cover how to submit a request for ECM, but none mentions how to request an ECM assessment.",
+    "general": false
+   }
+  ],
+  "verdict": "partial",
+  "explanation": "The policies say CalOptima Health informs Members and Providers about the ECM referral process and request through its website. They do not say the Member Handbook includes ECM information, that the information is kept up to date, that the ECM Referral Standards are used, or how to request an ECM assessment. GG.1356 (ECM Administration) is the natural place to add these, with DD.2005 for the Handbook content.",
+  "look_in": [
+   "DD.2005"
+  ]
+ },
+ "usage": {
+  "input_tokens": 14094,
+  "output_tokens": 642,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3614
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.03497
+}

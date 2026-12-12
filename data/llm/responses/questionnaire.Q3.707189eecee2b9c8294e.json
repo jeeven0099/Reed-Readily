@@ -1,0 +1,33 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "MCP P&Ps should clarify and detail how Members may access hospice care services in a timely manner.",
+    "status": "met",
+    "clause_id": "GG.1503:II.F.3",
+    "quote": "Medi-Cal primary Members may access Hospice Care within twenty-four (24) hours of Notification of Hospice request.",
+    "note": "The policy states how Medi-Cal Members access hospice care and gives a timeframe, with no prior authorization for Routine Home Care, Continuous Home Care and Respite Care.",
+    "general": false
+   },
+   {
+    "element": "The timely access process should preferably allow access within 24 hours of the request from in-Network hospice Providers.",
+    "status": "met",
+    "clause_id": "GG.1503:II.F.3",
+    "quote": "Medi-Cal primary Members may access Hospice Care within twenty-four (24) hours of Notification of Hospice request.",
+    "note": "24-hour access after the hospice request matches the preferred standard; in-Network is not named but the policy addresses Hospice Providers generally.",
+    "general": false
+   }
+  ],
+  "verdict": "covered",
+  "explanation": "GG.1503 section II.F.3 states that Medi-Cal primary Members may access hospice care within 24 hours of the hospice request. It also removes prior authorization for the routine, continuous and respite levels of care, which supports timely access. The clause does not say 'in-Network' explicitly, but it matches the preferred 24-hour standard.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 4192,
+  "output_tokens": 476,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3180
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01346
+}

@@ -1,0 +1,44 @@
+{
+ "parsed": {
+  "parts": [
+   {
+    "text": "The P&P must state that hospice and palliative care is available for California Children's Services (CCS) eligible children.",
+    "role": "demand",
+    "of": 0
+   },
+   {
+    "text": "The P&P must state that MCPs should contact their respective CCS county office with questions regarding palliative or hospice services for eligible children.",
+    "role": "demand",
+    "of": 0
+   },
+   {
+    "text": "The P&P must state that MCPs must work with CCS to facilitate Continuity of Care, including maintaining established patient-provider relationships, to the greatest extent possible.",
+    "role": "demand",
+    "of": 0
+   },
+   {
+    "text": "The P&P must state that hospice care, if elected for children with terminal illnesses, requires close consultation and coordination between the MCP, the local CCS program when applicable, and/or other caregivers.",
+    "role": "demand",
+    "of": 0
+   },
+   {
+    "text": "The P&P must state that hospice counseling services, including grief, bereavement, and spiritual counseling, may be necessary during the transition to hospice.",
+    "role": "demand",
+    "of": 0
+   },
+   {
+    "text": "The P&P must state that MCPs participating in the CCS Whole Child Model (WCM) Program must adhere to WCM program service coverage responsibilities, policies, and requirements as outlined in APL 24-015 and any subsequent APLs.",
+    "role": "demand",
+    "of": 0
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 670,
+  "output_tokens": 426,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 977
+ },
+ "model": "haiku-5-5",
+ "cost_usd": 0.00029
+}

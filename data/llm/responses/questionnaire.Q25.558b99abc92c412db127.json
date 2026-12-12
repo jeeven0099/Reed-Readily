@@ -1,0 +1,41 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "Upon Member election of hospice services, MCPs must ensure provision of and payment for the 12 listed hospice care services provided by a hospice Provider: nursing, physical/occupational/speech therapy, medical social services, home health aide and homemaker services, medical supplies and appliances, drugs and biologicals, physician services, counseling (bereavement, grief, dietary, spiritual), 24-hour crisis continuous nursing, inpatient respite care, short-term inpatient pain or symptom care, and other palliative Medi-Cal items in the hospice plan of care.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "Clauses cover ensuring provision and a per diem payment, and list some services (nursing, social services, home health aide, DME, counseling, respite, inpatient care), but no clause states all 12 items; physical/occupational/speech therapy, the crisis-only 24-hour continuous nursing standard and other palliative Medi-Cal items in the plan of care are missing.",
+    "general": false
+   },
+   {
+    "element": "MCPs may require that the Member use an in-Network hospice Provider.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause states that CalOptima Health may require use of an in-Network hospice Provider.",
+    "general": false
+   },
+   {
+    "element": "The in-Network requirement may apply only unless Medically Necessary services are not available in-Network.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause addresses the in-Network requirement or the exception when Medically Necessary services are unavailable in-Network.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "GG.1503 makes CalOptima Health and its Health Networks responsible for hospice care, sets per diem payment, and lists some hospice services. It does not list all 12 services (therapies, crisis-only continuous nursing and other palliative items are missing), and it says nothing about requiring an in-Network hospice Provider or the exception when services are unavailable in-Network. GG.1503 would be the natural place to add this.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 6474,
+  "output_tokens": 692,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3180
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.02019
+}

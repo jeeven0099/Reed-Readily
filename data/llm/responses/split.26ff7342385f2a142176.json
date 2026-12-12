@@ -1,0 +1,15 @@
+{
+ "parsed": {
+  "parts": [
+   "The P&P states that the MCP informs Members that Enhanced Care Management (ECM) has been authorized using its standard notice process."
+  ]
+ },
+ "usage": {
+  "input_tokens": 67,
+  "output_tokens": 52,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 544
+ },
+ "model": "haiku-5-5",
+ "cost_usd": 4e-05
+}

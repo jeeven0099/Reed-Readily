@@ -1,0 +1,41 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "Upon Member election of hospice services, MCPs must ensure provision of and payment for the 12 listed hospice care services provided by a hospice Provider: nursing, physical/occupational/speech therapy, medical social services, home health aide and homemaker services, medical supplies and appliances, drugs and biologicals, physician services, counseling (bereavement, grief, dietary, spiritual), 24-hour crisis continuous nursing, inpatient respite care, short-term inpatient pain or symptom care, and other palliative Medi-Cal items in the hospice plan of care.",
+    "status": "met",
+    "clause_id": "GG.1503:II.A",
+    "quote": "CalOptima Health and its Health Networks shall be responsible for ensuring the provision of Hospice Care services for Terminally Ill Members who meet the requirements outlined in Section II.C of this policy.",
+    "note": "Plan must ensure provision of Hospice Care, which the definition lists with all 12 services (nursing through other palliative items); payment is covered by the per diem clause GG.1503:II.I.",
+    "general": false
+   },
+   {
+    "element": "MCPs may require that the Member use an in-Network hospice Provider.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause states that CalOptima Health may require use of an in-Network hospice Provider; this is a permission, so no conflict.",
+    "general": false
+   },
+   {
+    "element": "The in-Network requirement may apply only unless Medically Necessary services are not available in-Network.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause addresses in-Network hospice use or the exception when Medically Necessary services are unavailable in-Network.",
+    "general": false
+   }
+  ],
+  "verdict": "partial",
+  "explanation": "The policy makes CalOptima Health and its Health Networks responsible for ensuring Hospice Care, which the definition spells out as all 12 listed services, and it sets payment of the Medi-Cal per diem to hospice providers. Nothing shown addresses requiring an in-Network hospice Provider or the exception when Medically Necessary services are unavailable in-Network. GG.1503 is the natural place to add this.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 10419,
+  "output_tokens": 719,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3614
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.02839
+}

@@ -1,0 +1,25 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "When ECM is not authorized (denied), the MCP informs the Member and the requesting individual or entity of the right to appeal and the appeals process through the NOA process",
+    "status": "met",
+    "clause_id": "GG.1507:III.A.2",
+    "quote": "The NOA and Coverage Decision Letter shall inform a Member of the Member’s right to file for an Appeal for services covered by Medi-Cal, or an Independent Review for services covered by Medicare, upon receiving a notification of denial, delay, modification, reduction, suspension, or termination of Covered Services.",
+    "note": "General clause for all Covered Services (ECM not named) via NOA; GG.1354 routes ECM notifications to GG.1507, but this clause only names the Member, not the requesting individual or entity.",
+    "general": true
+   }
+  ],
+  "verdict": "partial",
+  "explanation": "I could not confirm the element is fully met, so please see the element note. GG.1354 sends ECM authorization decision notices to GG.1507, and GG.1507 requires the NOA to tell the Member of the right to appeal for denials of Covered Services, with the Your Rights attachment explaining the appeal process. However, the appeal-rights statement is directed to the Member only; the Your Rights attachment mentions the Prescriber/PCP, but the requesting individual or entity is not clearly covered for ECM, and ECM is not named. Because of this doubt, the element should be treated cautiously; the natural place to add explicit wording is GG.1354 (ECM Eligibility and Outreach) section F.3 or II.I.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 4338,
+  "output_tokens": 526,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 2202
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01416
+}

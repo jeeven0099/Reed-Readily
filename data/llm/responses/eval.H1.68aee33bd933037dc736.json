@@ -1,0 +1,41 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "MCPs are required to provide hospice services upon Member election to start and receive such care services (under Contract requirements and state law)",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No shown clause states that CalOptima Health must provide hospice services upon Member election; clauses cover election periods, eligibility, notification and payment but not the obligation to provide the services.",
+    "general": false
+   },
+   {
+    "element": "Hospice coverage is provided in benefit periods: two 90-day periods followed by unlimited 60-day periods",
+    "status": "met",
+    "clause_id": "GG.1503:II.D",
+    "quote": "A Member may elect to receive hospice benefits for two (2) election periods consisting of ninety (90) calendar days each and an unlimited number of subsequent periods of sixty (60) calendar days each.",
+    "note": "Same two 90-day then unlimited 60-day structure, stated as election periods.",
+    "general": false
+   },
+   {
+    "element": "A benefit period starts the day the Member receives hospice care (beginning on the date of hospice election) and ends when the 90-day or 60-day period ends",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No shown clause states when a benefit period starts (date of election or first day of hospice care) or that it ends when the 90/60-day period ends.",
+    "general": false
+   }
+  ],
+  "verdict": "partial",
+  "explanation": "GG.1503 II.D sets out the two 90-day and unlimited 60-day periods. The shown clauses do not say that CalOptima Health must provide hospice upon Member election, nor when a benefit period starts and ends. GG.1503 section II (Hospice Coverage) would be the natural place to add both statements.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 4341,
+  "output_tokens": 556,
+  "cache_creation_input_tokens": 2393,
+  "cache_read_input_tokens": 0
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.02022
+}

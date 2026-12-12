@@ -1,0 +1,33 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "The MCP contracts with ECM Providers specializing in each of the specific Populations of Focus.",
+    "status": "met",
+    "clause_id": "GG.1356:II.B",
+    "quote": "CalOptima Health shall develop an ECM provider network that includes:\n  1. ECM Providers specializing in each of the specific POFs with an existing footprint in the communities they serve.",
+    "note": "Network must include ECM Providers specializing in each specific POF (POF = Populations of Focus); 'develop a network' and 'select' correspond to contracting.",
+    "general": false
+   },
+   {
+    "element": "The contracted ECM Providers have an existing footprint in the communities they serve.",
+    "status": "met",
+    "clause_id": "GG.1356:II.B",
+    "quote": "ECM Providers specializing in each of the specific POFs with an existing footprint in the communities they serve.",
+    "note": "The same clause requires the specialized ECM Providers to have an existing footprint in the communities they serve.",
+    "general": false
+   }
+  ],
+  "verdict": "covered",
+  "explanation": "GG.1356 section II.B requires CalOptima Health to build an ECM provider network that includes ECM Providers specializing in each specific Population of Focus with an existing footprint in the communities they serve. Both demands are stated directly.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 6599,
+  "output_tokens": 418,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3546
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01773
+}

@@ -1,0 +1,41 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "ECM authorization decisions are made as soon as possible",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No shown clause says ECM authorization decisions are made as soon as possible; GG.1356:II.E only says 'timely and appropriately', which is not the same obligation."
+   },
+   {
+    "element": "Routine ECM authorizations decided within five working days",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "GG.1354:II.H sends ECM requests to GG.1500 and GG.1508 for processing, and no shown clause gives a five-working-day timeframe for ECM."
+   },
+   {
+    "element": "Expedited ECM authorization requests decided within 72 hours",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "The only 72-hour language is in GG.1401, which covers physician administered drugs, not ECM; ECM clauses defer to GG.1500/GG.1508."
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "The ECM policies (GG.1354, GG.1356) say requests are processed under GG.1500 and GG.1508 and that notice follows GG.1507, but none shown states the decision timeframes. The 72-hour language in GG.1401 applies only to physician administered drugs. The natural place to add the ECM timeframes is GG.1354, or confirm them in GG.1508.",
+  "look_in": [
+   "GG.1508",
+   "GG.1500"
+  ]
+ },
+ "usage": {
+  "input_tokens": 4773,
+  "output_tokens": 472,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1931
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01446
+}

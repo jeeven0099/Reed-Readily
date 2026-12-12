@@ -1,0 +1,25 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "As another best practice, MCPs can also make ECM enrollment and assigned lead ECM care management information available via Qualified Health Information Organizations (QHIOs).",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause mentions QHIOs or making ECM enrollment and assigned Lead Care Manager information available through a health information organization; clauses only cover sharing assignment files with ECM Providers and general secure data sharing.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "The policies describe sharing Member assignment files and other data with ECM Providers, and keeping records of ECM Members and assignments. None describes making ECM enrollment or assigned Lead Care Manager information available through QHIOs. The natural place to add it is GG.1356 (CalAIM Enhanced Care Management Administration), near the information technology infrastructure and data sharing provisions.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 17554,
+  "output_tokens": 314,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3614
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.03861
+}

@@ -1,0 +1,15 @@
+{
+ "parsed": {
+  "parts": [
+   "The plan must complete Section C of the NAAAR with compliance outcomes and findings from all subcontractor network-monitoring analyses performed during the reporting year."
+  ]
+ },
+ "usage": {
+  "input_tokens": 59,
+  "output_tokens": 62,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 544
+ },
+ "model": "haiku-5-5",
+ "cost_usd": 4e-05
+}

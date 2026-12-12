@@ -1,0 +1,18 @@
+{
+ "parsed": {
+  "parts": [
+   "A member's voluntary hospice election may be revoked or modified at any time during a benefit period.",
+   "To revoke hospice care, the member or authorized representative must file a signed statement with the hospice provider revoking the election for the remainder of the benefit period, including the effective date.",
+   "The hospice provider must submit the member's signed hospice revocation statement to the member's managed care plan within five calendar days.",
+   "The revocation effective date may not be retroactive."
+  ]
+ },
+ "usage": {
+  "input_tokens": 173,
+  "output_tokens": 149,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 544
+ },
+ "model": "haiku-5-5",
+ "cost_usd": 0.0001
+}

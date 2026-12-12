@@ -1,0 +1,25 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "The P&P states there are no limitations on who can be an ECM Provider for the Birth Equity Population of Focus.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause says anyone may be an ECM Provider for the Birth Equity POF; GG.1354:III.E.9 only mentions that a local pregnant or postpartum program may be the ECM Provider, and the ECM Provider definition describes community-based entities generally.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "The shown clauses cover Birth Equity eligibility, identification and outreach. None states that there are no limits on who can serve as an ECM Provider for this POF, and they do not address ECM provider contracting for it. The natural place to add it is the ECM provider contracting or network policy.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 14816,
+  "output_tokens": 279,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3614
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.03278
+}

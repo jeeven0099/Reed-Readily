@@ -1,0 +1,24 @@
+{
+ "parsed": {
+  "parts": [
+   {
+    "text": "A Member who is a resident of a skilled nursing facility (SNF) or intermediate care facility (ICF) may elect hospice care.",
+    "role": "demand",
+    "of": 0
+   },
+   {
+    "text": "The MCP will provide payment to the hospice for hospice care services at the appropriate level of care for such a Member.",
+    "role": "demand",
+    "of": 0
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 193,
+  "output_tokens": 121,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 977
+ },
+ "model": "haiku-5-5",
+ "cost_usd": 9e-05
+}

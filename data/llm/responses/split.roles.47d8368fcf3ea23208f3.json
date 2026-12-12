@@ -1,0 +1,34 @@
+{
+ "parsed": {
+  "parts": [
+   {
+    "text": "The P&P must state that the MCP applies appropriate compliance review protocols and procedures to claim processing and Utilization Management systems upon receipt of a hospice election form or hospice claim.",
+    "role": "demand",
+    "of": 0
+   },
+   {
+    "text": "The P&P must state that these protocols and procedures identify the Member as receiving hospice.",
+    "role": "follows",
+    "of": 1
+   },
+   {
+    "text": "The P&P must state that the protocols and procedures include informing the Member's PCP to notify them of the Member's election to hospice.",
+    "role": "demand",
+    "of": 0
+   },
+   {
+    "text": "The P&P must state that the protocols and procedures include adding any other system indicators to flag Members receiving hospice services.",
+    "role": "demand",
+    "of": 0
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 499,
+  "output_tokens": 240,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 977
+ },
+ "model": "haiku-5-5",
+ "cost_usd": 0.00018
+}

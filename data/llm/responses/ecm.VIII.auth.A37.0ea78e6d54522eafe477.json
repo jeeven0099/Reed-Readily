@@ -1,0 +1,36 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "Routine authorizations: within five working days",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No ECM clause sets a five-working-day decision timeframe; GG.1354:II.H only points to GG.1500 and GG.1508, and the GG.1401 timeframes apply only to physician administered drug requests.",
+    "general": false
+   },
+   {
+    "element": "Expedited requests: within 72 hours",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No ECM clause sets a 72-hour decision timeframe for expedited requests; the 72-hour language in GG.1401 is limited to physician administered drug prior authorization.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "The ECM policies say CalOptima Health authorizes ECM and processes requests under GG.1500 and GG.1508, and that decision notices follow GG.1507. None of the ECM clauses shown states the five-working-day routine or 72-hour expedited decision timeframes. The timeframes shown in GG.1401 apply only to physician administered drugs. The natural place to add this is GG.1354 (ECM Eligibility and Outreach), or GG.1508 if it holds the timeframes.",
+  "look_in": [
+   "GG.1508",
+   "GG.1500"
+  ]
+ },
+ "usage": {
+  "input_tokens": 12494,
+  "output_tokens": 426,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3614
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.02961
+}

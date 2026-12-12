@@ -1,0 +1,33 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "Routine authorizations: within five working days",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "GG.1354:II.H sends ECM requests to GG.1500 and GG.1508, and GG.1508:II.D points to Attachments A and B, but no shown clause gives a five-working-day routine timeframe; GG.1508:III.H.5.c has a 14-calendar-day default-denial rule that does not set an ECM decision standard.",
+    "general": false
+   },
+   {
+    "element": "Expedited requests: within 72 hours",
+    "status": "met",
+    "clause_id": "GG.1508:III.C.3",
+    "quote": "Such request is required to be decided within seventy-two (72) hours or as soon as the Member’s health condition requires.",
+    "note": "General clause for urgent authorization requests for all Covered Services; ECM is not named, but GG.1354:II.H routes ECM requests through GG.1508 and the 72-hour standard matches.",
+    "general": true
+   }
+  ],
+  "verdict": "partial",
+  "explanation": "GG.1354 sends ECM requests to GG.1508, whose urgent-request clause requires a decision within 72 hours, which meets the expedited element. No shown clause sets a five-working-day decision timeframe for routine ECM authorizations; the Attachment A timeframe table was not shown. The natural place to add it is GG.1354 or GG.1508 Attachment A, with an explicit ECM routine timeframe.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 8847,
+  "output_tokens": 481,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3546
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.02286
+}

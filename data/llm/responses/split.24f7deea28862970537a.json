@@ -1,0 +1,16 @@
+{
+ "parsed": {
+  "parts": [
+   "The Medi-Cal FFS program does not permit prior authorization of hospice services, except for inpatient admissions.",
+   "MCPs must adhere to the same utilization review standards for hospice services as required by federal law."
+  ]
+ },
+ "usage": {
+  "input_tokens": 100,
+  "output_tokens": 77,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 544
+ },
+ "model": "haiku-5-5",
+ "cost_usd": 5e-05
+}

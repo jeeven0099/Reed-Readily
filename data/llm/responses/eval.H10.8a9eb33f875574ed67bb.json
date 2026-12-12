@@ -1,0 +1,31 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "Initiation of hospice requires certification by the attending physician and/or hospice medical director that the Member has a terminal illness with a life expectancy of six months or less",
+    "status": "met",
+    "clause_id": "GG.1503:II.C",
+    "quote": "A hospice physician (and attending physician, if any) certifies the Member’s illness is terminal (life expectancy is six (6) months or less if the disease is to run its normal course);",
+    "note": "The Medi-Cal hospice eligibility requirements call for physician certification of terminal illness with a six-month life expectancy; 'hospice physician' is read as equivalent to the hospice medical director."
+   },
+   {
+    "element": "Initiation of hospice requires the Member's election of hospice services in lieu of curative care for the terminal illness",
+    "status": "met",
+    "clause_id": "GG.1503:II.C",
+    "quote": "The Member or Authorized Representative signs a statement choosing Hospice Care instead of other Medi-Cal covered treatments for the Terminal Illness and related conditions.",
+    "note": "The Medi-Cal eligibility requirements include the Member's signed election of hospice instead of other (curative) treatment, with a separate item stating acceptance of palliative instead of curative care."
+   }
+  ],
+  "verdict": "covered",
+  "explanation": "GG.1503's Medi-Cal Hospice Benefit Eligibility Requirements (Section II.C) list both demands: physician certification of a terminal illness with a life expectancy of six months or less, and the Member's signed election of hospice care instead of curative treatment. The policy names the 'hospice physician' rather than the 'hospice medical director', which should be an acceptable equivalent. The under-21 exception for concurrent curative care is consistent with DHCS rules. Note that the plan's definition of Terminal Illness uses a one-year life expectancy; the eligibility clause correctly states six months, but the analyst may want to align the definition.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 4574,
+  "output_tokens": 989,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1931
+ },
+ "model": "opus-5-5",
+ "cost_usd": 0.03846
+}

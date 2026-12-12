@@ -1,0 +1,15 @@
+{
+ "parsed": {
+  "parts": [
+   "If an enrollee in the plan-operated community network does not choose a primary care clinician, the plan must assign a primary care clinician who participates in that network."
+  ]
+ },
+ "usage": {
+  "input_tokens": 47,
+  "output_tokens": 57,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 544
+ },
+ "model": "haiku-5-5",
+ "cost_usd": 4e-05
+}

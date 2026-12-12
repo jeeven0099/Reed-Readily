@@ -1,0 +1,67 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "The P&P must state that hospice and palliative care is available for California Children's Services (CCS) eligible children.",
+    "status": "met",
+    "clause_id": "GG.1503:II.A",
+    "quote": "A Member who receives services under the Whole Child Model (WCM) program who elects Hospice Care services shall continue to receive Medically Necessary treatment services for any other California Children’s Services (CCS)-eligible Conditions",
+    "note": "Shows WCM CCS members can elect hospice; palliative care for WCM CCS members is also covered in GG.1550:III.B.2, so both services are available to CCS-eligible children.",
+    "general": false
+   },
+   {
+    "element": "The P&P must state that MCPs should contact their respective CCS county office with questions regarding palliative or hospice services for eligible children.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause says CalOptima Health should contact the county CCS office with questions on palliative/hospice services; the clauses cover only eligibility referrals.",
+    "general": false
+   },
+   {
+    "element": "The P&P must state that MCPs must work with CCS to facilitate Continuity of Care, including maintaining established patient-provider relationships, to the greatest extent possible.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "GG.1101:II.B only provides Continuity of Care for CCS members transitioning into CalOptima Health and defers to GG.1325; it does not require working with CCS or maintaining relationships for hospice transitions.",
+    "general": false
+   },
+   {
+    "element": "The P&P must state that hospice care, if elected for children with terminal illnesses, requires close consultation and coordination between the MCP, the local CCS program when applicable, and/or other caregivers.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause requires close consultation and coordination between the plan, CCS and caregivers for hospice care for children.",
+    "general": false
+   },
+   {
+    "element": "The P&P must state that hospice counseling services, including grief, bereavement, and spiritual counseling, may be necessary during the transition to hospice.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "GG.1550:II.E.7 covers bereavement counseling within palliative care, not hospice counseling during transition, and does not mention grief or spiritual counseling.",
+    "general": false
+   },
+   {
+    "element": "The P&P must state that MCPs participating in the CCS Whole Child Model (WCM) Program must adhere to WCM program service coverage responsibilities, policies, and requirements as outlined in APL 24-015 and any subsequent APLs.",
+    "status": "conflict",
+    "clause_id": "GG.1101:II.C",
+    "quote": "including, but not limited to, All Plan Letter (APL) 21-005 (Revised): California Children’s Services Whole Child Model Program, or any superseding APL.",
+    "note": "The clause requires WCM compliance but cites APL 21-005 (or a superseding APL) rather than APL 24-015, so it is not clearly the same standard.",
+    "general": false
+   }
+  ],
+  "verdict": "conflict",
+  "explanation": "The policies confirm hospice (GG.1503) and palliative care (GG.1550) for WCM CCS members. They do not say to contact the county CCS office with questions, to coordinate hospice care with CCS, to preserve patient-provider relationships, or that hospice counseling may be needed. The WCM clause cites APL 21-005, not APL 24-015, so it needs updating. GG.1503 or GG.1101 would be the natural place to add the missing content.",
+  "look_in": [
+   "GG.1325"
+  ]
+ },
+ "usage": {
+  "input_tokens": 6606,
+  "output_tokens": 1169,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3180
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.02522
+}

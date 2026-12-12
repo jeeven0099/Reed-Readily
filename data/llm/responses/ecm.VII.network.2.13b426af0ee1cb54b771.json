@@ -1,0 +1,25 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "ECM is delivered by community-based ECM Providers that enter into contracts with the MCP.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "Clauses and definitions describe ECM Providers as community-based entities, and GG.1356:III.A.3 says each ECM Provider delivers ECM, but none states that ECM Providers contract with CalOptima Health (only the Previous MCP provider continuity case mentions agreeing to contract or join the network).",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "The policies define ECM Providers as community-based entities and say they deliver ECM to assigned Members, and they refer to an ECM Provider network and to ECM Providers that are in-network. None of the clauses shown states plainly that ECM is delivered by community-based ECM Providers under contract with CalOptima Health. GG.1356 (CalAIM Enhanced Care Management Administration) is the natural place to add a statement that ECM Providers contract with CalOptima Health.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 13621,
+  "output_tokens": 351,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3614
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.03111
+}

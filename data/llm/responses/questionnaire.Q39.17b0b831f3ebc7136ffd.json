@@ -1,0 +1,41 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "MCPs may pay more than, but not less than, the Medicare rate for hospice services.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause states that CalOptima Health may pay more than, but not less than, the Medicare rate; GG.1503:II.I only says it pays the standard Medi-Cal per diem, which is a different standard.",
+    "general": false
+   },
+   {
+    "element": "The P&P states that Medicaid hospice payment rates for each federal fiscal year are printed in the Federal Register.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause mentions the Federal Register or annual federal fiscal year hospice rates.",
+    "general": false
+   },
+   {
+    "element": "The P&P includes these seven hospice revenue codes and their levels of care: 0552 routine home care (service intensity add-on rate); 0650 routine home care (high rate); 0652 continuous home care; 0655 inpatient respite care; 0656 general inpatient care (no respite)/hospice general care; 0657 physician services; 0659 routine home care (low rate).",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "GG.1503:II.A lists only Rev Codes 651, 652, 655, 656 and 658; codes 0552, 0650, 0657 and 0659 are missing, and 651 and 658 are not on the required list.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "The hospice policy GG.1503 pays the standard Medi-Cal per diem and describes high and low Routine Home Care rates, but does not state the Medicare-floor rule or cite the Federal Register. Its revenue code table lists different codes (651, 652, 655, 656, 658) and omits 0552, 0650, 0657 and 0659. GG.1503 section II (payment) would be the natural place to add these, with FF.1002 as a possible location for the rate-source language.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 5736,
+  "output_tokens": 641,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3180
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.0182
+}

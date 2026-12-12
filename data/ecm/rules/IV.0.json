@@ -1,0 +1,130 @@
+{
+ "part": "IV.0",
+ "rules": [
+  {
+   "id": "IV.0.1",
+   "part": "IV.0",
+   "origin": "extract_rules.py",
+   "actor": "MCP",
+   "strength": "must",
+   "type": "pp_requirement",
+   "obligation": "To be eligible for ECM, a Member must be enrolled in a Medi-Cal Managed Care Plan and meet at least one of the ECM Populations of Focus definitions.",
+   "question": "Does the P&P state that, to be eligible for ECM, a Member must be enrolled in a Medi-Cal Managed Care Plan and meet at least one of the ECM Populations of Focus definitions?",
+   "elements": [
+    "The Member must be enrolled in a Medi-Cal Managed Care Plan to be eligible for ECM.",
+    "The Member must meet at least one of the ECM Populations of Focus definitions to be eligible for ECM."
+   ],
+   "scope": "All ECM Members",
+   "dates": [],
+   "aliases": [
+    "ECM eligibility",
+    "Enhanced Care Management eligibility",
+    "Populations of Focus",
+    "PoF"
+   ],
+   "sources": [
+    "p10.s02"
+   ]
+  },
+  {
+   "id": "IV.0.2",
+   "part": "IV.0",
+   "origin": "extract_rules.py",
+   "actor": "MCP",
+   "strength": "must",
+   "type": "pp_requirement",
+   "obligation": "The MCP must recognize nine ECM Populations of Focus, with the age groups shown in the table: 1a Individuals Experiencing Homelessness: Adults without Dependent Children/Youth Living with Them Experiencing Homelessness (Adults); 1b Individuals Experiencing Homelessness: Homeless Families or Unaccompanied Children/Youth Experiencing Homelessness (Adults and Children & Youth); 2 Individuals At Risk for Avoidable Hospital or ED Utilization (Adults and Children & Youth); 3 Individuals with Serious Mental Health and/or SUD Needs (Adults and Children & Youth); 4 Individuals Transitioning from Incarceration (Adults and Children & Youth); 5 Adults Living in the Community and At Risk for LTC Institutionalization (Adults); 6 Adult Nursing Facility Residents Transitioning to the Community (Adults); 7 Children and Youth Enrolled in CCS or CCS WCM with Additional Needs Beyond the CCS Condition (Children & Youth); 8 Children and Youth Involved in Child Welfare (Children & Youth); 9 Birth Equity Population of Focus (Adults and Children & Youth).",
+   "question": "Does the P&P list the ECM Populations of Focus (1a, 1b, 2, 3, 4, 5, 6, 7, 8 and 9) and the age groups (Adults, Children & Youth) to which each applies?",
+   "elements": [
+    "Population 1a, Individuals Experiencing Homelessness: Adults without Dependent Children/Youth Living with Them Experiencing Homelessness, applies to Adults.",
+    "Population 1b, Individuals Experiencing Homelessness: Homeless Families or Unaccompanied Children/Youth Experiencing Homelessness, applies to Adults and Children & Youth.",
+    "Population 2, Individuals At Risk for Avoidable Hospital or ED Utilization, applies to Adults and Children & Youth.",
+    "Population 3, Individuals with Serious Mental Health and/or SUD Needs, applies to Adults and Children & Youth.",
+    "Population 4, Individuals Transitioning from Incarceration, applies to Adults and Children & Youth.",
+    "Population 5, Adults Living in the Community and At Risk for LTC Institutionalization, applies to Adults.",
+    "Population 6, Adult Nursing Facility Residents Transitioning to the Community, applies to Adults.",
+    "Population 7, Children and Youth Enrolled in CCS or CCS WCM with Additional Needs Beyond the CCS Condition, applies to Children & Youth.",
+    "Population 8, Children and Youth Involved in Child Welfare, applies to Children & Youth.",
+    "Population 9, Birth Equity Population of Focus, applies to Adults and Children & Youth."
+   ],
+   "scope": "ECM Populations of Focus",
+   "dates": [],
+   "aliases": [
+    "Populations of Focus",
+    "PoF",
+    "ECM eligibility criteria",
+    "Birth Equity PoF",
+    "CCS WCM",
+    "Whole Child Model"
+   ],
+   "sources": [
+    "p10.s02",
+    "p10.t1.r01",
+    "p10.t1.r02",
+    "p10.t1.r03",
+    "p10.t1.r04",
+    "p10.t1.r05",
+    "p10.t1.r06",
+    "p10.t1.r07",
+    "p10.t1.r08",
+    "p10.t1.r09",
+    "p10.t1.r10"
+   ]
+  },
+  {
+   "id": "IV.0.3",
+   "part": "IV.0",
+   "origin": "extract_rules.py",
+   "actor": "MCP",
+   "strength": "change",
+   "type": "pp_requirement",
+   "obligation": "Population of Focus 2 is now named \"Individuals At Risk for Avoidable Hospital or ED Utilization\"; it was formerly named \"High Utilizers\". The MCP must use the current name.",
+   "question": "Does the P&P use the name \"Individuals At Risk for Avoidable Hospital or ED Utilization\" rather than the former name \"High Utilizers\"?",
+   "elements": [
+    "The MCP P&P refers to Population of Focus 2 as \"Individuals At Risk for Avoidable Hospital or ED Utilization\" instead of the former name \"High Utilizers\"."
+   ],
+   "scope": "Population of Focus 2",
+   "dates": [],
+   "aliases": [
+    "High Utilizers",
+    "High Utilizer",
+    "Avoidable Hospital or ED Utilization",
+    "At Risk for Avoidable Hospital or ED Utilization"
+   ],
+   "sources": [
+    "p10.t1.r03"
+   ]
+  },
+  {
+   "id": "IV.0.4",
+   "part": "IV.0",
+   "origin": "extract_rules.py",
+   "actor": "MCP",
+   "strength": "scope",
+   "type": "pp_requirement",
+   "obligation": "Medi-Cal recipients with a Share of Cost, excluding long-term care share of cost, are excluded from managed care and are thus not eligible for ECM. This limits the eligibility rule that Members must be enrolled in a Medi-Cal Managed Care Plan.",
+   "question": "Does the P&P state that Medi-Cal recipients with a Share of Cost, excluding long-term care share of cost, are excluded from managed care and are thus not eligible for ECM?",
+   "elements": [
+    "Medi-Cal recipients with a Share of Cost, excluding long-term care share of cost, are excluded from managed care and thus not eligible for ECM."
+   ],
+   "scope": "Medi-Cal recipients with a Share of Cost, excluding long-term care share of cost",
+   "dates": [],
+   "aliases": [
+    "SOC",
+    "Share of Cost",
+    "Medi-Cal Share of Cost"
+   ],
+   "sources": [
+    "fn6"
+   ]
+  }
+ ],
+ "rulings": [
+  {
+   "id": "p10.s01",
+   "ruling": "heading",
+   "reason": "Section heading only."
+  }
+ ],
+ "unresolved": []
+}

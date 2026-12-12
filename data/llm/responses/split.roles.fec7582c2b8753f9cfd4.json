@@ -1,0 +1,34 @@
+{
+ "parsed": {
+  "parts": [
+   {
+    "text": "The P&P states a Member's voluntary election of hospice may be revoked or modified at any time during a benefit period.",
+    "role": "demand",
+    "of": 0
+   },
+   {
+    "text": "To revoke hospice election, the Member or Authorized Representative must file a signed statement with the hospice Provider revoking the election for the remainder of that benefit period, including the effective date of revocation.",
+    "role": "demand",
+    "of": 0
+   },
+   {
+    "text": "The hospice Provider must submit the Member's signed hospice revocation statement to the Member's respective MCP within five calendar days.",
+    "role": "demand",
+    "of": 0
+   },
+   {
+    "text": "The revocation effective date may not be retroactive.",
+    "role": "demand",
+    "of": 0
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 471,
+  "output_tokens": 228,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 977
+ },
+ "model": "haiku-5-5",
+ "cost_usd": 0.00017
+}

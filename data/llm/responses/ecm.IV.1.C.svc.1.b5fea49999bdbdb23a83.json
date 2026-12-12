@@ -1,0 +1,25 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "For the Individuals and Families Experiencing Homelessness Population of Focus, ECM should include addressing barriers to housing stability by connecting Members and their families to housing, health and social support resources.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "GG.1353:III.B.2.g requires ECM Providers to refer all ECM Members to community resources including housing support, but it does not mention the homelessness POF, barriers to housing stability, or connecting Members' families to housing, health and social support resources.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "The policies require ECM Providers to coordinate and refer all ECM Members to community and social support services, including housing support, and the care plan must address housing. Nothing ties this to the Homelessness Population of Focus, to barriers to housing stability, or to connecting families to housing, health and social support resources. The natural place to add it is GG.1353, the ECM service delivery policy, where POF-specific ECM activities could be described.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 12029,
+  "output_tokens": 343,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3614
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.02785
+}

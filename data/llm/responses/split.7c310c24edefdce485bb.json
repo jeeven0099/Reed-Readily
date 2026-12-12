@@ -1,0 +1,19 @@
+{
+ "parsed": {
+  "parts": [
+   "The P&P states that routine home care hospice days in the first 60 days of a hospice election are paid at the high routine home care rate.",
+   "The P&P states that routine home care hospice days on day 61 or later of a hospice election are paid at the low routine home care rate.",
+   "The P&P states that a hospice Member discharged and readmitted to hospice within 60 days continues to follow the routine home care rates, with the first 60 days paid at the high rate and day 61 or later at the low rate.",
+   "The P&P states that when a Member is discharged from hospice for more than 60 days, a new hospice election resets the 60-day window and is paid at the high routine home care rate upon admission.",
+   "The P&P states that routine home care days in the last seven days of a hospice election ending in discharge due to death are eligible for the service intensity add-on payment."
+  ]
+ },
+ "usage": {
+  "input_tokens": 319,
+  "output_tokens": 385,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 544
+ },
+ "model": "haiku-5-5",
+ "cost_usd": 0.00023
+}

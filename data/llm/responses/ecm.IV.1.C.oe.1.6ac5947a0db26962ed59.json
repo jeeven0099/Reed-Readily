@@ -1,0 +1,25 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "ECM Lead Care Managers engage with the Member in the community or at Provider locations.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "Clauses require in-person engagement primarily, but none states that the ECM Lead Care Manager engages the Member in the community or at Provider locations; the location of engagement is not stated.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "GG.1354 says ECM Provider engagement is primarily in person, and GG.1353 says the LCM interacts directly with the Member. Neither states that engagement takes place in the community or at Provider locations, nor ties it to the Lead Care Manager. The natural place to add it is GG.1354 section III.E (Outreach and Engagement) or GG.1353 section III.A.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 5616,
+  "output_tokens": 276,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3546
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01435
+}

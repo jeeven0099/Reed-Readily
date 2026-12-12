@@ -1,0 +1,43 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "MCPs must pay inpatient rates (general or respite) for the date of admission and all subsequent inpatient days, except the day on which a Member is discharged.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause states that hospice inpatient (general or respite) rates are paid for the admission date and subsequent inpatient days excluding the discharge day; the hospice clauses cover only Routine Home Care high/low rates and the standard per diem.",
+    "general": false
+   },
+   {
+    "element": "For the day of discharge, MCPs must pay the appropriate home care rate (routine or continuous) unless the Member dies as an inpatient.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "GG.1503:II.J sets Routine Home Care rates by day of episode but does not say the home care rate is paid for the day of discharge from inpatient care unless the Member dies.",
+    "general": false
+   },
+   {
+    "element": "If the Member dies while an inpatient, MCPs must pay the inpatient rate (general or respite) for the discharge day.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause addresses payment of the inpatient rate for the discharge day when a hospice Member dies as an inpatient; GG.1810:II.I concerns nursing facility bed holds, not hospice.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "The shown policies cover hospice Routine Home Care high/low rates and the standard per diem, plus general hospital inpatient payment methods. None states the hospice day-of-admission, day-of-discharge, or death-as-inpatient payment rules. The natural place to add them is GG.1503, the hospice coverage policy, possibly with FF.1003 for payment.",
+  "look_in": [
+   "GG.1503"
+  ]
+ },
+ "usage": {
+  "input_tokens": 4303,
+  "output_tokens": 592,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3130
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01484
+}

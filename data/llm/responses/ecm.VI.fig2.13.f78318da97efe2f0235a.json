@@ -1,0 +1,33 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "A Member enrolled in a Fully Integrated Dual Eligible Special Needs Plan (FIDE-SNP) is not eligible to enroll in ECM.",
+    "status": "met",
+    "clause_id": "GG.1354:III.A.2",
+    "quote": "A Member shall not be eligible for ECM while enrolled in the following programs:",
+    "note": "Item b of this list names Fully Integrated Dual Eligible Special Needs Plans (FIDE-SNPs) as an excluded program.",
+    "general": false
+   },
+   {
+    "element": "A Member enrolled in the Program for All-Inclusive Care for the Elderly (PACE) is not eligible to enroll in ECM.",
+    "status": "met",
+    "clause_id": "GG.1354:III.A.2",
+    "quote": "A Member shall not be eligible for ECM while enrolled in the following programs:",
+    "note": "Item b of this list names Program for All-Inclusive Care for the Elderly (PACE) as an excluded program.",
+    "general": false
+   }
+  ],
+  "verdict": "covered",
+  "explanation": "GG.1354 section III.A.2 says a Member is not eligible for ECM while enrolled in fully integrated programs, and item b names both FIDE-SNPs and PACE. Both elements are met.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 5776,
+  "output_tokens": 416,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3546
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01607
+}

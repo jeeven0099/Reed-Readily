@@ -1,0 +1,33 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "A Member may be enrolled in both ECM and California Wrap Around.",
+    "status": "met",
+    "clause_id": "GG.1354:III.A.4",
+    "quote": "CalOptima Health Members enrolled in the following programs may also be enrolled in ECM, if services are not duplicated:",
+    "note": "The list in this clause includes item n, 'California Wraparound', so Members in that program may also be enrolled in ECM, subject to non-duplication.",
+    "general": false
+   },
+   {
+    "element": "A Member may be enrolled in both ECM and Regional Center.",
+    "status": "met",
+    "clause_id": "GG.1354:III.A.4",
+    "quote": "CalOptima Health Members enrolled in the following programs may also be enrolled in ECM, if services are not duplicated:",
+    "note": "The list in this clause includes item o, 'Regional Center: Adult, child, and youth with an I/DD', so Members in Regional Center may also be enrolled in ECM, subject to non-duplication.",
+    "general": false
+   }
+  ],
+  "verdict": "covered",
+  "explanation": "GG.1354 section III.A.4 lists California Wraparound and Regional Center among the programs whose enrolled Members may also be enrolled in ECM, provided services are not duplicated. Both elements are stated directly.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 8934,
+  "output_tokens": 420,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3614
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.02243
+}

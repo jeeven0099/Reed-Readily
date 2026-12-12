@@ -1,0 +1,29 @@
+{
+ "parsed": {
+  "parts": [
+   {
+    "text": "The plan must examine documentation received from the hospice provider to determine the Member's qualification to receive hospice.",
+    "role": "demand",
+    "of": 0
+   },
+   {
+    "text": "If appropriate, the plan must request additional documentation to determine the Member's qualification for hospice.",
+    "role": "demand",
+    "of": 0
+   },
+   {
+    "text": "The plan must request additional documentation so that claim payments and service authorizations are proper and not based on fraudulent submissions.",
+    "role": "follows",
+    "of": 2
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 343,
+  "output_tokens": 161,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 977
+ },
+ "model": "haiku-5-5",
+ "cost_usd": 0.00012
+}

@@ -1,0 +1,41 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "Payment and/or hospice care services coverage may be denied if it is determined, based on documentation, that the hospice care services are not medically necessary.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause states that payment or coverage may be denied for hospice services found not medically necessary; clauses only list documents to submit or approval conditions.",
+    "general": false
+   },
+   {
+    "element": "Payment and/or hospice care services coverage may be denied if it is determined, based on documentation, that the Member is not terminally ill.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "Clauses require a certification of terminal illness for eligibility but do not state that payment or coverage may be denied if the Member is not terminally ill.",
+    "general": false
+   },
+   {
+    "element": "Liability for denied hospice care payment or services is placed on the hospice Provider.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "GG.1503:III.B makes the Hospice Provider responsible for services related to Terminal Illness, but it does not place liability on the provider for denied payment or services.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "GG.1503 sets out eligibility criteria, required documents and provider responsibility for terminal-illness services. It never says payment or coverage may be denied when documentation shows the services are not medically necessary or the Member is not terminally ill. It also does not place liability for such denials on the hospice Provider. The natural place to add this is GG.1503 section III, on validation of hospice care.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 4817,
+  "output_tokens": 511,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3180
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01506
+}

@@ -1,0 +1,33 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "Community referrals as primary identification mechanism",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause states that community referrals are the primary mechanism for identifying ECM Members; clauses only accept referrals and describe data-driven identification.",
+    "general": false
+   },
+   {
+    "element": "Majority of referrals sourced from the community (network providers incl. PCPs, other clinical Providers, ECM and Community Supports Providers, and other community-based referral sources)",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "Clauses list the referral sources CalOptima Health accepts, but none states that the majority of ECM referrals come from the provider network and community sources.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "The policies say CalOptima Health accepts ECM requests from network Providers, ECM Providers and community-based entities, and also identifies Members through its own data. None says community referrals are the primary identification mechanism or that most referrals come from the network and community. GG.1354 (ECM Eligibility and Outreach) would be the natural place to add this.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 5393,
+  "output_tokens": 371,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3546
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01485
+}

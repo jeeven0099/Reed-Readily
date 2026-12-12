@@ -1,0 +1,25 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "A Member in county-based Targeted Case Management (TCM) is not eligible to enroll in ECM.",
+    "status": "conflict",
+    "clause_id": "GG.1354:III.A.4",
+    "quote": "CalOptima Health Members enrolled in the following programs may also be enrolled in ECM, if services are not duplicated:",
+    "note": "The clause lists county-based TCM among programs whose Members may also be enrolled in ECM, and the sub-item only bars dual enrollment with exceptions that expired June 2025, so it does not state that TCM Members are ineligible for ECM and is weaker than the requirement.",
+    "general": false
+   }
+  ],
+  "verdict": "conflict",
+  "explanation": "GG.1354 III.A.4 lists county-based TCM among programs where a Member may also be enrolled in ECM if services are not duplicated. Its sub-item says Members should be enrolled in ECM and no longer in both TCM and ECM, with expired exceptions, but it never states that TCM enrollment makes a Member ineligible for ECM. The ineligibility list in GG.1354 III.A.2 does not include county-based TCM. GG.1354 III.A.4 should be revised to say that Members in county-based TCM are not eligible to enroll in ECM, and the same change should go into the III.A.2 list.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 4450,
+  "output_tokens": 440,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3546
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01365
+}

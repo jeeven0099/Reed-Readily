@@ -1,0 +1,57 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "The P&P addresses out-of-Network hospice elections by having the MCP consider each Member's individual case, and either immediately contract with the hospice Provider or refer the Member to an in-Network provider.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No shown clause addresses out-of-Network hospice election, individual case consideration, or contracting or referral options.",
+    "general": false
+   },
+   {
+    "element": "The P&P requires the MCP to allow a Member receiving hospice at MCP enrollment to request Continuity of Care, and to consider entering an agreement with the established hospice Provider when a change of hospice would be disruptive or not in the Member's best interest.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No shown clause mentions Continuity of Care for Members already receiving hospice at enrollment or agreements with the established hospice.",
+    "general": false
+   },
+   {
+    "element": "The P&P states that MCPs remain responsible for providing or paying all Medi-Cal covered services not related to the terminal illness, including those of the Member's Primary Care Physician, while hospice care is initiated or continued in a home or clinical setting.",
+    "status": "met",
+    "clause_id": "GG.1503:II.L",
+    "quote": "are responsible for the provision of all Medically Necessary Covered Services not related to a Member’s Terminal Illness, including covered services provided by a Member’s Primary Care Provider (PCP).",
+    "note": "Same obligation: responsibility for non-terminal-illness services including PCP services; the home or clinical setting is not mentioned but does not limit it.",
+    "general": false
+   },
+   {
+    "element": "The P&P states that Members who move their legal residence out of the service area must disenroll from the MCP.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No shown clause addresses disenrollment upon moving out of the service area.",
+    "general": false
+   },
+   {
+    "element": "The P&P requires hospice Providers to give transferring Members a signed transfer summary covering diagnosis, pain treatment and management, medications, treatments, dietary requirements, rehabilitation potential, known allergies, and treatment plan, and requires a change in designated hospice upon new MCP enrollment, limited to once per benefit period.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "Clauses on transfers between hospices only cover recertification timeframes; no transfer summary or once-per-benefit-period change in designated hospice is stated.",
+    "general": false
+   }
+  ],
+  "verdict": "partial",
+  "explanation": "The policy states that CalOptima Health and its Health Networks remain responsible for covered services unrelated to the terminal illness, including PCP services. It does not address out-of-Network hospice elections, Continuity of Care for Members already in hospice, disenrollment on moving out of the service area, or the transfer summary and designation change rules. These could be added to GG.1503 or a related enrollment/continuity of care policy.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 7666,
+  "output_tokens": 963,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3180
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.02528
+}

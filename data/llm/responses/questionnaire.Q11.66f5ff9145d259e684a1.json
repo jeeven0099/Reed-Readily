@@ -1,0 +1,41 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "Election of hospice care occurs when the Member or Authorized Representative voluntarily files an election statement with the hospice Provider.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "GG.1503:II.C.4 says the Member or Authorized Representative signs a statement choosing Hospice Care, and II.D covers filing a revocation statement with the Hospice Provider. Neither says that election occurs when the Member or Authorized Representative files an election statement with the Hospice Provider, so this is doubtful and is judged not met.",
+    "general": false
+   },
+   {
+    "element": "The hospice Provider is responsible for coordinating hospice services.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "GG.1503:III.B makes the Hospice Provider responsible for services related to the Terminal Illness, but no clause states that it is responsible for coordinating hospice services.",
+    "general": false
+   },
+   {
+    "element": "The hospice Provider must submit the DHCS Medi-Cal Hospice Program Election Notice to the Member's MCP within five calendar days of certification and election of hospice care.",
+    "status": "conflict",
+    "clause_id": "GG.1503:III.F.1",
+    "quote": "A Hospice Provider shall submit Notification of Hospice election immediately and no later than thirty (30) calendar days after start of services.",
+    "note": "The clause sets a 30-calendar-day deadline from start of services, which is weaker than five calendar days from certification and election, and it does not name the DHCS election notice.",
+    "general": false
+   }
+  ],
+  "verdict": "conflict",
+  "explanation": "GG.1503 sets a 30-calendar-day deadline for the Hospice Provider to submit notification of hospice election, which conflicts with the five-calendar-day deadline for the DHCS Medi-Cal Hospice Program Election Notice. It does not state that election occurs when the Member or Authorized Representative files an election statement with the Hospice Provider, and it does not make the Hospice Provider responsible for coordinating hospice services. GG.1503 is the natural place to correct the deadline and add these statements.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 6372,
+  "output_tokens": 695,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3546
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.02005
+}

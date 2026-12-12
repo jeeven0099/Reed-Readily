@@ -1,0 +1,41 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "The P&P states that, to avoid delays in hospice care while the MCP processes requests from out-of-Network hospice Providers, Members must be told how to access hospice care in a timely manner.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause addresses out-of-Network hospice Provider requests or how Members are told to access hospice care timely while they are processed; the 24-hour access clause concerns Notification of a hospice request generally.",
+    "general": false
+   },
+   {
+    "element": "The P&P describes how Members access hospice care timely after the MCP confirms qualifications or agreement with the out-of-Network hospice Provider.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause mentions confirming qualifications or agreement with an out-of-Network hospice Provider or the access process afterward.",
+    "general": false
+   },
+   {
+    "element": "The P&P describes how Members access hospice care timely when they transfer to an in-Network hospice Provider.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "The transfer clause covers only recertification timeframes between hospice providers, not how Members access care timely when transferring to an in-Network provider.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "The hospice policy GG.1503 says Medi-Cal Members may access hospice care within 24 hours of Notification and sets transfer recertification timeframes, but it never addresses out-of-Network hospice Providers or how Members get timely care after qualifications are confirmed or on transfer to an in-Network provider. The natural place to add this is GG.1503, in the Notification and Validation section.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 12672,
+  "output_tokens": 547,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3614
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.03118
+}

@@ -1,0 +1,33 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "The MCP conducts outreach to existing California programs supporting pregnant and postpartum individuals (home visiting programs, CPSP, BIH Program, PEI, Indian Health Program, AIMSS, county behavioral health programs, local WIC agencies, CBOs supporting individuals experiencing intimate partner violence).",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "Clauses only describe collaboration with CBOs and local perinatal programs and consulting programs about shared Members; none states outreach to these programs to recruit them as ECM Providers.",
+    "general": false
+   },
+   {
+    "element": "The outreach encourages these programs to serve as an ECM Provider for pregnant and postpartum individuals already receiving care through them.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause states that CalOptima Health encourages perinatal programs to become ECM Providers; GG.1354:III.E.9 only addresses cases where a program already is the ECM Provider or is not.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "GG.1354 covers collaboration with local perinatal programs and consulting them when a Member is enrolled but the program is not the ECM Provider. It does not say CalOptima Health conducts outreach to encourage these programs to become ECM Providers. The natural place to add this would be the ECM provider contracting or network development section of GG.1354, or the ECM provider policy.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 10410,
+  "output_tokens": 489,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3614
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.02607
+}

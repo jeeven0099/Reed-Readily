@@ -1,0 +1,33 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "The MCP assesses Members' pre-existing relationships with ECM Providers",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause says CalOptima Health assesses a Member's existing relationships with ECM Providers; the PCP-assignment clauses in DD.2006b concern primary care, not ECM.",
+    "general": false
+   },
+   {
+    "element": "The MCP prioritizes assigning Members to an ECM Provider already known and trusted by the Member, independent of the referral source",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "GG.1356:II.D only says Member choice is honored in assigning ECM Providers; it does not prioritize a known or trusted provider or address independence from the referral source.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "The ECM policies say CalOptima Health honors Member choice when assigning ECM Providers, but they do not say it assesses existing relationships with ECM Providers or prioritizes assignment to a known and trusted provider regardless of who made the referral. The PCP continuity language in DD.2006b applies to primary care, not ECM. The natural place to add this is GG.1356 (ECM Administration), next to the Member choice provision, or GG.1354 (Eligibility and Outreach).",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 4162,
+  "output_tokens": 436,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 2393
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01292
+}

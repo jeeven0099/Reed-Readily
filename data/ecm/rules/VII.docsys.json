@@ -1,0 +1,169 @@
+{
+ "part": "VII.docsys",
+ "rules": [
+  {
+   "id": "VII.docsys.1",
+   "part": "VII.docsys",
+   "origin": "extract_rules.py",
+   "actor": "ECM Provider",
+   "strength": "must",
+   "type": "pp_requirement",
+   "obligation": "ECM Providers must use a care management documentation system or process that supports the documentation and integration of physical, behavioral, social service and administrative data and information from other entities to support the management and maintenance of a Member care plan that can be shared with other Providers and organizations involved in each Member's care.",
+   "question": "Does the P&P state that ECM Providers must use a care management documentation system or process that supports documentation and integration of physical, behavioral, social service and administrative data and information from other entities to support management and maintenance of a Member care plan that can be shared with other Providers and organizations involved in the Member's care?",
+   "elements": [
+    "ECM Providers must use a care management documentation system or process.",
+    "The system or process must support documentation and integration of physical, behavioral, social service and administrative data and information from other entities.",
+    "The system or process must support management and maintenance of a Member care plan that can be shared with other Providers and organizations involved in each Member's care."
+   ],
+   "scope": "ECM Providers",
+   "dates": [],
+   "aliases": [
+    "care management documentation system",
+    "CMDS",
+    "Certified Electronic Health Record Technology",
+    "CEHRT",
+    "EHR",
+    "care plan documentation"
+   ],
+   "sources": [
+    "p97.s06"
+   ]
+  },
+  {
+   "id": "VII.docsys.2",
+   "part": "VII.docsys",
+   "origin": "extract_rules.py",
+   "actor": "MCP",
+   "strength": "may",
+   "type": "operational",
+   "obligation": "Care management documentation systems may include Certified Electronic Health Record Technology, or other documentation tools that can: document Member goals and goal attainment status; develop and assign care team tasks; define and support Member care coordination and care management needs; gather information from other sources to identify Member needs and support care team coordination and communication; and support notifications regarding Member health status and transitions in care (e.g., discharges from a hospital or long-term care facility, housing status).",
+   "question": "Does the P&P state that care management documentation systems may include Certified Electronic Health Record Technology or other documentation tools that can document Member goals and goal attainment status, develop and assign care team tasks, define and support Member care coordination and care management needs, gather information from other sources, and support notifications regarding Member health status and transitions in care?",
+   "elements": [
+    "Care management documentation systems may include Certified Electronic Health Record Technology or other documentation tools.",
+    "The tools can document Member goals and goal attainment status.",
+    "The tools can develop and assign care team tasks.",
+    "The tools can define and support Member care coordination and care management needs.",
+    "The tools can gather information from other sources to identify Member needs and support care team coordination and communication.",
+    "The tools can support notifications regarding Member health status and transitions in care (e.g., discharges from a hospital or long-term care facility, housing status)."
+   ],
+   "scope": "ECM Provider care management documentation systems",
+   "dates": [],
+   "aliases": [
+    "CEHRT",
+    "electronic health record",
+    "EHR",
+    "documentation tools"
+   ],
+   "sources": [
+    "p97.s07"
+   ]
+  },
+  {
+   "id": "VII.docsys.3",
+   "part": "VII.docsys",
+   "origin": "extract_rules.py",
+   "actor": "MCP",
+   "strength": "must_not",
+   "type": "pp_requirement",
+   "obligation": "MCPs may not require ECM Providers to utilize an MCP portal for documentation of ECM services.",
+   "question": "Does the P&P state that the MCP may not require ECM Providers to use an MCP portal for documentation of ECM services?",
+   "elements": [
+    "The MCP may not require ECM Providers to use an MCP portal for documentation of ECM services."
+   ],
+   "scope": "ECM Providers documenting ECM services",
+   "dates": [],
+   "aliases": [
+    "provider portal",
+    "MCP portal",
+    "portal requirement"
+   ],
+   "sources": [
+    "p97.s08",
+    "p97.s11"
+   ]
+  },
+  {
+   "id": "VII.docsys.4",
+   "part": "VII.docsys",
+   "origin": "extract_rules.py",
+   "actor": "MCP",
+   "strength": "must",
+   "type": "pp_requirement",
+   "obligation": "MCPs must be able to accept data on documentation of ECM services when it is submitted in a standardized, machine-readable format.",
+   "question": "Does the P&P state that the MCP must be able to accept data on documentation of ECM services submitted in a standardized, machine-readable format?",
+   "elements": [
+    "The MCP must be able to accept data on documentation of ECM services submitted in a standardized, machine-readable format."
+   ],
+   "scope": "ECM services documentation",
+   "dates": [],
+   "aliases": [
+    "machine-readable data",
+    "standardized data submission",
+    "data exchange"
+   ],
+   "sources": [
+    "p97.s08"
+   ]
+  },
+  {
+   "id": "VII.docsys.5",
+   "part": "VII.docsys",
+   "origin": "extract_rules.py",
+   "actor": "MCP",
+   "strength": "may",
+   "type": "pp_requirement",
+   "obligation": "MCPs may choose to offer access to their care management documentation system as an option for Providers.",
+   "question": "Does the P&P state that the MCP may choose to offer Providers access to the MCP's care management documentation system as an option?",
+   "elements": [
+    "The MCP may choose to offer Providers access to its care management documentation system as an option."
+   ],
+   "scope": "",
+   "dates": [],
+   "aliases": [
+    "MCP care management documentation system",
+    "optional access to MCP system"
+   ],
+   "sources": [
+    "p97.s09"
+   ]
+  },
+  {
+   "id": "VII.docsys.6",
+   "part": "VII.docsys",
+   "origin": "extract_rules.py",
+   "actor": "MCP",
+   "strength": "may",
+   "type": "pp_requirement",
+   "obligation": "MCPs may continue to use their portals to exchange Member information lists and authorization information, but should not otherwise require Providers to use the portal.",
+   "question": "Does the P&P state that the MCP may continue to use its portal to exchange Member information lists and authorization information, but should not otherwise require Providers to use the portal?",
+   "elements": [
+    "The MCP may continue to use its portal to exchange Member information lists and authorization information.",
+    "The MCP should not otherwise require Providers to use the portal."
+   ],
+   "scope": "MCP portals",
+   "dates": [],
+   "aliases": [
+    "MCP portal",
+    "provider portal",
+    "Member assignment lists",
+    "authorization"
+   ],
+   "sources": [
+    "p97.s11"
+   ]
+  }
+ ],
+ "rulings": [
+  {
+   "id": "p97.s05",
+   "ruling": "heading",
+   "reason": "Section heading."
+  },
+  {
+   "id": "p97.s10",
+   "ruling": "rationale",
+   "reason": "Explains DHCS's reasoning for limiting portal requirements; no obligation."
+  }
+ ],
+ "unresolved": []
+}

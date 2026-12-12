@@ -1,0 +1,42 @@
+{
+ "id": "ecm-2026-01",
+ "title": "DHCS ECM Policy Guide (January 2026)",
+ "program": "ECM",
+ "added": "2026-12-11 18:59",
+ "status": "ready",
+ "markers": [
+  {
+   "label": "Updated January 2026",
+   "parts": 22
+  }
+ ],
+ "pages": 145,
+ "sentences": 1775,
+ "selection": [
+  "IV.0",
+  "IV.1.A",
+  "IV.1.B",
+  "IV.1.C.oe",
+  "IV.1.C.svc",
+  "IV.1.C.cs",
+  "IV.1.C.pc",
+  "IV.3.C.pc",
+  "IV.4.B",
+  "IV.7.B",
+  "IV.8.B",
+  "IV.9.C.id",
+  "IV.9.C.pc",
+  "VI.fig2",
+  "VI.wic",
+  "VII.network",
+  "VII.docsys",
+  "VIII.referrals",
+  "VIII.auth",
+  "VIII.streamlined"
+ ],
+ "chosen": {
+  "mode": "markers",
+  "marker": "Updated January 2026",
+  "note": "first run: parts mapped by hand"
+ }
+}

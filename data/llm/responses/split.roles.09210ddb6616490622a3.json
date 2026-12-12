@@ -1,0 +1,19 @@
+{
+ "parsed": {
+  "parts": [
+   {
+    "text": "While Prior Authorization for hospice services is restricted based on the level of care, MCPs must review hospice documentation to avoid Fraud, Waste, and Abuse.",
+    "role": "demand",
+    "of": 0
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 410,
+  "output_tokens": 298,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 977
+ },
+ "model": "haiku-5-5",
+ "cost_usd": 0.0002
+}

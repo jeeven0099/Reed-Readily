@@ -1,0 +1,27 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "When ECM is not authorized, CalOptima Health informs the Member and the requesting individual or entity of the Member's right to appeal and the appeals process through the NOA process",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "ECM clauses only point to GG.1507 for notification; GG.1510:II.M is a general NOA clause that tells the Member of the appeal right and 60-day deadline but does not name ECM, does not require informing the requesting entity, and does not describe the appeals process, so I cannot treat it as met.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "GG.1354 says ECM authorization decisions are notified to the requesting Provider and Member per GG.1507, but the ECM clauses do not themselves state that the notice includes appeal rights and the appeals process. GG.1510:II.M covers appeal-right wording in NOAs generally for Members only, and does not address the requesting entity or the appeals process. The natural place to add this is GG.1354 (or GG.1507 for the notice content), with an explicit reference to the NOA process and appeal rights.",
+  "look_in": [
+   "GG.1507"
+  ]
+ },
+ "usage": {
+  "input_tokens": 3882,
+  "output_tokens": 388,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 2202
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01186
+}

@@ -1,0 +1,16 @@
+{
+ "parsed": {
+  "parts": [
+   "When ECM is not authorized, the MCP informs the Member and the requesting individual or entity of the Member's right to appeal.",
+   "The MCP explains the appeals process to the Member and the requesting individual or entity through the Notice of Action (NOA) process."
+  ]
+ },
+ "usage": {
+  "input_tokens": 101,
+  "output_tokens": 91,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 544
+ },
+ "model": "haiku-5-5",
+ "cost_usd": 6e-05
+}

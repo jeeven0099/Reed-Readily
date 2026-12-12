@@ -1,0 +1,25 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "ECM Lead Care Managers engage with the Member in the community or at Provider locations.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "GG.1354 requires ECM Providers to engage Members primarily in person, but no clause says the Lead Care Manager engages Members in the community or at Provider locations; the location is never named.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "GG.1354 requires ECM Provider outreach to be primarily in person, with telephone or written contact as a fallback. GG.1353 says the Lead Care Manager interacts directly with the Member. Neither policy says engagement takes place in the community or at Provider locations, nor ties that duty to the Lead Care Manager. GG.1353 or GG.1354 would be the natural place to add it.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 9203,
+  "output_tokens": 283,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3614
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.0216
+}

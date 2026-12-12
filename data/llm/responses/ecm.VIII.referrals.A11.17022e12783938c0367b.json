@@ -1,0 +1,25 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "Each MCP is expected to maintain and grow a strong process to receive and respond to referral requests, regardless of whether they originate from ECM Providers or from other entities.",
+    "status": "met",
+    "clause_id": "GG.1354:III.F",
+    "quote": "CalOptima Health shall review ECM referral requests to confirm Member eligibility for services against the POF criteria described in Sections III.C. of this Policy.",
+    "note": "GG.1354 accepts ECM requests from ECM Providers and other entities (II.E, II.F), accepts them by fax, email or electronic means, reviews them, and notifies the requester of the decision (III.F.3), which describes a receive-and-respond process.",
+    "general": false
+   }
+  ],
+  "verdict": "covered",
+  "explanation": "GG.1354 describes how CalOptima Health receives ECM referrals (fax, email, electronic, website form), from whom (ECM Providers, other Providers, community entities, Members and family), and how it reviews them and notifies the requester of the decision. The process applies regardless of the referral source.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 6145,
+  "output_tokens": 354,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3546
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01618
+}

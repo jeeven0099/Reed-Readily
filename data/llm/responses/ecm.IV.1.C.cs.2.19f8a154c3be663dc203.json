@@ -1,0 +1,25 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "When the MCP authorizes a Member for Transitional Rent, the MCP also authorizes the Member for ECM.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause links Transitional Rent authorization to ECM authorization; the clauses cover ECM authorization on eligibility, MCP transition and continuity of care, and Community Supports transitions, and never mention Transitional Rent.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "The shown policies say how ECM is authorized (POF eligibility, MCP transitions, continuity of care) but nowhere say that a Member authorized for Transitional Rent must also be authorized for ECM. Transitional Rent is not mentioned. The natural place to add this is GG.1354 (ECM Eligibility and Outreach), possibly with a cross-reference in GG.1355 (Community Supports).",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 5149,
+  "output_tokens": 312,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3546
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01377
+}

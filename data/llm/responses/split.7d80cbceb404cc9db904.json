@@ -1,0 +1,15 @@
+{
+ "parsed": {
+  "parts": [
+   "Members who qualify for and elect hospice care services remain enrolled in the managed care plan while receiving hospice services."
+  ]
+ },
+ "usage": {
+  "input_tokens": 50,
+  "output_tokens": 47,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 544
+ },
+ "model": "haiku-5-5",
+ "cost_usd": 3e-05
+}

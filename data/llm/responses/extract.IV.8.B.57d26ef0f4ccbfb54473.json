@@ -1,0 +1,45 @@
+{
+ "parsed": {
+  "rules": [],
+  "rulings": [
+   {
+    "id": "p47.s01",
+    "ruling": "heading",
+    "reason": "Section heading introducing examples of eligible Members."
+   },
+   {
+    "id": "p47.s02",
+    "ruling": "example",
+    "reason": "Example of an eligible Member (currently receiving foster care services, under age 21); illustrates the eligibility definition and states no separate obligation."
+   },
+   {
+    "id": "p47.s03",
+    "ruling": "example",
+    "reason": "Example of an eligible Member (received foster care services in the last 12 months, under age 21); illustrates the definition without adding an obligation."
+   },
+   {
+    "id": "p47.s04",
+    "ruling": "example",
+    "reason": "Example of an eligible Member in or eligible for California's Adoption Assistance Program; illustrates the definition and adds no separate obligation."
+   },
+   {
+    "id": "p47.s05",
+    "ruling": "example",
+    "reason": "Example of an eligible Member receiving or having received Family Maintenance services in the last 12 months; illustrates the definition without adding a requirement."
+   },
+   {
+    "id": "p47.s06",
+    "ruling": "example",
+    "reason": "Example of an eligible Member who is pregnant or postpartum and in foster care; illustrates the definition and adds no obligation."
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 473,
+  "output_tokens": 392,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 2458
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.00511
+}

@@ -1,0 +1,41 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "MCP coordinates with county behavioral health agencies and providers",
+    "status": "met",
+    "clause_id": "GG.1900:III.F.2",
+    "quote": "CalOptima Health’s Behavioral Health Integration (BHI) department shall ensure behavioral health care coordination with OCHCA OCMHP is addressed at the bimonthly interagency CalOptima Health/OCHCA Collaboration Meeting to ensure:",
+    "note": "OCHCA OCMHP is the Orange County behavioral health agency/mental health plan, and CalOptima Health must ensure behavioral health care coordination with it.",
+    "general": false
+   },
+   {
+    "element": "Coordination is to ensure continuity of care",
+    "status": "met",
+    "clause_id": "GG.1900:III.F.2",
+    "quote": "Transition of care is provided for Members transitioning to or from CalOptima Health or OCHCA OCMHP for mental health services.",
+    "note": "The coordination with the county behavioral health agency is to ensure transition of care, which corresponds to continuity of care, though not specifically tied to ECM.",
+    "general": false
+   },
+   {
+    "element": "Coordination is to ensure non-duplication of care management services with ECM",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause states that coordination with county behavioral health is to avoid duplication of care management services with ECM; GG.1353 only lists enrollment in a duplicative program as a case closure reason.",
+    "general": false
+   }
+  ],
+  "verdict": "partial",
+  "explanation": "The policies require CalOptima Health to coordinate behavioral health care with the county (OCHCA OCMHP) and to provide transition of care, which covers coordination and continuity. Nothing states that this coordination is meant to prevent duplication of care management services with ECM. GG.1900 (Behavioral Health Services) or GG.1356 would be the natural place to add this.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 18110,
+  "output_tokens": 619,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3614
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.04277
+}

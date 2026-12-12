@@ -1,0 +1,41 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "The P&P states that DHCS may conduct medical and site reviews, such as prepayment review, regarding a Member's hospice certification and election.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "GG.1608 covers DHCS site reviews of PCP sites (FSR/MRR), not medical or prepayment reviews of a Member's hospice certification and election.",
+    "general": false
+   },
+   {
+    "element": "The P&P states that MCPs may conduct medical and site reviews, such as prepayment review, regarding a Member's hospice certification and election.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause states that CalOptima Health may conduct medical or site reviews, such as prepayment review, of hospice certification and election; the site review clauses concern PCP sites.",
+    "general": false
+   },
+   {
+    "element": "The P&P states that DHCS and MCPs may request additional information, including supporting documentation, as part of claims processing and Utilization Management regarding a Member's hospice certification and election.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "The PAD prior authorization clauses concern drug authorization and extension timeframes, not requests for additional information on hospice certification and election in claims processing or UM.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "The shown clauses address PCP facility site reviews and physician-administered drug prior authorization. None states that DHCS or CalOptima Health may conduct medical or site reviews, such as prepayment review, or request supporting documentation regarding hospice certification and election. The natural place to add this would be a hospice or claims/UM policy.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 3665,
+  "output_tokens": 547,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3180
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01312
+}

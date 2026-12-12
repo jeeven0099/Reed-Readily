@@ -1,0 +1,57 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "Children receiving hospice care for a terminal illness with a life expectancy of six months or less may receive additional services under the EPSDT benefit than are available to adults.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "GG.1121 says EPSDT gives under-21 Members additional services when Medically Necessary, but no clause ties this to children receiving hospice care for a terminal illness with life expectancy of six months or less.",
+    "general": false
+   },
+   {
+    "element": "Children and families may receive palliative care services in addition to hospice care services.",
+    "status": "met",
+    "clause_id": "GG.1550:II.G",
+    "quote": "A Member under age of twenty-one (21) may be eligible for Palliative Care and Hospice Care services concurrently with Curative Care.",
+    "note": "Members under 21 may receive Palliative Care and Hospice Care concurrently; the clause does not mention families, but the policy covers the child's hospice-plus-palliative benefit.",
+    "general": false
+   },
+   {
+    "element": "Children are eligible for hospice care under the same criteria as adults, requiring a physician to certify a life expectancy of six months or less.",
+    "status": "met",
+    "clause_id": "GG.1503:II.C",
+    "quote": "A hospice physician (and attending physician, if any) certifies the Member’s illness is terminal (life expectancy is six (6) months or less if the disease is to run its normal course);",
+    "note": "Medi-Cal hospice eligibility criteria apply to all Members with no separate or different criteria for children, and clause II.C.5 treats children as meeting the same physician certification.",
+    "general": true
+   },
+   {
+    "element": "Children under 21 years of age may elect to receive concurrent curative treatment of the hospice-related diagnosis and concurrent palliative care.",
+    "status": "met",
+    "clause_id": "GG.1503:II.C",
+    "quote": "A Member younger than twenty-one (21) years of age, and certified by a physician as having a life expectancy of six (6) months or less, may elect to concurrently receive hospice services and palliative care in addition to curative treatment of the hospice-related diagnosis",
+    "note": "States the same concurrent curative treatment and palliative care election for under-21 Members.",
+    "general": false
+   },
+   {
+    "element": "The P&P may refer to the Medi-Cal Provider Manual on Hospice Care for policy guidance.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause refers to the Medi-Cal Provider Manual on Hospice Care; this is optional in the requirement.",
+    "general": false
+   }
+  ],
+  "verdict": "partial",
+  "explanation": "GG.1503 and GG.1550 cover palliative care alongside hospice, equal eligibility criteria and concurrent curative treatment for Members under 21. Missing is a statement that children in hospice with a terminal illness may receive additional services under EPSDT beyond those available to adults, and there is no reference to the Medi-Cal Provider Manual (optional). The natural place to add the EPSDT statement is GG.1503 (Hospice Coverage) or GG.1121 (EPSDT).",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 6478,
+  "output_tokens": 1008,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3180
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.02335
+}

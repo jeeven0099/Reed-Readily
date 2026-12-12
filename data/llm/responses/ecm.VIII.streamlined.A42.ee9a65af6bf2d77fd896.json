@@ -1,0 +1,25 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "MCPs must allow network ECM Providers under streamlined authorization to start billing for ECM services from the date the Member first receives ECM services.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause mentions streamlined authorization or lets ECM Providers bill from the date the Member first receives ECM; FF.4002 only sets monthly claim submission for services rendered in the previous month.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "The policies describe ECM authorization through a centralized system and monthly claim submission for the ECM supplemental payment. None says that network ECM Providers under streamlined authorization may bill from the date the Member first receives ECM services. The natural place to add it is FF.4002 (ECM Supplemental Payment) or GG.1356 (ECM Administration).",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 17187,
+  "output_tokens": 289,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3614
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.03763
+}

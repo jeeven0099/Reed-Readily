@@ -1,0 +1,65 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "Maternity Providers (e.g., OB/GYNs, Family Medicine Physicians, Midwives, CPSP Providers)",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause says CalOptima Health is strongly encouraged to contract with maternity providers for the Birth Equity POF; GG.1600 only requires monitoring a general network including OB/GYNs, and GG.1356 II.B names no maternity providers.",
+    "general": false
+   },
+   {
+    "element": "Organizations with Care Teams that include Doulas, CHWs, and Promotoras",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "Doulas appear only in the general network adequacy list; nothing addresses encouraging contracting with organizations with doula, CHW or promotora care teams for ECM.",
+    "general": false
+   },
+   {
+    "element": "Home Visiting Providers",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "Home visiting programs are mentioned only for outreach coordination and TCM overlap, not as priority provider types to contract with.",
+    "general": false
+   },
+   {
+    "element": "Dyadic Services Providers",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "Dyadic services providers are not mentioned in any clause.",
+    "general": false
+   },
+   {
+    "element": "Organizations that Provide Perinatal Behavioral Health Services with Care Teams that include Psychiatrists, Psychologists, and Licensed Marriage and Family Therapists",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause addresses perinatal behavioral health organizations as priority ECM provider types.",
+    "general": false
+   },
+   {
+    "element": "Local WIC Agencies",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "WIC agencies are not mentioned in any clause.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "The ECM policies say CalOptima Health will build a provider network by POF and identify Birth Equity members. None of them says the plan is strongly encouraged to contract with the priority provider types for the Birth Equity POF. GG.1356, ECM Administration, is the natural place to add this.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 14277,
+  "output_tokens": 722,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3614
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.03614
+}

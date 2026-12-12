@@ -1,0 +1,36 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "When ECM is not authorized, CalOptima Health notifies the Member and the requesting individual or entity of the decision",
+    "status": "met",
+    "clause_id": "GG.1354:F.3",
+    "quote": "CalOptima Health shall notify the requesting Practitioner or Provider and/or Member or Member’s Authorized Representative, as appropriate, regarding any decision to deny, approve, modify, or delay an authorization request",
+    "note": "Notice of denial goes to the requesting Provider and/or Member, but it says 'and/or' and 'as appropriate', and the clause only names Practitioners/Providers, not other requesting entities like CBOs.",
+    "general": false
+   },
+   {
+    "element": "The notice informs them of the Member's right to appeal and the appeals process through the NOA process (per Exhibit A, Att. 13, Prov. 8, Att. 14, APL 21-011)",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "GG.1510:II.M says NOAs inform Members of the right to appeal within 60 days, but it is not tied to ECM and does not state that the appeals process is explained or that the requesting entity is informed; ECM clauses only point to GG.1507 for notification content, which is not shown.",
+    "general": false
+   }
+  ],
+  "verdict": "partial",
+  "explanation": "GG.1354 requires notifying the requesting Provider and/or Member of ECM denials, but it defers the content of the notice to GG.1507 and does not itself say the notice explains the right to appeal and the appeals process. GG.1510 says NOAs tell Members of the appeal right, but that is a general clause and does not address the requesting individual or entity. The natural place to add it is GG.1354 (II.I or III.F.3), or confirm that GG.1507 contains this content.",
+  "look_in": [
+   "GG.1507",
+   "GG.1510"
+  ]
+ },
+ "usage": {
+  "input_tokens": 3882,
+  "output_tokens": 604,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 2393
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01404
+}

@@ -1,0 +1,33 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "A Member who is a resident of a skilled nursing facility (SNF) or intermediate care facility (ICF) may elect hospice care.",
+    "status": "met",
+    "clause_id": "GG.1503:III.F~w4",
+    "quote": "For all CalOptima Health Members in an LTC facility electing Hospice Care services, the Hospice Provider shall submit a completed Hospice Notification/Validation Form (HNVF)",
+    "note": "Clause contemplates Members in an LTC facility electing Hospice Care; LTC facility is broader than SNF/ICF and does not name them, so it is a general clause.",
+    "general": true
+   },
+   {
+    "element": "The MCP will provide payment to the hospice for hospice care services at the appropriate level of care for such a Member.",
+    "status": "met",
+    "clause_id": "GG.1503:III.C",
+    "quote": "For a Member residing in an LTC facility, reimbursement will follow the Level of Care table below:",
+    "note": "Reimbursement for LTC residents is by level of care (routine, continuous, respite, general inpatient) with the standard hospice per diem; clause says LTC generally, not SNF/ICF by name.",
+    "general": true
+   }
+  ],
+  "verdict": "covered",
+  "explanation": "The policy recognizes that Members in LTC facilities elect hospice care and sets level-of-care based reimbursement to the hospice at the standard per diem. The clauses use the broader term LTC facility rather than naming SNF or ICF, but that group clearly includes them.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 5679,
+  "output_tokens": 493,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3180
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01661
+}

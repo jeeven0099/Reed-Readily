@@ -1,0 +1,25 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "For the Adults & Children Transitioning from Incarceration POF, existing DHCS guidance governs authorizations and warm handoffs to support Members receiving pre-release services in the JI POF (Section 13.3.d of the Policy and Operations Guide for Planning and Implementing the CalAIM Justice-Involved Initiative).",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "GG.1354:III.B.6 follows the JI Policy and Operational Guide only for identifying Members, and III.E.5 describes warm hand-off outreach; neither says authorizations and warm handoffs for pre-release services follow Section 13.3.d or that existing DHCS guidance governs them.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "The policy follows the CalAIM Justice-Involved guide only to identify Members transitioning from incarceration. It describes outreach and a warm hand-off with the pre-release care manager, but does not say that authorizations and warm handoffs for pre-release services follow Section 13.3.d or other existing DHCS guidance. GG.1354 (ECM Eligibility and Outreach) is the natural place to add this.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 11645,
+  "output_tokens": 409,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3614
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.02774
+}

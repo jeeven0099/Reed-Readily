@@ -1,0 +1,41 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "Consulting/special physician services under Revenue Code 0657 may be billed only for physician services to manage symptoms that the attending physician cannot remedy.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "GG.1503:II.K covers Special Physician Services for pain and symptom management but never mentions Revenue Code 0657, billing restrictions, or symptoms the attending physician cannot remedy; it only sets conditions for a medical determination.",
+    "general": false
+   },
+   {
+    "element": "Such consulting/special physician services may be billed only when the attending physician cannot remedy the symptoms due to immediate need.",
+    "status": "conflict",
+    "clause_id": "GG.1503:II.K",
+    "quote": "Immediate need; and",
+    "note": "The clause requires immediate need AND lack of special skills (conjunctive), while the requirement says either circumstance is enough (one of the two), so it is stricter and not the same; as a narrower condition it is arguably stricter, but it also does not address billing.",
+    "general": false
+   },
+   {
+    "element": "Such consulting/special physician services may be billed only when the attending physician cannot remedy the symptoms because the attending physician does not have the required special skills.",
+    "status": "conflict",
+    "clause_id": "GG.1503:II.K",
+    "quote": "The Hospice attending physician does not have the required special skills.",
+    "note": "The clause joins this with immediate need using 'and', so both are required, whereas the requirement treats the two circumstances as alternatives; the clause also does not mention billing.",
+    "general": false
+   }
+  ],
+  "verdict": "conflict",
+  "explanation": "GG.1503 section II.K addresses Special Physician Services for hospice, but it lists immediate need and lack of special skills as cumulative conditions ('and'), whereas DHCS lists them as alternatives ('or'). Because this narrows when the services qualify, it is flagged as a conflict. Nothing states the Revenue Code 0657 billing limit itself. GG.1503 is the natural place to correct the wording and add the billing rule.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 5357,
+  "output_tokens": 666,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3180
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01769
+}

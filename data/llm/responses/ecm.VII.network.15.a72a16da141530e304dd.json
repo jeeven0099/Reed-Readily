@@ -1,0 +1,25 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "CCS paneled providers, including specialty care centers, and pediatric acute care hospitals",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause says CalOptima Health is strongly encouraged to contract with CCS paneled providers, specialty care centers or pediatric acute care hospitals as ECM providers; GG.1354:III.E.7 only notes ECM may be delivered at a Specialty Care Center when the CCS provider is also the ECM provider, and GG.1356:III.A.6 only requires adequate ECM network capacity.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "The ECM policies cover network capacity and say ECM may be delivered at a Specialty Care Center when the CCS provider is also the ECM provider. They do not say CalOptima Health is strongly encouraged to contract with CCS paneled providers, specialty care centers or pediatric acute care hospitals as priority ECM provider types for CCS children and youth. The natural place to add this is GG.1356, in the ECM provider network development section.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 18387,
+  "output_tokens": 369,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3614
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.04083
+}

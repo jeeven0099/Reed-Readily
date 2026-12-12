@@ -1,0 +1,519 @@
+{
+ "part": "VII.network",
+ "rules": [
+  {
+   "id": "VII.network.1",
+   "part": "VII.network",
+   "origin": "extract_rules.py",
+   "actor": "MCP",
+   "strength": "must_not",
+   "type": "pp_requirement",
+   "obligation": "MCPs may provide ECM in-house only in exceptional scenarios, and every such scenario must be approved by DHCS in advance (see the 'MCP Serving as ECM Provider' section).",
+   "question": "Does the P&P state that all exceptional scenarios in which the MCP will provide ECM in-house must be approved by DHCS in advance?",
+   "elements": [
+    "Any exceptional scenario in which the MCP provides ECM in-house must be approved by DHCS in advance."
+   ],
+   "scope": "MCP providing ECM in-house",
+   "dates": [],
+   "aliases": [
+    "MCP serving as ECM Provider",
+    "in-house ECM",
+    "Enhanced Care Management"
+   ],
+   "sources": [
+    "p89.s04"
+   ]
+  },
+  {
+   "id": "VII.network.2",
+   "part": "VII.network",
+   "origin": "extract_rules.py",
+   "actor": "MCP",
+   "strength": "expected",
+   "type": "pp_requirement",
+   "obligation": "ECM is designed to be delivered by community-based ECM Providers that enter into contracts with MCPs.",
+   "question": "Does the P&P state that ECM is delivered by community-based ECM Providers that contract with the MCP?",
+   "elements": [
+    "ECM is delivered by community-based ECM Providers that enter into contracts with the MCP."
+   ],
+   "scope": "",
+   "dates": [],
+   "aliases": [
+    "Enhanced Care Management",
+    "ECM provider contracting",
+    "community-based providers"
+   ],
+   "sources": [
+    "p89.s03"
+   ]
+  },
+  {
+   "id": "VII.network.3",
+   "part": "VII.network",
+   "origin": "extract_rules.py",
+   "actor": "MCP",
+   "strength": "may",
+   "type": "pp_requirement",
+   "obligation": "ECM Providers may include, but are not limited to, the listed entity types, plus other qualified Providers or entities not listed, as approved by DHCS.",
+   "question": "Does the P&P identify the types of entities that may serve as ECM Providers, including other qualified entities approved by DHCS?",
+   "elements": [
+    "Counties",
+    "County behavioral health Providers",
+    "PCPs or Specialist or Physician groups",
+    "FQHCs",
+    "Community Health Centers (CHCs)",
+    "CBOs",
+    "Hospitals or hospital-based Physician groups or clinics (including public hospitals and district and/or municipal public hospitals)",
+    "Rural Health Clinics (RHCs)",
+    "Indian Health Service Programs",
+    "Intimate partner violence and domestic violence shelters and organizations (including those serving pregnant and postpartum individuals and families)",
+    "Behavioral health entities",
+    "Community mental health centers",
+    "SUD treatment Providers",
+    "CBAS Providers",
+    "SNFs",
+    "Organizations serving individuals experiencing homelessness",
+    "Organizations serving justice-involved individuals",
+    "Organizations serving pregnant and postpartum individuals (including organizations and entities with perinatal expertise in home visiting, intimate partner violence, behavioral health, nutrition services (including local WIC agencies), and housing)",
+    "CCS Providers",
+    "Regional Centers",
+    "County First 5s",
+    "School-Based Health Centers",
+    "Other qualified Providers or entities not listed, as approved by DHCS"
+   ],
+   "scope": "ECM Provider network",
+   "dates": [],
+   "aliases": [
+    "ECM Provider types",
+    "eligible ECM providers",
+    "Federally Qualified Health Centers",
+    "Skilled Nursing Facilities",
+    "Community-Based Adult Services"
+   ],
+   "sources": [
+    "p89.s06",
+    "p89.s07",
+    "p89.s08",
+    "p89.s09",
+    "p89.s10",
+    "p89.s11",
+    "p89.s12",
+    "p89.s13",
+    "p89.s14",
+    "p89.s15",
+    "p89.s17",
+    "p89.s18",
+    "p89.s19",
+    "p89.s20",
+    "p90.s01",
+    "p90.s02",
+    "p90.s03",
+    "p90.s04",
+    "p90.s05",
+    "p90.s06",
+    "p90.s07",
+    "p90.s08",
+    "p90.s09"
+   ]
+  },
+  {
+   "id": "VII.network.4",
+   "part": "VII.network",
+   "origin": "extract_rules.py",
+   "actor": "MCP",
+   "strength": "must",
+   "type": "pp_requirement",
+   "obligation": "To ensure the needs of all ECM Populations of Focus are met, MCPs must contract with ECM Providers specializing in each of the specific Populations of Focus, who have an existing footprint in the communities they serve.",
+   "question": "Does the P&P state that the MCP must contract with ECM Providers specializing in each ECM Population of Focus who have an existing footprint in the communities they serve?",
+   "elements": [
+    "The MCP contracts with ECM Providers specializing in each of the specific ECM Populations of Focus.",
+    "The contracted ECM Providers have an existing footprint in the communities they serve."
+   ],
+   "scope": "ECM Populations of Focus",
+   "dates": [],
+   "aliases": [
+    "POF",
+    "Populations of Focus",
+    "ECM Provider network adequacy"
+   ],
+   "sources": [
+    "p90.s10"
+   ]
+  },
+  {
+   "id": "VII.network.5",
+   "part": "VII.network",
+   "origin": "extract_rules.py",
+   "actor": "MCP",
+   "strength": "should",
+   "type": "pp_requirement",
+   "obligation": "MCPs are discouraged from relying on a single type of provider.",
+   "question": "Does the P&P discourage the MCP from relying on a single type of provider for its ECM network?",
+   "elements": [
+    "The MCP avoids relying on a single type of provider in its ECM Provider network."
+   ],
+   "scope": "ECM Provider network",
+   "dates": [],
+   "aliases": [
+    "provider diversity",
+    "diverse provider types"
+   ],
+   "sources": [
+    "p90.s11"
+   ]
+  },
+  {
+   "id": "VII.network.6",
+   "part": "VII.network",
+   "origin": "extract_rules.py",
+   "actor": "MCP",
+   "strength": "expected",
+   "type": "pp_requirement",
+   "obligation": "DHCS expects MCPs to work in close collaboration with, and prioritize contracting with, counties, including county behavioral health systems and counties in their role as payers and providers of services to children.",
+   "question": "Does the P&P state that the MCP will work in close collaboration with, and prioritize contracting with, counties, including county behavioral health systems and counties in their role as payers and providers of services to children?",
+   "elements": [
+    "The MCP works in close collaboration with counties, including county behavioral health systems and counties in their role as payers and providers of services to children.",
+    "The MCP prioritizes contracting with counties, including county behavioral health systems and counties in their role as payers and providers of services to children."
+   ],
+   "scope": "Counties and county behavioral health systems",
+   "dates": [],
+   "aliases": [
+    "county behavioral health",
+    "county partnership"
+   ],
+   "sources": [
+    "p90.s12"
+   ]
+  },
+  {
+   "id": "VII.network.7",
+   "part": "VII.network",
+   "origin": "extract_rules.py",
+   "actor": "MCP",
+   "strength": "exempt",
+   "type": "pp_requirement",
+   "obligation": "ECM Providers do not have to have prior experience serving Medi-Cal MCP Members specifically.",
+   "question": "Does the P&P state that ECM Providers are not required to have prior experience serving Medi-Cal MCP Members specifically?",
+   "elements": [
+    "The MCP does not require ECM Providers to have prior experience serving Medi-Cal MCP Members specifically."
+   ],
+   "scope": "ECM Provider contracting; limits any experience criteria",
+   "dates": [],
+   "aliases": [
+    "prior Medi-Cal experience",
+    "provider experience requirement"
+   ],
+   "sources": [
+    "p90.s13"
+   ]
+  },
+  {
+   "id": "VII.network.8",
+   "part": "VII.network",
+   "origin": "extract_rules.py",
+   "actor": "MCP",
+   "strength": "should",
+   "type": "pp_requirement",
+   "obligation": "MCPs should determine what they deem 'sufficient experience' and should think creatively about how to engage Providers with POF-specific expertise.",
+   "question": "Does the P&P state that the MCP determines what it deems 'sufficient experience' and thinks creatively about engaging Providers with POF-specific expertise?",
+   "elements": [
+    "The MCP determines what it deems 'sufficient experience' for ECM Providers.",
+    "The MCP thinks creatively about how to engage Providers with POF-specific expertise."
+   ],
+   "scope": "ECM Provider selection",
+   "dates": [],
+   "aliases": [
+    "sufficient experience",
+    "provider qualifications",
+    "Population of Focus expertise"
+   ],
+   "sources": [
+    "p90.s14"
+   ]
+  },
+  {
+   "id": "VII.network.9",
+   "part": "VII.network",
+   "origin": "extract_rules.py",
+   "actor": "MCP",
+   "strength": "should",
+   "type": "pp_requirement",
+   "obligation": "DHCS strongly encourages MCPs to contract with priority provider types for Adults with Serious Mental Health and/or SUD Needs: County Departments of Behavioral Health; Community-Based Behavioral Health and MAT providers who also provide SMHS and/or DMC/DMC-ODS services; Perinatal Providers with an Expertise in Behavioral Health (e.g., Psychiatrists, Psychologists, Licensed Marriage and Family Therapists).",
+   "question": "Does the P&P state that the MCP is strongly encouraged to contract with priority provider types for the Adult Population of Focus with Serious Mental Health and/or SUD Needs?",
+   "elements": [
+    "County Departments of Behavioral Health",
+    "Community-Based Behavioral Health and Medication-Assisted Treatment (MAT) providers who also provide SMHS and/or DMC/DMC-ODS services",
+    "Perinatal Providers with an Expertise in Behavioral Health (e.g., Psychiatrists, Psychologists, Licensed Marriage and Family Therapists)"
+   ],
+   "scope": "Adults with Serious Mental Health and/or SUD Needs",
+   "dates": [],
+   "aliases": [
+    "priority provider types",
+    "SMI/SUD adults"
+   ],
+   "sources": [
+    "p90.s16",
+    "p91.t1.r01"
+   ]
+  },
+  {
+   "id": "VII.network.10",
+   "part": "VII.network",
+   "origin": "extract_rules.py",
+   "actor": "MCP",
+   "strength": "should",
+   "type": "pp_requirement",
+   "obligation": "DHCS strongly encourages MCPs to contract with priority provider types for Individuals and Families Experiencing Homelessness: Street Medicine providers; Homeless Navigation Centers; Transitional Housing for Homeless Youth; Homeless Shelters and Domestic Violence Shelters for Pregnant and Postpartum Individuals and Families.",
+   "question": "Does the P&P state that the MCP is strongly encouraged to contract with priority provider types for the Adult Population of Focus of Individuals and Families Experiencing Homelessness?",
+   "elements": [
+    "Street Medicine providers",
+    "Homeless Navigation Centers",
+    "Transitional Housing for Homeless Youth",
+    "Homeless Shelters and Domestic Violence Shelters for Pregnant and Postpartum Individuals and Families"
+   ],
+   "scope": "Individuals and Families Experiencing Homelessness (adult Populations of Focus)",
+   "dates": [],
+   "aliases": [
+    "priority provider types",
+    "homeless population"
+   ],
+   "sources": [
+    "p90.s16",
+    "p91.t1.r02"
+   ]
+  },
+  {
+   "id": "VII.network.11",
+   "part": "VII.network",
+   "origin": "extract_rules.py",
+   "actor": "MCP",
+   "strength": "should",
+   "type": "pp_requirement",
+   "obligation": "DHCS strongly encourages MCPs to contract with priority provider types for the Adult Birth Equity Population: Maternity Providers (e.g., OB/GYNs, Family Medicine Physicians, Midwives, CPSP Providers); Organizations with Care Teams that include Doulas, CHWs, and Promotoras; Home Visiting Providers; Dyadic Services Providers; Organizations that Provide Perinatal Behavioral Health Services with Care Teams that include Psychiatrists, Psychologists, and Licensed Marriage and Family Therapists; Local WIC Agencies.",
+   "question": "Does the P&P state that the MCP is strongly encouraged to contract with priority provider types for the Adult Birth Equity Population?",
+   "elements": [
+    "Maternity Providers (e.g., OB/GYNs, Family Medicine Physicians, Midwives, CPSP Providers)",
+    "Organizations with Care Teams that include Doulas, CHWs, and Promotoras",
+    "Home Visiting Providers",
+    "Dyadic Services Providers",
+    "Organizations that Provide Perinatal Behavioral Health Services with Care Teams that include Psychiatrists, Psychologists, and Licensed Marriage and Family Therapists",
+    "Local WIC Agencies"
+   ],
+   "scope": "Adult Birth Equity Population",
+   "dates": [],
+   "aliases": [
+    "priority provider types",
+    "birth equity",
+    "perinatal providers"
+   ],
+   "sources": [
+    "p90.s16",
+    "p91.t1.r03"
+   ]
+  },
+  {
+   "id": "VII.network.12",
+   "part": "VII.network",
+   "origin": "extract_rules.py",
+   "actor": "MCP",
+   "strength": "should",
+   "type": "pp_requirement",
+   "obligation": "DHCS strongly encourages MCPs to contract with priority provider types for Adult Nursing Facility Residents Transitioning to the Community: California Community Transitions Lead Organizations; Affordable Housing Communities; Memory Care, Assisted Living, and Independent Living Organizations; Alzheimer's Association.",
+   "question": "Does the P&P state that the MCP is strongly encouraged to contract with priority provider types for the Adult Population of Focus of Nursing Facility Residents Transitioning to the Community?",
+   "elements": [
+    "California Community Transitions Lead Organizations",
+    "Affordable Housing Communities",
+    "Memory Care, Assisted Living, and Independent Living Organizations",
+    "Alzheimer's Association"
+   ],
+   "scope": "Adult Nursing Facility Residents Transitioning to the Community",
+   "dates": [],
+   "aliases": [
+    "priority provider types",
+    "nursing facility transition",
+    "CCT Lead Organizations"
+   ],
+   "sources": [
+    "p90.s16",
+    "p91.t1.r04",
+    "p91.t1.r05"
+   ]
+  },
+  {
+   "id": "VII.network.13",
+   "part": "VII.network",
+   "origin": "extract_rules.py",
+   "actor": "MCP",
+   "strength": "should",
+   "type": "pp_requirement",
+   "obligation": "DHCS strongly encourages MCPs to contract with priority provider types for Adults Living in the Community and At Risk for LTC Institutionalization: CBAS Centers; Area Agencies on Aging; Home Health Agencies; Centers for Independent Living; Alzheimer's Association; Memory Care, Assisted Living, and Independent Living Organizations.",
+   "question": "Does the P&P state that the MCP is strongly encouraged to contract with priority provider types for Adults Living in the Community and At Risk for LTC Institutionalization?",
+   "elements": [
+    "CBAS Centers",
+    "Area Agencies on Aging",
+    "Home Health Agencies",
+    "Centers for Independent Living",
+    "Alzheimer's Association",
+    "Memory Care, Assisted Living, and Independent Living Organizations"
+   ],
+   "scope": "Adults Living in the Community and At Risk for LTC Institutionalization",
+   "dates": [],
+   "aliases": [
+    "priority provider types",
+    "long-term care institutionalization risk"
+   ],
+   "sources": [
+    "p90.s16",
+    "p91.t1.r06"
+   ]
+  },
+  {
+   "id": "VII.network.14",
+   "part": "VII.network",
+   "origin": "extract_rules.py",
+   "actor": "MCP",
+   "strength": "should",
+   "type": "pp_requirement",
+   "obligation": "DHCS strongly encourages MCPs to contract with priority provider types for Children with Serious Mental Health and/or SUD Needs (includes children with high ACEs scores): School-based clinics/BH providers; Public Health & Social Service Programs; CBOs serving children and families with social needs; County behavioral health services.",
+   "question": "Does the P&P state that the MCP is strongly encouraged to contract with priority provider types for the Children/Youth Population of Focus with Serious Mental Health and/or SUD Needs?",
+   "elements": [
+    "School-based clinics/BH providers",
+    "Public Health & Social Service Programs",
+    "CBOs serving children and families with social needs",
+    "County behavioral health services"
+   ],
+   "scope": "Children with Serious Mental Health and/or SUD Needs (includes children with high ACEs scores)",
+   "dates": [],
+   "aliases": [
+    "priority provider types",
+    "children behavioral health"
+   ],
+   "sources": [
+    "p90.s16",
+    "p92.t1.r01"
+   ]
+  },
+  {
+   "id": "VII.network.15",
+   "part": "VII.network",
+   "origin": "extract_rules.py",
+   "actor": "MCP",
+   "strength": "should",
+   "type": "pp_requirement",
+   "obligation": "DHCS strongly encourages MCPs to contract with priority provider types for Children and Youth Enrolled in California Children's Services (CCS): CCS paneled providers, including specialty care centers, and pediatric acute care hospitals.",
+   "question": "Does the P&P state that the MCP is strongly encouraged to contract with priority provider types for Children and Youth Enrolled in CCS?",
+   "elements": [
+    "CCS paneled providers, including specialty care centers, and pediatric acute care hospitals"
+   ],
+   "scope": "Children and Youth Enrolled in California Children's Services (CCS)",
+   "dates": [],
+   "aliases": [
+    "priority provider types",
+    "CCS paneled providers"
+   ],
+   "sources": [
+    "p90.s16",
+    "p92.t1.r02"
+   ]
+  },
+  {
+   "id": "VII.network.16",
+   "part": "VII.network",
+   "origin": "extract_rules.py",
+   "actor": "MCP",
+   "strength": "should",
+   "type": "pp_requirement",
+   "obligation": "DHCS strongly encourages MCPs to contract with priority provider types for Children and Youth At Risk for Avoidable Hospitalization or ED Use: School-based clinics; Medical providers depending on underlying reasons for ED utilization.",
+   "question": "Does the P&P state that the MCP is strongly encouraged to contract with priority provider types for Children and Youth At Risk for Avoidable Hospitalization or ED Use?",
+   "elements": [
+    "School-based clinics",
+    "Medical providers depending on underlying reasons for ED utilization"
+   ],
+   "scope": "Children and Youth At Risk for Avoidable Hospitalization or ED Use",
+   "dates": [],
+   "aliases": [
+    "priority provider types",
+    "emergency department use"
+   ],
+   "sources": [
+    "p90.s16",
+    "p92.t1.r03"
+   ]
+  },
+  {
+   "id": "VII.network.17",
+   "part": "VII.network",
+   "origin": "extract_rules.py",
+   "actor": "MCP",
+   "strength": "should",
+   "type": "pp_requirement",
+   "obligation": "DHCS strongly encourages MCPs to contract with priority provider types for Children and Youth Involved in Child Welfare: CBOs, Public Health & Social Service Programs: First 5, Help Me Grow, WIC, Black Infant Health Program, etc.",
+   "question": "Does the P&P state that the MCP is strongly encouraged to contract with priority provider types for Children and Youth Involved in Child Welfare?",
+   "elements": [
+    "CBOs, Public Health & Social Service Programs: First 5, Help Me Grow, WIC, Black Infant Health Program, etc."
+   ],
+   "scope": "Children and Youth Involved in Child Welfare",
+   "dates": [],
+   "aliases": [
+    "priority provider types",
+    "child welfare involved youth"
+   ],
+   "sources": [
+    "p90.s16",
+    "p92.t1.r04"
+   ]
+  },
+  {
+   "id": "VII.network.18",
+   "part": "VII.network",
+   "origin": "extract_rules.py",
+   "actor": "MCP",
+   "strength": "should",
+   "type": "pp_requirement",
+   "obligation": "DHCS strongly encourages MCPs to contract with priority provider types for the Children and Youth Birth Equity Population: Maternity Providers (e.g., OB/GYNs, Family Medicine Physicians, Midwives, CPSP Providers); Organizations with Care Teams that include Doulas, CHWs, and Promotoras; Home Visiting Providers; Dyadic Services Providers; Organizations that Provide Behavioral Health Services with Care Teams that include Psychiatrists, Psychologists, and Licensed Marriage and Family Therapists; Local WIC Agencies.",
+   "question": "Does the P&P state that the MCP is strongly encouraged to contract with priority provider types for the Children and Youth Birth Equity Population?",
+   "elements": [
+    "Maternity Providers (e.g., OB/GYNs, Family Medicine Physicians, Midwives, CPSP Providers)",
+    "Organizations with Care Teams that include Doulas, CHWs, and Promotoras",
+    "Home Visiting Providers",
+    "Dyadic Services Providers",
+    "Organizations that Provide Behavioral Health Services with Care Teams that include Psychiatrists, Psychologists, and Licensed Marriage and Family Therapists",
+    "Local WIC Agencies"
+   ],
+   "scope": "Children and Youth Birth Equity Population",
+   "dates": [],
+   "aliases": [
+    "priority provider types",
+    "birth equity",
+    "perinatal providers"
+   ],
+   "sources": [
+    "p90.s16",
+    "p92.t1.r05"
+   ]
+  }
+ ],
+ "rulings": [
+  {
+   "id": "p89.s02",
+   "ruling": "heading",
+   "reason": "Section heading."
+  },
+  {
+   "id": "p89.s05",
+   "ruling": "lead_in",
+   "reason": "Introduces the list of entity types whose items are cited in the rule."
+  },
+  {
+   "id": "p90.s15",
+   "ruling": "dhcs_only",
+   "reason": "Describes DHCS's own monitoring of MCP networks."
+  },
+  {
+   "id": "fn66",
+   "ruling": "background",
+   "reason": "Historical note about pre-2022 expectations for HHP and WPC transition; no current obligation stated."
+  }
+ ],
+ "unresolved": []
+}

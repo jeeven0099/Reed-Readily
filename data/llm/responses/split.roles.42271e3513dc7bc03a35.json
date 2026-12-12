@@ -1,0 +1,24 @@
+{
+ "parsed": {
+  "parts": [
+   {
+    "text": "If hospice services, including room and board services, are covered by a recipient's Other Health Coverage insurance, MCPs must ensure hospice Providers bill the Other Health Coverage prior to billing Medi-Cal.",
+    "role": "demand",
+    "of": 0
+   },
+   {
+    "text": "A copy of the Explanation of Benefits, Remittance Advice, or denial letter must accompany each Medi-Cal claim for hospice services.",
+    "role": "demand",
+    "of": 0
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 322,
+  "output_tokens": 161,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 977
+ },
+ "model": "haiku-5-5",
+ "cost_usd": 0.00012
+}

@@ -1,0 +1,38 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "Upon Member election of hospice, the plan must ensure provision of all 12 hospice care services listed in APL 25-008, as provided by a hospice Provider.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "GG.1503 says the plan ensures provision of Hospice Care services, and III.B lists services the Hospice Provider is responsible for, but that list leaves out items such as physical, occupational and speech therapy, so it does not state the full set of 12 required services as the plan's duty."
+   },
+   {
+    "element": "The plan must ensure payment for those hospice care services.",
+    "status": "met",
+    "clause_id": "GG.1503:II.I",
+    "quote": "CalOptima Health and its Health Networks, in accordance with the active DOFR, shall pay the standard per diem set by Medi-Cal to all Hospice Providers for Medi-Cal primary Members.",
+    "note": "The plan commits to paying hospice providers the Medi-Cal per diem for Medi-Cal primary Members."
+   },
+   {
+    "element": "The plan may require use of an in-Network hospice Provider, unless Medically Necessary services are not available in-Network.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No shown clause addresses in-Network hospice Provider use or the out-of-network exception when services are unavailable in-Network."
+   }
+  ],
+  "verdict": "partial",
+  "explanation": "GG.1503 commits CalOptima Health to paying hospice providers the Medi-Cal per diem and to ensuring hospice care. However, its list of hospice services is assigned to the Hospice Provider and does not match all 12 APL 25-008 services; therapies such as physical, occupational and speech therapy are missing. The policy also says nothing about requiring an in-Network hospice Provider or the exception when Medically Necessary services are not available in-Network. GG.1503 is the natural place to add the full 12-service list as a plan obligation and the in-Network provision.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 4150,
+  "output_tokens": 1199,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1931
+ },
+ "model": "opus-5-5",
+ "cost_usd": 0.04097
+}

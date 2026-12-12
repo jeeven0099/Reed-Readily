@@ -1,0 +1,49 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "The hospice Provider must obtain written certification of terminal illness for each hospice benefit period.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "Clauses require a physician certification as an eligibility/validation criterion and a recertification at continued service, but none states that the hospice Provider must obtain written certification for each benefit period.",
+    "general": false
+   },
+   {
+    "element": "For the initial 90-day benefit period, written certification must be obtained from the hospice medical director, the physician designee (as defined in 42 CFR 418.3), or the physician member of the hospice interdisciplinary group.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "Clauses say only 'a hospice physician' certifies; the medical director, physician designee and interdisciplinary group physician member are not named, and the initial 90-day period is not tied to it.",
+    "general": false
+   },
+   {
+    "element": "For the initial 90-day benefit period, written certification must also be obtained from the Member's attending physician, if the Member has an attending physician.",
+    "status": "met",
+    "clause_id": "GG.1503:II.C",
+    "quote": "A hospice physician (and attending physician, if any) certifies the Member’s illness is terminal",
+    "note": "Requires certification by the attending physician if any as a Medi-Cal eligibility requirement, though not tied specifically to the initial 90-day period or written form.",
+    "general": false
+   },
+   {
+    "element": "For subsequent benefit periods, written certification must be done by the hospice medical director, the physician designee, or the physician member of the hospice interdisciplinary group.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "Recertification clauses mention a 'certifying provider' and physician signature but do not identify the medical director, physician designee or interdisciplinary group physician member as certifiers for subsequent periods.",
+    "general": false
+   }
+  ],
+  "verdict": "partial",
+  "explanation": "The policy requires certification of terminal illness by a hospice physician and the attending physician, if any, as a Medi-Cal hospice eligibility criterion. It does not state that the hospice Provider must obtain written certification for each benefit period, nor does it name the medical director, physician designee or interdisciplinary group physician member as certifiers for initial or subsequent periods. GG.1503 section II.C or III.A would be the natural place to add this.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 5480,
+  "output_tokens": 765,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3130
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01892
+}

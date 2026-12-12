@@ -1,0 +1,16 @@
+{
+ "parsed": {
+  "parts": [
+   "The policy states that the MCP assesses members' pre-existing relationships with ECM Providers.",
+   "The policy states that the MCP prioritizes assigning members to an ECM Provider already known and trusted by the member, independent of the referral source."
+  ]
+ },
+ "usage": {
+  "input_tokens": 73,
+  "output_tokens": 85,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 544
+ },
+ "model": "haiku-5-5",
+ "cost_usd": 6e-05
+}

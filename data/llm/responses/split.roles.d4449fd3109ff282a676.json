@@ -1,0 +1,24 @@
+{
+ "parsed": {
+  "parts": [
+   {
+    "text": "The P&P states that MCPs must add a system indicator flagging Members who have been designated as hospice, when the Member has a \"900\" restricted services code in the DHCS eligibility files.",
+    "role": "demand",
+    "of": 0
+   },
+   {
+    "text": "The P&P states that MCPs must examine documentation received from the hospice provider to determine the Member's qualification to receive hospice.",
+    "role": "demand",
+    "of": 0
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 399,
+  "output_tokens": 143,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 977
+ },
+ "model": "haiku-5-5",
+ "cost_usd": 0.00012
+}

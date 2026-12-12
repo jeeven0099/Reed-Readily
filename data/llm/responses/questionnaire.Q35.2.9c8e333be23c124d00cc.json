@@ -1,0 +1,65 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "The P&P must state that hospice and palliative care is available for California Children's Services (CCS) eligible children.",
+    "status": "met",
+    "clause_id": "GG.1503:II.C",
+    "quote": "A Member younger than twenty-one (21) years of age, and certified by a physician as having a life expectancy of six (6) months or less, may elect to concurrently receive hospice services and palliative care in addition to curative treatment of the hospice-related diagnosis",
+    "note": "Hospice and palliative care are available to Members under 21; GG.1550 and GG.1503 II.A.2 tie this to WCM CCS Members.",
+    "general": true
+   },
+   {
+    "element": "The P&P must state that MCPs should contact their respective CCS county office with questions regarding palliative or hospice services for eligible children.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause says CalOptima Health should contact the county CCS office with palliative or hospice questions; the clauses cover only eligibility referrals.",
+    "general": false
+   },
+   {
+    "element": "The P&P must state that MCPs must work with CCS to facilitate Continuity of Care, including maintaining established patient-provider relationships, to the greatest extent possible.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "Clauses give 12-month continuity of care with existing CCS providers, but none requires working with CCS to facilitate continuity to the greatest extent possible.",
+    "general": false
+   },
+   {
+    "element": "The P&P must state that hospice care, if elected for children with terminal illnesses, requires close consultation and coordination between the MCP, the local CCS program when applicable, and/or other caregivers.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause requires consultation and coordination among the plan, CCS and caregivers for hospice care.",
+    "general": false
+   },
+   {
+    "element": "The P&P must state that hospice counseling services, including grief, bereavement, and spiritual counseling, may be necessary during the transition to hospice.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause mentions grief, bereavement or spiritual counseling during the hospice transition.",
+    "general": false
+   },
+   {
+    "element": "The P&P must state that MCPs participating in the CCS Whole Child Model (WCM) Program must adhere to WCM program service coverage responsibilities, policies, and requirements as outlined in APL 24-015 and any subsequent APLs.",
+    "status": "conflict",
+    "clause_id": "GG.1101:II.C",
+    "quote": "CalOptima Health and the Health Networks shall ensure compliance with applicable statutory, regulatory, and contractual requirements, as well as the California Department of Health Care Services (DHCS) guidance, including, but not limited to, All Plan Letter (APL) 21-005 (Revised): California Children’s Services Whole Child Model Program, or any superseding APL.",
+    "note": "The clause requires WCM compliance but cites APL 21-005 or a superseding APL, not APL 24-015; this is a weaker, outdated reference, so I treated it as a conflict.",
+    "general": false
+   }
+  ],
+  "verdict": "conflict",
+  "explanation": "The policies say hospice and palliative care are available to Members under 21 and to WCM CCS Members. They require WCM compliance, but cite APL 21-005 rather than APL 24-015. They do not say the plan should contact the county CCS office with hospice questions, work with CCS on continuity of care, or coordinate hospice care with CCS and caregivers. They also do not mention grief, bereavement or spiritual counseling. GG.1503 (hospice) or GG.1550 (palliative care) is the natural place to add the missing content, and GG.1101 should cite APL 24-015.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 6435,
+  "output_tokens": 1226,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3130
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.02544
+}

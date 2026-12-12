@@ -1,0 +1,38 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "Election of hospice care occurs when the Member or Authorized Representative voluntarily files an election statement with the hospice Provider",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "Clauses say the Member signs a statement choosing hospice and file a revocation with the provider, but none states that election occurs upon voluntarily filing an election statement with the hospice Provider."
+   },
+   {
+    "element": "The hospice Provider is responsible for coordination of hospice services",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "The provider is responsible for services related to the terminal illness, but coordination of hospice services is not stated."
+   },
+   {
+    "element": "The hospice Provider must submit the DHCS Medi-Cal Hospice Program Election Notice to the MCP within five calendar days of certification and election",
+    "status": "conflict",
+    "clause_id": "GG.1503:III.F.1",
+    "quote": "A Hospice Provider shall submit Notification of Hospice election immediately and no later than thirty (30) calendar days after start of services.",
+    "note": "The policy allows 30 days after start of services rather than five calendar days after certification and election, and does not name the DHCS election notice."
+   }
+  ],
+  "verdict": "conflict",
+  "explanation": "GG.1503 requires a signed election statement and a hospice notification, but the notification deadline is 30 calendar days after start of services, not five calendar days after certification and election as required. The policy also does not state that election occurs on voluntary filing with the hospice Provider, that the provider coordinates services, or that the DHCS Medi-Cal Hospice Program Election Notice must be submitted. GG.1503 is the place to update these.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 4585,
+  "output_tokens": 552,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1931
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01488
+}

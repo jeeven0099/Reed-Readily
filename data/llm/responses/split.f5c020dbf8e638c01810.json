@@ -1,0 +1,15 @@
+{
+ "parsed": {
+  "parts": [
+   "Policy states that ongoing acute treatment authorization during an appeal ends at the earliest of an appeal or state-hearing decision, withdrawal or closure of the appeal, clinician documentation that less intensive care is appropriate, or discharge."
+  ]
+ },
+ "usage": {
+  "input_tokens": 86,
+  "output_tokens": 90,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 544
+ },
+ "model": "haiku-5-5",
+ "cost_usd": 6e-05
+}

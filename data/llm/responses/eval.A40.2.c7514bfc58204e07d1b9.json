@@ -1,0 +1,25 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "The MCP informs Members that ECM has been authorized, using its standard notice process (per Exhibit A, Attachment 13, Provision 8 and APL 21-011)",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "GG.1354:II.I and III.F.3 point to GG.1507 for ECM authorization decision notices, and GG.1507 describes the Notice of Action for adverse determinations; no clause states that the standard notice process is used to tell Members an ECM authorization was approved, and the clause saying the ECM Provider calls the Member is not the plan's standard notice.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "GG.1354 says CalOptima Health notifies the Member of ECM authorization decisions in accordance with GG.1507. GG.1507 describes the Notice of Action, which the definitions tie to Adverse Benefit Determinations, and no clause says approvals are communicated through the standard notice process or cites APL 21-011. The natural place to add this is GG.1354 (II.I or III.F.3) or GG.1507, stating that Members are informed of an ECM approval through the standard notice process.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 4569,
+  "output_tokens": 401,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 2393
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01339
+}

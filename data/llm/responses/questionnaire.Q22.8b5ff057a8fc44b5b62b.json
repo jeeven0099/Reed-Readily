@@ -1,0 +1,41 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "MCP procedures must facilitate Member election of hospice care services by avoiding unnecessary delays and complications.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause states that CalOptima Health facilitates hospice election or avoids delays and complications; the clauses set notification deadlines for providers and eligibility criteria only.",
+    "general": false
+   },
+   {
+    "element": "MCP procedures must place appropriate safeguards to validate Member elections of hospice care services.",
+    "status": "met",
+    "clause_id": "GG.1503:III.A",
+    "quote": "shall be responsible for providing Hospice Care to a Medi-Cal primary Member if the following criteria are validated:",
+    "note": "The policy validates elections by requiring a physician's terminal illness certification and a signed Notice of Election with the provider identity, acknowledgement, effective date and signature.",
+    "general": false
+   },
+   {
+    "element": "MCP procedures must place appropriate safeguards to prevent Fraud, Waste, and Abuse in Member elections of hospice care services.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause mentions preventing Fraud, Waste, and Abuse in hospice elections; the validation and attestation steps are not tied to fraud prevention.",
+    "general": false
+   }
+  ],
+  "verdict": "partial",
+  "explanation": "GG.1503 sets validation criteria for hospice election: a physician certification and a signed election form with the required contents. It does not say that procedures avoid unnecessary delays and complications, and it has no Fraud, Waste, and Abuse safeguards for elections. GG.1503 is the natural place to add both.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 5740,
+  "output_tokens": 544,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3180
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01724
+}

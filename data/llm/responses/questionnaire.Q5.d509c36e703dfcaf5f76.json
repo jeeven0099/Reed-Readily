@@ -1,0 +1,25 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "The P&P states that members who elect hospice care are entitled to curative treatment for conditions unrelated to their terminal illness.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause says a Medi-Cal member electing hospice keeps entitlement to curative treatment for unrelated conditions; GG.1503:II.N says this only for Medicare Part A/B or a Medicare health plan, the WCM clause covers only CCS-eligible conditions, and the under-21 clauses concern concurrent curative care for the hospice-related diagnosis.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "The hospice policy (GG.1503) says hospice care is palliative rather than curative and that the member waives certain benefits for the terminal illness and related conditions. It states that unrelated medical services remain available only through Medicare, and the Whole Child Model clause covers only CCS-eligible conditions. No clause states the Medi-Cal entitlement to curative treatment for unrelated conditions, so GG.1503 (Section II) is the natural place to add it.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 4425,
+  "output_tokens": 377,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3180
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01294
+}

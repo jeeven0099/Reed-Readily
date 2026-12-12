@@ -1,0 +1,24 @@
+{
+ "parsed": {
+  "parts": [
+   {
+    "text": "MCPs cannot require authorization for the hospice Provider to bill the MCP for room and board covered by Medi-Cal while the patient is receiving hospice services under Medicare.",
+    "role": "demand",
+    "of": 0
+   },
+   {
+    "text": "MCPs cannot require a copy of an Explanation of Benefits, Remittance Advice, or denial letter from Medicare to accompany room and board claims.",
+    "role": "demand",
+    "of": 0
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 317,
+  "output_tokens": 151,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 977
+ },
+ "model": "haiku-5-5",
+ "cost_usd": 0.00012
+}

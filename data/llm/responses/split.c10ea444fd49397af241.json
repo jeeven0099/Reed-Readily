@@ -1,0 +1,17 @@
+{
+ "parsed": {
+  "parts": [
+   "The P&P states that an MCP may require documentation of medical justification for continuous home care or respite home care following general inpatient and continuous care.",
+   "The P&P states that if documentation does not support the continuous or respite home care level of care, or is inadequate, reimbursement may be reduced to the routine home care rate.",
+   "The P&P states that a hospice provider may appeal for reconsideration of payment by submitting additional documentation of medical necessity for the increased level of care."
+  ]
+ },
+ "usage": {
+  "input_tokens": 163,
+  "output_tokens": 318,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 544
+ },
+ "model": "haiku-5-5",
+ "cost_usd": 0.00018
+}

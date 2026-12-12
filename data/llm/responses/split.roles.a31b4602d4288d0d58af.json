@@ -1,0 +1,29 @@
+{
+ "parsed": {
+  "parts": [
+   {
+    "text": "The P&P states that, to avoid delays in hospice care while the MCP processes requests from out-of-Network hospice Providers, Members must be told how to access hospice care in a timely manner.",
+    "role": "demand",
+    "of": 0
+   },
+   {
+    "text": "The P&P describes how Members access hospice care timely after the MCP confirms qualifications or agreement with the out-of-Network hospice Provider.",
+    "role": "detail",
+    "of": 1
+   },
+   {
+    "text": "The P&P describes how Members access hospice care timely when they transfer to an in-Network hospice Provider.",
+    "role": "detail",
+    "of": 1
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 428,
+  "output_tokens": 199,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 977
+ },
+ "model": "haiku-5-5",
+ "cost_usd": 0.00015
+}

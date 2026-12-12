@@ -1,0 +1,41 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "When ECM is not authorized, the Member is informed of the right to appeal through the NOA",
+    "status": "met",
+    "clause_id": "GG.1510:II.M",
+    "quote": "shall inform a Member of their right to file an Appeal within sixty (60) calendar days of the date of the NABD/NOA",
+    "note": "The general appeal policy requires every NOA denying, delaying or modifying a requested service to tell the Member of the right to appeal; this is not ECM-specific but applies to any requested service, including ECM."
+   },
+   {
+    "element": "The NOA informs the Member of the appeals process (how to appeal), not only the right to appeal",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "The shown clauses state only the right to appeal and the 60-day deadline, not that the NOA explains the appeals process; the ECM policy defers NOA content to GG.1507, which is not shown."
+   },
+   {
+    "element": "The requesting individual or entity is also informed of the Member's right to appeal and the appeals process",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "GG.1354 only requires notifying the requesting Provider of the decision under GG.1507; no shown clause requires telling the requester about appeal rights, and the notice is limited to Providers rather than all requesters, such as family members or CBOs."
+   }
+  ],
+  "verdict": "partial",
+  "explanation": "GG.1510 requires any denial NOA to tell the Member of the right to appeal within 60 days. That applies to ECM denials, though only indirectly. GG.1354 says ECM decisions are sent to the requesting Provider and the Member, but it defers the notice content to GG.1507. No shown clause says the NOA explains the appeals process, or that the requesting individual or entity (including non-Provider requesters) is told of the Member's appeal rights. GG.1507 should be checked; if it lacks this, GG.1354 Section II.I or III.F.3 is the natural place to add an ECM-specific statement covering all requesters.",
+  "look_in": [
+   "GG.1507",
+   "GG.1508"
+  ]
+ },
+ "usage": {
+  "input_tokens": 3882,
+  "output_tokens": 1371,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1931
+ },
+ "model": "opus-5-5",
+ "cost_usd": 0.04333
+}

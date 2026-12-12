@@ -1,0 +1,71 @@
+{
+ "part": "IV.1.C.svc",
+ "rules": [
+  {
+   "id": "IV.1.C.svc.1",
+   "part": "IV.1.C.svc",
+   "origin": "extract_rules.py",
+   "actor": "MCP and ECM Providers",
+   "strength": "should",
+   "type": "pp_requirement",
+   "obligation": "For the Individuals and Families Experiencing Homelessness Population of Focus, ECM should include addressing barriers to housing stability by connecting Members and their families to housing, health and social support resources.",
+   "question": "Does the P&P state that, for the Individuals and Families Experiencing Homelessness Population of Focus, ECM should include addressing barriers to housing stability by connecting Members and their families to housing, health and social support resources?",
+   "elements": [
+    "For the Individuals and Families Experiencing Homelessness Population of Focus, ECM should include addressing barriers to housing stability by connecting Members and their families to housing, health and social support resources."
+   ],
+   "scope": "Individuals and Families Experiencing Homelessness Population of Focus",
+   "dates": [],
+   "aliases": [
+    "housing stability",
+    "POF 1",
+    "homeless",
+    "housing navigation"
+   ],
+   "sources": [
+    "p17.s01"
+   ]
+  },
+  {
+   "id": "IV.1.C.svc.2",
+   "part": "IV.1.C.svc",
+   "origin": "extract_rules.py",
+   "actor": "MCP and ECM Providers",
+   "strength": "should",
+   "type": "operational",
+   "obligation": "Examples of applicable services to be included in ECM for the Individuals and Families Experiencing Homelessness Population of Focus include (but are not limited to): facilitating access to housing-related Community Supports to identify housing and preparing individuals to secure and/or maintain stable housing, including housing that meets the unique needs of pregnant and postpartum individuals and families; maintaining regular contact with Members to ensure there are not gaps in activities designed to address health and social service needs, and swiftly addressing any gaps to ensure progress toward regaining health and function; coordinating and collaborating with various health and social services providers, including Regional Centers and county First 5s, including sharing data (as appropriate) to facilitate better-coordinated whole-person care; supporting Member treatment adherence, including scheduling appointments, appointment reminders, coordinating transportation, ensuring connection to public benefits, identifying barriers to adherence and accompanying Members to appointments, as needed; and utilizing best practices such as Housing First, Harm Reduction, Progressive Engagement, Motivational Interviewing, and Trauma Informed Care.",
+   "question": "Does the P&P state that ECM for the Individuals and Families Experiencing Homelessness Population of Focus includes services such as facilitating access to housing-related Community Supports, maintaining regular contact with Members, coordinating with health and social services providers, supporting treatment adherence, and utilizing best practices such as Housing First, Harm Reduction, Progressive Engagement, Motivational Interviewing, and Trauma Informed Care?",
+   "elements": [
+    "ECM includes facilitating access to housing-related Community Supports to identify housing and preparing individuals to secure and/or maintain stable housing, including housing that meets the unique needs of pregnant and postpartum individuals and families.",
+    "ECM includes maintaining regular contact with Members to ensure there are not gaps in the activities designed to address an individual's health and social service needs, and swiftly addressing any gaps to ensure progress toward regaining health and function.",
+    "ECM includes coordinating and collaborating with various health and social services providers, including Regional Centers and county First 5s, including sharing data (as appropriate) to facilitate better-coordinated whole-person care.",
+    "ECM includes supporting Member treatment adherence, including scheduling appointments, appointment reminders, coordinating transportation, ensuring connection to public benefits, identifying barriers to adherence and accompanying Members to appointments, as needed.",
+    "ECM includes utilizing best practices such as Housing First, Harm Reduction, Progressive Engagement, Motivational Interviewing, and Trauma Informed Care."
+   ],
+   "scope": "Individuals and Families Experiencing Homelessness Population of Focus; the list of services is illustrative and not limited to these examples",
+   "dates": [],
+   "aliases": [
+    "housing-related Community Supports",
+    "treatment adherence",
+    "Trauma-Informed Care",
+    "care coordination",
+    "POF 1"
+   ],
+   "sources": [
+    "p17.s02",
+    "p17.s03",
+    "p17.s04",
+    "p17.s05",
+    "p17.s06",
+    "p17.s07"
+   ]
+  }
+ ],
+ "rulings": [
+  {
+   "id": "fn15",
+   "ruling": "definition",
+   "reason": "Defines county First 5s and points to the First 5 webpage; it imposes no requirement."
+  }
+ ],
+ "unresolved": []
+}

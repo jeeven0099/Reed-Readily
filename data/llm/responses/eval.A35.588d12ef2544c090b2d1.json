@@ -1,0 +1,36 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "MCP does not impose ECM authorization requirements beyond the DHCS Population of Focus eligibility criteria",
+    "status": "met",
+    "clause_id": "GG.1354:II.G.1",
+    "quote": "CalOptima health shall base eligibility on the specific ECM POF criteria and no further criteria shall be required.",
+    "note": "Clause states eligibility rests on POF criteria with no further criteria required, matching the prohibition on additional requirements.",
+    "general": false
+   },
+   {
+    "element": "MCP does not withhold ECM authorization until a care plan has been completed",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause addresses care plan completion or states that authorization is not withheld pending a care plan; the 'no further criteria' language is implied but not explicit, and GG.1354:II.H defers to GG.1500/GG.1508 for processing.",
+    "general": false
+   }
+  ],
+  "verdict": "partial",
+  "explanation": "GG.1354 section II.G.1 states that eligibility is based on the ECM POF criteria and no further criteria are required, which covers the first part. Nothing shown says authorization will not be withheld until a care plan is completed. The natural place to add this is GG.1354 II.G, and the authorization policies GG.1508 and GG.1500 should be checked.",
+  "look_in": [
+   "GG.1508",
+   "GG.1500"
+  ]
+ },
+ "usage": {
+  "input_tokens": 3531,
+  "output_tokens": 444,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 2393
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01174
+}

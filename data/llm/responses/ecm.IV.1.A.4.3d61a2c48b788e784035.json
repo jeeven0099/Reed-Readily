@@ -1,0 +1,33 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "The P&P states that adult Members authorized for Transitional Rent qualify for this ECM Population of Focus.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "The homelessness criteria for adults list conditions such as lacking a fixed residence or imminent loss of housing, but no clause mentions Transitional Rent authorization as a qualifying basis.",
+    "general": false
+   },
+   {
+    "element": "The P&P states that children, youth, and families who are Members authorized for Transitional Rent qualify for this ECM Population of Focus.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "The children/youth/families homelessness criteria do not mention Transitional Rent authorization as a way to qualify.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "GG.1354 sets out the homelessness criteria for adults and for children, youth and families, but none of the shown clauses says Members authorized for Transitional Rent qualify for this Population of Focus. The natural place to add this is GG.1354 section III.A.1.a and III.A.1.b, the homelessness eligibility criteria.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 11215,
+  "output_tokens": 384,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3614
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.02663
+}

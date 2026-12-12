@@ -1,0 +1,44 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "Reimburse through end of day denial is made and communicated to the ECM Provider",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause says CalOptima Health reimburses the ECM Provider for services delivered under streamlined authorization up to the day a denial is made and communicated; GG.1354:III.F.3 covers only notice of the decision.",
+    "general": false
+   },
+   {
+    "element": "Timeframe is 30 days or until decision made and communicated, whichever comes sooner",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause sets a 30-day or until-decision-communicated reimbursement window for streamlined ECM authorization; the 30-day periods shown relate to provider changes.",
+    "general": false
+   },
+   {
+    "element": "Services during the 30-day timeframe remain reimbursable even if not ultimately authorized",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause states that services delivered before a denial remain payable despite the denial.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "The shown ECM policies cover referral review, notice of denial and authorization periods, but none addresses streamlined authorization or reimbursing the ECM Provider for services delivered before a denial is communicated. The natural place to add this is GG.1354 or GG.1356 (ECM administration and payment), with detail possibly in GG.1508.",
+  "look_in": [
+   "GG.1356",
+   "GG.1508"
+  ]
+ },
+ "usage": {
+  "input_tokens": 15053,
+  "output_tokens": 483,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3614
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.0353
+}

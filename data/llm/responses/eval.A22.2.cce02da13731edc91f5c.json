@@ -1,0 +1,31 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "The P&P uses the term 'streamlined authorization' (replacing 'presumptive authorization') for ECM.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No shown clause, including those from GG.1354, GG.1356, GG.1500 and GG.1508, uses either 'streamlined authorization' or 'presumptive authorization'."
+   },
+   {
+    "element": "The P&P keeps the underlying requirements of the former presumptive authorization process for ECM unchanged.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "The ECM clauses shown cover standard authorization, automatic authorization for members coming from other plans, and the 12/6-month authorization periods, but none describes a presumptive or streamlined authorization process."
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "The ECM policies describe how CalOptima Health authorizes ECM: eligibility against the Population of Focus criteria, authorization periods, and automatic authorization for members transferring from other plans. None of them uses the term 'streamlined authorization' or the former 'presumptive authorization', and none describes that process. The added GG.1500 and GG.1508 clauses deal with general prior authorization and do not cover it either. The natural place to add the term and process is GG.1354 (CalAIM Enhanced Care Management - Eligibility and Outreach), in its authorization section.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 5360,
+  "output_tokens": 704,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1931
+ },
+ "model": "opus-5-5",
+ "cost_usd": 0.03591
+}

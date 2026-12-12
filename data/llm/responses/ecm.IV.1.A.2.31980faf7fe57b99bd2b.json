@@ -1,0 +1,73 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "The P&P includes lacking a fixed, regular, and adequate nighttime residence as a homelessness condition.",
+    "status": "met",
+    "clause_id": "GG.1354:III.A.1.a",
+    "quote": "Lacking a fixed, regular, and adequate nighttime residence;",
+    "note": "Listed as condition i for adults experiencing Homelessness.",
+    "general": false
+   },
+   {
+    "element": "The P&P includes having a primary residence that is a public or private place not designed for or ordinarily used as a regular sleeping accommodation for human beings, including a car, park, abandoned building, bus or train station, airport, or camping ground.",
+    "status": "met",
+    "clause_id": "GG.1354:III.A.1.a",
+    "quote": "Having a primary residence that is a public or private place not designed for or ordinarily used as a regular sleeping accommodation for human beings, including a car, park, abandoned building, bus or train station, airport, or camping ground;",
+    "note": "Condition ii matches word for word.",
+    "general": false
+   },
+   {
+    "element": "The P&P includes living in a supervised publicly or privately operated shelter designed to provide temporary living arrangements (including hotels and motels paid for by federal, state, or local government programs for low income individuals or by charitable organizations, congregate shelters, and transitional housing).",
+    "status": "met",
+    "clause_id": "GG.1354:III.A.1.a",
+    "quote": "Living in a supervised publicly or privately operated shelter, designed to provide temporary living arrangements (including hotels and motels paid for by federal, state, or local government programs for low income individuals or by charitable organizations, congregate shelters, and transitional housing);",
+    "note": "Condition iii matches the requirement.",
+    "general": false
+   },
+   {
+    "element": "The P&P includes exiting an institution into homelessness (regardless of length of stay in the institution).",
+    "status": "met",
+    "clause_id": "GG.1354:III.A.1.a",
+    "quote": "Exiting an institution into homelessness (regardless of length of stay in the institution);",
+    "note": "Condition iv matches.",
+    "general": false
+   },
+   {
+    "element": "The P&P includes will imminently lose housing in next 30 days (not 14 days).",
+    "status": "met",
+    "clause_id": "GG.1354:III.A.1.a",
+    "quote": "Will imminently lose housing in next thirty (30) days;",
+    "note": "Condition v states a 30-day window.",
+    "general": false
+   },
+   {
+    "element": "The P&P includes fleeing domestic violence, dating violence, sexual assault, stalking, and other dangerous, traumatic, or life-threatening conditions relating to such violence.",
+    "status": "met",
+    "clause_id": "GG.1354:III.A.1.a",
+    "quote": "Fleeing domestic violence, dating violence, sexual assault, stalking, and other dangerous, traumatic, or life-threatening conditions relating to such violence; and",
+    "note": "Condition vi matches.",
+    "general": false
+   },
+   {
+    "element": "The P&P states that meeting one or more of these conditions satisfies the homelessness criterion.",
+    "status": "met",
+    "clause_id": "GG.1354:III.A.1.a",
+    "quote": "Individuals (Adults) experiencing Homelessness, that meets one or more of the following conditions:",
+    "note": "States that meeting one or more conditions suffices for adults experiencing homelessness.",
+    "general": false
+   }
+  ],
+  "verdict": "covered",
+  "explanation": "GG.1354 section III.A.1.a lists all six homelessness conditions, including the 30-day imminent housing loss, and says an adult meeting one or more of them qualifies. Every element is stated in the policy.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 6759,
+  "output_tokens": 1156,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3546
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.02543
+}

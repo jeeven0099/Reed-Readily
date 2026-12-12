@@ -1,0 +1,41 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "Election of hospice care occurs when the Member or Authorized Representative voluntarily files an election statement with the hospice Provider.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "Clauses say the Member or representative signs a statement choosing hospice (II.C.4) and files a signed statement to revoke (II.D), but none states that election occurs when the statement is filed with the Hospice Provider.",
+    "general": false
+   },
+   {
+    "element": "The hospice Provider is responsible for coordinating hospice services.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "III.B makes the Hospice Provider responsible for services related to the Terminal Illness but does not say it is responsible for coordinating hospice services.",
+    "general": false
+   },
+   {
+    "element": "The hospice Provider must submit the DHCS Medi-Cal Hospice Program Election Notice to the Member's MCP within five calendar days of certification and election of hospice care.",
+    "status": "conflict",
+    "clause_id": "GG.1503:III.F.1",
+    "quote": "A Hospice Provider shall submit Notification of Hospice election immediately and no later than thirty (30) calendar days after start of services.",
+    "note": "The clause allows 30 calendar days after start of services, which is weaker than the five calendar days after certification and election that the requirement sets.",
+    "general": false
+   }
+  ],
+  "verdict": "conflict",
+  "explanation": "The policy does not say that election occurs when the Member or Authorized Representative files an election statement with the Hospice Provider. It also does not say the Hospice Provider coordinates hospice services. For submission of the election notice, GG.1503 allows 30 calendar days after start of services, against the required five calendar days after certification and election. GG.1503 section III.F is the natural place to correct the timeline and add the missing statements.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 7888,
+  "output_tokens": 597,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3614
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.02211
+}

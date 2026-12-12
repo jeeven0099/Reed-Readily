@@ -1,0 +1,33 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "The P&P states that after revocation or a discharge by the hospice for cause, a Member may execute a new hospice election at any time if they meet hospice coverage eligibility requirements.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "Clauses cover revocation during an election period and say a new election after more than 60 days of discharge resets the window, but none states that a Member may re-elect at any time after revocation or discharge for cause if eligible.",
+    "general": false
+   },
+   {
+    "element": "The P&P states that if a Member who is still eligible makes a hospice election and is readmitted to the same or different hospice Provider, the 90/90/unlimited 60-day benefit periods of care restart.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "GG.1503:II.J.4 addresses only a reset of the 60-day Routine Home Care rate window for payment, not a restart of the 90/90/unlimited 60-day benefit periods, and II.J.3 says days continue to count for readmission within 60 days.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "GG.1503 describes the election periods and revocation, and a payment-rate window reset after 60+ days of discharge. It does not state that a Member may re-elect at any time after revocation or discharge for cause, nor that the 90/90/unlimited 60-day benefit periods restart on re-election. The natural place to add this is GG.1503 section II.D, next to the election period and revocation language.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 6027,
+  "output_tokens": 498,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3180
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01735
+}

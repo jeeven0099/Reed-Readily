@@ -1,0 +1,33 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "For out-of-Network hospice Providers, the MCP should seek an agreement, such as a single case agreement or a letter of agreement, to cover hospice care services.",
+    "status": "met",
+    "clause_id": "EE.1141:II.E",
+    "quote": "CalOptima Health shall execute a Single Case Agreement LOA with an out-of-network Provider where Medically Necessary, Covered Services to a Member are required as follows:",
+    "note": "General clause for all out-of-network Providers requiring a single case agreement/LOA for Medically Necessary Covered Services in listed situations; hospice is not named, and the triggers are limited, but it states the same obligation to seek such an agreement.",
+    "general": true
+   },
+   {
+    "element": "Agreements with out-of-Network hospice Providers require the Provider to submit necessary documentation for the MCP to ensure hospice services are provided in accordance with coverage policy, including Medical Necessity.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause states that single case agreements or LOAs with out-of-network hospice Providers require documentation submission; GG.1503 documentation requirements (e.g., III.D) apply to General Inpatient Care notifications, not to such agreements.",
+    "general": false
+   }
+  ],
+  "verdict": "partial",
+  "explanation": "EE.1141 requires CalOptima Health to execute a single case agreement/LOA with out-of-network Providers in specified circumstances, which covers the first element generally though hospice is not named. No shown clause says agreements with out-of-network hospice Providers require the Provider to submit documentation to confirm services meet coverage policy and Medical Necessity. GG.1503 would be the natural place to add this.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 5204,
+  "output_tokens": 565,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3130
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01637
+}

@@ -1,0 +1,29 @@
+{
+ "parsed": {
+  "parts": [
+   {
+    "text": "The P&P states a Member may elect to receive hospice care during an initial 90-day period.",
+    "role": "demand",
+    "of": 0
+   },
+   {
+    "text": "The P&P states a Member may elect to receive hospice care during a subsequent 90-day period.",
+    "role": "demand",
+    "of": 0
+   },
+   {
+    "text": "The P&P states a Member may elect to receive hospice care during an unlimited number of subsequent 60-day periods.",
+    "role": "demand",
+    "of": 0
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 232,
+  "output_tokens": 153,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 977
+ },
+ "model": "haiku-5-5",
+ "cost_usd": 0.00011
+}

@@ -1,0 +1,31 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "The P&P uses the term 'streamlined authorization' (formerly 'presumptive authorization') for ECM",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "None of the clauses use the term 'streamlined authorization' or 'presumptive authorization'; GG.1354:III.D describes automatic authorization for transitioning Members, which is not the named term."
+   },
+   {
+    "element": "The underlying requirements for streamlined authorization are unchanged",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause addresses streamlined authorization or states that its underlying requirements are unchanged, so this cannot be confirmed."
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "The shown clauses describe automatic authorization of ECM for Members transitioning from other MCPs, and authorization based on POF criteria. None uses the term 'streamlined authorization' or 'presumptive authorization'. The natural place to add the term is GG.1354, Section III.D, on authorization for transitioning Members.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 3974,
+  "output_tokens": 354,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1931
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01168
+}

@@ -1,0 +1,39 @@
+{
+ "parsed": {
+  "parts": [
+   {
+    "text": "Children receiving hospice care for a terminal illness with a life expectancy of six months or less may receive additional services under the EPSDT benefit than are available to adults.",
+    "role": "demand",
+    "of": 0
+   },
+   {
+    "text": "Children and families may receive palliative care services in addition to hospice care services.",
+    "role": "demand",
+    "of": 0
+   },
+   {
+    "text": "Children are eligible for hospice care under the same criteria as adults, requiring a physician to certify a life expectancy of six months or less.",
+    "role": "demand",
+    "of": 0
+   },
+   {
+    "text": "Children under 21 years of age may elect to receive concurrent curative treatment of the hospice-related diagnosis and concurrent palliative care.",
+    "role": "demand",
+    "of": 0
+   },
+   {
+    "text": "The P&P may refer to the Medi-Cal Provider Manual on Hospice Care for policy guidance.",
+    "role": "detail",
+    "of": 3
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 639,
+  "output_tokens": 287,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 977
+ },
+ "model": "haiku-5-5",
+ "cost_usd": 0.00022
+}

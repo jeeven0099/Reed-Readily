@@ -1,0 +1,16 @@
+{
+ "parsed": {
+  "parts": [
+   "Effective January 1, 2025, the MCP operationalizes the DHCS ECM Referral Standards for referrals from ECM Providers, healthcare providers, community partners and other entities.",
+   "The MCP updates its existing ECM referral forms to align with the DHCS ECM Referral Standards guidance."
+  ]
+ },
+ "usage": {
+  "input_tokens": 95,
+  "output_tokens": 109,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 544
+ },
+ "model": "haiku-5-5",
+ "cost_usd": 7e-05
+}

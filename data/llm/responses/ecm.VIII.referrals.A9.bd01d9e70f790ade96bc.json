@@ -1,0 +1,81 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "Audience: Members and their families, guardians and caregivers",
+    "status": "met",
+    "clause_id": "GG.1356:III.E",
+    "quote": "CalOptima Health shall inform Members, their family member(s), guardian, caregiver, and/or a Member’s authorized support person(s) about the referral process, including how to submit a request for ECM",
+    "note": "Members, family, guardians and caregivers are named as the audience informed about ECM referral.",
+    "general": false
+   },
+   {
+    "element": "Audience: ECM Providers",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause says CalOptima Health informs ECM Providers about ECM, POF or the request process; GG.1356:III.F covers training of ECM Providers on program overview and POF but not informing about the request process, and III.D covers only network Providers and CBOs.",
+    "general": false
+   },
+   {
+    "element": "Audience: Community Supports Providers",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause states that Community Supports Providers are informed about ECM; the clauses on informing cover Community Supports, not ECM, and III.D names only network Providers and CBOs.",
+    "general": false
+   },
+   {
+    "element": "Audience: other Providers",
+    "status": "met",
+    "clause_id": "GG.1356:III.D",
+    "quote": "CalOptima Health shall inform CalOptima Health network Providers and community-based organizations about the referral process",
+    "note": "Network Providers are informed about the ECM referral process; this covers contracted Providers only, not all other Providers.",
+    "general": true
+   },
+   {
+    "element": "Audience: CBOs",
+    "status": "met",
+    "clause_id": "GG.1356:III.D",
+    "quote": "CalOptima Health shall inform CalOptima Health network Providers and community-based organizations about the referral process",
+    "note": "CBOs are named as an audience informed about the ECM referral process.",
+    "general": false
+   },
+   {
+    "element": "Content: ECM",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "The clauses inform audiences only about the referral process and form; none says they are informed about ECM itself (what the benefit is).",
+    "general": false
+   },
+   {
+    "element": "Content: ECM Populations of Focus",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause states that Members, Providers or CBOs are informed about the ECM Populations of Focus; POF appears only in ECM Provider training and definitions.",
+    "general": false
+   },
+   {
+    "element": "Content: process to request ECM",
+    "status": "met",
+    "clause_id": "GG.1356:III.E",
+    "quote": "CalOptima Health shall inform Members, their family member(s), guardian, caregiver, and/or a Member’s authorized support person(s) about the referral process, including how to submit a request for ECM",
+    "note": "Informing about the referral process and how to submit an ECM request meets this content element, also for Providers and CBOs in III.D.",
+    "general": false
+   }
+  ],
+  "verdict": "partial",
+  "explanation": "The policies require informing Members, families, guardians, caregivers, network Providers and CBOs about the ECM referral and request process. They do not say Members or Providers are informed about ECM itself or the Populations of Focus, and ECM Providers and Community Supports Providers are not named as audiences for outreach. The natural place to add this is GG.1356 (ECM Administration), Section III.D/E.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 12842,
+  "output_tokens": 1077,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3614
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.03682
+}

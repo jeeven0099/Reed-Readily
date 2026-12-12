@@ -1,0 +1,33 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "Hospices must notify the MCP of general inpatient care placements that occur after normal business hours.",
+    "status": "met",
+    "clause_id": "GG.1503:II.F.3",
+    "quote": "Notification required within one (1) business day but no more than seven (7) calendar days of start of service.",
+    "note": "The policy requires a Hospice Provider to notify CalOptima Health of General Inpatient Care placements, but the clause does not single out after-hours placements, so it is a general clause for all GIP placements.",
+    "general": true
+   },
+   {
+    "element": "The notification of after-hours general inpatient care placements must be made on the next business day.",
+    "status": "conflict",
+    "clause_id": "GG.1503:II.F.3",
+    "quote": "Notification required within one (1) business day but no more than seven (7) calendar days of start of service.",
+    "note": "The clause allows up to seven calendar days, a weaker standard than the next-business-day notification required, and it does not address after-hours placements specifically.",
+    "general": true
+   }
+  ],
+  "verdict": "conflict",
+  "explanation": "GG.1503 requires hospices to notify CalOptima Health of general inpatient care placements, but it allows up to seven calendar days after the start of service. DHCS requires notice on the next business day for placements after normal business hours, so that outer limit falls short. GG.1503 II.F should be revised to require next-business-day notification for after-hours GIP placements without the seven-day fallback.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 9522,
+  "output_tokens": 466,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3614
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.02407
+}

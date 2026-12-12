@@ -1,0 +1,15 @@
+{
+ "parsed": {
+  "parts": [
+   "The plan's compliance office must safeguard the confidentiality of files and supporting records concerning suspected fraud, waste, or abuse investigations."
+  ]
+ },
+ "usage": {
+  "input_tokens": 55,
+  "output_tokens": 57,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 544
+ },
+ "model": "haiku-5-5",
+ "cost_usd": 4e-05
+}

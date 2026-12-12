@@ -1,0 +1,25 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "Members who qualify for and elect hospice care remain enrolled in an MCP (CalOptima Health) while receiving hospice services",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause says a Member electing hospice remains enrolled in the plan; clauses cover hospice responsibility, authorization and care coordination but not continued enrollment.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "GG.1503 describes hospice eligibility, financial responsibility, prior authorization and care coordination for conditions unrelated to the terminal illness. None of the clauses states that a Member who elects hospice stays enrolled in the plan while receiving it. The natural place to add this is GG.1503, Section II or III, as an explicit continued-enrollment statement.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 4834,
+  "output_tokens": 278,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 2393
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01269
+}

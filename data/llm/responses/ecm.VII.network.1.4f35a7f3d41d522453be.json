@@ -1,0 +1,25 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "Any exceptional scenario in which the MCP provides ECM in-house must be approved by DHCS in advance.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause says CalOptima Health may provide ECM in-house only in exceptional scenarios approved in advance by DHCS; the clauses cover contracted ECM Providers and Continuity of Care reporting to DHCS only.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "The ECM policy describes building a network of contracted ECM Providers and informing DHCS when Continuity of Care contracting fails. It says nothing about CalOptima Health delivering ECM in-house or about DHCS approving such exceptions in advance. GG.1356 would be the natural place to add this.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 6997,
+  "output_tokens": 273,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3546
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01708
+}

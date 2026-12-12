@@ -1,0 +1,41 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "MCPs may pay more than, but not less than, the Medicare rate for hospice services.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "Clauses say CalOptima pays the standard Medi-Cal per diem; none states the Medicare-rate floor or that it may pay more.",
+    "general": false
+   },
+   {
+    "element": "The P&P states that Medicaid hospice payment rates for each federal fiscal year are printed in the Federal Register.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause mentions the Federal Register or annual federal fiscal year hospice rates.",
+    "general": false
+   },
+   {
+    "element": "The P&P includes these seven hospice revenue codes and their levels of care: 0552 routine home care (service intensity add-on rate); 0650 routine home care (high rate); 0652 continuous home care; 0655 inpatient respite care; 0656 general inpatient care (no respite)/hospice general care; 0657 physician services; 0659 routine home care (low rate).",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "The table in GG.1503:II.A lists only codes 651, 652, 655, 656 and 658; 0552, 0650, 0657 and 0659 are not listed as codes with levels of care (0657 appears only in a definition).",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "GG.1503 says payment follows the active DOFR and the Medi-Cal standard per diem, and describes high and low Routine Home Care rates. It does not state the Medicare-rate floor, the Federal Register reference, or the seven required revenue codes; its code table is incomplete and uses different codes. The natural place to add these is GG.1503 Section II.I-J on hospice payment.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 14289,
+  "output_tokens": 593,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3614
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.03487
+}

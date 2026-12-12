@@ -1,0 +1,29 @@
+{
+ "parsed": {
+  "parts": [
+   {
+    "text": "For out-of-Network hospice Providers, the MCP must ensure the hospice Provider has Medicare certification prior to payment of claims.",
+    "role": "demand",
+    "of": 0
+   },
+   {
+    "text": "For out-of-Network hospice Providers, the MCP must ensure the hospice Provider is licensed by the California Department of Public Health (CDPH) prior to payment of claims.",
+    "role": "demand",
+    "of": 0
+   },
+   {
+    "text": "For out-of-Network hospice Providers, the MCP must ensure the hospice Provider has a National Provider Identifier prior to payment of claims.",
+    "role": "demand",
+    "of": 0
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 332,
+  "output_tokens": 209,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 977
+ },
+ "model": "haiku-5-5",
+ "cost_usd": 0.00015
+}

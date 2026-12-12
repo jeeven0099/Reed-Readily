@@ -1,0 +1,41 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "The P&P states the hospice Provider must reimburse the nursing facility for room and board at the rate negotiated between the hospice Provider and the facility.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "GG.1503:II.I says the Hospice Provider bills CalOptima Health for room and board for dual Members; no clause says the hospice reimburses the facility at a negotiated rate.",
+    "general": false
+   },
+   {
+    "element": "The P&P states hospice room and board payment to the facility must be at least 95 percent of the reimbursement the NF/SNF would have received from Medi-Cal or the MCP, less the Member's share of cost if applicable.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause mentions the 95 percent floor or share of cost; FF.1003 covers CalOptima Health paying SNFs, not hospice payments to facilities.",
+    "general": false
+   },
+   {
+    "element": "The P&P states hospice payments to a nursing home for room and board must not exceed what would have been received directly from Medi-Cal or the MCP had the Member not been enrolled in hospice.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause states a cap on hospice payments to the nursing home for room and board.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "The shown clauses cover CalOptima Health's per diem payments to hospices and room and board billing, and its reimbursement of SNFs. None says the hospice must pay the facility at a negotiated rate, at least 95 percent of the Medi-Cal/MCP rate, or not more than the direct rate. GG.1503 (Hospice Coverage) is the natural place to add this language.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 4999,
+  "output_tokens": 574,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3130
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01605
+}

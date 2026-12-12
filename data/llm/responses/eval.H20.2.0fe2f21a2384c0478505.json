@@ -1,0 +1,38 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "The plan may require documentation of medical justification for Continuous Home Care and/or Respite Care.",
+    "status": "met",
+    "clause_id": "GG.1503:II.F.3",
+    "quote": "CalOptima Health shall not require prior authorization for Hospice Care services under Routine Home Care, Continuous Home Care, and Respite Care levels of Hospice Care. A Hospice Provider shall provide documentation to support these levels of care.",
+    "note": "The policy requires hospice providers to submit documentation supporting the Continuous Home Care and Respite Care levels of care."
+   },
+   {
+    "element": "If the documentation does not support, or is inadequate for, Continuous Home Care or Respite Care, reimbursement may be reduced to the Routine Home Care rate.",
+    "status": "conflict",
+    "clause_id": "GG.1503:III.F.3",
+    "quote": "If medical justification is not included or is inadequate for Continuous Home Care or General Inpatient Care, a CalOptima Health Medical Director may modify the request to a lower Level of Care",
+    "note": "The clause covers Continuous Home Care and General Inpatient Care but omits Respite Care, and it speaks of modifying to an unspecified lower Level of Care rather than reducing reimbursement to the Routine Home Care rate."
+   },
+   {
+    "element": "The hospice provider may appeal for reconsideration of payment by including additional documentation of medical necessity for the higher level of care.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "GG.1503 gives the provider a right to appeal the Level of Care decision, and GG.1510 describes reviewing provider documents in Member appeals, but no clause states a provider payment reconsideration appeal supported by additional medical necessity documentation."
+   }
+  ],
+  "verdict": "conflict",
+  "explanation": "GG.1503 requires hospice providers to document support for Continuous Home Care and Respite Care. Its downgrade clause covers only Continuous Home Care and General Inpatient Care, leaving out Respite Care, and it refers to a lower Level of Care rather than reducing reimbursement to the Routine Home Care rate. The policy gives a general right to appeal the Level of Care decision. It does not describe a provider appeal for reconsideration of payment backed by additional medical necessity documentation; GG.1510 covers Member appeals only. GG.1503 section III.F.3 should be updated to add Respite Care, the Routine Home Care rate reduction and the payment reconsideration appeal.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 6815,
+  "output_tokens": 1846,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1931
+ },
+ "model": "opus-5-5",
+ "cost_usd": 0.06457
+}

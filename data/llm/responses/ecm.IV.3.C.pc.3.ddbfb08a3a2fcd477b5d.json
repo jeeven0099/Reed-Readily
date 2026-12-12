@@ -1,0 +1,43 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "MCP prioritizes contracting with county behavioral health agencies or their subcontracted providers as ECM Providers",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "GG.1356:II.B lists the County of Orange as a possible ECM Provider for POFs where it has expertise, but it does not say CalOptima Health must prioritize contracting with county behavioral health agencies or their subcontracted providers.",
+    "general": false
+   },
+   {
+    "element": "Priority applies provided they agree and are able to coordinate all services needed by the Member, not just behavioral health services",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause conditions the priority on the county agency agreeing and being able to coordinate all of the Member's needs, not just behavioral health.",
+    "general": false
+   },
+   {
+    "element": "Priority does not apply where the Member (or their parent, guardian, or caretaker) desires a different ECM Provider",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause says the county behavioral health priority yields to the Member's (or parent's, guardian's or caretaker's) wish for a different ECM Provider; the references to Member choice cover other matters.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "The ECM policies say CalOptima Health will build an ECM network that includes the County of Orange for POFs where it has expertise. They do not say it must prioritize county behavioral health agencies or their subcontracted providers, and they state neither the condition that the provider agrees and can coordinate all of the Member's services nor the Member-choice exception. The natural place to add this is GG.1356 (ECM Administration), in the provider network section.",
+  "look_in": [
+   "GG.1353"
+  ]
+ },
+ "usage": {
+  "input_tokens": 12231,
+  "output_tokens": 568,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3614
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.0305
+}

@@ -1,0 +1,33 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "MCP is encouraged to contract with housing providers, including family shelters, that meet the needs of individuals from pregnancy through 12 months postpartum",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause says CalOptima Health is encouraged to contract with housing providers or family shelters; the clauses cover ECM eligibility and perinatal services only.",
+    "general": false
+   },
+   {
+    "element": "Purpose is to ensure the individual has a safe place to live during pregnancy and through 12 months postpartum",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause states a housing purpose of ensuring a safe place to live during pregnancy and postpartum.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "The shown policies define Homelessness and Birth Equity eligibility for ECM and perinatal services through 12 months postpartum. None encourages contracting with housing providers or family shelters for pregnant and postpartum individuals, or states a safe-housing purpose. The ECM provider network or contracting policy would be the natural place to add this.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 9246,
+  "output_tokens": 374,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3614
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.02259
+}

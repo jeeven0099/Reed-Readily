@@ -1,0 +1,31 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "The plan considers/accepts ECM requests made on a Member's behalf by Members and their families, guardians, and caregivers",
+    "status": "met",
+    "clause_id": "GG.1354:II.F",
+    "quote": "CalOptima Health shall allow a Member and/or a family member, guardian, Authorized Representative, caregiver, a Member’s authorized support person, ECM Providers, Community Supports Providers, other Providers, and community-based organizations (CBOs) and/or external entity to request ECM on the Member’s behalf",
+    "note": "Clause expressly lets the Member, family member, guardian and caregiver request ECM."
+   },
+   {
+    "element": "The plan considers ECM requests from ECM Providers, Community Supports Providers, other Providers, and CBOs",
+    "status": "met",
+    "clause_id": "GG.1354:II.F",
+    "quote": "ECM Providers, Community Supports Providers, other Providers, and community-based organizations (CBOs) and/or external entity to request ECM on the Member’s behalf and shall accept referrals",
+    "note": "Clause names each of these requester types and requires CalOptima Health to accept their referrals."
+   }
+  ],
+  "verdict": "covered",
+  "explanation": "GG.1354 section II.F names every requester group listed in the DHCS requirement (Members, families, guardians, caregivers, ECM Providers, Community Supports Providers, other Providers and CBOs) and allows them to request ECM on the Member's behalf. It also requires CalOptima Health to accept referrals. Both elements are met.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 4478,
+  "output_tokens": 510,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1931
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01425
+}

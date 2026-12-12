@@ -1,0 +1,25 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "MCPs must train ECM Providers on best practices in asking Members about their enrollment in key programs that overlap with ECM and may result in a later authorization denial by the MCP (e.g., 1915(c) waivers, D-SNP enrollment).",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "GG.1356:III.F lists ECM Provider training topics (program overview, POF, SDOH, trauma-informed care, person-centered planning) but none on asking Members about enrollment in overlapping programs such as 1915(c) waivers or D-SNP; GG.1354:III.A.2 only lists exclusions.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "CalOptima Health's ECM training clause (GG.1356:III.F) covers program overview, POF, SDOH and similar topics, but nothing on best practices for asking Members about enrollment in overlapping programs like 1915(c) waivers or D-SNP. The eligibility policy lists excluded programs but does not require training for providers on this. The natural place to add it is GG.1356 Section III.F, the ECM training list.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 5797,
+  "output_tokens": 389,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3546
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01584
+}

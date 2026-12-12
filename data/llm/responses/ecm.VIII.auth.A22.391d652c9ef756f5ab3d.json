@@ -1,0 +1,81 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "POF 1 Adults & Children Experiencing Homelessness: Street Medicine Providers; Community Supports Providers of the Housing Trio (Housing Transition Navigation Services, Housing Deposits, Housing Tenancy and Sustaining Services); County-contracted and County-operated Specialty Behavioral Health Providers",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause states streamlined authorization arrangements with these provider types for this POF.",
+    "general": false
+   },
+   {
+    "element": "POF 2 Adults & Children At Risk for Avoidable Hospital or ED Utilization: Primary Care Provider practices (including FQHCs, County-operated primary care, and other primary care)",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "Clause GG.1356:II.B only lists network provider types; it says nothing about streamlined authorization arrangements.",
+    "general": false
+   },
+   {
+    "element": "POF 3 Adults & Children with Serious Mental Health and/or SUD Needs: County-contracted and County-operated Specialty Behavioral Health Providers",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause states streamlined authorization with specialty behavioral health providers.",
+    "general": false
+   },
+   {
+    "element": "POF 5 Adults Living in the Community and At Risk for LTC Institutionalization: CCT Lead Organizations; Community Supports Providers of Nursing Facility Transition/Diversion to Assisted Living Facilities and Community Transition Services",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause states streamlined authorization with CCT Lead Organizations or these Community Supports providers.",
+    "general": false
+   },
+   {
+    "element": "POF 6 Adult SNF Residents Transitioning to the Community: CCT Lead Organizations; Community Supports Providers of Nursing Facility Transition/Diversion to Assisted Living Facilities and Community Transition Services",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause states streamlined authorization for this POF and these provider types.",
+    "general": false
+   },
+   {
+    "element": "POF 7 Children & Youth Enrolled in CCS/CCS WCM: CCS Paneled Providers and Local Health Department CCS Programs",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause states streamlined authorization with CCS paneled providers or local health department CCS programs.",
+    "general": false
+   },
+   {
+    "element": "POF 8 Children & Youth Involved in Child Welfare: County-contracted and County-operated Specialty Behavioral Health Providers; High Fidelity Wraparound Providers; Health Care Program for Children in Foster Care Providers; DSS Offices; Foster Family Agencies; Transitional Housing Programs Current and Former Foster Youth; Children's Crisis Residential Programs",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause states streamlined authorization with these child welfare provider types.",
+    "general": false
+   },
+   {
+    "element": "POF 9 Birth Equity: OB/GYN Practices; Midwifery Practices; Entities delivering BIH Program, PEI, Indian Health Program, AIMSS",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause states streamlined authorization with these birth equity provider types.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "The ECM policies describe phased POF implementation, ECM provider network composition and the standard referral and authorization process. None states streamlined authorization arrangements with the DHCS Figure 5 provider types for any Population of Focus. GG.1354 (Eligibility and Outreach) or GG.1356 (Administration) would be the natural place to add this.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 8175,
+  "output_tokens": 1257,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3546
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.02927
+}

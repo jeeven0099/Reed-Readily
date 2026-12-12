@@ -1,0 +1,43 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "MCP may require documentation of medical justification for continuous home care and/or respite home care following general inpatient and continuous care",
+    "status": "met",
+    "clause_id": "GG.1503:II.F.3",
+    "quote": "A Hospice Provider shall provide documentation to support these levels of care.",
+    "note": "Requires hospice providers to provide documentation supporting Routine, Continuous Home Care and Respite Care levels, which covers the documentation requirement.",
+    "general": false
+   },
+   {
+    "element": "If documentation does not support or is inadequate for continuous home care or respite care, reimbursement may be reduced to the routine home care rate",
+    "status": "conflict",
+    "clause_id": "GG.1503:III.F.3",
+    "quote": "If medical justification is not included or is inadequate for Continuous Home Care or General Inpatient Care, a CalOptima Health Medical Director may modify the request to a lower Level of Care",
+    "note": "Addresses Continuous Home Care and General Inpatient Care but omits Respite Care, and refers to an unspecified lower level of care rather than a reduction in reimbursement to the Routine Home Care rate.",
+    "general": false
+   },
+   {
+    "element": "Hospice Provider may appeal for reconsideration of payment by submitting additional documentation of medical necessity for the increased level of care",
+    "status": "conflict",
+    "clause_id": "GG.1503:III.F.3",
+    "quote": "A Hospice Provider shall have the right to appeal the Level of Care decision, in accordance with CalOptima Health Policies GG.1510: Appeal Process",
+    "note": "Gives a right to appeal the level of care decision but does not state that the appeal is a reconsideration of payment with additional documentation, and the details are in other policies; weaker than required, so not clearly met.",
+    "general": false
+   }
+  ],
+  "verdict": "conflict",
+  "explanation": "GG.1503 requires hospice providers to document support for Continuous Home Care and Respite Care. Its reduction clause (III.F.3) covers Continuous Home Care and General Inpatient Care but not Respite Care, and it speaks of a lower level of care rather than reduced reimbursement at the Routine Home Care rate. The appeal right is stated only by reference to appeal policies, with no mention of reconsideration of payment with additional documentation. Update GG.1503 III.F.3 to add Respite Care, the Routine Home Care rate reduction, and the additional-documentation reconsideration.",
+  "look_in": [
+   "GG.1510"
+  ]
+ },
+ "usage": {
+  "input_tokens": 5265,
+  "output_tokens": 803,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 2393
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.0188
+}

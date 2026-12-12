@@ -1,0 +1,41 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "ECM Providers must use a care management documentation system or process.",
+    "status": "met",
+    "clause_id": "GG.1356:III.G.1",
+    "quote": "Use a care management documentation system that supports the documentation and integration of physical, behavioral, social service, and administrative data and information from other entities to support the management and maintenance of ECM Member care plans.",
+    "note": "The clause lists this among the criteria ECM Providers must meet and requires use of a care management documentation system.",
+    "general": false
+   },
+   {
+    "element": "The system or process must support documentation and integration of physical, behavioral, social service and administrative data and information from other entities.",
+    "status": "met",
+    "clause_id": "GG.1356:III.G.1",
+    "quote": "Use a care management documentation system that supports the documentation and integration of physical, behavioral, social service, and administrative data and information from other entities",
+    "note": "The clause uses the same wording for the data types and other entities.",
+    "general": false
+   },
+   {
+    "element": "The system or process must support management and maintenance of a Member care plan that can be shared with other Providers and organizations involved in each Member's care.",
+    "status": "met",
+    "clause_id": "GG.1356:III.G.1",
+    "quote": "to support the management and maintenance of ECM Member care plans.",
+    "note": "Item j covers system support for care plan management, and item k requires processes for sharing care plans with other Providers and organizations involved in each Member's care, although the sharing is qualified by 'as appropriate'.",
+    "general": false
+   }
+  ],
+  "verdict": "covered",
+  "explanation": "GG.1356 section III.G.1 items j and k repeat the DHCS requirement almost word for word. They require ECM Providers to use a documentation system that integrates physical, behavioral, social service and administrative data to support care plan management, and to maintain processes for sharing care plans with other Providers and organizations. The sharing duty carries an 'as appropriate' qualifier, which the analyst may want to note when citing it.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 7533,
+  "output_tokens": 624,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3546
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.02166
+}

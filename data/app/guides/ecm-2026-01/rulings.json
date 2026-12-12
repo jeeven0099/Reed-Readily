@@ -1,0 +1,467 @@
+{
+ "IV.0": {
+  "rulings": [
+   {
+    "id": "p10.s01",
+    "ruling": "heading",
+    "reason": "Section heading only."
+   }
+  ],
+  "unresolved": []
+ },
+ "IV.1.A": {
+  "rulings": [
+   {
+    "id": "p11.s15",
+    "ruling": "heading",
+    "reason": "Section heading."
+   },
+   {
+    "id": "p12.s01",
+    "ruling": "background",
+    "reason": "Historical statement of when the Population of Focus went live in 2022."
+   },
+   {
+    "id": "fn7",
+    "ruling": "background",
+    "reason": "Historical note on eligibility of children and youth from 2022 until June 30, 2023."
+   },
+   {
+    "id": "p13.s08",
+    "ruling": "rationale",
+    "reason": "Explains the purpose of the modifications for children and youth."
+   },
+   {
+    "id": "p13.s09",
+    "ruling": "rationale",
+    "reason": "Explains the source of the modified children and youth definition."
+   },
+   {
+    "id": "p13.s10",
+    "ruling": "background",
+    "reason": "Notes CDE uses a similar definition of homelessness; no obligation."
+   },
+   {
+    "id": "p13.s12",
+    "ruling": "heading",
+    "reason": "Sub-heading for children and youth criteria."
+   },
+   {
+    "id": "p14.s08",
+    "ruling": "heading",
+    "reason": "Heading for notes on the (b) definition."
+   },
+   {
+    "id": "p14.s11",
+    "ruling": "rationale",
+    "reason": "Explains why Clause (2) is included in the Population of Focus."
+   },
+   {
+    "id": "fn10",
+    "ruling": "link_pointer",
+    "reason": "Points to Community Supports Policy Guide for Transitional Rent guidance."
+   },
+   {
+    "id": "fn12",
+    "ruling": "link_pointer",
+    "reason": "Points to Community Supports Policy Guide for Transitional Rent guidance."
+   },
+   {
+    "id": "fn11",
+    "ruling": "link_pointer",
+    "reason": "Points to the McKinney-Vento Homeless Assistance Act."
+   },
+   {
+    "id": "fn13",
+    "ruling": "link_pointer",
+    "reason": "Points to the McKinney-Vento Homeless Assistance Act."
+   }
+  ],
+  "unresolved": []
+ },
+ "IV.1.B": {
+  "rulings": [
+   {
+    "id": "p15.s03",
+    "ruling": "heading",
+    "reason": "Section heading introducing examples of eligible Members."
+   },
+   {
+    "id": "p15.s04",
+    "ruling": "example",
+    "reason": "Illustrates the Population of Focus definition; states no separate obligation."
+   },
+   {
+    "id": "p15.s05",
+    "ruling": "example",
+    "reason": "Illustrative example of an eligible Member facing imminent loss of housing; the eligibility criteria themselves are stated elsewhere."
+   },
+   {
+    "id": "p15.s06",
+    "ruling": "example",
+    "reason": "Illustrative example of an eligible youth; creates no independent requirement."
+   },
+   {
+    "id": "p15.s07",
+    "ruling": "example",
+    "reason": "Illustrative example of an eligible Member fleeing domestic violence; no independent obligation."
+   },
+   {
+    "id": "p15.s08",
+    "ruling": "example",
+    "reason": "Illustrative example of an eligible pregnant or postpartum Member experiencing homelessness; no independent obligation."
+   }
+  ],
+  "unresolved": []
+ },
+ "IV.1.C.cs": {
+  "rulings": [
+   {
+    "id": "p18.s01",
+    "ruling": "definition",
+    "reason": "Describes what Transitional Rent provides (up to six months of rental assistance) without imposing an obligation."
+   },
+   {
+    "id": "p18.s04",
+    "ruling": "background",
+    "reason": "Describes which Community Supports support long-term housing; no obligation."
+   },
+   {
+    "id": "p18.s05",
+    "ruling": "definition",
+    "reason": "Labels the Housing Trio and describes the services; no obligation."
+   },
+   {
+    "id": "p18.s06",
+    "ruling": "background",
+    "reason": "Describes Recuperative Care and Short-Term Post-Hospitalization Housing as recovery-focused housing; no obligation."
+   },
+   {
+    "id": "p18.s07",
+    "ruling": "background",
+    "reason": "Notes other Community Supports that may address needs depending on circumstances; no obligation or offering requirement is stated."
+   },
+   {
+    "id": "fn16",
+    "ruling": "link_pointer",
+    "reason": "Only points to the Community Supports Policy Guide for the service menu and definitions."
+   }
+  ],
+  "unresolved": []
+ },
+ "IV.1.C.oe": {
+  "rulings": [
+   {
+    "id": "p16.s02",
+    "ruling": "background",
+    "reason": "Describes the value of street medicine; no obligation."
+   },
+   {
+    "id": "p16.s03",
+    "ruling": "link_pointer",
+    "reason": "Points to Street Medicine All Plan Letter 24-001, issued separately from ECM, and describes how street medicine providers may use Presumptive Eligibility; no ECM obligation."
+   },
+   {
+    "id": "p16.s04",
+    "ruling": "background",
+    "reason": "States that street medicine providers may be well suited to outreach and engagement; descriptive, no requirement."
+   }
+  ],
+  "unresolved": []
+ },
+ "IV.1.C.pc": {
+  "rulings": [
+   {
+    "id": "p18.s11",
+    "ruling": "link_pointer",
+    "reason": "Refers reader to Section VII for more information."
+   },
+   {
+    "id": "p18.s12",
+    "ruling": "link_pointer",
+    "reason": "Continues the cross-reference to the ECM Provider Network section; no obligation."
+   }
+  ],
+  "unresolved": []
+ },
+ "IV.1.C.svc": {
+  "rulings": [
+   {
+    "id": "fn15",
+    "ruling": "definition",
+    "reason": "Defines county First 5s and points to the First 5 webpage; it imposes no requirement."
+   }
+  ],
+  "unresolved": []
+ },
+ "IV.3.C.pc": {
+  "rulings": [
+   {
+    "id": "p30.s10",
+    "ruling": "link_pointer",
+    "reason": "Refers reader to Section VII ECM Provider Network."
+   },
+   {
+    "id": "p30.s11",
+    "ruling": "link_pointer",
+    "reason": "Continuation of cross-reference to Section VII ECM Provider Network for more information."
+   },
+   {
+    "id": "p30.s14",
+    "ruling": "background",
+    "reason": "Explains why county MHPs may lack capacity for children and youth; no obligation itself, the action is in s15."
+   }
+  ],
+  "unresolved": []
+ },
+ "IV.4.B": {
+  "rulings": [
+   {
+    "id": "p33.s01",
+    "ruling": "heading",
+    "reason": "Section heading introducing examples of eligible Members."
+   },
+   {
+    "id": "p33.s02",
+    "ruling": "example",
+    "reason": "Illustrates an eligible Member under the Population of Focus; states no obligation beyond the eligibility definition."
+   },
+   {
+    "id": "p33.s03",
+    "ruling": "example",
+    "reason": "Illustrates an eligible Member who received pre-release services and began ECM on the day of release; no independent obligation."
+   },
+   {
+    "id": "p33.s04",
+    "ruling": "example",
+    "reason": "Illustrates an eligible Member (pregnant or postpartum, transitioning from jail); no independent obligation."
+   },
+   {
+    "id": "p33.s05",
+    "ruling": "example",
+    "reason": "Illustrates an eligible youth Member; no independent obligation."
+   }
+  ],
+  "unresolved": []
+ },
+ "IV.7.B": {
+  "rulings": [
+   {
+    "id": "p42.s04",
+    "ruling": "lead_in",
+    "reason": "Connector 'AND' linking the eligibility criteria; no standalone obligation."
+   },
+   {
+    "id": "p42.s09",
+    "ruling": "heading",
+    "reason": "Section heading for examples."
+   },
+   {
+    "id": "p42.s10",
+    "ruling": "example",
+    "reason": "Example of an eligible Member; adds no obligation beyond the definition."
+   },
+   {
+    "id": "p42.s11",
+    "ruling": "example",
+    "reason": "Example of an eligible Member; adds no obligation beyond the definition."
+   },
+   {
+    "id": "p42.s12",
+    "ruling": "example",
+    "reason": "Example of an eligible Member; adds no obligation beyond the definition."
+   },
+   {
+    "id": "p42.s13",
+    "ruling": "example",
+    "reason": "Example of an eligible Member; adds no obligation beyond the definition."
+   },
+   {
+    "id": "p42.s14",
+    "ruling": "example",
+    "reason": "Continuation of the toddler example; illustrative only."
+   }
+  ],
+  "unresolved": []
+ },
+ "IV.8.B": {
+  "rulings": [
+   {
+    "id": "p47.s01",
+    "ruling": "heading",
+    "reason": "Section heading introducing examples of eligible Members."
+   },
+   {
+    "id": "p47.s02",
+    "ruling": "example",
+    "reason": "Example of an eligible Member (currently receiving foster care services, under age 21); illustrates the eligibility definition and states no separate obligation."
+   },
+   {
+    "id": "p47.s03",
+    "ruling": "example",
+    "reason": "Example of an eligible Member (received foster care services in the last 12 months, under age 21); illustrates the definition without adding an obligation."
+   },
+   {
+    "id": "p47.s04",
+    "ruling": "example",
+    "reason": "Example of an eligible Member in or eligible for California's Adoption Assistance Program; illustrates the definition and adds no separate obligation."
+   },
+   {
+    "id": "p47.s05",
+    "ruling": "example",
+    "reason": "Example of an eligible Member receiving or having received Family Maintenance services in the last 12 months; illustrates the definition without adding a requirement."
+   },
+   {
+    "id": "p47.s06",
+    "ruling": "example",
+    "reason": "Example of an eligible Member who is pregnant or postpartum and in foster care; illustrates the definition and adds no obligation."
+   }
+  ],
+  "unresolved": []
+ },
+ "IV.9.C.id": {
+  "rulings": [
+   {
+    "id": "p51.s06",
+    "ruling": "background",
+    "reason": "States that DHCS and MCPs collect race and ethnicity data at multiple points; descriptive, imposes no obligation."
+   }
+  ],
+  "unresolved": []
+ },
+ "IV.9.C.pc": {
+  "rulings": [
+   {
+    "id": "p54.s02",
+    "ruling": "link_pointer",
+    "reason": "Cross-reference to Section VII."
+   },
+   {
+    "id": "p54.s03",
+    "ruling": "link_pointer",
+    "reason": "Cross-reference to ECM Provider Network section."
+   },
+   {
+    "id": "p54.s08",
+    "ruling": "link_pointer",
+    "reason": "Cross-reference to Program Overlaps and Exclusions section, continuing prior sentence."
+   },
+   {
+    "id": "p54.s09",
+    "ruling": "background",
+    "reason": "Context that DHCS introduced a doula benefit."
+   },
+   {
+    "id": "p54.s11",
+    "ruling": "background",
+    "reason": "Explains the difference between doula eligibility and ECM eligibility; no obligation."
+   },
+   {
+    "id": "p54.s14",
+    "ruling": "link_pointer",
+    "reason": "Points to the DHCS Doula Services webpage."
+   }
+  ],
+  "unresolved": []
+ },
+ "VI.fig2": {
+  "rulings": [
+   {
+    "id": "p63.s02",
+    "ruling": "caption",
+    "reason": "Caption of Figure 2 summary table; no obligation."
+   },
+   {
+    "id": "p63.s03",
+    "ruling": "heading",
+    "reason": "Continuation of the figure caption/heading text."
+   },
+   {
+    "id": "p65.s05",
+    "ruling": "lead_in",
+    "reason": "Introduces the following section of guidance on ECM and other programs; no obligation itself."
+   }
+  ],
+  "unresolved": []
+ },
+ "VI.wic": {
+  "rulings": [
+   {
+    "id": "p88.s04",
+    "ruling": "heading",
+    "reason": "Section heading for the WIC program description."
+   },
+   {
+    "id": "p88.s05",
+    "ruling": "background",
+    "reason": "Describes the WIC program's reach and services; imposes no obligation on the MCP."
+   },
+   {
+    "id": "p88.s06",
+    "ruling": "background",
+    "reason": "States WIC's own eligibility criteria as program background. These are not ECM Population of Focus criteria and the MCP does not apply them."
+   },
+   {
+    "id": "p88.s07",
+    "ruling": "background",
+    "reason": "Describes what WIC local agencies do; no MCP obligation."
+   },
+   {
+    "id": "p88.s08",
+    "ruling": "background",
+    "reason": "Describes WIC local agencies issuing the California WIC Card; no MCP obligation."
+   },
+   {
+    "id": "p89.s16",
+    "ruling": "lead_in",
+    "reason": "Stray list item (Local health departments;) from the ECM Provider network list. It carries no obligation on its own in this part and has no list introduction here."
+   },
+   {
+    "id": "fn65",
+    "ruling": "background",
+    "reason": "Compares WIC and Medi-Cal income eligibility thresholds and points to the ASPE website for poverty levels; it is informational and imposes no obligation."
+   }
+  ],
+  "unresolved": []
+ },
+ "VII.docsys": {
+  "rulings": [
+   {
+    "id": "p97.s05",
+    "ruling": "heading",
+    "reason": "Section heading."
+   },
+   {
+    "id": "p97.s10",
+    "ruling": "rationale",
+    "reason": "Explains DHCS's reasoning for limiting portal requirements; no obligation."
+   }
+  ],
+  "unresolved": []
+ },
+ "VII.network": {
+  "rulings": [
+   {
+    "id": "p89.s02",
+    "ruling": "heading",
+    "reason": "Section heading."
+   },
+   {
+    "id": "p89.s05",
+    "ruling": "lead_in",
+    "reason": "Introduces the list of entity types whose items are cited in the rule."
+   },
+   {
+    "id": "p90.s15",
+    "ruling": "dhcs_only",
+    "reason": "Describes DHCS's own monitoring of MCP networks."
+   },
+   {
+    "id": "fn66",
+    "ruling": "background",
+    "reason": "Historical note about pre-2022 expectations for HHP and WPC transition; no current obligation stated."
+   }
+  ],
+  "unresolved": []
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "Hospice Providers must use Revenue Code 0657 when billing for physician services for pain and symptom management related to a Member's terminal condition.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause mentions Revenue Code 0657 or requires hospice Providers to use it when billing physician services; Special Physician Services clauses cover notification and validation only.",
+    "general": false
+   },
+   {
+    "element": "The physician providing those services must be employed by, or under arrangements made by, the hospice Provider.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "The Special Physician Services clause says they shall not be provided by the attending hospice physician, but nothing states the physician must be employed by or under arrangement with the hospice Provider.",
+    "general": false
+   },
+   {
+    "element": "MCPs must reimburse Revenue Code 0657 for these hospice physician services.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "The payment clause covers the standard per diem and does not state that Revenue Code 0657 is reimbursed; the revenue code table lists only 651, 652, 655, 656 and 658.",
+    "general": false
+   },
+   {
+    "element": "Reimbursement under Revenue Code 0657 is limited to one visit per day per Member.",
+    "status": "met",
+    "clause_id": "GG.1503:II.K",
+    "quote": "Special Physician Services is limited to one (1) visit-per-day, per Member.",
+    "note": "Special Physician Services for pain and symptom management correspond to the physician services billed under 0657, with the same one-visit-per-day limit, though the revenue code is not named.",
+    "general": false
+   }
+  ],
+  "verdict": "partial",
+  "explanation": "GG.1503 limits Special Physician Services to one visit per day per Member. It does not name Revenue Code 0657, require hospice Providers to bill it, tie the services to a physician employed by or under arrangement with the hospice, or state that CalOptima Health reimburses it. GG.1503 section II.A.1 (the revenue code table) or II.K would be the natural place to add these.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 5208,
+  "output_tokens": 679,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3130
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01752
+}

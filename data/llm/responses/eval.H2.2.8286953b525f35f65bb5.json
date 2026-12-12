@@ -1,0 +1,25 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "Members who qualify for and elect hospice care remain enrolled in the MCP (Medi-Cal managed care plan) while receiving hospice services",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause says a Member who elects hospice stays enrolled in CalOptima Health; the clauses cover hospice eligibility, election, financial responsibility and care coordination only, and the DD.2006 clauses concern PCP assignment, not hospice enrollment.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "The hospice policy (GG.1503) covers eligibility, election forms, financial responsibility and care coordination for hospice Members, but none of the clauses state that a Member who elects hospice remains enrolled in the plan. Responsibility for hospice services implies continued enrollment, but that is not an express statement. The natural place to add it is GG.1503 (Section II, near the hospice eligibility or care coordination provisions).",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 4834,
+  "output_tokens": 335,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 2202
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01324
+}

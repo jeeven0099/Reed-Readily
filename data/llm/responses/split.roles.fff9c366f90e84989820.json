@@ -1,0 +1,29 @@
+{
+ "parsed": {
+  "parts": [
+   {
+    "text": "General inpatient care may be required for procedures necessary for pain control or acute or chronic symptom management that cannot appropriately be provided in other settings.",
+    "role": "demand",
+    "of": 0
+   },
+   {
+    "text": "Skilled nursing care may be needed by a Member whose home support has broken down, making it no longer appropriate to furnish needed care in the home setting.",
+    "role": "demand",
+    "of": 0
+   },
+   {
+    "text": "General inpatient care under the hospice benefit is not equivalent to a hospital level of care under the Medicare hospital benefit.",
+    "role": "demand",
+    "of": 0
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 644,
+  "output_tokens": 193,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 977
+ },
+ "model": "haiku-5-5",
+ "cost_usd": 0.00017
+}

@@ -1,0 +1,57 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "For dually eligible SNF residents receiving hospice, payment for room and board must be made directly to the hospice Provider in accordance with Medicare policy.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "GG.1503:II.I has the hospice bill CalOptima Health for room and board for dual LTC residents, but nothing says payment goes directly to the hospice Provider in accordance with Medicare policy or the Medicare Benefit Policy Manual.",
+    "general": false
+   },
+   {
+    "element": "The hospice benefit billed to the MCP under Medicare does not cover room and board charges for dually eligible SNF residents.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause states that the Medicare hospice benefit does not cover room and board; GG.1503:II.I only says the hospice bills Medicare for services and CalOptima Health for room and board.",
+    "general": false
+   },
+   {
+    "element": "After Medicare payment, the hospice Provider bills the MCP for the Medicare co-payment amount, with total reimbursement not exceeding the Medicare rate.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "FF.2003 clauses cover crossover co-insurance and co-payments generally, but none addresses hospice or caps total reimbursement at the Medicare rate.",
+    "general": false
+   },
+   {
+    "element": "For Medicare Members entitled only to Medicare Part B, hospice benefits are billed directly to the MCP.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "FF.2003:III.F.2 on Part B only members says Medicare is the primary payer for physician services and CalOptima Health is the secondary payer, and it does not address hospice billing directly to CalOptima Health.",
+    "general": false
+   },
+   {
+    "element": "No Medicare denial is required before the MCP pays hospice claims for Medicare Members entitled only to Part B.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause states that no Medicare denial is required; FF.2003:II.D says payment is not considered until Medicare has paid or denied, which points the other way and is not hospice-specific.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "GG.1503:II.I says that for dual LTC residents the hospice bills Medicare for hospice services and CalOptima Health for room and board. It does not state direct payment to the hospice under Medicare policy, the co-payment billing with the Medicare rate cap, Part B-only direct billing, or the no-denial rule. FF.2003 is general coordination of benefits and is not hospice-specific. The natural place to add this is GG.1503, in the hospice reimbursement section.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 5819,
+  "output_tokens": 895,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3180
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.02091
+}

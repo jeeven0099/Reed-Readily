@@ -1,0 +1,41 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "General inpatient care may be required for procedures necessary for pain control or acute or chronic symptom management that cannot appropriately be provided in other settings (per Medicare Benefit Policy Manual Ch. 9 §40.1.5)",
+    "status": "met",
+    "clause_id": "GG.1503:III.E",
+    "quote": "Need more aggressive treatment to control pain than can be attained in a home setting; or",
+    "note": "Clause lists pain control and symptom management as reasons for General Inpatient Care where the home setting is insufficient, though it does not use the exact 'cannot appropriately be provided in other settings' wording or cite the Medicare manual.",
+    "general": false
+   },
+   {
+    "element": "Skilled nursing care may be needed by a Member whose home support has broken down, making it no longer appropriate to furnish needed care in the home setting",
+    "status": "met",
+    "clause_id": "GG.1503:III.E",
+    "quote": "Collapse of family support resulting from the disease process which requires intensive skilled care in other than the home environment; and",
+    "note": "Collapse of family support requiring skilled care outside the home matches the broken-down home support scenario.",
+    "general": false
+   },
+   {
+    "element": "General inpatient care under the hospice benefit is not equivalent to a hospital level of care under the Medicare hospital benefit",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause states that hospice general inpatient care is not equivalent to a hospital level of care under the Medicare hospital benefit.",
+    "general": false
+   }
+  ],
+  "verdict": "partial",
+  "explanation": "GG.1503 section III.E describes the pain control and symptom management reasons for General Inpatient Care, and includes collapse of family support requiring skilled care outside the home. No shown clause says that hospice general inpatient care is not equivalent to a hospital level of care under the Medicare hospital benefit. That statement could be added to GG.1503, near III.E.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 4474,
+  "output_tokens": 629,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 2393
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01548
+}

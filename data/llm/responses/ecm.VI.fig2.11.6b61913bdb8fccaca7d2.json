@@ -1,0 +1,33 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "A Member may be enrolled in both ECM and the CCS Whole Child Model (WCM).",
+    "status": "met",
+    "clause_id": "GG.1354:III.A.4",
+    "quote": "CalOptima Health Members enrolled in the following programs may also be enrolled in ECM, if services are not duplicated:",
+    "note": "The list in this clause includes item e, \"California Children’s Services (CCS)/Whole Child Model (WCM)\", so WCM Members may also be enrolled in ECM, subject to non-duplication.",
+    "general": false
+   },
+   {
+    "element": "A Member may be enrolled in both ECM and Community-Based Adult Services (CBAS).",
+    "status": "met",
+    "clause_id": "GG.1354:III.A.4",
+    "quote": "CalOptima Health Members enrolled in the following programs may also be enrolled in ECM, if services are not duplicated:",
+    "note": "The list in this clause includes item g, \"Community Based Adult Services (CBAS)\" (repeated at item m), so CBAS Members may also be enrolled in ECM, subject to non-duplication.",
+    "general": false
+   }
+  ],
+  "verdict": "covered",
+  "explanation": "GG.1354 section III.A.4 says Members enrolled in the listed programs may also be enrolled in ECM if services are not duplicated. The list names both CCS/Whole Child Model and CBAS, so both elements are met.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 13764,
+  "output_tokens": 462,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3614
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.03251
+}

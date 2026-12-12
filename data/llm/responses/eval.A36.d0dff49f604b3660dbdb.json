@@ -1,0 +1,41 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "ECM authorization decisions are made as soon as possible",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "GG.1356:II.E only says Members are authorized 'timely and appropriately' and GG.1354:II.H refers processing to GG.1500/GG.1508 without stating an 'as soon as possible' standard."
+   },
+   {
+    "element": "Routine ECM authorization decisions within five working days",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No shown ECM clause states a routine timeframe; the 24-hour/14-day timeframes in GG.1401 apply only to physician administered drugs, not ECM."
+   },
+   {
+    "element": "Expedited ECM authorization decisions within 72 hours",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No shown ECM clause states an expedited timeframe; GG.1401's 72-hour reference concerns PAD requests only."
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "The ECM policies say CalOptima Health authorizes ECM 'timely'. For processing ECM requests, they defer to GG.1500 and GG.1508, and for notices they defer to GG.1507. None of the shown text states the 'as soon as possible', five-working-day routine or 72-hour expedited decision timeframes. The PAD policy's timeframes do not apply to ECM. If GG.1508 or GG.1500 does not contain these standards for ECM, the natural fix is to add them to GG.1354 Section II.H.",
+  "look_in": [
+   "GG.1508",
+   "GG.1500"
+  ]
+ },
+ "usage": {
+  "input_tokens": 4773,
+  "output_tokens": 525,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1931
+ },
+ "model": "opus-5-5",
+ "cost_usd": 0.02998
+}

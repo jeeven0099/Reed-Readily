@@ -1,0 +1,25 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "The P&P describes the data sources the plan leverages, in addition to referrals, to identify Members for ECM (e.g., claims/encounter data, ADT feeds, other data)",
+    "status": "met",
+    "clause_id": "GG.1354:III.B.2",
+    "quote": "On a monthly basis, CalOptima Health may also use the following stored Member data, as available, to identify Members appropriate for ECM:",
+    "note": "The clause lists specific data sources (enrollment, encounter, claims, pharmacy, lab, ADT feed, HIE, child welfare data, etc.) used to identify ECM Members in addition to referrals.",
+    "general": false
+   }
+  ],
+  "verdict": "covered",
+  "explanation": "GG.1354 section III.B.2 lists the data sources CalOptima Health uses to identify ECM Members beyond referrals, and III.B.4.c also names its own data analysis and ADT feeds. The requirement is met by this single element.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 4850,
+  "output_tokens": 320,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 2202
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01312
+}

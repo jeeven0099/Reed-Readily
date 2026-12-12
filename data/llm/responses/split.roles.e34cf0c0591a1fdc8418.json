@@ -1,0 +1,24 @@
+{
+ "parsed": {
+  "parts": [
+   {
+    "text": "The P&P states that after revocation or a discharge by the hospice for cause, a Member may execute a new hospice election at any time if they meet hospice coverage eligibility requirements.",
+    "role": "demand",
+    "of": 0
+   },
+   {
+    "text": "The P&P states that if a Member who is still eligible makes a hospice election and is readmitted to the same or different hospice Provider, the 90/90/unlimited 60-day benefit periods of care restart.",
+    "role": "demand",
+    "of": 0
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 384,
+  "output_tokens": 164,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 977
+ },
+ "model": "haiku-5-5",
+ "cost_usd": 0.00013
+}

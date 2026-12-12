@@ -1,0 +1,25 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "The MCP uses ADT feed data, when available, to identify potentially eligible members in a timelier fashion.",
+    "status": "met",
+    "clause_id": "GG.1354:III.B.11",
+    "quote": "CalOptima Health shall rely on referrals, analysis of its own data, or data feeds from ADT, and any applicable data sources to identify Members who may be eligible for this POF.",
+    "note": "The Birth Equity POF clause has CalOptima Health use ADT data feeds to identify potentially eligible Members; it does not state the 'timelier' purpose, which is a reason rather than a demand, and \"any applicable data sources\" covers 'when available'.",
+    "general": false
+   }
+  ],
+  "verdict": "covered",
+  "explanation": "GG.1354 section III.B.11 states that, for the Birth Equity POF, CalOptima Health relies on ADT data feeds, among other sources, to identify Members who may be eligible. The 'timelier' purpose is not stated, but it is only a reason and not a separate obligation.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 15119,
+  "output_tokens": 345,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3614
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.03405
+}

@@ -1,0 +1,25 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "MCP contracts with behavioral health providers and their care teams who meet the needs of individuals from pregnancy through 12 months postpartum",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause says CalOptima Health is encouraged to contract with behavioral health providers and care teams serving pregnant and postpartum individuals; the clauses only cover the Birth Equity POF, postpartum counseling coverage, and general ECM provider network capacity.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "The policies cover the Birth Equity POF, 20 perinatal depression counseling sessions through 12 months postpartum, and general ECM provider network capacity. None states that CalOptima Health is encouraged to contract with behavioral health providers and their care teams who meet the needs of individuals from pregnancy through 12 months postpartum. The natural place to add it is GG.1356 (ECM Administration), in the ECM Provider network development section.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 16368,
+  "output_tokens": 339,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3614
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.03649
+}

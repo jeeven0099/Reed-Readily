@@ -1,0 +1,33 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "Members receiving doula services who also qualify for ECM are not precluded from receiving ECM.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "GG.1354:III.A.4 lists perinatal programs (CPSP, BIH, PEI) whose Members may also be enrolled in ECM, but doula services are not named and the list is not general enough to cover them; no clause says doula recipients are not precluded from ECM.",
+    "general": false
+   },
+   {
+    "element": "The MCP ensures that Providers do not receive duplicative reimbursement for the same services provided to the same Member.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "GG.1707:III.J.2.a only says Doulas cannot double bill for duplicative services and does not state that CalOptima Health ensures this for doula and ECM; GG.1354:II.K and GG.1213:III.K.6 are limited to CHW services and ECM.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "The Doula Services policy bars double billing by Doulas, and the ECM eligibility policy allows ECM alongside several perinatal programs without duplication. None of the clauses says that Members receiving doula services remain eligible for ECM, or that CalOptima Health ensures Providers are not paid twice for doula and ECM services. The natural place to add this is GG.1354 (ECM Eligibility) and GG.1707 (Doula Services).",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 5016,
+  "output_tokens": 488,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3546
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01527
+}

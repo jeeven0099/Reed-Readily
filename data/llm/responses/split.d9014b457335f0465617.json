@@ -1,0 +1,18 @@
+{
+ "parsed": {
+  "parts": [
+   "Providers must identify the service location on street-medicine claims using place of service code 27 for street or outreach settings.",
+   "Providers must identify the service location on street-medicine claims using place of service code 04 for homeless shelters.",
+   "Providers must identify the service location on street-medicine claims using place of service code 15 for mobile units.",
+   "Providers must identify the service location on street-medicine claims using place of service code 16 for temporary lodging."
+  ]
+ },
+ "usage": {
+  "input_tokens": 70,
+  "output_tokens": 144,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 544
+ },
+ "model": "haiku-5-5",
+ "cost_usd": 8e-05
+}

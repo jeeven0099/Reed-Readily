@@ -1,0 +1,25 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "Any exceptional scenario in which the MCP provides ECM in-house must be approved by DHCS in advance.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause says CalOptima Health may provide ECM in-house or that DHCS must approve such a scenario in advance; the clauses only describe contracting with ECM Providers.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "The policies describe building a network of ECM Providers and overseeing them. None addresses CalOptima Health delivering ECM in-house, or requires DHCS advance approval for exceptional scenarios. GG.1356 (CalAIM Enhanced Care Management Administration) is the natural place to add this.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 14904,
+  "output_tokens": 256,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3614
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.03273
+}

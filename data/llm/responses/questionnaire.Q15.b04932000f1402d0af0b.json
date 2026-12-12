@@ -1,0 +1,33 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "The P&P defines \"terminally ill\" as an individual having a medical prognosis that their life expectancy is six months or less if the illness runs its normal course.",
+    "status": "met",
+    "clause_id": "GG.1503:II.C",
+    "quote": "A hospice physician (and attending physician, if any) certifies the Member’s illness is terminal (life expectancy is six (6) months or less if the disease is to run its normal course);",
+    "note": "The policy's definition of \"Terminally Ill\" (GG.1503 definitions: life expectancy of six months or less if the Terminal Illness runs its normal course) matches; this clause repeats the six-month, normal-course standard for Medi-Cal hospice eligibility.",
+    "general": false
+   },
+   {
+    "element": "The P&P requires that the physician certification specify that the individual's prognosis is for a life expectancy of six months or less if the terminal illness runs its normal course.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "GG.1503:III.A.1 only requires a certification complying with 42 CFR 418.22 without stating the content; II.C says the physician certifies the illness is terminal (six months or less) but does not say the certification must specify the prognosis or cite federal law.",
+    "general": false
+   }
+  ],
+  "verdict": "partial",
+  "explanation": "GG.1503 defines Terminally Ill with the six-month, normal-course standard, and II.C states that eligibility depends on a physician certifying terminal illness at that standard. However, it does not say that federal law requires the certification to specify the prognosis; III.A.1 only refers to 42 CFR 418.22 without stating its content. The natural place to add this is GG.1503 section III.A.1.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 6619,
+  "output_tokens": 563,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3180
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01919
+}

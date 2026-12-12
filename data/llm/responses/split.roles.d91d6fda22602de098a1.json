@@ -1,0 +1,29 @@
+{
+ "parsed": {
+  "parts": [
+   {
+    "text": "The P&P states that CMS guidance for determining terminal status is for reference by hospice Providers and MCPs and is not wholly restrictive and/or inclusive for Members to receive hospice care.",
+    "role": "demand",
+    "of": 0
+   },
+   {
+    "text": "The P&P states that the CMS guidelines are a tool, are not exclusive to determining hospice eligibility, and do not replace a physician's professional judgment.",
+    "role": "demand",
+    "of": 0
+   },
+   {
+    "text": "The P&P states that Members may not meet the CMS guidelines yet still have a life expectancy of six months or less and may be eligible for hospice care.",
+    "role": "follows",
+    "of": 2
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 421,
+  "output_tokens": 219,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 977
+ },
+ "model": "haiku-5-5",
+ "cost_usd": 0.00016
+}

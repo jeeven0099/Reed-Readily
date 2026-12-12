@@ -1,0 +1,31 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "Initial ECM authorization period is 12 months",
+    "status": "met",
+    "clause_id": "GG.1353:II.B.7",
+    "quote": "For all Members authorized to receive ECM, the initial authorization period will be twelve (12) months",
+    "note": "The ECM Service Delivery policy sets the initial ECM authorization period at twelve months."
+   },
+   {
+    "element": "ECM reauthorization period is 6 months",
+    "status": "met",
+    "clause_id": "GG.1353:II.B.7",
+    "quote": "the reauthorization period will be six (6) months",
+    "note": "The same clause sets the ECM reauthorization period at six months."
+   }
+  ],
+  "verdict": "covered",
+  "explanation": "GG.1353 states both durations for all Members authorized to receive ECM: twelve months for the initial authorization and six months for reauthorization. GG.1354 (II.G.2) repeats the same standard and could serve as a second citation. The six-month periods in GG.1803 (subacute care) and GG.1828 (CBAS) cover other benefits and are not relevant to this requirement.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 4321,
+  "output_tokens": 355,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1931
+ },
+ "model": "opus-5-5",
+ "cost_usd": 0.02477
+}

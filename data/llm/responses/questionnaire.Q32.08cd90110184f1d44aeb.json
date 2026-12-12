@@ -1,0 +1,33 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "The P&P includes the face-to-face encounter requirements and criteria for hospice care.",
+    "status": "met",
+    "clause_id": "GG.1503:III.F~w2",
+    "quote": "For the third benefit period re-certification, and every re-certification thereafter, there must be a face-to-face encounter between the Member and the certifying provider no more than thirty (30) days prior to the certification date, to gather clinical findings to determine continued eligibility for hospice care.",
+    "note": "The hospice policy states when a face-to-face encounter is required (third and later benefit periods), the 30-day timing, who performs it, and the exceptions.",
+    "general": false
+   },
+   {
+    "element": "The P&P may include a reference to the Medi-Cal provider manual for face-to-face encounter requirements.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No shown clause refers to the Medi-Cal Provider Manual: Hospice Care for face-to-face encounters; the Provider Manual references seen concern telehealth coding. The reference is optional, so this does not weaken the substance.",
+    "general": false
+   }
+  ],
+  "verdict": "partial",
+  "explanation": "GG.1503 states the hospice face-to-face encounter requirements: recertification for the third and later benefit periods, the 30-day window, who must perform it, the attestation, the transfer rule and the exceptions. It makes no reference to the Medi-Cal Provider Manual: Hospice Care. That reference is optional, so adding it to GG.1503 would be the place if the plan wants it.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 8333,
+  "output_tokens": 509,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3180
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.02207
+}

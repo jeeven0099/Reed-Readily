@@ -1,0 +1,41 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "The MCP ensures that the ECM Provider conducts outreach visits to the Member.",
+    "status": "met",
+    "clause_id": "GG.1354:III.E.1",
+    "quote": "The ECM Provider shall outreach to a Member to engage them in ECM services until the Member is reached or at least three (3) attempts have been completed.",
+    "note": "CalOptima Health policy requires ECM Providers to conduct outreach to authorized Members; the policy itself imposes the duty on ECM Providers.",
+    "general": false
+   },
+   {
+    "element": "The outreach visits are conducted weekly.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause sets a weekly frequency for outreach; clauses only require prompt initiation and at least three attempts.",
+    "general": false
+   },
+   {
+    "element": "The outreach visits are conducted in person.",
+    "status": "conflict",
+    "clause_id": "GG.1354:III.E.1",
+    "quote": "Member engagement shall be performed primarily through in-person contact, according to Member preference and the needs of each POF.",
+    "note": "In-person contact is only the primary method, subject to Member preference, and may be replaced by telephone, mail or other written communication, which is weaker than requiring in-person visits.",
+    "general": false
+   }
+  ],
+  "verdict": "conflict",
+  "explanation": "GG.1354 requires ECM Providers to conduct outreach, but sets no weekly frequency. It makes in-person contact only the primary method, allowing telephone, mail or written engagement as a substitute, which falls short of requiring in-person visits. The natural place to add the weekly in-person outreach requirement for the homelessness POF is GG.1354 Section III.E.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 13869,
+  "output_tokens": 549,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3614
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.03359
+}

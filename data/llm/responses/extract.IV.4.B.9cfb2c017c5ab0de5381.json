@@ -1,0 +1,40 @@
+{
+ "parsed": {
+  "rules": [],
+  "rulings": [
+   {
+    "id": "p33.s01",
+    "ruling": "heading",
+    "reason": "Section heading introducing examples of eligible Members."
+   },
+   {
+    "id": "p33.s02",
+    "ruling": "example",
+    "reason": "Illustrates an eligible Member under the Population of Focus; states no obligation beyond the eligibility definition."
+   },
+   {
+    "id": "p33.s03",
+    "ruling": "example",
+    "reason": "Illustrates an eligible Member who received pre-release services and began ECM on the day of release; no independent obligation."
+   },
+   {
+    "id": "p33.s04",
+    "ruling": "example",
+    "reason": "Illustrates an eligible Member (pregnant or postpartum, transitioning from jail); no independent obligation."
+   },
+   {
+    "id": "p33.s05",
+    "ruling": "example",
+    "reason": "Illustrates an eligible youth Member; no independent obligation."
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 525,
+  "output_tokens": 279,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 2458
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.00409
+}

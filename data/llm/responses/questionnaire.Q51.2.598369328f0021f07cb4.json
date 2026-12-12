@@ -1,0 +1,41 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "The MCP pays the room and board payment to the hospice Provider according to the rate outlined in the P&P, and the hospice is responsible for paying the nursing home.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "GG.1503:II.I says the Hospice Provider bills CalOptima Health for room and board for dual Members in an LTC facility, but no clause states the room and board rate or that the hospice must pay the nursing home.",
+    "general": false
+   },
+   {
+    "element": "Eligibility for the Medi-Cal nursing home room and board payment is determined by the nursing home and the MCP.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause says the nursing home and CalOptima Health determine eligibility for the room and board payment.",
+    "general": false
+   },
+   {
+    "element": "The nursing home remains responsible for collecting the long-term care (LTC) share of cost, if applicable.",
+    "status": "met",
+    "clause_id": "FF.1003:III.E.3.a",
+    "quote": "When a Member has an SOC, the facility will subtract the SOC payment collected or obligated payment from the claim amount and submit the claim to CalOptima Health to pay the balance.",
+    "note": "The clause makes the facility responsible for collecting the SOC; it is general for LTC facility claims and does not name hospice room and board.",
+    "general": true
+   }
+  ],
+  "verdict": "partial",
+  "explanation": "The policies address the nursing home's role in collecting share of cost for LTC claims in general. They do not state that the hospice must pay the nursing home out of the room and board payment, or that eligibility for the payment is determined by the nursing home and CalOptima Health. GG.1503 is the natural place to add these points.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 6749,
+  "output_tokens": 564,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3180
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01946
+}

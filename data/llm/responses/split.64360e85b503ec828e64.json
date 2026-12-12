@@ -1,0 +1,16 @@
+{
+ "parsed": {
+  "parts": [
+   "Under streamlined authorization, the network ECM Provider may initiate ECM services for a Member during a 30 calendar day timeframe.",
+   "The MCP pays the network ECM Provider for ECM services delivered during the 30 calendar day streamlined authorization timeframe."
+  ]
+ },
+ "usage": {
+  "input_tokens": 79,
+  "output_tokens": 98,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 544
+ },
+ "model": "haiku-5-5",
+ "cost_usd": 6e-05
+}

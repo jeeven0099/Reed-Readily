@@ -1,0 +1,33 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "The P&P states that MCPs must add a system indicator flagging Members who have been designated as hospice, when the Member has a \"900\" restricted services code in the DHCS eligibility files.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause mentions a system indicator, the \"900\" restricted services code, or DHCS eligibility files for hospice Members.",
+    "general": false
+   },
+   {
+    "element": "The P&P states that MCPs must examine documentation received from the hospice provider to determine the Member's qualification to receive hospice.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "Clauses list documents a Hospice Provider must submit and validation criteria, but none states that CalOptima Health must examine the documentation to determine the Member's qualification for hospice.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "The hospice policy GG.1503 covers eligibility criteria and the documents hospice providers must submit, but it does not state that a hospice system indicator or \"900\" restricted services code is used. It also does not clearly state that CalOptima Health examines hospice documentation to determine qualification. The natural place to add this is GG.1503.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 5097,
+  "output_tokens": 406,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3130
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01457
+}

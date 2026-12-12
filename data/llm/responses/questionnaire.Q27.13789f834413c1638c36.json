@@ -1,0 +1,49 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "The P&P states a Member's voluntary election of hospice may be revoked or modified at any time during a benefit period.",
+    "status": "met",
+    "clause_id": "GG.1503:II.D",
+    "quote": "At any time during an election period, a Member may elect to revoke or modify Hospice Care.",
+    "note": "\"Election period\" corresponds to the benefit period and the clause states revocation or modification may occur at any time.",
+    "general": false
+   },
+   {
+    "element": "To revoke hospice election, the Member or Authorized Representative must file a signed statement with the hospice Provider revoking the election for the remainder of that benefit period, including the effective date of revocation.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "GG.1503:II.D requires a signed statement filed with the Hospice Provider for the remainder of the election period, but does not say it must include the effective date of revocation.",
+    "general": false
+   },
+   {
+    "element": "The hospice Provider must submit the Member's signed hospice revocation statement to the Member's respective MCP within five calendar days.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause sets a five-calendar-day deadline for the hospice Provider to submit the revocation statement to CalOptima Health; the 30-day deadline relates to notification of election.",
+    "general": false
+   },
+   {
+    "element": "The revocation effective date may not be retroactive.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause states that the revocation effective date may not be retroactive.",
+    "general": false
+   }
+  ],
+  "verdict": "partial",
+  "explanation": "GG.1503:II.D says a Member may revoke or modify hospice at any time during an election period and must file a signed statement with the Hospice Provider. However, it does not require the effective date in the statement, the five-calendar-day submission to CalOptima Health, or the prohibition on retroactive revocation. These could be added to GG.1503 section II.D.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 4921,
+  "output_tokens": 631,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3130
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01647
+}

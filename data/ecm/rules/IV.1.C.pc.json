@@ -1,0 +1,136 @@
+{
+ "part": "IV.1.C.pc",
+ "rules": [
+  {
+   "id": "IV.1.C.pc.1",
+   "part": "IV.1.C.pc",
+   "origin": "extract_rules.py",
+   "actor": "MCP",
+   "strength": "must",
+   "type": "pp_requirement",
+   "obligation": "MCPs must contract with ECM Providers specializing in each of the specific Populations of Focus, who have an existing footprint in the communities they serve.",
+   "question": "Does the P&P state that the MCP must contract with ECM Providers specializing in each of the specific Populations of Focus who have an existing footprint in the communities they serve?",
+   "elements": [
+    "MCP contracts with ECM Providers specializing in each of the specific Populations of Focus",
+    "The contracted ECM Providers have an existing footprint in the communities they serve"
+   ],
+   "scope": "Populations of Focus, including Individuals and Families Experiencing Homelessness",
+   "dates": [],
+   "aliases": [
+    "ECM Provider network",
+    "provider contracting",
+    "Enhanced Care Management providers",
+    "POF"
+   ],
+   "sources": [
+    "p18.s08"
+   ]
+  },
+  {
+   "id": "IV.1.C.pc.2",
+   "part": "IV.1.C.pc",
+   "origin": "extract_rules.py",
+   "actor": "MCP",
+   "strength": "should",
+   "type": "pp_requirement",
+   "obligation": "MCPs are encouraged to contract with street medicine providers and other organizations specializing in serving individuals experiencing homelessness to serve as ECM Providers, provided they meet all other ECM Provider requirements.",
+   "question": "Does the P&P state that the MCP is encouraged to contract with street medicine providers and other organizations specializing in serving individuals experiencing homelessness to serve as ECM Providers, provided they meet all other ECM Provider requirements?",
+   "elements": [
+    "MCP is encouraged to contract with street medicine providers and other organizations specializing in serving individuals experiencing homelessness as ECM Providers",
+    "Such providers must meet all other ECM Provider requirements"
+   ],
+   "scope": "Individuals and Families Experiencing Homelessness Population of Focus",
+   "dates": [],
+   "aliases": [
+    "street medicine",
+    "homeless service providers"
+   ],
+   "sources": [
+    "p18.s09"
+   ]
+  },
+  {
+   "id": "IV.1.C.pc.3",
+   "part": "IV.1.C.pc",
+   "origin": "extract_rules.py",
+   "actor": "MCP",
+   "strength": "should",
+   "type": "pp_requirement",
+   "obligation": "MCPs are also encouraged to contract with housing providers that meet the needs of individuals from pregnancy through 12 months postpartum, including with family shelters, to ensure the individual has a safe place to live during pregnancy and through 12 months postpartum.",
+   "question": "Does the P&P state that the MCP is encouraged to contract with housing providers, including family shelters, that meet the needs of individuals from pregnancy through 12 months postpartum to ensure a safe place to live?",
+   "elements": [
+    "MCP is encouraged to contract with housing providers, including family shelters, that meet the needs of individuals from pregnancy through 12 months postpartum",
+    "Purpose is to ensure the individual has a safe place to live during pregnancy and through 12 months postpartum"
+   ],
+   "scope": "Individuals from pregnancy through 12 months postpartum experiencing homelessness",
+   "dates": [],
+   "aliases": [
+    "family shelters",
+    "postpartum housing",
+    "housing providers"
+   ],
+   "sources": [
+    "p18.s10"
+   ]
+  },
+  {
+   "id": "IV.1.C.pc.4",
+   "part": "IV.1.C.pc",
+   "origin": "extract_rules.py",
+   "actor": "MCP",
+   "strength": "should",
+   "type": "pp_requirement",
+   "obligation": "For homeless families, MCPs are strongly encouraged to work with ECM Providers to serve the family unit together through one ECM team, whenever possible and appropriate.",
+   "question": "Does the P&P state that, for homeless families, the MCP is strongly encouraged to work with ECM Providers to serve the family unit together through one ECM team whenever possible and appropriate?",
+   "elements": [
+    "MCP is strongly encouraged to work with ECM Providers to serve homeless families as a family unit through one ECM team, whenever possible and appropriate"
+   ],
+   "scope": "Homeless families",
+   "dates": [],
+   "aliases": [
+    "family unit",
+    "family ECM team",
+    "one ECM team"
+   ],
+   "sources": [
+    "p18.s13"
+   ]
+  },
+  {
+   "id": "IV.1.C.pc.5",
+   "part": "IV.1.C.pc",
+   "origin": "extract_rules.py",
+   "actor": "MCP",
+   "strength": "may",
+   "type": "pp_requirement",
+   "obligation": "MCPs may develop specific payment models (e.g., bundled rates) to reimburse ECM Providers for ECM delivered to a family.",
+   "question": "Does the P&P state that the MCP may develop specific payment models (e.g., bundled rates) to reimburse ECM Providers for ECM delivered to a family?",
+   "elements": [
+    "MCP may develop specific payment models, such as bundled rates, to reimburse ECM Providers for ECM delivered to a family"
+   ],
+   "scope": "ECM delivered to a family",
+   "dates": [],
+   "aliases": [
+    "bundled rates",
+    "family payment model",
+    "payment methodology"
+   ],
+   "sources": [
+    "p19.s01"
+   ]
+  }
+ ],
+ "rulings": [
+  {
+   "id": "p18.s11",
+   "ruling": "link_pointer",
+   "reason": "Refers reader to Section VII for more information."
+  },
+  {
+   "id": "p18.s12",
+   "ruling": "link_pointer",
+   "reason": "Continues the cross-reference to the ECM Provider Network section; no obligation."
+  }
+ ],
+ "unresolved": []
+}

@@ -1,0 +1,16 @@
+{
+ "parsed": {
+  "parts": [
+   "Policy states the percentage used to calculate administrative and medical-management portions of CCS reimbursement must match DHCS's WCM administrative rate for the applicable period.",
+   "Policy describes reconciliation of the administrative and medical-management percentage after DHCS issues final WCM rates."
+  ]
+ },
+ "usage": {
+  "input_tokens": 73,
+  "output_tokens": 102,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 544
+ },
+ "model": "haiku-5-5",
+ "cost_usd": 6e-05
+}

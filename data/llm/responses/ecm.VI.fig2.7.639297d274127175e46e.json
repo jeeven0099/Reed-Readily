@@ -1,0 +1,25 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "A Member in California Community Transitions (CCT) Money Follows the Person is enrolled in either ECM or CCT.",
+    "status": "met",
+    "clause_id": "GG.1354:III.A.2",
+    "quote": "A Member shall not be eligible for ECM while enrolled in the following programs:",
+    "note": "The clause lists CCT Money Follows the Person (MFTP) among programs that make a Member ineligible for ECM while enrolled, so the Member is in either CCT or ECM, not both.",
+    "general": false
+   }
+  ],
+  "verdict": "covered",
+  "explanation": "GG.1354 III.A.2 makes a Member ineligible for ECM while enrolled in CCT Money Follows the Person, which means a Member is enrolled in either ECM or CCT, not both.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 11752,
+  "output_tokens": 265,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3614
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.02652
+}

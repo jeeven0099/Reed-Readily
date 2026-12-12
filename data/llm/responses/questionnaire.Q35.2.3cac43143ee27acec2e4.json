@@ -1,0 +1,65 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "The P&P must state that hospice and palliative care is available for California Children's Services (CCS) eligible children.",
+    "status": "met",
+    "clause_id": "GG.1503:II.A",
+    "quote": "A Member who receives services under the Whole Child Model (WCM) program who elects Hospice Care services shall continue to receive Medically Necessary treatment services for any other California Children’s Services (CCS)-eligible Conditions; and",
+    "note": "Hospice is available to WCM CCS members, and GG.1550 makes palliative care the plan's responsibility for WCM CCS members; the quoted clause covers the hospice side.",
+    "general": false
+   },
+   {
+    "element": "The P&P must state that MCPs should contact their respective CCS county office with questions regarding palliative or hospice services for eligible children.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause says CalOptima Health should contact the County CCS office with questions about palliative or hospice services; referral clauses concern eligibility determination only.",
+    "general": false
+   },
+   {
+    "element": "The P&P must state that MCPs must work with CCS to facilitate Continuity of Care, including maintaining established patient-provider relationships, to the greatest extent possible.",
+    "status": "met",
+    "clause_id": "GG.1325:III.S.14.a",
+    "quote": "CalOptima Health or a Health Network shall provide Continuity of Care rights for a Member eligible with the California Children’s Services (CCS) Program and transitioned into the WCM program with the eligible Member’s existing CCS Provider for up to twelve (12) months",
+    "note": "Requires continuity with the existing CCS provider (the established relationship), though it does not say 'work with CCS' or 'to the greatest extent possible' and is limited to WCM transition members.",
+    "general": false
+   },
+   {
+    "element": "The P&P must state that hospice care, if elected for children with terminal illnesses, requires close consultation and coordination between the MCP, the local CCS program when applicable, and/or other caregivers.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause requires close consultation and coordination among the plan, local CCS program and caregivers for hospice care for children.",
+    "general": false
+   },
+   {
+    "element": "The P&P must state that hospice counseling services, including grief, bereavement, and spiritual counseling, may be necessary during the transition to hospice.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "The Hospice Care definition lists bereavement and spiritual counseling as included services, but no clause says such counseling may be necessary during a child's transition to hospice, and grief is not named.",
+    "general": false
+   },
+   {
+    "element": "The P&P must state that MCPs participating in the CCS Whole Child Model (WCM) Program must adhere to WCM program service coverage responsibilities, policies, and requirements as outlined in APL 24-015 and any subsequent APLs.",
+    "status": "conflict",
+    "clause_id": "GG.1101:II.C",
+    "quote": "including, but not limited to, All Plan Letter (APL) 21-005 (Revised): California Children’s Services Whole Child Model Program, or any superseding APL.",
+    "note": "The clause requires WCM compliance but cites APL 21-005 or a superseding APL, not APL 24-015, so the reference is outdated or does not name the required APL.",
+    "general": false
+   }
+  ],
+  "verdict": "conflict",
+  "explanation": "The policies cover hospice for WCM members and continuity with existing CCS providers, but do not say the plan should contact the county CCS office, require hospice coordination with CCS and caregivers, or address transition counseling. The WCM compliance clauses cite APL 21-005 rather than APL 24-015, so they fall short of the requirement. GG.1503 (hospice) or GG.1101 would be the natural places to add the missing content and update the APL reference.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 16829,
+  "output_tokens": 1255,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3614
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.04657
+}

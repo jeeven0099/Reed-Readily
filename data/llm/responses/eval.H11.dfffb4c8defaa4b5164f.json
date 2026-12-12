@@ -1,0 +1,38 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "Election of hospice care occurs when the Member or Authorized Representative voluntarily files an election statement with the hospice Provider",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "The policy requires the Member or Authorized Representative to sign an election statement, but no clause says election occurs by voluntarily filing it with the hospice Provider; only revocation is described as filed with the Hospice Provider."
+   },
+   {
+    "element": "The hospice Provider is responsible for the coordination of hospice services",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "GG.1503 III.B makes the Hospice Provider responsible for terminal-illness services but does not assign it responsibility for coordinating hospice services, so this is doubtful at best."
+   },
+   {
+    "element": "The hospice Provider must submit the DHCS Medi-Cal Hospice Program Election Notice to the MCP within five calendar days of certification and election",
+    "status": "conflict",
+    "clause_id": "GG.1503:III.F.1",
+    "quote": "A Hospice Provider shall submit Notification of Hospice election immediately and no later than thirty (30) calendar days after start of services.",
+    "note": "The policy allows 30 calendar days after start of services, rather than 5 calendar days after certification and election, and uses CalOptima's own form instead of the DHCS election notice."
+   }
+  ],
+  "verdict": "conflict",
+  "explanation": "GG.1503 requires a signed election statement and makes the Hospice Provider responsible for terminal-illness services. It does not say that election happens when the Member or Authorized Representative voluntarily files the statement with the hospice, and it does not assign the hospice responsibility for coordinating hospice services. Its notification deadline is 30 calendar days after start of services and uses CalOptima's HNVF, which conflicts with the 5-calendar-day DHCS Medi-Cal Hospice Program Election Notice requirement. GG.1503 should be updated: section II.C/II.D for the election process and section III.F for the deadline and form.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 4585,
+  "output_tokens": 1075,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1931
+ },
+ "model": "opus-5-5",
+ "cost_usd": 0.04023
+}

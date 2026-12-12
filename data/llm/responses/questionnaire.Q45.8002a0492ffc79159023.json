@@ -1,0 +1,41 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "The P&P states the hospice Provider must reimburse the nursing facility for room and board at the rate negotiated between the hospice Provider and the facility.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause says the hospice Provider pays the facility at a negotiated rate; GG.1503:II.I only says CalOptima Health pays the standard per diem and the Hospice Provider bills CalOptima Health for room and board.",
+    "general": false
+   },
+   {
+    "element": "The P&P states hospice room and board payment to the facility must be at least 95 percent of the reimbursement the NF/SNF would have received from Medi-Cal or the MCP, less the Member's share of cost if applicable.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause states a 95 percent floor or a share-of-cost deduction for hospice room and board payments to a facility.",
+    "general": false
+   },
+   {
+    "element": "The P&P states hospice payments to a nursing home for room and board must not exceed what would have been received directly from Medi-Cal or the MCP had the Member not been enrolled in hospice.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause caps hospice payments to a nursing home at what Medi-Cal or the MCP would have paid directly; the clauses on per diem and SNF reimbursement do not state this limit.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "The hospice policy GG.1503 says CalOptima Health pays the standard Medi-Cal per diem and that Hospice Providers bill CalOptima Health for room and board for dual-eligible LTC Members. It does not say that the hospice Provider pays the facility at a negotiated rate, that the payment must be at least 95 percent of the NF/SNF rate less share of cost, or that it must not exceed the direct Medi-Cal rate. GG.1503 section III (LTC reimbursement) is the natural place to add these provisions.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 9094,
+  "output_tokens": 659,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3614
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.02514
+}

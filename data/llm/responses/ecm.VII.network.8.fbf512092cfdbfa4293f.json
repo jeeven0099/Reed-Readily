@@ -1,0 +1,33 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "The MCP determines what it deems 'sufficient experience' for ECM Providers.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "GG.1356:III.G.2.a lists 'Sufficient experience to provide services similar to ECM for POF' as a vetting factor, but only where no Medi-Cal enrollment pathway exists, and it does not say CalOptima Health defines what counts as sufficient; this is doubtful, so not met.",
+    "general": false
+   },
+   {
+    "element": "The MCP thinks creatively about how to engage Providers with POF-specific expertise.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "GG.1356:II.B requires a network that includes ECM Providers specializing in each POF, but no clause requires creative or innovative engagement of Providers with POF-specific expertise.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "The policies require building an ECM network with POF-specialized Providers and list 'sufficient experience' as a vetting factor for some Providers. They do not say CalOptima Health determines what counts as sufficient experience, and they say nothing about creative engagement of Providers with POF-specific expertise. GG.1356 (ECM Administration) is the natural place to add both.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 11539,
+  "output_tokens": 431,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3614
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.02775
+}

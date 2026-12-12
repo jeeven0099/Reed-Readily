@@ -1,0 +1,41 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "MCPs may restrict coverage of covered Medi-Cal benefits to in-Network Providers.",
+    "status": "met",
+    "clause_id": "GG.1539:III.A",
+    "quote": "For Covered Services, network Providers, including Specialty Care Practitioners, shall refer the Member to another network Provider (contracted Provider), unless a Provider of the required type is unavailable in-network.",
+    "note": "Network Providers must refer Members to in-network Providers for Covered Services, which corresponds to restricting coverage to in-Network Providers; the clause is general and does not name Medi-Cal specifically.",
+    "general": true
+   },
+   {
+    "element": "The restriction to in-Network Providers does not apply when Medically Necessary services are not available in-Network.",
+    "status": "met",
+    "clause_id": "GG.1508:III.G",
+    "quote": "CalOptima Health or a Health Network shall provide Medically Necessary and Covered Services to a Member through an out-of-network Provider when CalOptima Health or the Health Network is unable to provide services within the network",
+    "note": "Out-of-network coverage is required when Medically Necessary services cannot be provided in-network, which lifts the in-network restriction.",
+    "general": false
+   },
+   {
+    "element": "The restriction to in-Network Providers must be consistent with contractual requirements for covered Medi-Cal benefits.",
+    "status": "met",
+    "clause_id": "GG.1539:III.A",
+    "quote": "For Covered Services, network Providers, including Specialty Care Practitioners, shall refer the Member to another network Provider (contracted Provider), unless a Provider of the required type is unavailable in-network.",
+    "note": "Follows from element 1: the in-network restriction is stated for Covered Services with the unavailability exception, and no clause sets a weaker standard.",
+    "general": true
+   }
+  ],
+  "verdict": "covered",
+  "explanation": "GG.1539 requires network Providers to refer Members to other network Providers for Covered Services unless the needed Provider type is unavailable in-network. GG.1508 requires out-of-network coverage of Medically Necessary Covered Services when the network cannot provide them. Together these state the in-network restriction and its exception.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 10282,
+  "output_tokens": 708,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3546
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.028
+}

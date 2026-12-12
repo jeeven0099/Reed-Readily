@@ -1,0 +1,33 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "The P&P must state that hospice services are Covered Services under the MCP Contract.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "GG.1503:II.A says CalOptima Health is responsible for ensuring provision of Hospice Care services, but no clause states that hospice services are Covered Services under the Contract (L refers to non-terminal-illness Covered Services only).",
+    "general": false
+   },
+   {
+    "element": "The P&P must state that hospice services are not categorized as Long-Term Care services, regardless of the Member's expected or actual length of stay in a nursing facility while receiving hospice care.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause says hospice is not categorized as LTC regardless of length of stay; clauses only address hospice room and board and reimbursement for Members in LTC facilities.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "The hospice policy (GG.1503) describes CalOptima Health's responsibility for hospice care, room and board in LTC facilities, and reimbursement. It never states that hospice is a Covered Service under the MCP Contract or that it is not categorized as LTC regardless of length of stay in a nursing facility. The natural place to add this is GG.1503 section II.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 6977,
+  "output_tokens": 433,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3180
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.0186
+}

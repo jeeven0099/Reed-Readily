@@ -1,0 +1,34 @@
+{
+ "parsed": {
+  "parts": [
+   {
+    "text": "The P&P must acknowledge that MCPs remain contractually obligated to report complete, accurate, reasonable, and timely submission of Encounter Data.",
+    "role": "demand",
+    "of": 0
+   },
+   {
+    "text": "The P&P must state that MCPs provide the referring Provider (attending physician) data field in Encounter Data to assist DHCS in program integrity activities.",
+    "role": "demand",
+    "of": 0
+   },
+   {
+    "text": "The P&P must state that MCPs provide the rendering Provider (hospice Provider) data field in Encounter Data to assist DHCS in program integrity activities.",
+    "role": "demand",
+    "of": 0
+   },
+   {
+    "text": "The P&P must state that MCPs provide the starting day of service data field in Encounter Data to assist DHCS in program integrity activities.",
+    "role": "demand",
+    "of": 0
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 310,
+  "output_tokens": 268,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 977
+ },
+ "model": "haiku-5-5",
+ "cost_usd": 0.00017
+}

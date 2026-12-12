@@ -1,0 +1,24 @@
+{
+ "parsed": {
+  "parts": [
+   {
+    "text": "The P&P defines \"terminally ill\" as an individual having a medical prognosis that their life expectancy is six months or less if the illness runs its normal course.",
+    "role": "demand",
+    "of": 0
+   },
+   {
+    "text": "The P&P requires that the physician certification specify that the individual's prognosis is for a life expectancy of six months or less if the terminal illness runs its normal course.",
+    "role": "demand",
+    "of": 0
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 474,
+  "output_tokens": 142,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 977
+ },
+ "model": "haiku-5-5",
+ "cost_usd": 0.00013
+}

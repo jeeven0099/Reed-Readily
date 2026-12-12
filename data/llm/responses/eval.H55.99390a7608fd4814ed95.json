@@ -1,0 +1,43 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "The P&P states that Medi-Cal FFS does not permit prior authorization of hospice services, except for inpatient admissions, as outlined in state law",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause references the Medi-Cal FFS program or its rule on prior authorization of hospice; clauses only describe CalOptima Health's own notification and authorization rules.",
+    "general": false
+   },
+   {
+    "element": "MCPs adhere to the same Utilization Review standards as required by federal law",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "GG.1503:II.Q requires consistent application of authorizations across medical/surgical, mental health and SUD services, which is a parity statement and does not state adherence to the federal Utilization Review standards or to FFS standards.",
+    "general": false
+   },
+   {
+    "element": "Prior authorization of hospice is limited to inpatient admissions (not required for other levels of care)",
+    "status": "met",
+    "clause_id": "GG.1503:II.F.3",
+    "quote": "CalOptima Health shall not require prior authorization for Hospice Care services under Routine Home Care, Continuous Home Care, and Respite Care levels of Hospice Care.",
+    "note": "The plan does not require prior authorization for non-inpatient hospice levels and the table shows authorization is required for General Inpatient Care, which is consistent with the FFS limitation, although the FFS rationale is not stated.",
+    "general": false
+   }
+  ],
+  "verdict": "partial",
+  "explanation": "GG.1503 reflects the practical rule that prior authorization is not required for Routine Home Care, Continuous Home Care and Respite Care, while General Inpatient Care requires authorization. However, it never states that Medi-Cal FFS does not permit hospice prior authorization except for inpatient admissions, and never says the plan follows the same federal Utilization Review standards. GG.1503 would be the natural place to add this language, possibly with a reference to the plan's utilization management policy.",
+  "look_in": [
+   "GG.1508"
+  ]
+ },
+ "usage": {
+  "input_tokens": 3999,
+  "output_tokens": 660,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 2202
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01482
+}

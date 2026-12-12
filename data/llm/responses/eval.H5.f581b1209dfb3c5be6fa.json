@@ -1,0 +1,24 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "Members who elect hospice care are entitled to curative treatment for conditions unrelated to their terminal illness",
+    "status": "met",
+    "clause_id": "GG.1503:III.F.8",
+    "quote": "Medically Necessary Covered Services for conditions not related to a Member’s Terminal Illness that are provided to a Member receiving Hospice Care services shall require the same prior authorizations as required for a Member not receiving Hospice Care services.",
+    "note": "The clause confirms Members in hospice receive Medically Necessary Covered Services for unrelated conditions, though it frames this as prior authorization and does not use the word 'curative'."
+   }
+  ],
+  "verdict": "covered",
+  "explanation": "GG.1503 III.F.8 says Members receiving hospice care get Medically Necessary Covered Services for conditions unrelated to the terminal illness, on the same terms as other Members. That is a reasonable match for the entitlement, but it is worded as a prior authorization rule rather than an explicit statement of entitlement to curative treatment. The other related clause (II.N) applies to Medicare and does not count for Medi-Cal. The analyst may wish to add an explicit sentence in GG.1503 stating this entitlement.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 4070,
+  "output_tokens": 411,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1931
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01244
+}

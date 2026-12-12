@@ -1,0 +1,36 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "MCP makes ECM authorization decisions as soon as possible, within five working days for routine authorizations",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No shown clause sets a five-working-day timeframe for ECM; GG.1354:II.H only points to GG.1500 and GG.1508 for processing, and the PAD clauses apply to physician administered drugs, not ECM.",
+    "general": false
+   },
+   {
+    "element": "MCP makes ECM authorization decisions within 72 hours for expedited requests",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No shown clause sets a 72-hour expedited timeframe for ECM; the 72-hour reference in GG.1401 concerns physician administered drugs only.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "GG.1354 says CalOptima Health processes ECM requests under GG.1500 and GG.1508 and gives notice under GG.1507, but none of the shown clauses states the five-working-day or 72-hour decision timeframes for ECM. The PAD policy timeframes are for drugs and do not count. The natural place to add this is GG.1354 (Section II), or GG.1508 if it holds the timeframes.",
+  "look_in": [
+   "GG.1508",
+   "GG.1500"
+  ]
+ },
+ "usage": {
+  "input_tokens": 4773,
+  "output_tokens": 432,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 2202
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01409
+}

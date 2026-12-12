@@ -1,0 +1,27 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "Members who qualify for and elect to receive hospice care services remain enrolled in the managed care plan while receiving such services.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause says a Member who elects hospice stays enrolled in CalOptima Health; the clauses cover eligibility, election, payment and care coordination, and some imply continued responsibility but never state continued enrollment.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "GG.1503 describes hospice eligibility, election and revocation, notification, and who pays for hospice and non-terminal care. It never states that a Member who elects hospice remains enrolled in CalOptima Health while receiving it. The natural place to add this is GG.1503 Section II, or an enrollment policy such as DD.2006.",
+  "look_in": [
+   "DD.2006"
+  ]
+ },
+ "usage": {
+  "input_tokens": 6602,
+  "output_tokens": 287,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3180
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01639
+}

@@ -1,0 +1,65 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "CBAS Centers",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause says CalOptima Health is strongly encouraged to contract with CBAS Centers as ECM providers for this population; CBAS appears only in a definition list of Organizational Providers.",
+    "general": false
+   },
+   {
+    "element": "Area Agencies on Aging",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "Area Agencies on Aging are not mentioned in any clause.",
+    "general": false
+   },
+   {
+    "element": "Home Health Agencies",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "Home health agencies appear only in definitions; no clause states a strong encouragement to contract with them as ECM providers for this population.",
+    "general": false
+   },
+   {
+    "element": "Centers for Independent Living",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "Centers for Independent Living are not mentioned in any clause.",
+    "general": false
+   },
+   {
+    "element": "Alzheimer's Association",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "The Alzheimer's Association is not mentioned in any clause.",
+    "general": false
+   },
+   {
+    "element": "Memory Care, Assisted Living, and Independent Living Organizations",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause mentions memory care, assisted living or independent living organizations.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "The shown policies describe eligibility for the Adults Living in the Community at risk for LTC Institutionalization population and general network contracting for long-term care facilities. None says CalOptima Health is strongly encouraged to contract with the priority ECM provider types for this population. The natural place to add this is the ECM provider network policy, or GG.1354 if no separate ECM network policy exists.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 13619,
+  "output_tokens": 605,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3614
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.03365
+}

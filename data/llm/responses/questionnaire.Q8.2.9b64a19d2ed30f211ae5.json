@@ -1,0 +1,41 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "The P&P states that, to avoid delays in hospice care while the MCP processes requests from out-of-Network hospice Providers, Members must be told how to access hospice care in a timely manner.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause addresses hospice requests from out-of-Network hospice Providers or how Members access hospice care without delay; GG.1508 and GG.1539 clauses cover out-of-network services generally but say nothing on hospice or on informing Members how to access care timely.",
+    "general": false
+   },
+   {
+    "element": "The P&P describes how Members access hospice care timely after the MCP confirms qualifications or agreement with the out-of-Network hospice Provider.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "GG.1508 III.G.5 mentions a Letter of Agreement with out-of-network Providers, but no clause describes how Members access hospice care after qualifications or agreement are confirmed.",
+    "general": false
+   },
+   {
+    "element": "The P&P describes how Members access hospice care timely when they transfer to an in-Network hospice Provider.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause describes Member transfer to an in-Network hospice Provider; the only transfer text (GG.1503 III.F.6) concerns recertification documentation between hospice Providers.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "The hospice policy (GG.1503) covers notification, validation and level of care, and the out-of-network policies (GG.1508, GG.1539) cover out-of-network services generally. None explains how Members get timely hospice care while an out-of-network hospice request is processed, after agreement is confirmed, or on transfer to an in-Network hospice. GG.1503 or GG.1539 would be the natural place to add this.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 9371,
+  "output_tokens": 614,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3180
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.0252
+}

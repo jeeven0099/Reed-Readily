@@ -1,0 +1,41 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "MCP prioritizes contracting with county behavioral health agencies or their subcontracted providers as ECM Providers",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "GG.1356:II.B.3 lists the County of Orange as an ECM Provider for POFs where it has experience, but does not say CalOptima Health prioritizes contracting with county behavioral health agencies or their subcontracted providers.",
+    "general": false
+   },
+   {
+    "element": "Priority applies provided they agree and are able to coordinate all services needed by the Member, not just behavioral health services",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause states a condition that the county behavioral health agency agrees and can coordinate all of the Member's services, not only behavioral health.",
+    "general": false
+   },
+   {
+    "element": "Priority does not apply where the Member (or their parent, guardian, or caretaker) desires a different ECM Provider",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause states that the priority yields to a Member's (or parent's, guardian's, or caretaker's) wish for a different ECM Provider; the clauses on Member choice concern cultural respect and existing provider relationships, not this.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "The policies list the County of Orange among the ECM Providers CalOptima Health will build into its network, but they do not state a priority for contracting with county behavioral health agencies or their subcontractors. They also do not state the ability-to-coordinate-all-services condition or the Member-choice exception. GG.1356 (ECM Administration) is the natural place to add this.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 5684,
+  "output_tokens": 548,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3546
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.0172
+}

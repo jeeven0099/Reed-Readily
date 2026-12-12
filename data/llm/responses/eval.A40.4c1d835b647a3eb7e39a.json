@@ -1,0 +1,24 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "CalOptima Health informs Members that ECM has been authorized, using its standard notice process (per Exhibit A, Attachment 13, Provision 8 and APL 21-011)",
+    "status": "met",
+    "clause_id": "GG.1354:II.I",
+    "quote": "CalOptima Health shall provide notification of an ECM authorization decision to the requesting Provider and Member in accordance with CalOptima Health Policy GG.1507: Notification Requirements for Covered Services Requiring Prior Authorization.",
+    "note": "The clause requires CalOptima Health to notify the Member of an ECM authorization decision through its standard prior authorization notification policy, though it does not cite APL 21-011 and the content of GG.1507 is not shown."
+   }
+  ],
+  "verdict": "covered",
+  "explanation": "GG.1354 requires CalOptima Health to notify the Member of an ECM authorization decision under its standard prior authorization notification policy (GG.1507). This matches the requirement to use the standard notice process. The policy does not name APL 21-011 or the contract exhibit, and the detail of GG.1507 is not shown, so the analyst may wish to confirm that policy's content.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 4166,
+  "output_tokens": 398,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1931
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01251
+}

@@ -1,0 +1,25 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "MCP is strongly encouraged to work with ECM Providers to serve homeless families as a family unit through one ECM team, whenever possible and appropriate",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause says CalOptima Health works with ECM Providers to serve a homeless family together through one ECM team; the clauses only define eligibility, provider network selection and per-Member Lead Care Manager duties.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "The policies cover eligibility for the homeless families POF (GG.1354) and ECM provider network composition (GG.1356), and the Lead Care Manager's engagement with a Member's family (GG.1353). None of them states that CalOptima Health should work with ECM Providers to serve a family unit through one ECM team. The natural place to add it is GG.1356 (ECM Administration), in the provider network or contracting section.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 19646,
+  "output_tokens": 317,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3614
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.04282
+}

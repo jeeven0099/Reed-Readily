@@ -1,0 +1,41 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "The P&P states that CMS guidance for determining terminal status is for reference by hospice Providers and MCPs and is not wholly restrictive and/or inclusive for Members to receive hospice care.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause mentions CMS guidelines for determining terminal status or says they are not wholly restrictive or inclusive; the clauses only state the six-month certification criterion.",
+    "general": false
+   },
+   {
+    "element": "The P&P states that the CMS guidelines are a tool, are not exclusive to determining hospice eligibility, and do not replace a physician's professional judgment.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause describes CMS guidelines as a tool or says they do not replace physician judgment; a physician certification requirement alone does not state this.",
+    "general": false
+   },
+   {
+    "element": "The P&P states that Members may not meet the CMS guidelines yet still have a life expectancy of six months or less and may be eligible for hospice care.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause says Members who do not meet the CMS guidelines may still be eligible with a six-month life expectancy.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "GG.1503 requires a hospice physician to certify a life expectancy of six months or less, but it never mentions the CMS terminal-status guidelines. It does not say they are non-exclusive, a reference tool, or no substitute for physician judgment. The natural place to add this language is GG.1503, Section II.C (Medi-Cal Hospice Benefit Eligibility Requirements).",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 11785,
+  "output_tokens": 553,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3614
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.02946
+}

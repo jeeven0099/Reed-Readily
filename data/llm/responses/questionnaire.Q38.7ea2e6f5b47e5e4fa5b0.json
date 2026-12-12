@@ -1,0 +1,51 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "Medi-Cal hospice payments are based on the level of care provided, so providers may group services into these revenue codes per the Medi-Cal Provider Manual: Routine home care service intensity add-on (0552); Routine home care high rate (0650); Continuous home care (0652); Inpatient respite care (0655); General inpatient care no respite (0656); Physician services (0657); Routine home care low rate (0659).",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "Clauses tie payment to levels of care and describe high/low Routine Home Care rates, but none states that providers may group services into the listed revenue codes (0552, 0650, 0657, 0659 etc. are not stated; GG.1503:II.A lists different codes such as 651 and 658).",
+    "general": false
+   },
+   {
+    "element": "Medicaid hospice rates for the four levels of hospice care are calculated based on the annual hospice rates established under Medicare.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "Clauses refer to the Medi-Cal standard per diem but never say rates are calculated from Medicare annual hospice rates.",
+    "general": false
+   },
+   {
+    "element": "The Medicare-based hospice rates are authorized by federal law, which also provides for an annual increase in hospice care payment rates.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause mentions federal authorization or an annual increase in hospice rates.",
+    "general": false
+   },
+   {
+    "element": "MCPs must update their hospice rates annually to coincide with changes to the Medicare hospice rates.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause requires annual updates of hospice rates to match Medicare changes; FF.1002 covers DHCS FFS rate revisions generally and does not mention Medicare or annual hospice updates.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "The hospice policy GG.1503 says CalOptima Health pays the Medi-Cal standard per diem and sets out level-of-care and Routine Home Care high/low rules. It does not state the revenue-code grouping, the Medicare-based rate calculation, federal authorization, or the annual update requirement. The natural place to add these is GG.1503 Section II or III (payment), cross-referencing FF.1002.",
+  "look_in": [
+   "FF.1002"
+  ]
+ },
+ "usage": {
+  "input_tokens": 7398,
+  "output_tokens": 779,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3546
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.02294
+}

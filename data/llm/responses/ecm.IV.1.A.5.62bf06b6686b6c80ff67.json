@@ -1,0 +1,49 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "The P&P applies the criteria to children, youth, and families with members under 21 years of age.",
+    "status": "met",
+    "clause_id": "GG.1354:III.A.1.b",
+    "quote": "Children, Youth, and Families with members under twenty-one (21) years of age who: Are experiencing homelessness as defined in Section III 1Ai-vi, or",
+    "note": "The clause applies the homelessness criteria to children, youth and families with members under 21.",
+    "general": false
+   },
+   {
+    "element": "The P&P states that those who are experiencing homelessness as defined in (a) under the modified HHS 42 CFR Section 11302 \"Homeless\" definition are eligible.",
+    "status": "met",
+    "clause_id": "GG.1354:III.A.1.b",
+    "quote": "Are experiencing homelessness as defined in Section III 1Ai-vi, or",
+    "note": "The clause makes under-21 families and youth eligible if they are homeless as defined for adults, and the adult definition appears in III.A.1.a.i-vi.",
+    "general": false
+   },
+   {
+    "element": "The P&P states that those who meet the Clause (2) conditions modified from the 45 CFR 11434a McKinney-Vento definition of \"at risk of homelessness\" are eligible.",
+    "status": "met",
+    "clause_id": "GG.1354:III.A.1.b",
+    "quote": "Sharing the housing of other persons (i.e., couch surfing) due to loss of housing, economic hardship, or a similar reason; are living in motels, hotels, trailer parks, or camping grounds due to the lack of alternative adequate accommodations; are living in emergency or transitional shelters; or abandoned in hospitals.",
+    "note": "This sub-item lists the McKinney-Vento-type conditions (couch surfing, motels, shelters, abandoned in hospitals), though it is not worded as a stand-alone eligibility statement.",
+    "general": false
+   },
+   {
+    "element": "The P&P states that children and youth are included in the Population of Focus eligibility criteria as of July 2023 (in effect July 1, 2023, and onwards).",
+    "status": "met",
+    "clause_id": "GG.1354:II.A",
+    "quote": "No sooner than July 1, 2023: Children and Youth Population of Focus (POF) with eligible conditions that include:",
+    "note": "The clause phases in the Children and Youth POF from July 1, 2023, and lists Unaccompanied Children/Youth Experiencing Homelessness.",
+    "general": false
+   }
+  ],
+  "verdict": "covered",
+  "explanation": "GG.1354 makes children, youth and families with members under 21 eligible for ECM if they are experiencing homelessness as defined for adults or meet the listed housing conditions. It also phases in the Children and Youth POF from July 1, 2023. The second criterion, III.A.1.b.ii, is not set out as its own eligibility statement, so the analyst may want to check its wording before submitting.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 9785,
+  "output_tokens": 948,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3614
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.02941
+}

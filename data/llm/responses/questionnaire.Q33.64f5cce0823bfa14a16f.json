@@ -1,0 +1,41 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "The P&P must state that MCPs instruct staff, Subcontractors, Downstream Subcontractors, Network Providers, other programs, and out-of-Network Providers on the importance of timely recognition of a Member's eligibility for hospice care services and election of hospice care services.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause requires instructing staff, subcontractors, providers or others on the importance of timely recognition of hospice eligibility or election; GG.1550:III.E covers palliative care provider education only.",
+    "general": false
+   },
+   {
+    "element": "The P&P must state that once a Member elects hospice care services, MCP Network Providers and case management staff work closely with hospice Providers to transfer the Member's services from cure and/or life-prolonging services to palliative services.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause requires Network Providers and case management staff to work with hospice Providers to transition services from curative to palliative; clauses only describe responsibilities and the election form.",
+    "general": false
+   },
+   {
+    "element": "The P&P must state that ongoing Care Coordination ensures services necessary to diagnose, treat, and follow up on conditions unrelated to the terminal illness continue to be provided or are initiated as necessary.",
+    "status": "conflict",
+    "clause_id": "GG.1503:II.M",
+    "quote": "may provide ongoing care coordination to a OneCare, or Medi-Cal primary Member receiving Hospice Care to ensure that services necessary to diagnose, treat, and follow-up on conditions not related to the Terminal Illness continue to be provided, or are initiated, as necessary.",
+    "note": "The clause uses permissive \"may\" where the requirement says ongoing Care Coordination \"must\" be provided.",
+    "general": false
+   }
+  ],
+  "verdict": "conflict",
+  "explanation": "The hospice policy GG.1503 says ongoing care coordination for conditions unrelated to the terminal illness \"may\" be provided, which is weaker than the required \"must\". Nothing requires instructing staff, providers and others on timely recognition of hospice eligibility and election, or requires providers and case managers to work with hospice Providers on the transition to palliation. GG.1503 is the natural place to fix all three points.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 5744,
+  "output_tokens": 750,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3180
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01931
+}

@@ -1,0 +1,19 @@
+{
+ "parsed": {
+  "parts": [
+   {
+    "text": "The P&P must state that hospice providers do not cover these services: private pay room and board or residential care; acute inpatient hospitalization unrelated to the terminal illness; Level A or Level B NF for unrelated issues; physician services not related to the terminal illness or not provided by hospice employees or under a hospice arrangement; and other necessary services for conditions unrelated to the terminal illness.",
+    "role": "demand",
+    "of": 0
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 248,
+  "output_tokens": 457,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 977
+ },
+ "model": "haiku-5-5",
+ "cost_usd": 0.00026
+}

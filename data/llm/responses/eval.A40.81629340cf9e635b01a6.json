@@ -1,0 +1,33 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "CalOptima Health informs Members that ECM has been authorized",
+    "status": "met",
+    "clause_id": "GG.1354:II.I",
+    "quote": "CalOptima Health shall provide notification of an ECM authorization decision to the requesting Provider and Member",
+    "note": "The plan itself must notify the Member of the ECM authorization decision, which includes approvals."
+   },
+   {
+    "element": "The notice uses the plan's standard notice process per Exhibit A, Attachment 13, Provision 8 and APL 21-011",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "The ECM clauses only say notice follows GG.1507; that policy's content is not shown, so it cannot be confirmed that it is the standard notice process aligned with the contract provision and APL 21-011."
+   }
+  ],
+  "verdict": "partial",
+  "explanation": "GG.1354 requires CalOptima Health to notify both the Member and the requesting Provider of ECM authorization decisions. For the notice method, it only refers to GG.1507 (Notification Requirements for Covered Services Requiring Prior Authorization). None of GG.1507's text is shown, so there is no clause yet confirming that the standard notice process meets Exhibit A, Attachment 13, Provision 8 and APL 21-011. Review GG.1507, or add explicit language to GG.1354 naming the standard notice process and citing the contract provision and APL 21-011.",
+  "look_in": [
+   "GG.1507"
+  ]
+ },
+ "usage": {
+  "input_tokens": 4166,
+  "output_tokens": 978,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1931
+ },
+ "model": "opus-5-5",
+ "cost_usd": 0.03661
+}

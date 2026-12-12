@@ -1,0 +1,41 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "The P&P states that, to avoid delays in hospice care while the MCP processes requests from out-of-Network hospice Providers, Members must be told how to access hospice care in a timely manner.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause addresses out-of-Network hospice Provider requests or how Members are informed of timely access while such requests are processed.",
+    "general": false
+   },
+   {
+    "element": "The P&P describes how Members access hospice care timely after the MCP confirms qualifications or agreement with the out-of-Network hospice Provider.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "The 24-hour access clause concerns Notification of a hospice request generally and says nothing about access after confirming an out-of-Network Provider's qualifications or agreement.",
+    "general": false
+   },
+   {
+    "element": "The P&P describes how Members access hospice care timely when they transfer to an in-Network hospice Provider.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "The transfer clause covers only recertification documentation between hospice Providers, not how Members access care timely when transferring to an in-Network Provider.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "GG.1503 gives Medi-Cal primary Members access to hospice care within 24 hours of Notification and waives prior authorization for some levels of care. It does not address out-of-Network hospice Provider requests, post-confirmation access, or transfer to an in-Network hospice Provider for timely access. The natural place to add this is GG.1503, in the hospice coverage section.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 4826,
+  "output_tokens": 533,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3130
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01529
+}

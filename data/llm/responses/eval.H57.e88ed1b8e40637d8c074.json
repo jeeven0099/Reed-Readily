@@ -1,0 +1,38 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "Per Medicare policy (Medicare Benefit Policy Manual Ch. 9 §40.1.5), general inpatient care may be required for procedures necessary for pain control or acute or chronic symptom management that cannot appropriately be provided in other settings",
+    "status": "met",
+    "clause_id": "GG.1503:III.E",
+    "quote": "Need more aggressive treatment to control pain than can be attained in a home setting; or",
+    "note": "The clause lists pain control and symptom management as reasons for General Inpatient Care, including treatment that cannot be attained at home, which matches the substance, though it does not cite the Medicare manual."
+   },
+   {
+    "element": "Skilled nursing care may be needed by a Member whose home support has broken down, making it no longer appropriate to furnish care in the home setting",
+    "status": "met",
+    "clause_id": "GG.1503:III.E",
+    "quote": "Collapse of family support resulting from the disease process which requires intensive skilled care in other than the home environment; and",
+    "note": "Collapse of family support requiring skilled care outside the home matches the home-support breakdown concept."
+   },
+   {
+    "element": "General inpatient care under the hospice benefit is not equivalent to a hospital level of care under the Medicare hospital benefit",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No shown clause states that hospice General Inpatient Care differs from or is not equivalent to a hospital level of care."
+   }
+  ],
+  "verdict": "partial",
+  "explanation": "GG.1503 section III.E lists pain control, symptom management and collapse of family support as grounds for General Inpatient Care, which covers the first two demands in substance. No shown clause states that hospice general inpatient care is not equivalent to a hospital level of care under the Medicare hospital benefit. The natural place to add this is GG.1503 section III.E or III.D.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 4474,
+  "output_tokens": 608,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1931
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01522
+}

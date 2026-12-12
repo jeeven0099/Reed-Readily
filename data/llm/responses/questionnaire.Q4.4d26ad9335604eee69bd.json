@@ -1,0 +1,43 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "MCPs may restrict coverage of covered Medi-Cal benefits to in-Network Providers.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause says CalOptima Health may restrict coverage to in-Network Providers; the clauses only describe when out-of-network services are authorized or arranged, which does not state the restriction itself.",
+    "general": false
+   },
+   {
+    "element": "The restriction to in-Network Providers does not apply when Medically Necessary services are not available in-Network.",
+    "status": "met",
+    "clause_id": "EE.1141:III.C",
+    "quote": "CalOptima Health shall arrange for Medically Necessary, Covered Services to a Member through an out-of-network Provider when CalOptima Health is unable to provide services in the contracted Network",
+    "note": "General clause for all Covered Services and Members; it requires out-of-network arrangement when services are unavailable in-network, which matches the exception (hospice is not named).",
+    "general": true
+   },
+   {
+    "element": "The restriction to in-Network Providers must be consistent with contractual requirements for covered Medi-Cal benefits.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "This follows from element 1, which is not met; no clause states that the restriction is consistent with contractual requirements for covered Medi-Cal benefits.",
+    "general": false
+   }
+  ],
+  "verdict": "partial",
+  "explanation": "EE.1141 requires CalOptima Health to arrange Medically Necessary out-of-network care when the contracted Network cannot provide it, which covers the exception. No clause states the underlying rule that coverage may be restricted to in-Network Providers, or ties it to contractual requirements. GG.1539 or GG.1508 would be the natural place to add that statement.",
+  "look_in": [
+   "GG.1508"
+  ]
+ },
+ "usage": {
+  "input_tokens": 4982,
+  "output_tokens": 586,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3180
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01614
+}

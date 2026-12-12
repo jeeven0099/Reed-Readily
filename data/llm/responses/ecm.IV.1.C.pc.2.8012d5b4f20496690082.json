@@ -1,0 +1,33 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "MCP is encouraged to contract with street medicine providers and other organizations specializing in serving individuals experiencing homelessness as ECM Providers",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause says CalOptima Health is encouraged to contract street medicine or homelessness-specialist organizations as ECM Providers; GA.7110 only lists ECM as one possible role and GG.1356 II.B lists network types without naming homelessness specialists or encouragement.",
+    "general": false
+   },
+   {
+    "element": "Such providers must meet all other ECM Provider requirements",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "GG.1356 II.B says ECM Providers are selected per DHCS qualifications, but no clause ties this condition to street medicine or homelessness-specialist providers, and the underlying encouragement is absent.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "The policies describe street medicine providers participating as ECM Providers (GA.7110) and require ECM Provider selection per DHCS qualifications (GG.1356), but nothing states that CalOptima Health is encouraged to contract with street medicine providers or homelessness-specialist organizations as ECM Providers on condition they meet other ECM requirements. The natural place to add it is GG.1356 section II.B, or GA.7110.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 15575,
+  "output_tokens": 462,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3614
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.03613
+}

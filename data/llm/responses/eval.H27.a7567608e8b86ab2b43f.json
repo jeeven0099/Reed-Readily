@@ -1,0 +1,52 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "A Member's election may be revoked or modified at any time during a benefit period",
+    "status": "met",
+    "clause_id": "GG.1503:II.D",
+    "quote": "At any time during an election period, a Member may elect to revoke or modify Hospice Care.",
+    "note": "States that the Member may revoke or modify the election at any time during the election period."
+   },
+   {
+    "element": "To revoke, the Member or Authorized Representative must file a signed statement with the hospice Provider revoking the election for the remainder of that benefit period",
+    "status": "met",
+    "clause_id": "GG.1503:II.D",
+    "quote": "A Member or Member’s Authorized Representative must file a signed statement with the Hospice Provider revoking the Member election for the remainder of the election period.",
+    "note": "Matches the signed-statement filing requirement and its scope for the remainder of the period."
+   },
+   {
+    "element": "The revocation statement must include the effective date of the revocation",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "GG.1503:III.A.2 lists the form contents, but it requires only the 'effective date of election', not the effective date of the revocation, so the doubt is resolved as not met."
+   },
+   {
+    "element": "The hospice Provider must submit the Member's signed revocation statement to the MCP within five calendar days",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No shown clause requires the hospice Provider to send the revocation statement to CalOptima Health, and none sets a five-day timeframe."
+   },
+   {
+    "element": "The revocation effective date may not be retroactive",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No shown clause prohibits a retroactive revocation effective date."
+   }
+  ],
+  "verdict": "partial",
+  "explanation": "GG.1503 states that a Member may revoke or modify the hospice election at any time during an election period. It also requires the Member or Authorized Representative to file a signed revocation statement with the Hospice Provider for the remainder of the period. GG.1503 does not require the statement to include the revocation's effective date, does not require the Hospice Provider to send it to CalOptima Health within five calendar days, and does not bar a retroactive effective date. These three items should be added to GG.1503, either in Section II.D or in the Notification requirements in Section III.F.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 4693,
+  "output_tokens": 993,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1931
+ },
+ "model": "opus-5-5",
+ "cost_usd": 0.03902
+}

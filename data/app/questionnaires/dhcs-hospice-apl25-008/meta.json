@@ -1,0 +1,13 @@
+{
+ "id": "dhcs-hospice-apl25-008",
+ "title": "DHCS Regulatory Questionnaire: Hospice (APL 25-008)",
+ "apl": "APL 25-008",
+ "added": "2026-12-11 18:59",
+ "status": "ready",
+ "has_form": true,
+ "plan_name": "CalOptima Health",
+ "county": "Orange",
+ "source_fmt": "DHCS Regulatory Questionnaire Q{n} (APL 25-008)",
+ "step_fmt": "questionnaire.Q{n}",
+ "note": "answers from the command-line run (Sonnet 5.5, small pieces + whole items + link)"
+}

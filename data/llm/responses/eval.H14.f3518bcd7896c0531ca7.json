@@ -1,0 +1,49 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "Hospice Provider must obtain written certification of terminal illness for each hospice benefit period",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "Clauses say a physician has executed a certification as a validation criterion, but none states that the Hospice Provider must obtain written certification for each benefit period.",
+    "general": false
+   },
+   {
+    "element": "Initial 90-day period: written certification from the hospice medical director, physician designee (42 CFR 418.3) or physician member of the interdisciplinary group",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "Clauses only refer to 'a hospice physician' and do not list the medical director, physician designee or IDG physician member.",
+    "general": false
+   },
+   {
+    "element": "Initial 90-day period: also certification from the Member's attending physician, if the Member has one",
+    "status": "met",
+    "clause_id": "GG.1503:II.C",
+    "quote": "A hospice physician (and attending physician, if any) certifies the Member’s illness is terminal",
+    "note": "Medi-Cal eligibility clause requires attending physician certification if any, though it does not limit this to the initial 90-day period or say it is in writing.",
+    "general": false
+   },
+   {
+    "element": "Subsequent benefit periods: certification by the medical director, physician designee or physician member of the IDG (attending physician not required)",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "Recertification is mentioned only for the face-to-face encounter in the third period onward; the required certifying roles for subsequent periods are not stated.",
+    "general": false
+   }
+  ],
+  "verdict": "partial",
+  "explanation": "GG.1503 says a hospice physician and the attending physician (if any) certify terminal illness for Medi-Cal hospice eligibility, and that certification must comply with 42 CFR 418.22. It does not state that the Hospice Provider must obtain written certification for each benefit period, name the medical director, physician designee or IDG physician as certifiers, or distinguish the initial period from later ones. The natural place to add this is GG.1503 section II.C or III.A.1.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 4808,
+  "output_tokens": 680,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 2202
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01664
+}

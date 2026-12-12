@@ -1,0 +1,31 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "Members may access hospice care in a timely manner, preferably within 24 hours of the request from the hospice provider",
+    "status": "met",
+    "clause_id": "GG.1503:II.F.3",
+    "quote": "Medi-Cal primary Members may access Hospice Care within twenty-four (24) hours of Notification of Hospice request.",
+    "note": "The policy sets the same 24-hour access standard, counted from the hospice request."
+   },
+   {
+    "element": "P&P details how Members access hospice care, avoiding delays from late referrals",
+    "status": "met",
+    "clause_id": "GG.1503:II.F.3",
+    "quote": "CalOptima Health shall not require prior authorization for Hospice Care services under Routine Home Care, Continuous Home Care, and Respite Care levels of Hospice Care.",
+    "note": "Access works through hospice provider notification without prior authorization for most levels of care, with notification and validation steps spelled out in the policy."
+   }
+  ],
+  "verdict": "covered",
+  "explanation": "GG.1503 states that Medi-Cal primary Members may access hospice care within 24 hours of the hospice request. It also explains the access process: provider notification, no prior authorization for routine, continuous and respite levels of care, and authorization timelines for General Inpatient Care. The policy does not expressly say \"in-Network\" hospice providers, but the 24-hour standard applies to hospice requests generally, which is at least as broad.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 4527,
+  "output_tokens": 839,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1931
+ },
+ "model": "opus-5-5",
+ "cost_usd": 0.03527
+}

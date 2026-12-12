@@ -1,0 +1,41 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "MCP monitors ECM referral sources",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause states that CalOptima Health monitors the sources of ECM referrals; clauses only cover accepting referrals and informing providers about the referral process.",
+    "general": false
+   },
+   {
+    "element": "MCP monitors Member engagement/acceptance levels",
+    "status": "met",
+    "clause_id": "GG.1356:III.G.10",
+    "quote": "CalOptima Health shall collect and aggregate ECM Provider level data to identify trends in outreach, engagement, quality of care plans, and Member contact on a quarterly basis:",
+    "note": "Quarterly trend analysis of outreach and engagement data covers engagement monitoring, though acceptance levels are not named explicitly.",
+    "general": false
+   },
+   {
+    "element": "MCP tracks referral and engagement patterns, including referral source mix toward a majority of community-based referrals",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause addresses tracking referral source mix or a goal of a majority of community-based referrals; the Community Supports referral tracking clause is for a different benefit.",
+    "general": false
+   }
+  ],
+  "verdict": "partial",
+  "explanation": "GG.1356 requires quarterly aggregation and trend analysis of ECM provider-level outreach and engagement data, which supports the engagement-monitoring part. No clause shows monitoring of ECM referral sources or tracking of referral source mix toward majority community-based referrals. GG.1356 (ECM Administration) section III.G would be the natural place to add this.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 4362,
+  "output_tokens": 526,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 2393
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01422
+}

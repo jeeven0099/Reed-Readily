@@ -1,0 +1,65 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "A Member in MSSP is enrolled in either ECM or MSSP.",
+    "status": "met",
+    "clause_id": "GG.1354:III.A.2",
+    "quote": "A Member shall not be eligible for ECM while enrolled in the following programs:",
+    "note": "Clause 2.a lists MSSP among the 1915(c) waivers that make a Member ineligible for ECM, so the Member is in one or the other.",
+    "general": false
+   },
+   {
+    "element": "A Member in ALW is enrolled in either ECM or ALW.",
+    "status": "met",
+    "clause_id": "GG.1354:III.A.2",
+    "quote": "A Member shall not be eligible for ECM while enrolled in the following programs:",
+    "note": "Clause 2.a names Assisted Living Waiver (ALW) as a program that excludes ECM eligibility.",
+    "general": false
+   },
+   {
+    "element": "A Member in the HCBA Waiver is enrolled in either ECM or HCBA.",
+    "status": "met",
+    "clause_id": "GG.1354:III.A.2",
+    "quote": "A Member shall not be eligible for ECM while enrolled in the following programs:",
+    "note": "Clause 2.a names the Home and Community-Based Alternatives (HCBA) Waiver as excluding ECM eligibility.",
+    "general": false
+   },
+   {
+    "element": "A Member in the Medi-Cal Waiver Program (formerly the HIV/AIDS Waiver) is enrolled in either ECM or that program.",
+    "status": "met",
+    "clause_id": "GG.1354:III.A.2",
+    "quote": "A Member shall not be eligible for ECM while enrolled in the following programs:",
+    "note": "Clause 2.a names the HIV/AIDS Waiver (the former name of the Medi-Cal Waiver Program) as excluding ECM eligibility.",
+    "general": false
+   },
+   {
+    "element": "A Member in the HCBS Waiver for Individuals with I/DD is enrolled in either ECM or that waiver.",
+    "status": "met",
+    "clause_id": "GG.1354:III.A.2",
+    "quote": "A Member shall not be eligible for ECM while enrolled in the following programs:",
+    "note": "Clause 2.a names the HCBS Waiver for Individuals with Developmental Disabilities (DD) as excluding ECM eligibility.",
+    "general": false
+   },
+   {
+    "element": "A Member in the Self-Determination Program for Individuals with I/DD is enrolled in either ECM or that program.",
+    "status": "met",
+    "clause_id": "GG.1354:III.A.2",
+    "quote": "A Member shall not be eligible for ECM while enrolled in the following programs:",
+    "note": "Clause 2.a names the Self-Determination Program for Individuals with I/DD as excluding ECM eligibility.",
+    "general": false
+   }
+  ],
+  "verdict": "covered",
+  "explanation": "GG.1354 section III.A.2 makes a Member ineligible for ECM while enrolled in any of the listed 1915(c) waivers, including MSSP, ALW, HCBA, the HIV/AIDS Waiver, the HCBS Waiver for DD and the Self-Determination Program. This is the same either/or rule the requirement asks for, stated as an exclusion.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 11994,
+  "output_tokens": 1030,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3614
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.03465
+}

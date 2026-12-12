@@ -1,0 +1,49 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "The P&P must acknowledge that MCPs remain contractually obligated to report complete, accurate, reasonable, and timely submission of Encounter Data.",
+    "status": "met",
+    "clause_id": "EE.1111:II.B",
+    "quote": "A Health Network shall submit complete, timely, reasonable, and accurate Encounter data in CalOptima Health’s identified format as described in the Encounter Companion Guides.",
+    "note": "The clause requires Health Networks (delegated entities acting for CalOptima Health) to submit complete, timely, reasonable and accurate Encounter data; it does not say the obligation is contractual with DHCS, but the substance matches.",
+    "general": false
+   },
+   {
+    "element": "The P&P must state that MCPs provide the referring Provider (attending physician) data field in Encounter Data to assist DHCS in program integrity activities.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause mentions the referring Provider (attending physician) data field.",
+    "general": false
+   },
+   {
+    "element": "The P&P must state that MCPs provide the rendering Provider (hospice Provider) data field in Encounter Data to assist DHCS in program integrity activities.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause mentions the rendering Provider (hospice Provider) data field.",
+    "general": false
+   },
+   {
+    "element": "The P&P must state that MCPs provide the starting day of service data field in Encounter Data to assist DHCS in program integrity activities.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause mentions the starting day of service data field.",
+    "general": false
+   }
+  ],
+  "verdict": "partial",
+  "explanation": "EE.1111 requires Health Networks to submit complete, timely, reasonable and accurate Encounter data, which covers the general reporting obligation. No clause addresses the referring Provider, rendering hospice Provider or starting day of service data fields for DHCS program integrity. The natural place to add this is EE.1111 or a hospice-related policy.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 5974,
+  "output_tokens": 669,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3614
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.019
+}

@@ -1,0 +1,38 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "When identifying Members for ECM, the plan considers Members' health care utilization",
+    "status": "met",
+    "clause_id": "GG.1354:III.B.1",
+    "quote": "CalOptima Health shall consider the following when identifying non-transitioning Members that may benefit from ECM:",
+    "note": "Item a. under this clause lists healthcare utilization as a factor, though the clause limits it to non-transitioning Members."
+   },
+   {
+    "element": "Plan considers needs across physical, behavioral, developmental and oral health, and health risks and needs due to SDOH",
+    "status": "met",
+    "clause_id": "GG.1354:III.B.1",
+    "quote": "b. Physical, behavioral, developmental, and oral health care needs and risks, including those due to Social Drivers of Health (SDOH); and",
+    "note": "Lists all four health domains and SDOH-related risks as considerations."
+   },
+   {
+    "element": "Plan considers LTSS needs",
+    "status": "met",
+    "clause_id": "GG.1354:III.B.1",
+    "quote": "c. Long-Term Services and Supports (LTSS) needs.",
+    "note": "LTSS needs are expressly listed as a consideration."
+   }
+  ],
+  "verdict": "covered",
+  "explanation": "GG.1354 section III.B.1 requires CalOptima Health to consider healthcare utilization, physical, behavioral, developmental and oral health needs and risks including SDOH, and LTSS needs when identifying Members who may benefit from ECM. One caution: the clause is worded for 'non-transitioning Members', so the analyst should confirm DHCS accepts that scope.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 4683,
+  "output_tokens": 523,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1931
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01479
+}

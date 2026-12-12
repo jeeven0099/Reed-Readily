@@ -1,0 +1,81 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "A Member may be enrolled in both ECM and California Children's Services (CCS).",
+    "status": "met",
+    "clause_id": "GG.1354:III.A.4",
+    "quote": "e. California Children’s Services (CCS)/Whole Child Model (WCM);",
+    "note": "The clause lists CCS among programs whose Members may also be enrolled in ECM if services are not duplicated.",
+    "general": false
+   },
+   {
+    "element": "A Member may be enrolled in both ECM and SMHS Targeted Case Management (TCM).",
+    "status": "met",
+    "clause_id": "GG.1354:III.A.4",
+    "quote": "b. Specialty Mental Health (SMHS) TCM;",
+    "note": "SMHS TCM is listed among programs whose Members may also be enrolled in ECM.",
+    "general": false
+   },
+   {
+    "element": "A Member may be enrolled in both ECM and SMHS Intensive Care Coordination for Children (ICC).",
+    "status": "met",
+    "clause_id": "GG.1354:III.A.4",
+    "quote": "c. SMHS Intensive Care Coordination (ICC) for children;",
+    "note": "SMHS ICC for children is listed among programs whose Members may also be enrolled in ECM.",
+    "general": false
+   },
+   {
+    "element": "A Member may be enrolled in both ECM and DMC-ODS and DMC Care Coordination & Management Programs.",
+    "status": "met",
+    "clause_id": "GG.1354:III.A.4",
+    "quote": "d. Drug Medi-Cal Organized Delivery System (DMC-ODS) and Drug Medi-Cal (DMC) Care Coordination and Management Programs;",
+    "note": "The clause lists the same programs as ones a Member may also be enrolled in with ECM.",
+    "general": false
+   },
+   {
+    "element": "A Member may be enrolled in both ECM and Full Service Partnership (FSP).",
+    "status": "met",
+    "clause_id": "GG.1354:III.A.4",
+    "quote": "i. Full Service Partnership (FSP) Funded by Mental Health Services Act (MHSA);",
+    "note": "FSP is listed among programs whose Members may also be enrolled in ECM.",
+    "general": false
+   },
+   {
+    "element": "A Member may be enrolled in both ECM and the Health Care Program for Children in Foster Care (HCPCFC).",
+    "status": "met",
+    "clause_id": "GG.1354:III.A.4",
+    "quote": "j. Health Care Program for children in Foster Care (HCPCFC);",
+    "note": "HCPCFC is listed among programs whose Members may also be enrolled in ECM.",
+    "general": false
+   },
+   {
+    "element": "A Member may be enrolled in both ECM and In Home Supportive Services (IHSS).",
+    "status": "met",
+    "clause_id": "GG.1354:III.A.4",
+    "quote": "k. In-Home Support Services (IHSS);",
+    "note": "IHSS is listed among programs whose Members may also be enrolled in ECM.",
+    "general": false
+   },
+   {
+    "element": "A Member may be enrolled in both ECM and the Genetically Handicapped Person's Program (GHPP).",
+    "status": "met",
+    "clause_id": "GG.1354:III.A.4",
+    "quote": "f. Genetically Handicapped Person’s Program (GHPP);",
+    "note": "GHPP is listed among programs whose Members may also be enrolled in ECM.",
+    "general": false
+   }
+  ],
+  "verdict": "covered",
+  "explanation": "GG.1354 section III.A.4 states that Members enrolled in each of the listed programs may also be enrolled in ECM, provided services are not duplicated. Every program in the requirement is named in that list. The non-duplication condition is consistent with the DHCS approach and does not restrict enrollment.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 9983,
+  "output_tokens": 1185,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3614
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.03218
+}

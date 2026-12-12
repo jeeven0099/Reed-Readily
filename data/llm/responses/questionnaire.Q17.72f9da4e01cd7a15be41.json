@@ -1,0 +1,41 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "The P&P states that CMS guidance for determining terminal status is for reference by hospice Providers and MCPs and is not wholly restrictive and/or inclusive for Members to receive hospice care.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause mentions CMS guidance for determining terminal status or says it is not wholly restrictive or inclusive.",
+    "general": false
+   },
+   {
+    "element": "The P&P states that the CMS guidelines are a tool, are not exclusive to determining hospice eligibility, and do not replace a physician's professional judgment.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "The clauses only require physician certification of terminal illness; none describe CMS guidelines as a non-exclusive tool or say they do not replace physician judgment.",
+    "general": false
+   },
+   {
+    "element": "The P&P states that Members may not meet the CMS guidelines yet still have a life expectancy of six months or less and may be eligible for hospice care.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause says Members who do not meet the CMS guidelines may still have a life expectancy of six months or less and be eligible for hospice.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "GG.1503 sets the hospice eligibility criteria, including physician certification of a life expectancy of six months or less, but never mentions CMS terminal-status guidance. It also does not say the guidance is a non-exclusive tool that does not replace physician judgment. The natural place to add this language is GG.1503 section II.C, on Medi-Cal hospice eligibility.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 4798,
+  "output_tokens": 544,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3130
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01535
+}

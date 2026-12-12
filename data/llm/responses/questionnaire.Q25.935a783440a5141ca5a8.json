@@ -1,0 +1,41 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "Upon Member election of hospice services, MCPs must ensure provision of and payment for the 12 listed hospice care services provided by a hospice Provider: nursing, physical/occupational/speech therapy, medical social services, home health aide and homemaker services, medical supplies and appliances, drugs and biologicals, physician services, counseling (bereavement, grief, dietary, spiritual), 24-hour crisis continuous nursing, inpatient respite care, short-term inpatient pain or symptom care, and other palliative Medi-Cal items in the hospice plan of care.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "GG.1503 states responsibility for ensuring Hospice Care and lists a Hospice Provider's services (III.B) and revenue codes, but no clause states all 12 services; the physical/occupational/speech therapy, inpatient respite and short-term inpatient care items, and the 'other palliative items in the plan of care' catch-all are not stated as a list the plan must ensure and pay for.",
+    "general": false
+   },
+   {
+    "element": "MCPs may require that the Member use an in-Network hospice Provider.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause states that CalOptima Health may require use of an in-Network hospice Provider.",
+    "general": false
+   },
+   {
+    "element": "The in-Network requirement may apply only unless Medically Necessary services are not available in-Network.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause addresses the exception for Medically Necessary services not available in-Network.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "GG.1503 makes CalOptima Health and its Health Networks responsible for ensuring hospice care and lists some services a Hospice Provider covers, but it does not state the full list of 12 services. It is silent on the in-Network hospice requirement and its exception for services unavailable in-Network. The natural place to add these is GG.1503 Section II or III.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 5255,
+  "output_tokens": 668,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3130
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.0175
+}

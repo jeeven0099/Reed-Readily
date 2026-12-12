@@ -1,0 +1,41 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "ECM Provider has experience and expertise working with individuals with serious mental health needs and SUD",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "Clauses require experience and expertise only generally or per POF; none states it for serious mental health needs and SUD as the standard for when the county behavioral health agency cannot be contracted.",
+    "general": false
+   },
+   {
+    "element": "ECM Provider has the ability to adequately coordinate services across multiple delivery systems",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause requires the ECM Provider to be able to coordinate services across multiple delivery systems.",
+    "general": false
+   },
+   {
+    "element": "Applies when the MCP is unable to contract with the county behavioral health agency or its subcontracted provider",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause addresses the case where CalOptima Health cannot contract with the county behavioral health agency or its subcontracted provider.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "GG.1356 and the ECM Provider definition say ECM Providers need experience and expertise for the POFs they serve, but this is not specific to serious mental health and SUD needs. Nothing addresses coordination across multiple delivery systems or the fallback when the county behavioral health agency cannot be contracted. The natural place to add this is GG.1356 (ECM Administration), in the provider selection section.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 14910,
+  "output_tokens": 482,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3614
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.035
+}

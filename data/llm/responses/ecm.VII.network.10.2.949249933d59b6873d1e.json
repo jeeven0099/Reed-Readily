@@ -1,0 +1,49 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "Street Medicine providers",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "GA.7110 says CalOptima Health shall contract with a Street Medicine Provider, but it does not say it is strongly encouraged to contract with them as a priority ECM provider type for the Adult Homelessness POF; GG.1356:II.B lists general ECM provider types only.",
+    "general": false
+   },
+   {
+    "element": "Homeless Navigation Centers",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause mentions Homeless Navigation Centers or any strong encouragement to contract with them.",
+    "general": false
+   },
+   {
+    "element": "Transitional Housing for Homeless Youth",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "Transitional housing appears only in member eligibility criteria, not as a provider type CalOptima Health is encouraged to contract with.",
+    "general": false
+   },
+   {
+    "element": "Homeless Shelters and Domestic Violence Shelters for Pregnant and Postpartum Individuals and Families",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause mentions contracting with homeless or domestic violence shelters for pregnant and postpartum individuals.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "The policies describe ECM provider network development only in general terms (ECM Providers specializing in each POF, FQHCs, community clinics, CBOs, the County, Health Networks). They do not state that CalOptima Health is strongly encouraged to contract with the priority provider types for the Adult Homelessness POF. GA.7110 requires contracting with Street Medicine Providers but does not frame this as a priority ECM provider type. The natural place to add this is GG.1356, in the ECM provider network section.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 9101,
+  "output_tokens": 601,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3614
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.02457
+}

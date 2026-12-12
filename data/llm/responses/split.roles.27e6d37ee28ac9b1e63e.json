@@ -1,0 +1,24 @@
+{
+ "parsed": {
+  "parts": [
+   {
+    "text": "Hospices must notify the MCP of general inpatient care placements that occur after normal business hours.",
+    "role": "demand",
+    "of": 0
+   },
+   {
+    "text": "The notification of after-hours general inpatient care placements must be made on the next business day.",
+    "role": "detail",
+    "of": 1
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 230,
+  "output_tokens": 97,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 977
+ },
+ "model": "haiku-5-5",
+ "cost_usd": 8e-05
+}

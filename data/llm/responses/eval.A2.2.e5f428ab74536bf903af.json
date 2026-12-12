@@ -1,0 +1,31 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "Effective January 1, 2025, the plan operationalizes the DHCS ECM Referral Standards for referrals from ECM Providers, healthcare providers, community partners and other entities",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "GG.1354 III.F describes accepting ECM referrals by fax or email and reviewing them for eligibility, but no clause references the DHCS ECM Referral Standards, the January 1, 2025 effective date, or the range of referral sources."
+   },
+   {
+    "element": "Existing ECM referral forms are updated to align with the DHCS ECM Referral Standards guidance",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "GG.1354 III.F.1 only says an ECM Referral form is posted on the website; it does not say the form was updated to align with DHCS referral standards."
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "GG.1354 says CalOptima Health accepts ECM referrals electronically, posts an ECM Referral form on its website and reviews referrals for eligibility. None of the shown clauses adopt the DHCS ECM Referral Standards effective January 1, 2025, or name the referral sources (ECM Providers, healthcare providers, community partners, other entities). None commit to updating the referral form to match the standards either. GG.1354 Section III.F, the ECM referral section, is the natural place to add this language.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 5416,
+  "output_tokens": 657,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1931
+ },
+ "model": "opus-5-5",
+ "cost_usd": 0.03519
+}

@@ -1,0 +1,25 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "The P&P states that members who elect hospice care are entitled to curative treatment for conditions unrelated to their terminal illness.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "GG.1503:III.F.8 only says prior authorization rules for unrelated services are the same, and II.N is limited to Medicare coverage; neither states an entitlement of Medi-Cal hospice members to curative treatment for unrelated conditions.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "The policies address concurrent curative care only for members under 21 and treatment of the hospice-related diagnosis. They mention prior authorization for unrelated services and Medicare coverage of unrelated services. None states that Medi-Cal members who elect hospice are entitled to curative treatment for conditions unrelated to the terminal illness. GG.1503 (Hospice Coverage) is the natural place to add this.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 4210,
+  "output_tokens": 320,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3130
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01193
+}

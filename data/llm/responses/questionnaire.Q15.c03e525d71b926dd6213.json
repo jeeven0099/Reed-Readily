@@ -1,0 +1,33 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "The P&P defines \"terminally ill\" as an individual having a medical prognosis that their life expectancy is six months or less if the illness runs its normal course.",
+    "status": "conflict",
+    "clause_id": "GG.1503:II",
+    "quote": "An incurable or irreversible condition that has a high probability of causing death within one (1) year or less.",
+    "note": "The policy's defined term 'Terminal Illness' uses a one-year-or-less standard, which is weaker than the required six-month prognosis; the six-month wording in GG.1503:II.C appears only inside the eligibility criteria and does not define the term.",
+    "general": false
+   },
+   {
+    "element": "The P&P requires that the physician certification specify that the individual's prognosis is for a life expectancy of six months or less if the terminal illness runs its normal course.",
+    "status": "met",
+    "clause_id": "GG.1503:II.C",
+    "quote": "A hospice physician (and attending physician, if any) certifies the Member’s illness is terminal (life expectancy is six (6) months or less if the disease is to run its normal course);",
+    "note": "Medi-Cal eligibility requires the physician to certify a life expectancy of six months or less if the disease runs its normal course, matching the required content.",
+    "general": false
+   }
+  ],
+  "verdict": "conflict",
+  "explanation": "The Medi-Cal hospice eligibility criteria require physician certification of a life expectancy of six months or less if the disease runs its normal course. However, the policy's defined term 'Terminal Illness' uses a one-year-or-less standard, which conflicts with the required six-month definition. GG.1503 should be revised so that the definition of Terminal Illness matches the six-month prognosis.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 7213,
+  "output_tokens": 553,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3180
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.02027
+}

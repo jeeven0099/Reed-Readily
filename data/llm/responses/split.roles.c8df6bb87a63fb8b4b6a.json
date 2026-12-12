@@ -1,0 +1,44 @@
+{
+ "parsed": {
+  "parts": [
+   {
+    "text": "The P&P must state that physician services include general supervisory services of the hospice medical director.",
+    "role": "demand",
+    "of": 0
+   },
+   {
+    "text": "The P&P must state that physician services include participation by the hospice interdisciplinary team physician in establishing plans of care, supervising care and services, periodically reviewing and updating plans of care, and establishing governing policies.",
+    "role": "demand",
+    "of": 0
+   },
+   {
+    "text": "The P&P must state that physician services not described above must be billed separately to the MCP.",
+    "role": "demand",
+    "of": 0
+   },
+   {
+    "text": "The P&P must state that the separately billed services include services of the Member's attending or consulting physicians who are not hospice employees or providing services under arrangement with the hospice.",
+    "role": "detail",
+    "of": 3
+   },
+   {
+    "text": "The P&P must state that physician visits by a hospice-employed physician, medical director, or consultant are billable separately to the MCP.",
+    "role": "demand",
+    "of": 0
+   },
+   {
+    "text": "The P&P must state that palliative items or services in the context of Medi-Cal hospice benefits are defined separately from the services referenced in Medi-Cal Palliative Care under APL 18-020 or subsequent APLs.",
+    "role": "demand",
+    "of": 0
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 626,
+  "output_tokens": 929,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 977
+ },
+ "model": "haiku-5-5",
+ "cost_usd": 0.00054
+}

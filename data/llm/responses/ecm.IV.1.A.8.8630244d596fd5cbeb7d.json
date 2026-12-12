@@ -1,0 +1,33 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "The P&P states that no further criteria are required to qualify for this Population of Focus.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "The clauses list the homelessness criteria and say a Member must meet them, but none says that no further criteria are required or that the criteria are exhaustive.",
+    "general": false
+   },
+   {
+    "element": "The P&P states that the MCP may not impose additional eligibility requirements for authorization of ECM.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause prohibits CalOptima Health from imposing additional eligibility requirements for ECM authorization; the clauses only set out the eligibility criteria and exclusions.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "GG.1354 sets out the Homelessness POF eligibility criteria, but it never says that no further criteria are needed or that CalOptima Health may not add eligibility requirements for ECM authorization. The natural place to add this statement is GG.1354 Section III.A, next to the eligibility criteria.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 4997,
+  "output_tokens": 358,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3546
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01393
+}

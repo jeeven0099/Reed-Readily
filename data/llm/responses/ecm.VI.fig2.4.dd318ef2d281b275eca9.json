@@ -1,0 +1,25 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "When ECM is provided in addition to an existing care management program, the existing program must not be discontinued.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause says the existing care management program must continue when ECM is added; the clauses only require non-duplication or coordination (GG.1330:II.W, GG.1354:III.A.4) and make Members in basic or complex case management ineligible for ECM (GG.1354:III.A.2).",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "The policies require non-duplication of services and coordination between the ECM Lead Care Manager and other programs such as WCM. None says the existing care management program must not be discontinued when ECM is added. GG.1354 (ECM Eligibility and Outreach) or GG.1353 (ECM Service Delivery) would be the natural place to add this.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 17206,
+  "output_tokens": 296,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3614
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.03773
+}

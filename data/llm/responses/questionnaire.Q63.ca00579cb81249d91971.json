@@ -1,0 +1,49 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "The P&P must acknowledge that MCPs remain contractually obligated to report complete, accurate, reasonable, and timely submission of Encounter Data.",
+    "status": "met",
+    "clause_id": "GA.7111:II.A~w3",
+    "quote": "Data reported by Health Networks shall be complete, accurate, reasonable, and timely.",
+    "note": "CalOptima Health must monitor that Health Network data submitted to DHCS, including encounter data, is complete, accurate, reasonable and timely; this states the same standard, though it frames it as monitoring delegates rather than an acknowledged contractual obligation of the plan.",
+    "general": true
+   },
+   {
+    "element": "The P&P must state that MCPs provide the referring Provider (attending physician) data field in Encounter Data to assist DHCS in program integrity activities.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause mentions the referring Provider (attending physician) data field or DHCS program integrity use of it.",
+    "general": false
+   },
+   {
+    "element": "The P&P must state that MCPs provide the rendering Provider (hospice Provider) data field in Encounter Data to assist DHCS in program integrity activities.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause mentions the rendering Provider (hospice Provider) data field in Encounter Data; the FF.2012 reference to rendering Designated Provider NPI concerns Directed Payment reports, not hospice encounters or program integrity.",
+    "general": false
+   },
+   {
+    "element": "The P&P must state that MCPs provide the starting day of service data field in Encounter Data to assist DHCS in program integrity activities.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause mentions the starting day of service data field.",
+    "general": false
+   }
+  ],
+  "verdict": "partial",
+  "explanation": "GA.7111 requires that data reported to DHCS, including encounter data, be complete, accurate, reasonable and timely, which covers the general obligation. No clause addresses the referring Provider, rendering Provider (hospice) or starting day of service data fields for program integrity. The hospice-related policy or the encounter reporting policy (EE.1111) would be the natural place to add this.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 6485,
+  "output_tokens": 733,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3180
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.02062
+}

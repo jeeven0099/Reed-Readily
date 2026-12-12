@@ -1,0 +1,33 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "Hospices must notify the MCP of general inpatient care placements that occur after normal business hours.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "GG.1503 requires notification/authorization request within one business day of GG inpatient start of services for all admissions, but no clause addresses after-hours placements specifically, and it also allows up to seven calendar days, so the after-hours obligation is not stated.",
+    "general": false
+   },
+   {
+    "element": "The notification of after-hours general inpatient care placements must be made on the next business day.",
+    "status": "conflict",
+    "clause_id": "GG.1503:II.F.4",
+    "quote": "a Hospice Provider shall submit an authorization request for hospice services within the next business day or no later than seven (7) calendar days after the start of services",
+    "note": "General clause (not specific to after-hours) lets the hospice notify up to seven calendar days after start of services, weaker than the required next-business-day notice.",
+    "general": true
+   }
+  ],
+  "verdict": "conflict",
+  "explanation": "GG.1503 covers General Inpatient Care notification but gives hospices 'the next business day or no later than seven (7) calendar days', which is looser than the APL's next-business-day requirement for after-hours placements. No clause addresses after-hours placements specifically. GG.1503 section II.F.3/F.4 is the natural place to state that after-hours GIP placements must be notified by the next business day with no seven-day alternative.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 4985,
+  "output_tokens": 475,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3130
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01503
+}

@@ -1,0 +1,17 @@
+{
+ "parsed": {
+  "parts": [
+   "Policy states how a provider must handle a beneficiary's payment for covered treatment when eligibility is established retroactively.",
+   "Policy requires the provider to refund the beneficiary for covered treatment the beneficiary already paid for after retroactive eligibility is established.",
+   "Policy requires the provider to seek payment from the plan for covered treatment after refunding the beneficiary following retroactive eligibility."
+  ]
+ },
+ "usage": {
+  "input_tokens": 57,
+  "output_tokens": 138,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 544
+ },
+ "model": "haiku-5-5",
+ "cost_usd": 8e-05
+}

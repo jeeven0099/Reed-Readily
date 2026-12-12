@@ -1,0 +1,25 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "The MCP is responsible for ensuring non-duplication of services provided through ECM and any other program(s).",
+    "status": "met",
+    "clause_id": "GG.1330:II.W",
+    "quote": "CalOptima Health or a Health Network shall ensure non-duplication of services for Members provided with ECM in addition to the WCM program.",
+    "note": "CalOptima Health is made responsible for non-duplication of ECM and another program (WCM); this is the program-specific clause, other programs are covered only by the conditional language in GG.1354, so the clause is narrower than 'any other program(s)'.",
+    "general": false
+   }
+  ],
+  "verdict": "covered",
+  "explanation": "GG.1330 makes CalOptima Health or its Health Network responsible for ensuring non-duplication between ECM and the Whole Child Model, and GG.1354 allows enrollment in listed programs alongside ECM only if services are not duplicated. Together they state the plan's non-duplication responsibility, though the explicit responsibility language is limited to WCM; a general, all-programs statement in GG.1354 or GG.1353 would strengthen the citation.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 6120,
+  "output_tokens": 377,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3546
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01636
+}

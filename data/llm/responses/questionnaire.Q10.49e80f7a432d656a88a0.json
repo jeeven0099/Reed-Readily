@@ -1,0 +1,33 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "Hospice services initiation requires certification by the attending physician and/or hospice medical director that the Member has a terminal illness with a life expectancy of six months or less.",
+    "status": "met",
+    "clause_id": "GG.1503:II.C",
+    "quote": "A hospice physician (and attending physician, if any) certifies the Member’s illness is terminal (life expectancy is six (6) months or less if the disease is to run its normal course);",
+    "note": "Medi-Cal hospice eligibility requires certification by the hospice physician and attending physician of terminal illness with life expectancy of six months or less; 'hospice physician' corresponds to hospice medical director.",
+    "general": false
+   },
+   {
+    "element": "Hospice services initiation requires the Member's election of hospice services in lieu of curative care for the terminal illness.",
+    "status": "met",
+    "clause_id": "GG.1503:II.C",
+    "quote": "The Member or Authorized Representative signs a statement choosing Hospice Care instead of other Medi-Cal covered treatments for the Terminal Illness and related conditions.",
+    "note": "The Member's signed election of hospice instead of other Medi-Cal covered treatments for the terminal illness matches election in lieu of curative care; the following item states acceptance of comfort care instead of curative care.",
+    "general": false
+   }
+  ],
+  "verdict": "covered",
+  "explanation": "GG.1503 section II.C sets the Medi-Cal hospice eligibility requirements: certification of terminal illness with a life expectancy of six months or less by the hospice physician (and attending physician), and the Member's signed election of hospice instead of other treatments for the terminal illness. Both elements are stated.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 7024,
+  "output_tokens": 544,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3180
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01981
+}

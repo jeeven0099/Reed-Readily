@@ -1,0 +1,41 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "Consulting/special physician services under Revenue Code 0657 may be billed only for physician services to manage symptoms that the attending physician cannot remedy.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "GG.1503:II.K covers Special Physician Services for pain and symptom management but never mentions Revenue Code 0657 or limits billing to symptoms the attending physician cannot remedy; it sets a medical-determination rule, not a billing limit.",
+    "general": false
+   },
+   {
+    "element": "Such consulting/special physician services may be billed only when the attending physician cannot remedy the symptoms due to immediate need.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "The clause lists immediate need as a requirement for Special Physician Services, but it joins it with 'and' to the skills criterion, whereas the requirement treats the two circumstances as alternatives, and it says nothing about billing or Revenue Code 0657; doubt whether it requires the same thing, so not met.",
+    "general": false
+   },
+   {
+    "element": "Such consulting/special physician services may be billed only when the attending physician cannot remedy the symptoms because the attending physician does not have the required special skills.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "The clause lists lack of special skills as a requirement for Special Physician Services, but it makes it cumulative with immediate need ('and') rather than an alternative, and it does not address billing or Revenue Code 0657.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "GG.1503 section II.K addresses Special Physician Services for hospice Members and lists immediate need and lack of special skills. It does not mention Revenue Code 0657 or limit billing, and it joins the two circumstances with 'and' instead of treating them as alternatives. The natural place to add the billing limit is GG.1503, or the policy covering hospice reimbursement.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 5060,
+  "output_tokens": 639,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3180
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01683
+}

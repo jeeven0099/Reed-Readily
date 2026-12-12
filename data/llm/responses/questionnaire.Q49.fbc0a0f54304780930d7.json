@@ -1,0 +1,33 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "MCPs cannot require authorization for the hospice Provider to bill the MCP for room and board covered by Medi-Cal while the patient is receiving hospice services under Medicare.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "GG.1503:II.I says the Hospice Provider bills CalOptima Health for room and board for dual LTC Members but does not say that no authorization is required; II.F says no prior authorization for Routine, Continuous and Respite care only, not room and board, and the notification/validation rules are not stated to exclude it.",
+    "general": false
+   },
+   {
+    "element": "MCPs cannot require a copy of an Explanation of Benefits, Remittance Advice, or denial letter from Medicare to accompany room and board claims.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause addresses Medicare EOB, Remittance Advice or denial letter documentation for room and board claims.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "GG.1503 says that for dual-eligible LTC Members the hospice bills Medicare for hospice services and CalOptima Health for room and board. It never says that no authorization is required for room and board billing, nor that Medicare EOBs, remittance advices or denial letters cannot be required with those claims. The natural place to add both statements is GG.1503 section II.I, or a claims payment policy.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 7060,
+  "output_tokens": 472,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3180
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01916
+}

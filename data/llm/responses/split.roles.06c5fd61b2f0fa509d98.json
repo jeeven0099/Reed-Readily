@@ -1,0 +1,34 @@
+{
+ "parsed": {
+  "parts": [
+   {
+    "text": "The hospice Provider must obtain written certification of terminal illness for each hospice benefit period.",
+    "role": "demand",
+    "of": 0
+   },
+   {
+    "text": "For the initial 90-day benefit period, written certification must be obtained from the hospice medical director, the physician designee (as defined in 42 CFR 418.3), or the physician member of the hospice interdisciplinary group.",
+    "role": "detail",
+    "of": 1
+   },
+   {
+    "text": "For the initial 90-day benefit period, written certification must also be obtained from the Member's attending physician, if the Member has an attending physician.",
+    "role": "detail",
+    "of": 2
+   },
+   {
+    "text": "For subsequent benefit periods, written certification must be done by the hospice medical director, the physician designee, or the physician member of the hospice interdisciplinary group.",
+    "role": "detail",
+    "of": 1
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 623,
+  "output_tokens": 666,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 977
+ },
+ "model": "haiku-5-5",
+ "cost_usd": 0.00041
+}

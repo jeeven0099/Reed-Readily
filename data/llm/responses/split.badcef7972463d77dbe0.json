@@ -1,0 +1,18 @@
+{
+ "parsed": {
+  "parts": [
+   "The policy states that when identifying Members for Enhanced Care Management (ECM), the MCP considers Members' health care utilization.",
+   "The policy states that when identifying Members for ECM, the MCP considers Members' needs across physical, behavioral, developmental and oral health.",
+   "The policy states that when identifying Members for ECM, the MCP considers Members' health risks and needs due to social determinants of health (SDOH).",
+   "The policy states that when identifying Members for ECM, the MCP considers Members' long-term services and supports (LTSS) needs."
+  ]
+ },
+ "usage": {
+  "input_tokens": 81,
+  "output_tokens": 184,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 544
+ },
+ "model": "haiku-5-5",
+ "cost_usd": 0.00011
+}

@@ -1,0 +1,41 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "County Departments of Behavioral Health",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause says CalOptima Health is strongly encouraged to contract with County Departments of Behavioral Health as ECM providers; GG.1354:III.E.4 only mentions outreach collaboration with County Specialty Mental Health staff.",
+    "general": false
+   },
+   {
+    "element": "Community-Based Behavioral Health and Medication-Assisted Treatment (MAT) providers who also provide SMHS and/or DMC/DMC-ODS services",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause states a strong encouragement to contract with community-based behavioral health or MAT providers for ECM.",
+    "general": false
+   },
+   {
+    "element": "Perinatal Providers with an Expertise in Behavioral Health (e.g., Psychiatrists, Psychologists, Licensed Marriage and Family Therapists)",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause addresses contracting with perinatal providers with behavioral health expertise for ECM.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "The shown clauses cover ECM eligibility, outreach and continuity of care for the SMI/SUD population of focus. None says CalOptima Health is strongly encouraged to contract with any of the three priority provider types. The natural place to add this would be an ECM provider network or contracting policy.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 8671,
+  "output_tokens": 492,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3614
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.02262
+}

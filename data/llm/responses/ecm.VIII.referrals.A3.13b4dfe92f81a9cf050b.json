@@ -1,0 +1,33 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "Operationalize guidance in the ECM Referral Standards",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause refers to the DHCS ECM Referral Standards or operationalizing them effective January 1, 2025; GG.1354:III.F only covers accepting referrals by fax/email and reviewing them against POF criteria.",
+    "general": false
+   },
+   {
+    "element": "Update existing ECM referral forms to align with the ECM Referral Standards",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "GG.1354:III.F only says an ECM Referral form is posted on the website; it does not say forms are updated to align with the Referral Standards.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "The policies describe accepting ECM referrals and posting a referral form, but nothing states that CalOptima Health operationalizes the DHCS ECM Referral Standards from January 1, 2025 or updates its referral forms to align with them. The natural place to add this is GG.1354 (ECM Eligibility and Outreach), section III.F on referrals.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 6873,
+  "output_tokens": 375,
+  "cache_creation_input_tokens": 3546,
+  "cache_read_input_tokens": 0
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.02636
+}

@@ -1,0 +1,31 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "The plan informs Members that ECM has been authorized",
+    "status": "met",
+    "clause_id": "GG.1354:II.I",
+    "quote": "CalOptima Health shall provide notification of an ECM authorization decision to the requesting Provider and Member",
+    "note": "The plan itself commits to notifying the Member of the ECM authorization decision."
+   },
+   {
+    "element": "The notice uses the plan's standard notice process (per Exhibit A, Attachment 13, Provision 8 and APL 21-011)",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "GG.1354 only points to GG.1507, and the GG.1507 clauses shown cover written NOAs for adverse decisions, not a standard notice for approved services, so no shown clause describes the standard notice used for an ECM approval."
+   }
+  ],
+  "verdict": "partial",
+  "explanation": "GG.1354 says CalOptima Health notifies the Member of an ECM authorization decision. For the method, it only refers to GG.1507. The GG.1507 clauses shown describe Notices of Action for denials, reductions and similar adverse decisions; none describes the standard notice sent when a service such as ECM is approved. Separately, GG.1354 says the ECM Provider calls the Member after approval, but that phone call is not the plan's standard notice. Consider adding language to GG.1354 or GG.1507 stating that members are notified of ECM approval through the plan's standard authorization notice process, citing APL 21-011.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 4569,
+  "output_tokens": 1187,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1931
+ },
+ "model": "opus-5-5",
+ "cost_usd": 0.0424
+}

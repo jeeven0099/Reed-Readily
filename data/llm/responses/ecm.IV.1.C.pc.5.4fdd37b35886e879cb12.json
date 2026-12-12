@@ -1,0 +1,25 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "MCP may develop specific payment models, such as bundled rates, to reimburse ECM Providers for ECM delivered to a family",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "FF.4002 sets one per-member-per-month supplemental payment at contract rates and does not say CalOptima Health may develop other payment models such as bundled rates for ECM delivered to a family.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "The ECM payment policy (FF.4002) describes a per-member-per-month supplemental payment at contract rates. It does not state that CalOptima Health may develop specific payment models, such as bundled rates, for ECM delivered to a family. FF.4002 or GG.1356 would be the natural place to add this.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 9468,
+  "output_tokens": 270,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3614
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.022
+}

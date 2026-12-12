@@ -1,0 +1,49 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "Work with other MCPs",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause describes CalOptima Health working with other MCPs to improve community awareness of ECM.",
+    "general": false
+   },
+   {
+    "element": "Work with PATH CPI Facilitators",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause mentions PATH CPI Facilitators or working with them.",
+    "general": false
+   },
+   {
+    "element": "Work with ECM Providers",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "ECM Providers are only trained and overseen; no clause says CalOptima Health works with them to improve community awareness of ECM.",
+    "general": false
+   },
+   {
+    "element": "Educate key referral sources on referral pathways using the ECM Referral Standards",
+    "status": "met",
+    "clause_id": "GG.1356:III.D",
+    "quote": "CalOptima Health shall inform CalOptima Health network Providers and community-based organizations about the referral process and the CalOptima Health ECM Referral form",
+    "note": "Network Providers and CBOs (key referral sources) are educated on the referral process; the clause does not name the DHCS ECM Referral Standards, so this is a close but not exact match.",
+    "general": false
+   }
+  ],
+  "verdict": "partial",
+  "explanation": "The policy requires CalOptima Health to educate network Providers and community-based organizations about the ECM referral process and form. It does not describe working with other MCPs, PATH CPI Facilitators or ECM Providers to improve community awareness of ECM, and it does not mention the ECM Referral Standards. The natural place to add this is GG.1356 (CalAIM Enhanced Care Management Administration), section III.D.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 15082,
+  "output_tokens": 563,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3614
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.03616
+}

@@ -1,0 +1,41 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "MCPs must pay inpatient rates (general or respite) for the date of admission and all subsequent inpatient days, except the day on which a Member is discharged.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "GG.1503 clauses name the per diem rates for General Inpatient and Respite Care but say nothing about paying them from the admission date through all inpatient days except the discharge day.",
+    "general": false
+   },
+   {
+    "element": "For the day of discharge, MCPs must pay the appropriate home care rate (routine or continuous) unless the Member dies as an inpatient.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause says the home care rate applies on the day of discharge; the Routine Home Care clauses address only the high/low rate by episode day.",
+    "general": false
+   },
+   {
+    "element": "If the Member dies while an inpatient, MCPs must pay the inpatient rate (general or respite) for the discharge day.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause covers payment of the inpatient rate for the discharge day when a hospice Member dies as an inpatient; GG.1810:II.I concerns long-term care bed holds only.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "GG.1503 lists the hospice levels of care and per diem rates, but none of the shown clauses states the day-by-day rules for the admission day, the discharge day, or a death during an inpatient stay. The natural place to add this is the hospice reimbursement section of GG.1503.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 5590,
+  "output_tokens": 517,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3180
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01667
+}

@@ -1,0 +1,33 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "DHCS may inspect and audit MCP records, documents, and electronic systems at any time.",
+    "status": "met",
+    "clause_id": "HH.2022:III.C",
+    "quote": "CalOptima Health shall retain and make available all of its premises, facilities, equipment, contracts, books, documents, records, encounter data (for a period of at least ten (10) years and in accordance with CalOptima Health’s Document Retention Schedule), computers and other electronic systems pertaining to the goods and services provided to Members, to any authorized state and federal agencies or contractors for inspections, evaluations, examinations or copying, monitoring and auditing including, but not limited to:",
+    "note": "Records, documents and electronic systems are made available for inspection and audit to authorized agencies, with DHCS listed in item c; 'at any time' is supported by HH.2022:II.C, which says DHCS monitoring including inspection and auditing may occur 'at any time', announced or unannounced.",
+    "general": false
+   },
+   {
+    "element": "The inspection and audit by DHCS must be to ensure compliance with service delivery and/or claim payments.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "HH.2022:II.C states monitoring is for compliance with the DHCS Contract and applicable laws, which is broader and does not name service delivery or claim payments, so the specific purpose is not stated.",
+    "general": false
+   }
+  ],
+  "verdict": "partial",
+  "explanation": "HH.2022 says DHCS and other authorized agencies may inspect and audit CalOptima Health's books, records and electronic systems, and that monitoring can occur at any time, announced or unannounced. No clause states that the purpose is to ensure compliance with service delivery and/or claim payments; the purpose given is general contract and legal compliance. Policy HH.2022 would be the natural place to add this wording.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 4378,
+  "output_tokens": 614,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3180
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01521
+}

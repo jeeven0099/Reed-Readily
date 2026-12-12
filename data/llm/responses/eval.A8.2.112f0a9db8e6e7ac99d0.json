@@ -1,0 +1,31 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "MCP informs Members and their families, guardians and caregivers about ECM, the ECM Populations of Focus, and the process to request ECM",
+    "status": "conflict",
+    "clause_id": "GG.1356:III.E",
+    "quote": "CalOptima Health shall inform Members, their family member(s), guardian, caregiver, and/or a Member’s authorized support person(s) about the referral process, including how to submit a request for ECM",
+    "note": "Members and families are informed only about the referral process, not about ECM itself or the Populations of Focus, so this falls short of the requirement."
+   },
+   {
+    "element": "MCP informs ECM Providers, Community Supports Providers, other Providers, and CBOs about ECM, the ECM Populations of Focus, and the process to request ECM",
+    "status": "conflict",
+    "clause_id": "GG.1356:III.D",
+    "quote": "CalOptima Health shall inform CalOptima Health network Providers and community-based organizations about the referral process and the CalOptima Health ECM Referral form",
+    "note": "Only network Providers and CBOs are covered, and only for the referral process and form; there is nothing on ECM or the Populations of Focus, and ECM Providers and Community Supports Providers are not named."
+   }
+  ],
+  "verdict": "conflict",
+  "explanation": "The policies commit CalOptima Health to informing Members, families, network Providers and CBOs about the ECM referral process. They do not say that these groups are informed about ECM itself or the Populations of Focus. The Provider-side clause covers only network Providers and CBOs, not ECM Providers or Community Supports Providers by name. GG.1356 section III.D and III.E are the natural places to add the missing content.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 5116,
+  "output_tokens": 557,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1931
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.016
+}

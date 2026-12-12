@@ -1,0 +1,16 @@
+{
+ "parsed": {
+  "parts": [
+   "MCP P&Ps should clarify and detail how Members may access hospice care services in a timely manner.",
+   "Members should be able to access hospice care services preferably within 24 hours of the request from in-Network hospice Providers."
+  ]
+ },
+ "usage": {
+  "input_tokens": 84,
+  "output_tokens": 79,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 544
+ },
+ "model": "haiku-5-5",
+ "cost_usd": 5e-05
+}

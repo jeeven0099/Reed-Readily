@@ -1,0 +1,27 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "The MCP regularly checks available data feeds to evaluate which of its Members might be enrolled in other programs that provide care coordination.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause says CalOptima Health regularly checks data feeds to find Members enrolled in other care coordination programs; GG.1356:III.B covers data given to ECM Providers, GG.1308:II.D covers data exchange with Health Networks, and neither covers this check.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "The shown policies cover data sharing with ECM Providers and Health Networks, and monitoring of ECM Providers. None says CalOptima Health regularly reviews data feeds to identify Members already enrolled in other care coordination programs, which is the ECM non-duplication check. The natural place to add it is GG.1354 (ECM Eligibility and Outreach) or GG.1356 (ECM Administration).",
+  "look_in": [
+   "GG.1354"
+  ]
+ },
+ "usage": {
+  "input_tokens": 9281,
+  "output_tokens": 335,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3614
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.02227
+}

@@ -1,0 +1,159 @@
+{
+ "parsed": {
+  "rules": [
+   {
+    "actor": "MCP",
+    "strength": "must",
+    "type": "pp_requirement",
+    "obligation": "MCPs must contract with ECM Providers specializing in each of the specific Populations of Focus, who have an existing footprint in the communities they serve.",
+    "question": "Does the P&P state that the MCP must contract with ECM Providers specializing in each of the specific Populations of Focus who have an existing footprint in the communities they serve?",
+    "elements": [
+     "MCP contracts with ECM Providers specializing in each specific Population of Focus",
+     "The ECM Providers have an existing footprint in the communities they serve"
+    ],
+    "scope": "All Populations of Focus, including Individuals with Serious Mental Health and/or SUD Needs",
+    "dates": [],
+    "aliases": [
+     "ECM provider contracting",
+     "Enhanced Care Management provider network"
+    ],
+    "sources": [
+     "p30.s06"
+    ]
+   },
+   {
+    "actor": "MCP",
+    "strength": "should",
+    "type": "operational",
+    "obligation": "MCPs should coordinate with county behavioral health agencies and providers to ensure continuity of care and non-duplication of care management services with ECM, because Members in this Population of Focus are likely also receiving SMHS through county MHPs and/or SUD services through DMC-ODS or DMC programs.",
+    "question": "Does the P&P state that the MCP coordinates with county behavioral health agencies and providers to ensure continuity of care and non-duplication of care management services with ECM?",
+    "elements": [
+     "MCP coordinates with county behavioral health agencies and providers",
+     "Coordination is to ensure continuity of care",
+     "Coordination is to ensure non-duplication of care management services with ECM"
+    ],
+    "scope": "Individuals with Serious Mental Health and/or SUD Needs Population of Focus",
+    "dates": [],
+    "aliases": [
+     "county MHP",
+     "SMHS",
+     "Specialty Mental Health Services",
+     "DMC-ODS",
+     "Drug Medi-Cal Organized Delivery System",
+     "DMC",
+     "behavioral health coordination"
+    ],
+    "sources": [
+     "p30.s07",
+     "p30.s08"
+    ]
+   },
+   {
+    "actor": "MCP",
+    "strength": "must",
+    "type": "pp_requirement",
+    "obligation": "Per the DHCS MCP contract, MCPs must prioritize contracting with county behavioral health agencies or their subcontracted providers to serve as ECM Providers, provided they agree and are able to coordinate all services needed by the Member, not just behavioral health services, and unless the Member (or their parent, guardian, or caretaker) desires a different ECM Provider.",
+    "question": "Does the P&P state that the MCP must prioritize contracting with county behavioral health agencies or their subcontracted providers to serve as ECM Providers, provided they agree and are able to coordinate all services needed by the Member (not just behavioral health services), and unless the Member (or parent, guardian, or caretaker) desires a different ECM Provider?",
+    "elements": [
+     "MCP prioritizes contracting with county behavioral health agencies or their subcontracted providers as ECM Providers",
+     "Priority applies provided they agree and are able to coordinate all services needed by the Member, not just behavioral health services",
+     "Priority does not apply where the Member (or their parent, guardian, or caretaker) desires a different ECM Provider"
+    ],
+    "scope": "Individuals with Serious Mental Health and/or SUD Needs Population of Focus",
+    "dates": [],
+    "aliases": [
+     "county behavioral health ECM Provider",
+     "prioritize county BH agencies as ECM Providers"
+    ],
+    "sources": [
+     "p30.s09"
+    ]
+   },
+   {
+    "actor": "MCP",
+    "strength": "should",
+    "type": "pp_requirement",
+    "obligation": "When MCPs are not able to contract with the county behavioral health agency or its subcontracted provider as the ECM Provider, the ECM Provider for a Member in this population should have experience and expertise working with individuals with serious mental health needs and SUD, as well as the ability to adequately coordinate services across multiple delivery systems.",
+    "question": "Does the P&P state that, when the MCP cannot contract with the county behavioral health agency or its subcontracted provider, the ECM Provider for a Member in this population should have experience and expertise working with individuals with serious mental health needs and SUD and the ability to adequately coordinate services across multiple delivery systems?",
+    "elements": [
+     "ECM Provider has experience and expertise working with individuals with serious mental health needs and SUD",
+     "ECM Provider has the ability to adequately coordinate services across multiple delivery systems",
+     "Applies when the MCP is unable to contract with the county behavioral health agency or its subcontracted provider"
+    ],
+    "scope": "Individuals with Serious Mental Health and/or SUD Needs Population of Focus, when county behavioral health agency or its subcontractor is not contracted as ECM Provider",
+    "dates": [],
+    "aliases": [
+     "alternative ECM Provider",
+     "non-county ECM Provider"
+    ],
+    "sources": [
+     "p30.s12"
+    ]
+   },
+   {
+    "actor": "MCP",
+    "strength": "should",
+    "type": "operational",
+    "obligation": "MCPs are encouraged to contract with behavioral health providers and their care teams who meet the needs of individuals from pregnancy through 12 months postpartum.",
+    "question": "Does the P&P state that the MCP is encouraged to contract with behavioral health providers and their care teams who meet the needs of individuals from pregnancy through 12 months postpartum?",
+    "elements": [
+     "MCP contracts with behavioral health providers and their care teams who meet the needs of individuals from pregnancy through 12 months postpartum"
+    ],
+    "scope": "Individuals with Serious Mental Health and/or SUD Needs Population of Focus",
+    "dates": [],
+    "aliases": [
+     "postpartum behavioral health providers",
+     "perinatal behavioral health"
+    ],
+    "sources": [
+     "p30.s13"
+    ]
+   },
+   {
+    "actor": "MCP",
+    "strength": "should",
+    "type": "operational",
+    "obligation": "MCPs should work closely with the county behavioral health agency to determine which sub-populations of children and youth would best be served by a county behavioral health ECM Provider (e.g., those with ongoing mental health or SUD needs) versus an alternative community-based provider better poised to meet the underlying social and other needs of the Member (e.g., a dyadic services provider integrated with the Member's primary care clinic).",
+    "question": "Does the P&P state that the MCP should work closely with the county behavioral health agency to determine which sub-populations of children and youth are best served by a county behavioral health ECM Provider versus an alternative community-based provider?",
+    "elements": [
+     "MCP works closely with the county behavioral health agency",
+     "Purpose is to determine which sub-populations of children and youth are best served by a county behavioral health ECM Provider versus an alternative community-based provider"
+    ],
+    "scope": "Children and youth in the Individuals with Serious Mental Health and/or SUD Needs Population of Focus",
+    "dates": [],
+    "aliases": [
+     "children and youth ECM provider assignment",
+     "dyadic services provider"
+    ],
+    "sources": [
+     "p30.s15"
+    ]
+   }
+  ],
+  "rulings": [
+   {
+    "id": "p30.s10",
+    "ruling": "link_pointer",
+    "reason": "Refers reader to Section VII ECM Provider Network."
+   },
+   {
+    "id": "p30.s11",
+    "ruling": "link_pointer",
+    "reason": "Continuation of cross-reference to Section VII ECM Provider Network for more information."
+   },
+   {
+    "id": "p30.s14",
+    "ruling": "background",
+    "reason": "Explains why county MHPs may lack capacity for children and youth; no obligation itself, the action is in s15."
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 956,
+  "output_tokens": 2406,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 2458
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.02622
+}

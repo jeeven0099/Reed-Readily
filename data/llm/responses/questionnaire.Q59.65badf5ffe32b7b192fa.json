@@ -1,0 +1,25 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "The P&P must state that MCPs remain proactive and vigilant regarding program integrity requirements, especially those addressing Fraud, Waste, and Abuse, as outlined in the MCP Contract and other policy guidance.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "Clauses set a zero-tolerance stance, detection processes and compliance with contractual and sub-regulatory requirements, but none states that the plan remains proactive and vigilant about program integrity requirements, especially FWA, as outlined in the MCP Contract and other guidance.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "HH.1105 describes FWA detection, training, reporting and a zero-tolerance stance, and requires compliance with contractual and sub-regulatory commitments in general. None of this states the reminder to remain proactive and vigilant on program integrity requirements, especially FWA. HH.1105 (FWA Detection) would be the natural place to add this statement.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 4290,
+  "output_tokens": 344,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3130
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01233
+}

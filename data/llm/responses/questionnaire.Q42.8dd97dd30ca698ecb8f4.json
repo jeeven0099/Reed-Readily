@@ -1,0 +1,33 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "The P&P must state that hospice services are Covered Services under the MCP Contract.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "Clauses address hospice notification, room and board and payment, but none states that hospice services are Covered Services under the MCP Contract.",
+    "general": false
+   },
+   {
+    "element": "The P&P must state that hospice services are not categorized as Long-Term Care services, regardless of the Member's expected or actual length of stay in a nursing facility while receiving hospice care.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "Clauses describe hospice for Members in LTC facilities (room and board, billing) but none states that hospice is not categorized as LTC regardless of length of stay.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "GG.1503 covers hospice notification, validation, room and board and payment for Members in LTC facilities, but it never says hospice services are Covered Services under the MCP Contract. It also does not say hospice is not categorized as LTC regardless of the length of stay in a nursing facility. The natural place to add both statements is GG.1503, in its coverage section.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 4051,
+  "output_tokens": 391,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3130
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01232
+}

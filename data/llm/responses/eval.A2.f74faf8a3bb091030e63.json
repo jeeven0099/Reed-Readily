@@ -1,0 +1,35 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "Effective January 1, 2025, the MCP operationalizes the DHCS ECM Referral Standards for referrals from ECM Providers, healthcare providers, community partners and other entities",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause mentions the DHCS ECM Referral Standards; the closed loop referral clauses concern referrals out to community resources, not incoming ECM referrals.",
+    "general": false
+   },
+   {
+    "element": "The MCP updates existing ECM referral forms to align with the DHCS guidance",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause mentions ECM referral forms or updating them.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "The shown clauses cover ECM authorization, provider network, training and closed loop referrals to community resources, but none adopts the DHCS ECM Referral Standards or addresses updating ECM referral forms. The natural place to add this is GG.1354 (ECM Eligibility and Outreach) or GG.1356 (ECM Administration).",
+  "look_in": [
+   "GG.1354"
+  ]
+ },
+ "usage": {
+  "input_tokens": 4926,
+  "output_tokens": 372,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 2202
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01379
+}

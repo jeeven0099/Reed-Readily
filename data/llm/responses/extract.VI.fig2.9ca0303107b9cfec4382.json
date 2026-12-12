@@ -1,0 +1,410 @@
+{
+ "parsed": {
+  "rules": [
+   {
+    "actor": "MCP",
+    "strength": "must",
+    "type": "pp_requirement",
+    "obligation": "MCPs are ultimately responsible for ensuring non-duplication of services provided through ECM and any other program(s).",
+    "question": "Does the P&P state that the MCP is responsible for ensuring non-duplication of services provided through ECM and any other program(s)?",
+    "elements": [
+     "The MCP is responsible for ensuring non-duplication of services provided through ECM and any other program(s)."
+    ],
+    "scope": "",
+    "dates": [],
+    "aliases": [
+     "duplication of services",
+     "ECM overlaps",
+     "program overlaps"
+    ],
+    "sources": [
+     "p65.s01"
+    ]
+   },
+   {
+    "actor": "MCP",
+    "strength": "should",
+    "type": "pp_requirement",
+    "obligation": "MCPs should regularly check available data feeds to evaluate which of their Members might be enrolled in other programs that provide care coordination.",
+    "question": "Does the P&P state that the MCP should regularly check available data feeds to evaluate which Members might be enrolled in other programs that provide care coordination?",
+    "elements": [
+     "The MCP regularly checks available data feeds to evaluate which of its Members might be enrolled in other programs that provide care coordination."
+    ],
+    "scope": "",
+    "dates": [],
+    "aliases": [
+     "data feeds",
+     "care coordination programs"
+    ],
+    "sources": [
+     "p65.s02"
+    ]
+   },
+   {
+    "actor": "MCP",
+    "strength": "should",
+    "type": "pp_requirement",
+    "obligation": "MCPs should establish processes and requirements to ensure ECM Providers ask Members about their participation in other programs as part of the in-person comprehensive assessment and care planning process.",
+    "question": "Does the P&P state that the MCP should establish processes and requirements to ensure ECM Providers ask Members about their participation in other programs as part of the in-person comprehensive assessment and care planning process?",
+    "elements": [
+     "The MCP establishes processes and requirements to ensure ECM Providers ask Members about their participation in other programs.",
+     "The ECM Providers ask this as part of the in-person comprehensive assessment and care planning process."
+    ],
+    "scope": "",
+    "dates": [],
+    "aliases": [
+     "comprehensive assessment",
+     "care plan",
+     "other program participation"
+    ],
+    "sources": [
+     "p65.s03"
+    ]
+   },
+   {
+    "actor": "MCP",
+    "strength": "must_not",
+    "type": "pp_requirement",
+    "obligation": "If ECM is being provided in addition to an existing care management program, the existing program must not be discontinued.",
+    "question": "Does the P&P state that when ECM is provided in addition to an existing care management program, the existing program must not be discontinued?",
+    "elements": [
+     "When ECM is provided in addition to an existing care management program, the existing program must not be discontinued."
+    ],
+    "scope": "Members receiving ECM in addition to an existing care management program",
+    "dates": [],
+    "aliases": [
+     "existing care management",
+     "duplicate care management"
+    ],
+    "sources": [
+     "p65.s04"
+    ]
+   },
+   {
+    "actor": "MCP",
+    "strength": "must",
+    "type": "pp_requirement",
+    "obligation": "For Members in any of the six 1915(c) waiver programs, the Member may be enrolled in either ECM or the other program (not both): Multipurpose Senior Services Program (MSSP), Assisted Living Waiver (ALW), Home and Community-Based Alternatives (HCBA) Waiver, Medi-Cal Waiver Program (MCWP, formerly the HIV/AIDS Waiver), HCBS Waiver for Individuals with Developmental Disabilities (I/DD), and Self-Determination Program for Individuals with I/DD.",
+    "question": "Does the P&P state that Members in a 1915(c) waiver program (MSSP, ALW, HCBA, MCWP, HCBS Waiver for I/DD, Self-Determination Program for I/DD) are enrolled in either ECM or the waiver program?",
+    "elements": [
+     "A Member in MSSP is enrolled in either ECM or MSSP.",
+     "A Member in ALW is enrolled in either ECM or ALW.",
+     "A Member in the HCBA Waiver is enrolled in either ECM or HCBA.",
+     "A Member in the Medi-Cal Waiver Program (formerly the HIV/AIDS Waiver) is enrolled in either ECM or that program.",
+     "A Member in the HCBS Waiver for Individuals with I/DD is enrolled in either ECM or that waiver.",
+     "A Member in the Self-Determination Program for Individuals with I/DD is enrolled in either ECM or that program."
+    ],
+    "scope": "Members in 1915(c) waiver programs",
+    "dates": [],
+    "aliases": [
+     "1915(c) waivers",
+     "HIV/AIDS Waiver",
+     "MCWP",
+     "HCBA",
+     "MSSP",
+     "ALW",
+     "Self-Determination program"
+    ],
+    "sources": [
+     "p63.t1.r01",
+     "p63.t1.r02",
+     "p63.t1.r03",
+     "p63.t1.r04",
+     "p63.t1.r05",
+     "p63.t1.r06",
+     "p63.t1.r07",
+     "p65.s07"
+    ]
+   },
+   {
+    "actor": "MCP",
+    "strength": "must",
+    "type": "pp_requirement",
+    "obligation": "A Member in MCP Complex Care Management (CCM), a service carved in to managed care, is enrolled in either ECM or CCM.",
+    "question": "Does the P&P state that a Member may be enrolled in either ECM or the MCP Complex Care Management (CCM) program?",
+    "elements": [
+     "A Member in the MCP Complex Care Management (CCM) program is enrolled in either ECM or CCM."
+    ],
+    "scope": "Members in MCP Complex Care Management",
+    "dates": [],
+    "aliases": [
+     "CCM",
+     "Complex Care Management",
+     "Managed Care Plan Complex Care Management"
+    ],
+    "sources": [
+     "p64.t1.r06"
+    ]
+   },
+   {
+    "actor": "MCP",
+    "strength": "must",
+    "type": "pp_requirement",
+    "obligation": "A Member in California Community Transitions (CCT) Money Follows the Person (MFTP) is enrolled in either ECM or CCT.",
+    "question": "Does the P&P state that a Member may be enrolled in either ECM or California Community Transitions (CCT) Money Follows the Person?",
+    "elements": [
+     "A Member in California Community Transitions (CCT) Money Follows the Person is enrolled in either ECM or CCT."
+    ],
+    "scope": "Members in CCT Money Follows the Person",
+    "dates": [],
+    "aliases": [
+     "CCT",
+     "MFTP",
+     "Money Follows the Person",
+     "California Community Transitions"
+    ],
+    "sources": [
+     "p64.t1.r13"
+    ]
+   },
+   {
+    "actor": "MCP",
+    "strength": "must",
+    "type": "pp_requirement",
+    "obligation": "A Member in any other excluded program (e.g., a 1915(c) or CCT program) is enrolled in either ECM or the other program.",
+    "question": "Does the P&P state that a Member in any other excluded program (e.g., 1915(c) or CCT) is enrolled in either ECM or the other program?",
+    "elements": [
+     "A Member in any other excluded program (e.g., a 1915(c) or CCT program) is enrolled in either ECM or the other program."
+    ],
+    "scope": "Dual-Eligible Members in any other excluded program",
+    "dates": [],
+    "aliases": [
+     "excluded programs",
+     "1915c",
+     "CCT"
+    ],
+    "sources": [
+     "p64.t1.r12"
+    ]
+   },
+   {
+    "actor": "MCP",
+    "strength": "may",
+    "type": "pp_requirement",
+    "obligation": "For services carved out of managed care, a Member may be enrolled in both ECM and the other program: California Children's Services (CCS), Specialty Mental Health Services (SMHS) Targeted Case Management (TCM), SMHS Intensive Care Coordination for Children (ICC), Drug Medi-Cal Organized Delivery System (DMC-ODS) and Drug Medi-Cal (DMC) Care Coordination & Management Programs, Full Service Partnership (FSP), Health Care Program for Children in Foster Care (HCPCFC), In Home Supportive Services (IHSS), and Genetically Handicapped Person's Program (GHPP).",
+    "question": "Does the P&P state that Members may be enrolled in both ECM and CCS, SMHS TCM, SMHS ICC, DMC-ODS/DMC care coordination and management programs, FSP, HCPCFC, IHSS and GHPP?",
+    "elements": [
+     "A Member may be enrolled in both ECM and California Children's Services (CCS).",
+     "A Member may be enrolled in both ECM and SMHS Targeted Case Management (TCM).",
+     "A Member may be enrolled in both ECM and SMHS Intensive Care Coordination for Children (ICC).",
+     "A Member may be enrolled in both ECM and DMC-ODS and DMC Care Coordination & Management Programs.",
+     "A Member may be enrolled in both ECM and Full Service Partnership (FSP).",
+     "A Member may be enrolled in both ECM and the Health Care Program for Children in Foster Care (HCPCFC).",
+     "A Member may be enrolled in both ECM and In Home Supportive Services (IHSS).",
+     "A Member may be enrolled in both ECM and the Genetically Handicapped Person's Program (GHPP)."
+    ],
+    "scope": "Services carved out of managed care",
+    "dates": [],
+    "aliases": [
+     "carve-out services",
+     "CCS",
+     "SMHS TCM",
+     "ICC",
+     "DMC-ODS",
+     "FSP",
+     "HCPCFC",
+     "IHSS",
+     "GHPP"
+    ],
+    "sources": [
+     "p63.t1.r08",
+     "p63.t1.r10",
+     "p63.t1.r11",
+     "p63.t1.r12",
+     "p64.t1.r01",
+     "p64.t1.r02",
+     "p64.t1.r03",
+     "p64.t1.r04"
+    ]
+   },
+   {
+    "actor": "MCP",
+    "strength": "must_not",
+    "type": "pp_requirement",
+    "obligation": "A Member enrolled in county-based Targeted Case Management (TCM), a service carved out of managed care, is not eligible to enroll in ECM.",
+    "question": "Does the P&P state that Members in county-based Targeted Case Management (TCM) are not eligible to enroll in ECM?",
+    "elements": [
+     "A Member in county-based Targeted Case Management (TCM) is not eligible to enroll in ECM."
+    ],
+    "scope": "Members in county-based TCM",
+    "dates": [],
+    "aliases": [
+     "county TCM",
+     "targeted case management"
+    ],
+    "sources": [
+     "p63.t1.r09"
+    ]
+   },
+   {
+    "actor": "MCP",
+    "strength": "may",
+    "type": "pp_requirement",
+    "obligation": "For services carved in to managed care, a Member may be enrolled in both ECM and the other program: CCS Whole Child Model (WCM) and Community-Based Adult Services (CBAS).",
+    "question": "Does the P&P state that Members may be enrolled in both ECM and CCS Whole Child Model (WCM) or CBAS?",
+    "elements": [
+     "A Member may be enrolled in both ECM and the CCS Whole Child Model (WCM).",
+     "A Member may be enrolled in both ECM and Community-Based Adult Services (CBAS)."
+    ],
+    "scope": "Services carved in to managed care",
+    "dates": [],
+    "aliases": [
+     "Whole Child Model",
+     "WCM",
+     "CBAS",
+     "Community-Based Adult Services"
+    ],
+    "sources": [
+     "p64.t1.r05",
+     "p64.t1.r07"
+    ]
+   },
+   {
+    "actor": "MCP",
+    "strength": "may",
+    "type": "pp_requirement",
+    "obligation": "A Dual-Eligible Member may be enrolled in both ECM and Medicare Advantage, or in both ECM and FFS Medicare.",
+    "question": "Does the P&P state that Dual-Eligible Members who are Medicare Advantage or FFS Medicare enrollees may be enrolled in both ECM and the Medicare program?",
+    "elements": [
+     "A Dual-Eligible Member who is a Medicare Advantage enrollee may be enrolled in both ECM and Medicare Advantage.",
+     "A Dual-Eligible Member who is an FFS Medicare enrollee may be enrolled in both ECM and FFS Medicare."
+    ],
+    "scope": "Dual-Eligible Members",
+    "dates": [],
+    "aliases": [
+     "Medicare Advantage",
+     "FFS Medicare",
+     "dual eligible"
+    ],
+    "sources": [
+     "p64.t1.r08",
+     "p64.t1.r09"
+    ]
+   },
+   {
+    "actor": "MCP",
+    "strength": "must_not",
+    "type": "pp_requirement",
+    "obligation": "Dual-Eligible Members enrolled in Fully Integrated Dual Eligible Special Needs Plans (FIDE-SNPs) or in the Program for All-Inclusive Care for the Elderly (PACE) are not eligible to enroll in ECM.",
+    "question": "Does the P&P state that Members enrolled in FIDE-SNPs or PACE are not eligible to enroll in ECM?",
+    "elements": [
+     "A Member enrolled in a Fully Integrated Dual Eligible Special Needs Plan (FIDE-SNP) is not eligible to enroll in ECM.",
+     "A Member enrolled in the Program for All-Inclusive Care for the Elderly (PACE) is not eligible to enroll in ECM."
+    ],
+    "scope": "Dual-Eligible Members",
+    "dates": [],
+    "aliases": [
+     "FIDE-SNP",
+     "PACE",
+     "Fully Integrated Dual Eligible Special Needs Plans"
+    ],
+    "sources": [
+     "p64.t1.r10",
+     "p64.t1.r11"
+    ]
+   },
+   {
+    "actor": "MCP",
+    "strength": "must_not",
+    "type": "pp_requirement",
+    "obligation": "Members enrolled in the Family Mosaic Project or in Hospice are not eligible to enroll in ECM.",
+    "question": "Does the P&P state that Members enrolled in the Family Mosaic Project or Hospice are not eligible to enroll in ECM?",
+    "elements": [
+     "A Member enrolled in the Family Mosaic Project is not eligible to enroll in ECM.",
+     "A Member enrolled in Hospice is not eligible to enroll in ECM."
+    ],
+    "scope": "Members in Family Mosaic Project or Hospice",
+    "dates": [],
+    "aliases": [
+     "Family Mosaic Project",
+     "Hospice"
+    ],
+    "sources": [
+     "p64.t1.r14",
+     "p64.t1.r15"
+    ]
+   },
+   {
+    "actor": "MCP",
+    "strength": "may",
+    "type": "pp_requirement",
+    "obligation": "A Member may be enrolled in both ECM and California Wrap Around, or in both ECM and Regional Center.",
+    "question": "Does the P&P state that Members may be enrolled in both ECM and California Wrap Around or Regional Center?",
+    "elements": [
+     "A Member may be enrolled in both ECM and California Wrap Around.",
+     "A Member may be enrolled in both ECM and Regional Center."
+    ],
+    "scope": "Other programs",
+    "dates": [],
+    "aliases": [
+     "Wraparound",
+     "Regional Center"
+    ],
+    "sources": [
+     "p64.t1.r16",
+     "p64.t1.r17"
+    ]
+   },
+   {
+    "actor": "MCP",
+    "strength": "may",
+    "type": "pp_requirement",
+    "obligation": "For programs serving pregnant and post-partum individuals, a Member may be enrolled in both ECM and the other program: Comprehensive Perinatal Services Program (CPSP), Black Infant Health (BIH) Program, California Perinatal Equity Initiative (PEI), Indian Health Program/American Indian Maternal Support Services (AIMSS), CHPH Home visiting program (CHVP), and CDSS CalWORKs Home Visiting Program (HVP).",
+    "question": "Does the P&P state that Members may be enrolled in both ECM and CPSP, BIH, PEI, AIMSS, CHVP and CalWORKs HVP?",
+    "elements": [
+     "A Member may be enrolled in both ECM and the Comprehensive Perinatal Services Program (CPSP).",
+     "A Member may be enrolled in both ECM and the Black Infant Health (BIH) Program.",
+     "A Member may be enrolled in both ECM and the California Perinatal Equity Initiative (PEI).",
+     "A Member may be enrolled in both ECM and the Indian Health Program/American Indian Maternal Support Services (AIMSS).",
+     "A Member may be enrolled in both ECM and the CHPH Home visiting program (CHVP).",
+     "A Member may be enrolled in both ECM and the CDSS CalWORKs Home Visiting Program (HVP)."
+    ],
+    "scope": "Programs serving pregnant and post-partum individuals",
+    "dates": [],
+    "aliases": [
+     "CPSP",
+     "BIH",
+     "PEI",
+     "AIMSS",
+     "CHVP",
+     "HVP",
+     "perinatal programs",
+     "home visiting"
+    ],
+    "sources": [
+     "p64.t1.r18",
+     "p64.t1.r19",
+     "p64.t1.r20",
+     "p64.t1.r21",
+     "p64.t1.r22",
+     "p64.t1.r23"
+    ]
+   }
+  ],
+  "rulings": [
+   {
+    "id": "p63.s02",
+    "ruling": "caption",
+    "reason": "Caption of Figure 2 summary table; no obligation."
+   },
+   {
+    "id": "p63.s03",
+    "ruling": "heading",
+    "reason": "Continuation of the figure caption/heading text."
+   },
+   {
+    "id": "p65.s05",
+    "ruling": "lead_in",
+    "reason": "Introduces the following section of guidance on ECM and other programs; no obligation itself."
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 3299,
+  "output_tokens": 7054,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 2458
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.07738
+}

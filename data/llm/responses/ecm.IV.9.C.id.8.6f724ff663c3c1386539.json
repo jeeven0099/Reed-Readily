@@ -1,0 +1,25 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "Members and their families may self-refer to ECM.",
+    "status": "met",
+    "clause_id": "GG.1354:II.F",
+    "quote": "CalOptima Health shall allow a Member and/or a family member, guardian, Authorized Representative, caregiver, a Member’s authorized support person, ECM Providers, Community Supports Providers, other Providers, and community-based organizations (CBOs) and/or external entity to request ECM on the Member’s behalf and shall accept referrals",
+    "note": "The clause requires CalOptima Health to allow a Member or a family member to request ECM, which is a self-referral by the Member or family; it is not limited to one Population of Focus.",
+    "general": true
+   }
+  ],
+  "verdict": "covered",
+  "explanation": "GG.1354 Section II.F requires CalOptima Health to allow Members and their family members to request ECM and to accept referrals. This covers self-referral by Members and families for all ECM, including the Birth Equity Population of Focus.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 13842,
+  "output_tokens": 328,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3614
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.03133
+}

@@ -1,0 +1,34 @@
+{
+ "parsed": {
+  "parts": [
+   {
+    "text": "Hospice Providers must use Revenue Code 0657 when billing for physician services for pain and symptom management related to a Member's terminal condition.",
+    "role": "demand",
+    "of": 0
+   },
+   {
+    "text": "The physician providing those services must be employed by, or under arrangements made by, the hospice Provider.",
+    "role": "detail",
+    "of": 1
+   },
+   {
+    "text": "MCPs must reimburse Revenue Code 0657 for these hospice physician services.",
+    "role": "demand",
+    "of": 0
+   },
+   {
+    "text": "Reimbursement under Revenue Code 0657 is limited to one visit per day per Member.",
+    "role": "detail",
+    "of": 3
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 298,
+  "output_tokens": 208,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 977
+ },
+ "model": "haiku-5-5",
+ "cost_usd": 0.00014
+}

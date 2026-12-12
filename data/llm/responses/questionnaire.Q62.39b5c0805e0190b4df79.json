@@ -1,0 +1,41 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "The plan must examine documentation received from the hospice provider to determine the Member's qualification to receive hospice.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "Clauses list documents the Hospice Provider must submit (e.g., Certification of Terminal Illness, HNVF) but none says CalOptima Health must examine them to determine the Member's qualification for hospice.",
+    "general": false
+   },
+   {
+    "element": "If appropriate, the plan must request additional documentation to determine the Member's qualification for hospice.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause states that CalOptima Health requests additional documentation to determine hospice qualification; GG.1503:II.F.4 only allows reducing level of care when documentation is inadequate for General Inpatient Care.",
+    "general": false
+   },
+   {
+    "element": "The plan must request additional documentation so that claim payments and service authorizations are proper and not based on fraudulent submissions.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause requires requesting additional documentation to ensure proper payments and authorizations or to guard against fraudulent submissions.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "GG.1503 lists documents hospice providers must submit and requires validation for levels of care. It does not state that CalOptima Health examines hospice documentation to determine Member qualification, or that it requests more documentation where appropriate to prevent fraudulent submissions. The natural place to add this is GG.1503 (Hospice Notification and Validation), possibly with a cross-reference to the plan's fraud, waste and abuse policy.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 10655,
+  "output_tokens": 553,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3614
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.0272
+}

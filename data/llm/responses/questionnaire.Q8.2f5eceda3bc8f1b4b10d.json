@@ -1,0 +1,41 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "The P&P states that, to avoid delays in hospice care while the MCP processes requests from out-of-Network hospice Providers, Members must be told how to access hospice care in a timely manner.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause addresses out-of-Network hospice Provider requests or says how Members are told to access hospice care timely while such requests are processed; the 24-hour access clause covers Notification of a hospice request generally, not out-of-Network processing.",
+    "general": false
+   },
+   {
+    "element": "The P&P describes how Members access hospice care timely after the MCP confirms qualifications or agreement with the out-of-Network hospice Provider.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause mentions out-of-Network hospice Providers or access after CalOptima Health confirms their qualifications or agreement.",
+    "general": false
+   },
+   {
+    "element": "The P&P describes how Members access hospice care timely when they transfer to an in-Network hospice Provider.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "The transfer clause covers only recertification timeframes between hospice providers, not how the Member accesses care timely after transferring to an in-Network provider.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "GG.1503 says Medi-Cal primary Members may access hospice within 24 hours of Notification and sets recertification timeframes for transfers between hospices. It says nothing about out-of-Network hospice requests, confirming their qualifications or agreement, or how Members access care or transfer to an in-Network hospice during processing. GG.1503 would be the natural place to add this.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 6738,
+  "output_tokens": 559,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3546
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01942
+}

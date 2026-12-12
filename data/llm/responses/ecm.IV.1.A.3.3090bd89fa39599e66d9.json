@@ -1,0 +1,25 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "The P&P states that pregnant and postpartum individuals who are homeless are considered to have met the homelessness definition.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "The homelessness criteria in GG.1354 III.A.1.a-b list conditions but say nothing about pregnant or postpartum individuals being deemed to meet the definition; the pregnancy and postpartum clauses cover other topics.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "GG.1354 sets out the homelessness eligibility conditions for adults, children, youth and families, but it never states that pregnant or postpartum individuals who are homeless are considered to meet the homelessness definition. The Birth Equity and perinatal clauses address identification, outreach and services, not this deeming rule. The natural place to add it is GG.1354 Section III.A.1.a, the Homeless POF criteria.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 9295,
+  "output_tokens": 316,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3614
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.02211
+}

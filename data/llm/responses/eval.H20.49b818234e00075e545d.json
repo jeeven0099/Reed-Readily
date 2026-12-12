@@ -1,0 +1,41 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "MCP may require documentation of medical justification for continuous home care and/or respite home care following general inpatient and continuous care",
+    "status": "conflict",
+    "clause_id": "GG.1503:II.F.3",
+    "quote": "A Hospice Provider shall provide documentation to support these levels of care.",
+    "note": "Documentation is required for Routine, Continuous and Respite care, but the clause is not tied to documentation of medical justification following general inpatient care, and III.F.3 only covers Continuous Home Care and General Inpatient Care, not respite."
+   },
+   {
+    "element": "If documentation does not support or is inadequate for continuous home care or respite home care, reimbursement may be reduced to the routine home care rate",
+    "status": "conflict",
+    "clause_id": "GG.1503:III.F.3",
+    "quote": "If medical justification is not included or is inadequate for Continuous Home Care or General Inpatient Care, a CalOptima Health Medical Director may modify the request to a lower Level of Care",
+    "note": "Covers Continuous Home Care but not Respite Care, and says modify to an unspecified lower level of care rather than reducing reimbursement to the routine home care rate."
+   },
+   {
+    "element": "Hospice provider may appeal for reconsideration of payment by submitting additional documentation of medical necessity for the higher level of care",
+    "status": "conflict",
+    "clause_id": "GG.1503:III.F.3",
+    "quote": "A Hospice Provider shall have the right to appeal the Level of Care decision",
+    "note": "An appeal right exists, but the clause does not mention reconsideration of payment or submitting additional documentation, and the detail is in other policies not shown."
+   }
+  ],
+  "verdict": "conflict",
+  "explanation": "GG.1503 requires documentation to support Continuous Home Care and Respite Care and allows the Medical Director to modify a Continuous Home Care or General Inpatient request to a lower level of care. It does not cover respite care in that provision, does not say payment is reduced to the routine home care rate, and gives an appeal right without describing additional documentation for reconsideration. GG.1503 section III.F.3 is the natural place to align the wording with the DHCS requirement.",
+  "look_in": [
+   "GG.1510",
+   "GG.1508"
+  ]
+ },
+ "usage": {
+  "input_tokens": 5265,
+  "output_tokens": 723,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1931
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01795
+}

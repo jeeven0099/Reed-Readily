@@ -1,0 +1,91 @@
+{
+ "parsed": {
+  "rules": [
+   {
+    "actor": "ECM Lead Care Manager",
+    "strength": "must",
+    "type": "pp_requirement",
+    "obligation": "ECM requires every ECM Lead Care Manager, including those serving Members experiencing homelessness, to engage with the Member in the community or at Provider locations.",
+    "question": "Does the P&P state that ECM Lead Care Managers must engage with the Member in the community or at Provider locations?",
+    "elements": [
+     "ECM Lead Care Managers engage with the Member in the community or at Provider locations."
+    ],
+    "scope": "All ECM Lead Care Managers, including for the Population of Focus of individuals and families experiencing homelessness",
+    "dates": [],
+    "aliases": [
+     "in-person engagement",
+     "community-based engagement",
+     "Lead Care Manager outreach"
+    ],
+    "sources": [
+     "p16.s01"
+    ]
+   },
+   {
+    "actor": "MCP",
+    "strength": "should",
+    "type": "pp_requirement",
+    "obligation": "MCPs are strongly encouraged to conduct outreach for eligible ECM Members within family homeless shelters.",
+    "question": "Does the P&P state that the MCP is strongly encouraged to conduct outreach for eligible ECM Members within family homeless shelters?",
+    "elements": [
+     "The MCP conducts outreach for eligible ECM Members within family homeless shelters."
+    ],
+    "scope": "Eligible ECM Members who are families experiencing homelessness",
+    "dates": [],
+    "aliases": [
+     "family shelters",
+     "homeless shelter outreach"
+    ],
+    "sources": [
+     "p16.s05"
+    ]
+   },
+   {
+    "actor": "MCP",
+    "strength": "should",
+    "type": "pp_requirement",
+    "obligation": "MCPs are strongly encouraged to coordinate with homeless outreach teams and other entities where families are known to be experiencing or at risk of homelessness. Examples of such entities may include local housing and homelessness programs serving families or pregnant or postpartum people, Head Start, schools, local WIC agencies, diaper banks, food banks, county First 5s, and CBOs supporting pregnant and postpartum people or families experiencing intimate partner violence.",
+    "question": "Does the P&P state that the MCP is strongly encouraged to coordinate with homeless outreach teams and other entities where families are known to be experiencing or at risk of homelessness?",
+    "elements": [
+     "The MCP coordinates with homeless outreach teams.",
+     "The MCP coordinates with other entities where families are known to be experiencing or at risk of homelessness."
+    ],
+    "scope": "Families experiencing or at risk of homelessness",
+    "dates": [],
+    "aliases": [
+     "coordination with outreach teams",
+     "community partners for family homelessness"
+    ],
+    "sources": [
+     "p16.s05",
+     "p16.s06"
+    ]
+   }
+  ],
+  "rulings": [
+   {
+    "id": "p16.s02",
+    "ruling": "background",
+    "reason": "Describes the value of street medicine; no obligation."
+   },
+   {
+    "id": "p16.s03",
+    "ruling": "link_pointer",
+    "reason": "Points to Street Medicine All Plan Letter 24-001, issued separately from ECM, and describes how street medicine providers may use Presumptive Eligibility; no ECM obligation."
+   },
+   {
+    "id": "p16.s04",
+    "ruling": "background",
+    "reason": "States that street medicine providers may be well suited to outreach and engagement; descriptive, no requirement."
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 648,
+  "output_tokens": 1044,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 2458
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01198
+}

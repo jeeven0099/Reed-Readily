@@ -1,0 +1,29 @@
+{
+ "parsed": {
+  "parts": [
+   {
+    "text": "Consulting/special physician services under Revenue Code 0657 may be billed only for physician services to manage symptoms that the attending physician cannot remedy.",
+    "role": "demand",
+    "of": 0
+   },
+   {
+    "text": "Such consulting/special physician services may be billed only when the attending physician cannot remedy the symptoms due to immediate need.",
+    "role": "detail",
+    "of": 1
+   },
+   {
+    "text": "Such consulting/special physician services may be billed only when the attending physician cannot remedy the symptoms because the attending physician does not have the required special skills.",
+    "role": "detail",
+    "of": 1
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 232,
+  "output_tokens": 193,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 977
+ },
+ "model": "haiku-5-5",
+ "cost_usd": 0.00013
+}

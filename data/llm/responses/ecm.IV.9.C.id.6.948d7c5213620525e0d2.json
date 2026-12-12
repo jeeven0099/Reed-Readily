@@ -1,0 +1,49 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "The MCP establishes robust referral pathways with all maternity care providers to identify and refer eligible Members.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "GG.1354:III.B.11 says CalOptima Health relies on referrals and provider records to identify Birth Equity Members, but no clause commits to establishing referral pathways with maternity care providers.",
+    "general": false
+   },
+   {
+    "element": "The maternity care providers include midwives.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause names midwives as a referral source or partner for identifying and referring Birth Equity Members; the CPSP definition only lists nurse midwives as a provider type.",
+    "general": false
+   },
+   {
+    "element": "The maternity care providers include doulas.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "Clauses cover referring Members to doulas, not doulas as sources of referral pathways for ECM identification; the requirement is about referrals in the other direction.",
+    "general": false
+   },
+   {
+    "element": "The maternity care providers include hospitals.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause names hospitals as maternity care providers in referral pathways for Birth Equity ECM; ADT data feeds are a data source, not a referral pathway.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "GG.1354 says CalOptima Health identifies Birth Equity Members through claims, provider records, local programs and referrals. It does not commit to establishing referral pathways with maternity care providers, and it does not name midwives, doulas or hospitals. The natural place to add this is GG.1354 section III.B.11.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 11824,
+  "output_tokens": 558,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3614
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.02959
+}

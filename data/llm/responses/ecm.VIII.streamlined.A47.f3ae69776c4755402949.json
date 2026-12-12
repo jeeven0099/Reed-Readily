@@ -1,0 +1,25 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "As a best practice, an MCP may also provide a direct telephone line to a knowledgeable staff member at the Plan who can look up and verify a Member's ECM authorization status for ECM Providers.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause describes a direct telephone line to knowledgeable CalOptima Health staff for ECM Providers to verify a Member's ECM authorization status; shown clauses cover authorization, referral intake, Member-facing Customer Service numbers and general eligibility verification only.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "The shown policies address ECM authorization through a centralized system and daily data exchange, and referral intake, but none describes a direct phone line to knowledgeable staff for ECM Providers to verify authorization status. The Customer Service number in GG.1508 is for Members, not ECM Providers. GG.1356 (ECM Administration) would be the natural place to add this.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 15598,
+  "output_tokens": 335,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3614
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.03491
+}

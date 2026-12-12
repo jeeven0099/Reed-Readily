@@ -1,0 +1,15 @@
+{
+ "parsed": {
+  "parts": [
+   "The plan must acknowledge in writing an Indiana Health Coverage Programs (IHCP) provider application within 15 days of receiving it."
+  ]
+ },
+ "usage": {
+  "input_tokens": 40,
+  "output_tokens": 56,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 544
+ },
+ "model": "haiku-5-5",
+ "cost_usd": 4e-05
+}

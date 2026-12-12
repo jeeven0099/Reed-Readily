@@ -1,0 +1,16 @@
+{
+ "parsed": {
+  "parts": [
+   "For out-of-Network hospice Providers, the MCP should seek an agreement, such as a single case agreement or a letter of agreement, to cover hospice care services.",
+   "Agreements with an out-of-Network hospice Provider require the Provider to submit necessary documentation so the MCP can ensure hospice services are provided in accordance with coverage policy, including Medical Necessity."
+  ]
+ },
+ "usage": {
+  "input_tokens": 136,
+  "output_tokens": 131,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 544
+ },
+ "model": "haiku-5-5",
+ "cost_usd": 8e-05
+}

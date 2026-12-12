@@ -1,0 +1,41 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "Tracking referrals to ECM and Community Supports",
+    "status": "met",
+    "clause_id": "GG.1355:II.Q",
+    "quote": "CalOptima Health or the Health Network shall track CalOptima Health Community Supports referrals and will support Community Supports Provider access to systems and processes allowing them to track and manage referral and Member information.",
+    "note": "Community Supports referral tracking is stated; GG.1356:III.C.7 adds opening, tracking and managing referrals to Community Supports Providers, but no clause requires tracking of ECM referrals, so only part is covered.",
+    "general": false
+   },
+   {
+    "element": "Supporting referrals to ECM and Community Supports",
+    "status": "met",
+    "clause_id": "GG.1667:III.F",
+    "quote": "These processes will coordinate and refer Members to at least the following community resources and follow up to ensure services were rendered:",
+    "note": "Closed loop referral processes cover ECM and Community Supports with follow-up, which supports referrals.",
+    "general": false
+   },
+   {
+    "element": "Monitoring referrals to ECM and Community Supports",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "Clauses cover monitoring of ECM performance and quality measures, and tracking of Community Supports referrals, but none states monitoring of ECM or Community Supports referrals themselves.",
+    "general": false
+   }
+  ],
+  "verdict": "partial",
+  "explanation": "The policies require tracking of Community Supports referrals (GG.1355) and closed loop referral processes for ECM and Community Supports (GG.1667). Tracking of ECM referrals is not stated, and no clause requires monitoring of referrals to ECM or Community Supports. The natural place to add this is GG.1356 (ECM Administration) and GG.1355 (Community Supports).",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 9927,
+  "output_tokens": 590,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3546
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.02611
+}

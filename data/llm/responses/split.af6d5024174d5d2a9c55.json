@@ -1,0 +1,16 @@
+{
+ "parsed": {
+  "parts": [
+   "Encounter-reporting testing must start within 60 calendar days after a delegated entity switches to a different management company.",
+   "Encounter-reporting testing must be completed within 90 calendar days after a delegated entity switches to a different management company."
+  ]
+ },
+ "usage": {
+  "input_tokens": 55,
+  "output_tokens": 83,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 544
+ },
+ "model": "haiku-5-5",
+ "cost_usd": 5e-05
+}

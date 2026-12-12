@@ -1,0 +1,43 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "Only general inpatient care is subject to Prior Authorization, regardless of whether services are rendered by an in-Network or out-of-Network Provider.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause says that only general inpatient care is subject to prior authorization for hospice, or that this applies in and out of network; GG.1503:III.D only describes documents for approving General Inpatient Care.",
+    "general": false
+   },
+   {
+    "element": "For Prior Authorization of general inpatient care, the Member must submit to the MCP: a written prescription signed by the attending physician, justification for the general inpatient level of care, a copy of the certification of terminal condition, a copy of the written initial plan of care, and a copy of the signed election form.",
+    "status": "met",
+    "clause_id": "GG.1503:III.D",
+    "quote": "A Hospice Provider must submit the following documents:",
+    "note": "The list covers physician orders signed by the attending hospice physician, clinical documentation of Medical Necessity, Certification of Terminal Illness, initial written Plan of Care and Hospice Election Form; the Hospice Provider submits rather than the Member, and extra documents are required, but all five are stated.",
+    "general": false
+   },
+   {
+    "element": "MCPs must not require Prior Authorization for routine home care, continuous home care, respite care, or hospice physician services.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause states that prior authorization is not required for routine home care, continuous home care, respite care or hospice physician services; the shown clauses only describe prior authorization generally.",
+    "general": false
+   }
+  ],
+  "verdict": "partial",
+  "explanation": "GG.1503:III.D lists the documents required for General Inpatient Care, covering the five documents DHCS lists, though it has the Hospice Provider submit them and adds others. The policies shown do not say that only general inpatient care needs prior authorization, nor that routine home care, continuous home care, respite care and hospice physician services are exempt. GG.1503 is the natural place to add both statements.",
+  "look_in": [
+   "GG.1503"
+  ]
+ },
+ "usage": {
+  "input_tokens": 8615,
+  "output_tokens": 679,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3180
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.02434
+}

@@ -1,0 +1,31 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "For dual eligible Members (Medicare and Medi-Cal), Medicare remains the primary payor for hospice care services",
+    "status": "met",
+    "clause_id": "GG.1503:II.A.1",
+    "quote": "*Billed to Medicare Fee-For-Service/Original Medicare.",
+    "note": "The hospice responsibility table shows that hospice services for dual eligible Members are billed to Original Medicare, not CalOptima Health, so Medicare is primary."
+   },
+   {
+    "element": "MCP must cover cost sharing (e.g., Medicare co-insurance and deductibles) for contracted services for dual eligible Members",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "The cost-sharing clauses in FF.2003 address Medicare Part A and B co-insurance and deductibles generally and do not mention hospice or contracted services, and the hospice policy GG.1503 does not state a cost-sharing obligation."
+   }
+  ],
+  "verdict": "partial",
+  "explanation": "GG.1503 shows hospice services for dual eligible Members are billed to Medicare, which supports Medicare as primary payor. No clause states that CalOptima Health must cover cost sharing for contracted hospice services for duals; FF.2003 covers Medicare co-insurance and deductibles only generally. The natural place to add it is GG.1503, with a reference to FF.2003.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 3811,
+  "output_tokens": 464,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1931
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01246
+}

@@ -1,0 +1,16 @@
+{
+ "parsed": {
+  "parts": [
+   "The P&P must state that the MCP or delegated entity refuses purchase authorization for ordinary retail child restraints, including seats, vests, and harnesses, required under California law.",
+   "The P&P must state the age and weight criteria for child restraints, applying to children younger than 6 who weigh less than 60 pounds."
+  ]
+ },
+ "usage": {
+  "input_tokens": 77,
+  "output_tokens": 110,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 544
+ },
+ "model": "haiku-5-5",
+ "cost_usd": 7e-05
+}

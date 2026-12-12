@@ -1,0 +1,33 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "DHCS may inspect and audit MCP records, documents, and electronic systems at any time.",
+    "status": "met",
+    "clause_id": "HH.2022:III.C",
+    "quote": "CalOptima Health shall retain and make available all of its premises, facilities, equipment, contracts, books, documents, records, encounter data (for a period of at least ten (10) years and in accordance with CalOptima Health’s Document Retention Schedule), computers and other electronic systems pertaining to the goods and services provided to Members, to any authorized state and federal agencies or contractors for inspections, evaluations, examinations or copying, monitoring and auditing including, but not limited to:",
+    "note": "CalOptima Health must make records, documents and electronic systems available to authorized agencies including DHCS (item c) for inspection and audit; HH.2022:II.C adds that DHCS monitoring including inspection and auditing may occur 'at any time'.",
+    "general": false
+   },
+   {
+    "element": "The inspection and audit by DHCS must be to ensure compliance with service delivery and/or claim payments.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "HH.2022:II.C states monitoring is for compliance with the DHCS contract and applicable laws, but no clause ties the inspection or audit to service delivery or claim payments specifically; this is broader and unclear on that purpose.",
+    "general": false
+   }
+  ],
+  "verdict": "partial",
+  "explanation": "HH.2022 requires CalOptima Health to make records, documents and electronic systems available to DHCS for inspection and audit, and says DHCS monitoring may happen at any time. No shown clause states that the purpose is to ensure compliance with service delivery and/or claim payments; the clauses speak only of contract and legal compliance. Record Retention and Access (HH.2022) is the natural place to add the purpose.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 4447,
+  "output_tokens": 613,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3180
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01534
+}

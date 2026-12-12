@@ -1,0 +1,31 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "Initiation of hospice requires certification by the attending physician and/or hospice medical director that the Member has a terminal illness with life expectancy of six months or less",
+    "status": "met",
+    "clause_id": "GG.1503:II.C",
+    "quote": "A hospice physician (and attending physician, if any) certifies the Member’s illness is terminal (life expectancy is six (6) months or less if the disease is to run its normal course);",
+    "note": "The Medi-Cal hospice eligibility requirements include physician certification of terminal illness with a life expectancy of six months or less."
+   },
+   {
+    "element": "Initiation of hospice requires the Member's election of hospice services in lieu of curative care for the terminal illness",
+    "status": "met",
+    "clause_id": "GG.1503:II.C",
+    "quote": "The Member or Authorized Representative signs a statement choosing Hospice Care instead of other Medi-Cal covered treatments for the Terminal Illness and related conditions.",
+    "note": "A signed election of hospice instead of other covered treatments for the terminal illness is a stated Medi-Cal requirement, with understanding of palliative rather than curative care in the preceding item."
+   }
+  ],
+  "verdict": "covered",
+  "explanation": "GG.1503 section II.C sets out the Medi-Cal hospice eligibility requirements: physician certification of terminal illness with six months or less life expectancy, and the Member's signed election of hospice instead of curative treatment. Both parts of the requirement are stated. The definition of Terminal Illness in the policy uses one year, but the six-month standard is stated in the eligibility clause.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 4574,
+  "output_tokens": 527,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1931
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01461
+}

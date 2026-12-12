@@ -1,0 +1,33 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "Extend to more ECM Providers",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause mentions streamlined authorization or extending it to additional ECM Providers through agreements; the clauses only cover ECM Provider selection and network development.",
+    "general": false
+   },
+   {
+    "element": "Extend to additional POFs",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause mentions streamlined authorization or extending it to additional POFs through agreements with ECM Providers; the clauses only describe POF phase-in and eligibility.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "None of the shown clauses describes streamlined ECM authorization, or any extension of it beyond DHCS-required pairings to more ECM Providers or POFs by agreement. They cover ECM Provider network development, POF eligibility and standard authorization only. The natural place to add this is GG.1356 (ECM Administration) or GG.1354 (ECM Eligibility and Outreach).",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 17607,
+  "output_tokens": 349,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3614
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.03907
+}

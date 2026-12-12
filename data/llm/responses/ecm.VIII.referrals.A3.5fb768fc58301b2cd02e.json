@@ -1,0 +1,33 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "Operationalize guidance in the ECM Referral Standards",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause mentions the DHCS ECM Referral Standards or says the plan operationalizes them for referrals from ECM Providers, healthcare providers, community partners or other entities; GG.1354:III.F only says the plan accepts referrals by electronic means and reviews them for eligibility.",
+    "general": false
+   },
+   {
+    "element": "Update existing ECM referral forms to align with the ECM Referral Standards",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "GG.1354:III.F says an ECM Referral form is available on the website, but no clause says existing referral forms are updated to align with the ECM Referral Standards.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "The policies say CalOptima Health accepts ECM referrals electronically, posts an ECM Referral form and reviews referrals for eligibility. They never mention the DHCS ECM Referral Standards, operationalizing them from January 1, 2025, or updating the referral form to align with them. GG.1354 is the natural place to add this.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 17081,
+  "output_tokens": 396,
+  "cache_creation_input_tokens": 3614,
+  "cache_read_input_tokens": 0
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.04716
+}

@@ -1,0 +1,34 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "The P&P uses the term 'streamlined authorization' (rather than 'presumptive authorization') for ECM.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "None of the shown clauses use the term 'streamlined authorization' or 'presumptive authorization'."
+   },
+   {
+    "element": "The P&P keeps the underlying streamlined (formerly presumptive) authorization requirements unchanged, i.e., describes that process.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "The shown clauses cover standard ECM authorization, authorization periods and automatic authorization for members transitioning from other MCPs, but none describe a streamlined or presumptive authorization process."
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "The ECM policies shown (GG.1354, GG.1356) describe authorization criteria, 12/6-month authorization periods and automatic authorization for members coming from another MCP. None of them uses the term 'streamlined authorization' or describes the former presumptive authorization process. GG.1354 hands off request processing to GG.1500 and GG.1508, which were not shown and could be checked. Otherwise, the natural fix is to add a streamlined authorization section to GG.1354 (CalAIM ECM – Eligibility and Outreach) that uses the updated term.",
+  "look_in": [
+   "GG.1508",
+   "GG.1500"
+  ]
+ },
+ "usage": {
+  "input_tokens": 3974,
+  "output_tokens": 834,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1931
+ },
+ "model": "opus-5-5",
+ "cost_usd": 0.03296
+}

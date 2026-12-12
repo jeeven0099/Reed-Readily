@@ -1,0 +1,38 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "MCP may require documentation of medical justification for continuous home care and/or respite home care following general inpatient and continuous care",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "GG.1503:II.F.3 says the provider shall provide documentation to support these levels of care, but no clause ties a documentation requirement for continuous or respite home care to its provision following general inpatient care or states a medical justification requirement for respite care."
+   },
+   {
+    "element": "If documentation does not support or is inadequate for continuous home care or respite home care, reimbursement may be reduced to the routine home care rate",
+    "status": "conflict",
+    "clause_id": "GG.1503:III.F.3",
+    "quote": "If medical justification is not included or is inadequate for Continuous Home Care or General Inpatient Care, a CalOptima Health Medical Director may modify the request to a lower Level of Care",
+    "note": "Covers Continuous Home Care but not Respite Care (it names General Inpatient Care instead), and says only a lower level of care rather than reduction to the routine home care rate."
+   },
+   {
+    "element": "Hospice provider may appeal for reconsideration of payment by submitting additional documentation of medical necessity for the increased level of care",
+    "status": "conflict",
+    "clause_id": "GG.1503:III.F.3",
+    "quote": "A Hospice Provider shall have the right to appeal the Level of Care decision",
+    "note": "The right to appeal the level of care decision is stated, but nothing says the provider may submit additional documentation of medical necessity, and the appeal policies shown concern Member appeals rather than provider payment reconsideration."
+   }
+  ],
+  "verdict": "conflict",
+  "explanation": "GG.1503:III.F.3 lets the Medical Director modify the level of care when justification is missing for Continuous Home Care or General Inpatient Care, but it omits Respite Care and does not name the Routine Home Care rate. The appeal right is stated, but without the additional-documentation element and the payment-reconsideration framing. The natural place to fix this is GG.1503 section III.F.3, aligning it with APL 25-008.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 6815,
+  "output_tokens": 691,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1931
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.02073
+}

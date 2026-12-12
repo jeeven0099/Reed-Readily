@@ -1,0 +1,25 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "Each MCP is expected to maintain and grow a strong process to receive and respond to referral requests, regardless of whether they originate from ECM Providers or from other entities.",
+    "status": "met",
+    "clause_id": "GG.1354:II.F",
+    "quote": "CalOptima Health shall allow a Member and/or a family member, guardian, Authorized Representative, caregiver, a Member’s authorized support person, ECM Providers, Community Supports Providers, other Providers, and community-based organizations (CBOs) and/or external entity to request ECM on the Member’s behalf and shall accept referrals as provided in Section III.E. of this Policy.",
+    "note": "Receipt: the plan accepts ECM requests from ECM Providers and many other entities; the response side is covered by GG.1354:III.F.3, which requires notifying the requester of approve/deny/modify/delay decisions.",
+    "general": false
+   }
+  ],
+  "verdict": "covered",
+  "explanation": "GG.1354 describes receiving ECM referral requests from ECM Providers and a broad list of other entities (II.E, II.F), and accepting them by fax, email or other electronic means (III.F). It also describes responding: reviewing eligibility against POF criteria and notifying the requester of the decision (III.F.2-3). The 'maintain and grow' wording is aspirational and does not require separate policy language.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 16460,
+  "output_tokens": 456,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3614
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.03784
+}

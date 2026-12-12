@@ -1,0 +1,65 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "Care management documentation systems may include Certified Electronic Health Record Technology or other documentation tools.",
+    "status": "met",
+    "clause_id": "GG.1356:III.G.1",
+    "quote": "Care management documentation systems may include Certified Electronic Health Record Technology, or other documentation tools that can:",
+    "note": "Same permission stated for ECM Providers' care management documentation systems.",
+    "general": false
+   },
+   {
+    "element": "The tools can document Member goals and goal attainment status.",
+    "status": "met",
+    "clause_id": "GG.1356:III.G.1",
+    "quote": "Document Member goals and goal attainment status;",
+    "note": "Listed as a capability of the documentation tools.",
+    "general": false
+   },
+   {
+    "element": "The tools can develop and assign care team tasks.",
+    "status": "met",
+    "clause_id": "GG.1356:III.G.1",
+    "quote": "Develop and assign multi-disciplinary care team tasks;",
+    "note": "Multi-disciplinary care team tasks are care team tasks; the capability is listed.",
+    "general": false
+   },
+   {
+    "element": "The tools can define and support Member care coordination and care management needs.",
+    "status": "met",
+    "clause_id": "GG.1356:III.G.1",
+    "quote": "Define and support Member care coordination and care management needs;",
+    "note": "Stated word for word as a tool capability.",
+    "general": false
+   },
+   {
+    "element": "The tools can gather information from other sources to identify Member needs and support care team coordination and communication.",
+    "status": "met",
+    "clause_id": "GG.1356:III.G.1",
+    "quote": "Gather information from other sources to identify Member needs and support multi-disciplinary care team coordination and communication; and",
+    "note": "Same capability stated, using the multi-disciplinary care team wording.",
+    "general": false
+   },
+   {
+    "element": "The tools can support notifications regarding Member health status and transitions in care (e.g., discharges from a hospital or long-term care facility, housing status).",
+    "status": "met",
+    "clause_id": "GG.1356:III.G.1",
+    "quote": "Support notifications regarding Member health status and transitions in care (e.g., discharges from a hospital or long-term care facility, housing status).",
+    "note": "Stated word for word, including the examples.",
+    "general": false
+   }
+  ],
+  "verdict": "covered",
+  "explanation": "GG.1356 section III.G.1.j.i states that care management documentation systems may include Certified Electronic Health Record Technology or other documentation tools, and it lists all five required capabilities in the same terms as the DHCS guide. Every element is met.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 14702,
+  "output_tokens": 796,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3614
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.03773
+}

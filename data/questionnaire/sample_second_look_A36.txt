@@ -1,0 +1,249 @@
+=== REQUEST 1 (3183 tokens approx.) ===
+<requirement source="">
+Does the P&P state that the MCP makes ECM authorization decisions as soon as possible, within five working days for routine authorizations and within 72 hours for expedited requests, per Exhibit A, Attachment 5, Provision 3 and APL 21-011?
+</requirement>
+<clauses>
+<clause id="GG.1354:III.F" policy_title="CalAIM Enhanced Care Management - Eligibility and Outreach" pages="16">
+F. CalOptima Health shall accept referrals by facsimile, email, or other electronic means.
+  1. CalOptima Health shall make an ECM Referral form available on CalOptima Health’s website (https://www.caloptimahealth.org/).
+  2. CalOptima Health shall review ECM referral requests to confirm Member eligibility for services against the POF criteria described in Sections III.C. of this Policy.
+  3. CalOptima Health shall notify the requesting Practitioner or Provider and/or Member or Member’s Authorized Representative, as appropriate, regarding any decision to deny, approve, modify, or delay an authorization request in accordance with CalOptima Health Policy GG.1507: Notification Requirements for Covered Services Requiring Prior Authorization.
+  4. Upon approval of a request for authorization, the ECM Provider shall call the Member to notify them of the authorization and to initiate services.
+</clause>
+<clause id="GG.1356:III.A.6" policy_title="CalAIM Enhanced Care Management Administration" pages="3-4">
+6. CalOptima Health shall develop and manage its network of ECM Providers to ensure adequate capacity to meet the needs of the ECM POF.
+  a. CalOptima Health shall report on its ECM Provider capacity prior to implementation and on a regular basis as required by DHCS.
+  b. CalOptima Health’s ECM Provider capacity shall be evaluated separately from CalOptima Health’s general network capacity.
+  c. CalOptima Health shall report to DHCS sixty (60) calendar days in advance or as soon as possible on any significant change in the status of the ECM Provider capacity in accordance with CalOptima Health Policy GG.1652: DHCS Notification of Change in the Availability or Location of Covered Services.
+</clause>
+<clause id="GG.1354:II.G" policy_title="CalAIM Enhanced Care Management - Eligibility and Outreach" pages="2">
+G. CalOptima Health shall make authorization determinations upon the basis of a Member’s need for intense comprehensive care coordination, their ability to benefit from ECM, and the Member’s agreement to receive such services.
+  1. CalOptima health shall base eligibility on the specific ECM POF criteria and no further criteria shall be required.
+  2. For all Members authorized to receive ECM, the initial authorization period shall be twelve (12) months, and the reauthorization period shall be six (6) months.
+</clause>
+<clause id="GG.1401:III.C.5" policy_title="Physician Administered Drug (PAD) Prior Authorization Process" pages="4">
+5. In the event that all information reasonably necessary to make a determination was not received within the initial seventy-two (72) hours for expedited requests and fourteen (14) calendar days for standard requests, CalOptima Health may extend the timeframe of an authorization request once, for an additional fourteen (14) calendar days, if the Member or the Provider requested for an extension, or CalOptima Health can provide justification upon request by the Department of Health Care Services (DHCS) the need for additional information and how it is in the Member’s interest. If the extension was not requested by the Member, CalOptima Health shall make reasonable efforts to give the Member and Prescribing Provider oral notice of the delay.
+</clause>
+<clause id="GG.1354:II.I" policy_title="CalAIM Enhanced Care Management - Eligibility and Outreach" pages="2">
+I. CalOptima Health shall provide notification of an ECM authorization decision to the requesting Provider and Member in accordance with CalOptima Health Policy GG.1507: Notification Requirements for Covered Services Requiring Prior Authorization.
+</clause>
+<clause id="GG.1356:II.E" policy_title="CalAIM Enhanced Care Management Administration" pages="1-2">
+E. CalOptima Health shall authorize ECM services to be delivered by a Member’s assigned ECM Provider:
+  1. No sooner than January 1, 2023, CalOptima Health shall be responsible for authorizing Enhanced Care Management (ECM) services for CalOptima Health Members through a centralized system.
+  2. CalOptima Health and ECM Providers shall ensure:
+    a. Member information is exchanged daily through a secured process; and
+    b. Eligible Members are authorized ECM services timely and appropriately.
+</clause>
+<clause id="GG.1354:III.D.1" policy_title="CalAIM Enhanced Care Management - Eligibility and Outreach" pages="13">
+1. Authorize the Member for ECM upon:
+  a. The Member, family, or Authorized Representative notifies the new MCP that the Member received ECM during the last 90 days of enrollment in the previous MCP and wishes to continue to do so;
+  b. Historical utilization data provided to the new MCP by DHCS (referred to as the Plan Data Feed) reveals one or more ECM Healthcare Common Procedure Coding System (HCPCS) codes for ECM services delivered during the last 90 days of enrollment in the previous MCP;
+  c. The previous MCP informs the new MCP that the Member received ECM during the last 90 days of enrollment in the previous MCP and did not subsequently either meet graduation criteria or choose to discontinue ECM;
+  d. The Member’s previous ECM Provider notifies the new MCP that the Member received ECM during the last 90 days of enrollment in the previous MCP and recommends continuation of ECM; or
+  e. The new MCP becomes aware that a newly enrolled Member received ECM during the last 90 days of enrollment in the previous MCP, in any other way.
+</clause>
+<clause id="GG.1401:II.C" policy_title="Physician Administered Drug (PAD) Prior Authorization Process" pages="1">
+C. CalOptima Health shall provide a written response of approve, modify, defer for Medical Necessity information from the Provider, or deny to an authorization within twenty-four (24) hours of receipt of an expedited (preservice or concurrent) or standard request and thirty (30) calendar days for a retrospective request to the Provider.
+</clause>
+<clause id="GG.1356:III.A.5" policy_title="CalAIM Enhanced Care Management Administration" pages="3" neighbour_of="GG.1356:III.A.6">
+5. ECM Providers shall provide a weekly return file to CalOptima Health via secure FTP site with record of outreach efforts, enrollment and referrals, and other reportable data, as appropriate and in accordance with CalOptima Health Policy HH.2003: Health Network and Delegated Entity Reporting.
+</clause>
+<clause id="GG.1356:III.B" policy_title="CalAIM Enhanced Care Management Administration" pages="4" neighbour_of="GG.1356:III.A.6">
+B. CalOptima Health shall provide, at a minimum, the following information to all ECM Providers:
+  1. Member assignment files, which include a listing of Medi-Cal Members authorized for ECM and assigned to the ECM Provider; in accordance with CalOptima Health Policy GG.1354: CalAIM Enhanced Care Management – Eligibility and Outreach;
+  2. Historical encounters/claims data for assigned Members;
+  3. ADT feed data within twenty-four (24) hours of admission, transfer, or discharge (if an ADT feed is available);
+  4. Physical, behavioral and administrative information, and information indicating Member Social Drivers of Health (SDOH) needs, as specified on previously submitted claims, encounters, or identified through other data sources (e.g., HMIS) for assigned Members; and
+  5. Reports of performance on quality measures and/or metrics, as
+</clause>
+<clause id="GG.1354:II.H" policy_title="CalAIM Enhanced Care Management - Eligibility and Outreach" pages="2" neighbour_of="GG.1354:II.G">
+H. CalOptima Health shall process a request for ECM in accordance with CalOptima Health Policies GG.1500: Authorization Instructions for CalOptima Health Direct and CalOptima Health Community Network Providers and GG.1508: Authorization and Processing of Referrals.
+</clause>
+<clause id="GG.1356:II.F" policy_title="CalAIM Enhanced Care Management Administration" pages="2" neighbour_of="GG.1356:II.E">
+F. CalOptima Health shall ensure Members do not face disruption in ECM services as a result of DHCS contract changes with Medi-Cal Managed Care Plans (MCP) referred to as the MCP transition.
+  1. CalOptima Health shall coordinate Continuity of Care for MCP transition Members receiving Enhanced Care Management services:
+    a. Previous MCP authorization for ECM services shall be honored for the timeframe originally authorized, regardless of whether Members are actively receiving ECM.
+    b. CalOptima Health shall assign to existing ECM Provider when the Provider is part of its network, agrees to join its network, or participates under the Continuity of Care.
+</clause>
+</clauses>
+<definitions>
+<definition term="Continuity of Care" policy="GG.1354">Services provided to a Member rendered by an out-of-network provider with whom the Member has pre-existing provider relationship.</definition>
+<definition term="Provider" policy="GG.1354">Any individual or entity that is engaged in the delivery of services, or ordering or referring for those services, and is licensed or certified to do so.</definition>
+<definition term="Enhanced Care Management (ECM) Member" policy="GG.1354">A Member that is authorized for, continuously participating in, and receiving Enhanced Care Management, and assigned to a Health Network or CalOptima Health Direct.</definition>
+<definition term="Prior Authorization" policy="GG.1401">A formal process requiring a health care Provider to obtain advance approval of Covered Services Medically Necessary and to what amount, duration, and scope, except in the case of an emergency.</definition>
+<definition term="Enhanced Care Management (ECM) Provider" policy="GG.1354">Community-based entities with experience and expertise providing intensive, in-person care management services to Members in one or more of the Populations of Focus for Enhanced Care Management (ECM).</definition>
+<definition term="Social Drivers of Health (SDOH)" policy="GG.1354">The environments in which people are born, live, learn, work, play, worship, and age that affect a wide range of health functioning, and quality-of-life outcomes and risk. Also known as Health Related Social Needs.</definition>
+<definition term="Health Network" policy="GG.1354">A Physician Hospital Consortium (PHC), physician group under a shared risk contract, or health care service plan, such as a Health Maintenance Organization (HMO) that contracts with CalOptima Health to provide Covered Services to Members assigned to that Health Network.</definition>
+<definition term="Member" policy="GG.1354">A Medi-Cal eligible beneficiary as determined by the County of Orange Social Services Agency, the California Department of Health Care Services (DHCS) Medi-Cal Program, or the United States Social Security Administration, who is enrolled in the CalOptima Health program.</definition>
+<definition term="CalOptima Health Direct (COHD)" policy="GG.1354">A direct health care program operated by CalOptima Health that includes both COHD-Administrative (COHD-A) and CalOptima Health Community Network (CHCN) and provides services to members who meet certain eligibility criteria as described in Policy DD.2006: Enrollment in/Eligibility with CalOptima Health Direct.</definition>
+<definition term="Enhanced Care Management (ECM) Lead Care Manager (LCM)" policy="GG.1356">A Member’s designated Enhanced Care Management (ECM) care manager who works for the ECM Provider organization or as staff of CalOptima Health and is responsible for coordinating all aspects of ECM and any Community Supports as a part of the Member’s multi-disciplinary care team, which may include other care managers.</definition>
+<definition term="Enhanced Care Management (ECM)" policy="GG.1354">A whole-person, interdisciplinary approach to care that addresses the clinical and non-clinical needs of high-need and/or high-cost Members through systematic coordination of services and comprehensive care management that is community-based, interdisciplinary, high-touch, and person-centered. ECM is a Medi- Cal benefit.</definition>
+<definition term="Previous MCP" policy="GG.1356">A Prime MCP or Subcontractor MCP that a member is required to leave effective January 1, 2024, for one of the following reasons: (1) the MCP exits the market (i.e., an Exiting MCP), (2) the Subcontractor and the MCP terminate their Subcontractor Agreement, or (3) DHCS requires the Prime MCP to transition members to a Subcontractor MCP.</definition>
+</definitions>
+
+=== REQUEST 2 (4471 tokens approx.) ===
+<requirement source="">
+Does the P&P state that the MCP makes ECM authorization decisions as soon as possible, within five working days for routine authorizations and within 72 hours for expedited requests, per Exhibit A, Attachment 5, Provision 3 and APL 21-011?
+</requirement>
+<clauses>
+<clause id="GG.1354:III.F" policy_title="CalAIM Enhanced Care Management - Eligibility and Outreach" pages="16">
+F. CalOptima Health shall accept referrals by facsimile, email, or other electronic means.
+  1. CalOptima Health shall make an ECM Referral form available on CalOptima Health’s website (https://www.caloptimahealth.org/).
+  2. CalOptima Health shall review ECM referral requests to confirm Member eligibility for services against the POF criteria described in Sections III.C. of this Policy.
+  3. CalOptima Health shall notify the requesting Practitioner or Provider and/or Member or Member’s Authorized Representative, as appropriate, regarding any decision to deny, approve, modify, or delay an authorization request in accordance with CalOptima Health Policy GG.1507: Notification Requirements for Covered Services Requiring Prior Authorization.
+  4. Upon approval of a request for authorization, the ECM Provider shall call the Member to notify them of the authorization and to initiate services.
+</clause>
+<clause id="GG.1356:III.A.6" policy_title="CalAIM Enhanced Care Management Administration" pages="3-4">
+6. CalOptima Health shall develop and manage its network of ECM Providers to ensure adequate capacity to meet the needs of the ECM POF.
+  a. CalOptima Health shall report on its ECM Provider capacity prior to implementation and on a regular basis as required by DHCS.
+  b. CalOptima Health’s ECM Provider capacity shall be evaluated separately from CalOptima Health’s general network capacity.
+  c. CalOptima Health shall report to DHCS sixty (60) calendar days in advance or as soon as possible on any significant change in the status of the ECM Provider capacity in accordance with CalOptima Health Policy GG.1652: DHCS Notification of Change in the Availability or Location of Covered Services.
+</clause>
+<clause id="GG.1354:II.G" policy_title="CalAIM Enhanced Care Management - Eligibility and Outreach" pages="2">
+G. CalOptima Health shall make authorization determinations upon the basis of a Member’s need for intense comprehensive care coordination, their ability to benefit from ECM, and the Member’s agreement to receive such services.
+  1. CalOptima health shall base eligibility on the specific ECM POF criteria and no further criteria shall be required.
+  2. For all Members authorized to receive ECM, the initial authorization period shall be twelve (12) months, and the reauthorization period shall be six (6) months.
+</clause>
+<clause id="GG.1401:III.C.5" policy_title="Physician Administered Drug (PAD) Prior Authorization Process" pages="4">
+5. In the event that all information reasonably necessary to make a determination was not received within the initial seventy-two (72) hours for expedited requests and fourteen (14) calendar days for standard requests, CalOptima Health may extend the timeframe of an authorization request once, for an additional fourteen (14) calendar days, if the Member or the Provider requested for an extension, or CalOptima Health can provide justification upon request by the Department of Health Care Services (DHCS) the need for additional information and how it is in the Member’s interest. If the extension was not requested by the Member, CalOptima Health shall make reasonable efforts to give the Member and Prescribing Provider oral notice of the delay.
+</clause>
+<clause id="GG.1354:II.I" policy_title="CalAIM Enhanced Care Management - Eligibility and Outreach" pages="2">
+I. CalOptima Health shall provide notification of an ECM authorization decision to the requesting Provider and Member in accordance with CalOptima Health Policy GG.1507: Notification Requirements for Covered Services Requiring Prior Authorization.
+</clause>
+<clause id="GG.1356:II.E" policy_title="CalAIM Enhanced Care Management Administration" pages="1-2">
+E. CalOptima Health shall authorize ECM services to be delivered by a Member’s assigned ECM Provider:
+  1. No sooner than January 1, 2023, CalOptima Health shall be responsible for authorizing Enhanced Care Management (ECM) services for CalOptima Health Members through a centralized system.
+  2. CalOptima Health and ECM Providers shall ensure:
+    a. Member information is exchanged daily through a secured process; and
+    b. Eligible Members are authorized ECM services timely and appropriately.
+</clause>
+<clause id="GG.1354:III.D.1" policy_title="CalAIM Enhanced Care Management - Eligibility and Outreach" pages="13">
+1. Authorize the Member for ECM upon:
+  a. The Member, family, or Authorized Representative notifies the new MCP that the Member received ECM during the last 90 days of enrollment in the previous MCP and wishes to continue to do so;
+  b. Historical utilization data provided to the new MCP by DHCS (referred to as the Plan Data Feed) reveals one or more ECM Healthcare Common Procedure Coding System (HCPCS) codes for ECM services delivered during the last 90 days of enrollment in the previous MCP;
+  c. The previous MCP informs the new MCP that the Member received ECM during the last 90 days of enrollment in the previous MCP and did not subsequently either meet graduation criteria or choose to discontinue ECM;
+  d. The Member’s previous ECM Provider notifies the new MCP that the Member received ECM during the last 90 days of enrollment in the previous MCP and recommends continuation of ECM; or
+  e. The new MCP becomes aware that a newly enrolled Member received ECM during the last 90 days of enrollment in the previous MCP, in any other way.
+</clause>
+<clause id="GG.1401:II.C" policy_title="Physician Administered Drug (PAD) Prior Authorization Process" pages="1">
+C. CalOptima Health shall provide a written response of approve, modify, defer for Medical Necessity information from the Provider, or deny to an authorization within twenty-four (24) hours of receipt of an expedited (preservice or concurrent) or standard request and thirty (30) calendar days for a retrospective request to the Provider.
+</clause>
+<clause id="GG.1356:III.A.5" policy_title="CalAIM Enhanced Care Management Administration" pages="3" neighbour_of="GG.1356:III.A.6">
+5. ECM Providers shall provide a weekly return file to CalOptima Health via secure FTP site with record of outreach efforts, enrollment and referrals, and other reportable data, as appropriate and in accordance with CalOptima Health Policy HH.2003: Health Network and Delegated Entity Reporting.
+</clause>
+<clause id="GG.1356:III.B" policy_title="CalAIM Enhanced Care Management Administration" pages="4" neighbour_of="GG.1356:III.A.6">
+B. CalOptima Health shall provide, at a minimum, the following information to all ECM Providers:
+  1. Member assignment files, which include a listing of Medi-Cal Members authorized for ECM and assigned to the ECM Provider; in accordance with CalOptima Health Policy GG.1354: CalAIM Enhanced Care Management – Eligibility and Outreach;
+  2. Historical encounters/claims data for assigned Members;
+  3. ADT feed data within twenty-four (24) hours of admission, transfer, or discharge (if an ADT feed is available);
+  4. Physical, behavioral and administrative information, and information indicating Member Social Drivers of Health (SDOH) needs, as specified on previously submitted claims, encounters, or identified through other data sources (e.g., HMIS) for assigned Members; and
+  5. Reports of performance on quality measures and/or metrics, as
+</clause>
+<clause id="GG.1354:II.H" policy_title="CalAIM Enhanced Care Management - Eligibility and Outreach" pages="2" neighbour_of="GG.1354:II.G">
+H. CalOptima Health shall process a request for ECM in accordance with CalOptima Health Policies GG.1500: Authorization Instructions for CalOptima Health Direct and CalOptima Health Community Network Providers and GG.1508: Authorization and Processing of Referrals.
+</clause>
+<clause id="GG.1356:II.F" policy_title="CalAIM Enhanced Care Management Administration" pages="2" neighbour_of="GG.1356:II.E">
+F. CalOptima Health shall ensure Members do not face disruption in ECM services as a result of DHCS contract changes with Medi-Cal Managed Care Plans (MCP) referred to as the MCP transition.
+  1. CalOptima Health shall coordinate Continuity of Care for MCP transition Members receiving Enhanced Care Management services:
+    a. Previous MCP authorization for ECM services shall be honored for the timeframe originally authorized, regardless of whether Members are actively receiving ECM.
+    b. CalOptima Health shall assign to existing ECM Provider when the Provider is part of its network, agrees to join its network, or participates under the Continuity of Care.
+</clause>
+<clause id="GG.1508:III.H.5.c" policy_title="Authorization and Processing of Referrals" pages="13" found_in="GG.1508">
+c. For routine (non-urgent) authorization requests, if CalOptima Health or a Health Network does not take action by approving, denying, deferring, or modifying services, on a written request for Prior Authorization of Covered Services within fourteen (14) calendar days after receipt, such request shall be deemed denied by default and a notification of denial for the requested service shall be sent to the Provider and Member in accordance with CalOptima Health Policy GG.1507: Notification Requirements for Covered Services Requiring Prior Authorization.
+</clause>
+<clause id="GG.1508:III.C.3" policy_title="Authorization and Processing of Referrals" pages="7" found_in="GG.1508">
+3. An Urgent Authorization Request may be submitted if a routine authorization timeframe will be detrimental to a Member’s life or health, jeopardize the Member’s ability to regain maximum function, or may result in loss of life, limb, or other major body function. Such request is required to be decided within seventy-two (72) hours or as soon as the Member’s health condition requires.
+</clause>
+<clause id="GG.1508:II.D" policy_title="Authorization and Processing of Referrals" pages="1" found_in="GG.1508">
+D. CalOptima Health and its Health Networks shall follow the applicable Timeframes for Decisions and Notifications Table, as set forth in Attachments A and B of this Policy, for all requested services, whether in- or out-of-network, as well as CalOptima Health Policy GG.1507: Notification Requirements for Covered Services Requiring Prior Authorization.
+</clause>
+<clause id="GG.1500:III.C.5" policy_title="Authorization Instructions for CalOptima Health Direct and CalOptima Health Community Network Providers" pages="4-5" found_in="GG.1500">
+5. A contracted hospital shall notify CalOptima Health of a Member’s inpatient admission within twenty-four (24) hours of the admission.
+  a. All initial requests for an inpatient stay will be acknowledged within twenty-four (24) hours of receipt of the request by providing a CalOptima Health tracking number to the facility.
+    i. A decision will be made on an initial request within seventy-two (72) hours of receipt of the request.
+    ii. CalOptima Health may extend this time frame by up to fourteen (14) calendar days, under the following condition:
+      a. Additional supporting clinical information is needed.
+  b. Concurrent clinical review shall continue throughout the inpatient stay.
+    i. If additional days are required a subsequent decision shall be made within seventy-two (72) hours of request or last covered day.
+    ii. CalOptima Health may extend this time frame by up to fourteen (14) calendar days, under the following condition:
+      a. Additional supporting clinical information is needed.
+  c. CalOptima Health staff shall assist the hospital with timely Discharge Planning to facilitate transition for CalOptima Health Direct Members to the most appropriate level of care following facility discharge.
+</clause>
+<clause id="GG.1500:II.A.2" policy_title="Authorization Instructions for CalOptima Health Direct and CalOptima Health Community Network Providers" pages="1-2" found_in="GG.1500">
+2. A Provider or Practitioner may request retrospective authorization review for Covered Services rendered to a Member when extenuating circumstances prevent the Provider’s or Practitioner’s ability to obtain a Prior Authorization request.
+  a. One of the following conditions apply:
+    i. The Member has Other Health Coverage (OHC); or
+    ii. The Member’s medical condition is such that the Provider or Practitioner is unable to verify the Member’s eligibility for Medi-Cal or OneCare, as applicable, and CalOptima Health eligibility at the time of service.
+  b. Retrospective submission timeframe:
+    i. For a OneCare Member as long as such request is made within sixty (60) calendar days after the initial date of service.
+    ii. For a Medi-Cal Member as long as such request is made within a reasonable established time limit, not to exceed three- hundred and sixty-five (365) calendar days from the date of service.
+</clause>
+<clause id="GG.1500:III.E" policy_title="Authorization Instructions for CalOptima Health Direct and CalOptima Health Community Network Providers" pages="7-8" found_in="GG.1500">
+E. Retrospective Authorization
+  1. A Provider or Practitioner may request retrospective authorization for Covered Services rendered to a Member by submitting the following to CalOptima Health’s UM Department:
+    a. Fully completed ARF;
+    b. Evidence of OHC payment or denial, if applicable;
+    c. Facility services:
+      i. Itemized bill;
+      ii. History and physical;
+      iii. Discharge summary;
+      iv. Progress notes;
+      v. Physician’s orders;
+      vi. Operative report;
+      vii. Emergency Department report, if applicable; and
+      viii. Outpatient procedure report, if applicable.
+    d. Outpatient professional services;
+    e. Diagnosis related to services provided;
+    f. Current Procedural Technology (CPT)/ Healthcare Common Procedure Coding System (HCPCS) codes;
+    g. Medical justification;
+    h. Progress notes; and
+    i. Procedure report.
+  2. CalOptima Health shall process a request for retrospective authorization within thirty (30) calendar days from receipt of the information that is reasonably necessary to make a determination in accordance with CalOptima Health Policy GG.1508: Authorization and Processing of Referrals (Attachment A).
+</clause>
+</clauses>
+<definitions>
+<definition term="Authorization Request Form (ARF)" policy="GG.1508">CalOptima Health's form to request authorization for Covered Services.</definition>
+<definition term="Continuity of Care" policy="GG.1354">Services provided to a Member rendered by an out-of-network provider with whom the Member has pre-existing provider relationship.</definition>
+<definition term="CalOptima Health" policy="GG.1500">For purposes of this policy, CalOptima Health means CalOptima Health Direct, including CalOptima Health Community Network (CHCN).</definition>
+<definition term="Provider" policy="GG.1354">Any individual or entity that is engaged in the delivery of services, or ordering or referring for those services, and is licensed or certified to do so.</definition>
+<definition term="Enhanced Care Management (ECM) Member" policy="GG.1354">A Member that is authorized for, continuously participating in, and receiving Enhanced Care Management, and assigned to a Health Network or CalOptima Health Direct.</definition>
+<definition term="Prior Authorization" policy="GG.1401">A formal process requiring a health care Provider to obtain advance approval of Covered Services Medically Necessary and to what amount, duration, and scope, except in the case of an emergency.</definition>
+<definition term="Enhanced Care Management (ECM) Provider" policy="GG.1354">Community-based entities with experience and expertise providing intensive, in-person care management services to Members in one or more of the Populations of Focus for Enhanced Care Management (ECM).</definition>
+<definition term="Social Drivers of Health (SDOH)" policy="GG.1354">The environments in which people are born, live, learn, work, play, worship, and age that affect a wide range of health functioning, and quality-of-life outcomes and risk. Also known as Health Related Social Needs.</definition>
+<definition term="Referral" policy="GG.1508">The process of a Provider directing a Member to another Provider for care and /or services. A referral may or may not need to be authorized and the Member may be redirected to another Provider from the original requested Provider.</definition>
+<definition term="Health Network" policy="GG.1354">A Physician Hospital Consortium (PHC), physician group under a shared risk contract, or health care service plan, such as a Health Maintenance Organization (HMO) that contracts with CalOptima Health to provide Covered Services to Members assigned to that Health Network.</definition>
+<definition term="Member" policy="GG.1354">A Medi-Cal eligible beneficiary as determined by the County of Orange Social Services Agency, the California Department of Health Care Services (DHCS) Medi-Cal Program, or the United States Social Security Administration, who is enrolled in the CalOptima Health program.</definition>
+<definition term="CalOptima Health Direct" policy="GG.1508">A direct health care program operated by that includes both COHD- Administrative (COHD-A) and CalOptima Health Community Network (CHCN) and provides services to members who meet certain eligibility criteria as described in Policy DD.2006: Enrollment in/Eligibility with CalOptima Health Direct.</definition>
+</definitions>
+<note>This is a second look. Clauses from the policies you listed in look_in have been added (marked found_in). Decide again using all clauses, and leave look_in empty.</note>
+
+{
+ "requirement": "Does the P&P state that the MCP makes ECM authorization decisions as soon as possible, within five working days for routine authorizations and within 72 hours for expedited requests, per Exhibit A, Attachment 5, Provision 3 and APL 21-011?",
+ "source": "",
+ "rounds": 2,
+ "looked_in": [
+  "GG.1508",
+  "GG.1500"
+ ],
+ "clauses_shown": [
+  "GG.1354:III.F",
+  "GG.1356:III.A.6",
+  "GG.1354:II.G",
+  "GG.1401:III.C.5",
+  "GG.1354:II.I",
+  "GG.1356:II.E",
+  "GG.1354:III.D.1",
+  "GG.1401:II.C",
+  "GG.1356:III.A.5",
+  "GG.1356:III.B",
+  "GG.1354:II.H",
+  "GG.1356:II.F",
+  "GG.1508:III.H.5.c",
+  "GG.1508:III.C.3",
+  "GG.1508:II.D",
+  "GG.1500:III.C.5",
+  "GG.1500:II.A.2",
+  "GG.1500:III.E"
+ ],
+ "cost_usd": 0
+}

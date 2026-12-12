@@ -1,0 +1,17 @@
+{
+ "parsed": {
+  "parts": [
+   "The MCP considers requests for Enhanced Care Management (ECM) on behalf of Members from Members and their families, guardians and caregivers.",
+   "The MCP considers requests for ECM on behalf of Members from ECM Providers, Community Supports Providers and other Providers.",
+   "The MCP considers requests for ECM on behalf of Members from community-based organizations (CBOs)."
+  ]
+ },
+ "usage": {
+  "input_tokens": 76,
+  "output_tokens": 132,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 544
+ },
+ "model": "haiku-5-5",
+ "cost_usd": 8e-05
+}

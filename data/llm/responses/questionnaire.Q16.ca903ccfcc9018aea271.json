@@ -1,0 +1,25 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "MCPs must not deny hospice care to Members certified as terminally ill.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "GG.1503:III.A says CalOptima Health shall be responsible for providing Hospice Care if criteria are validated, but it adds conditions (election notice, validation) and does not state that hospice care must not be denied to Members certified as terminally ill.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "The hospice policy (GG.1503) says CalOptima Health or its Health Networks provide Hospice Care when listed criteria are validated, including the physician certification. It never states that hospice care cannot be denied once a Member is certified terminally ill, and the added election and validation conditions leave room for refusal. The natural place to add an express non-denial statement is GG.1503, section III.A.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 5484,
+  "output_tokens": 295,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3546
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01427
+}

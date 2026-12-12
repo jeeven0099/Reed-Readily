@@ -1,0 +1,25 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "The MCP does not impose additional eligibility requirements for authorization of ECM for this Population of Focus beyond the criteria stated in the Guide.",
+    "status": "conflict",
+    "clause_id": "GG.1354:III.A.1.k",
+    "quote": "Experiencing at least one complex social factor influencing their health that include but not limited to:",
+    "note": "The clause requires CCS/WCM children to also experience at least one complex social factor, whereas the requirement says the CCS condition alone qualifies with no further criteria; no clause states that no additional eligibility requirements are imposed.",
+    "general": false
+   }
+  ],
+  "verdict": "conflict",
+  "explanation": "GG.1354 III.A.1.k conditions ECM eligibility for CCS/WCM children and youth on enrollment in CCS plus at least one complex social factor. The requirement says no criteria beyond the CCS condition may be imposed, so this falls short. No clause states a prohibition on additional eligibility requirements. GG.1354 III.A.1.k is the place to revise.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 7691,
+  "output_tokens": 350,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3546
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01924
+}

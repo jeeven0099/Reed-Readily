@@ -1,0 +1,49 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "The hospice Provider must submit the DHCS election form to the Member's MCP within five calendar days of certification and election of hospice care.",
+    "status": "conflict",
+    "clause_id": "GG.1503:III.F.1",
+    "quote": "A Hospice Provider shall submit Notification of Hospice election immediately and no later than thirty (30) calendar days after start of services.",
+    "note": "Same subject (timing of hospice election submission) but the clause allows 30 days after start of services, weaker than five calendar days from certification and election.",
+    "general": false
+   },
+   {
+    "element": "If the hospice Provider does not timely submit the election form, the MCP is not obligated to cover and pay for hospice days from the hospice admission date to the date the form is submitted to and accepted by the MCP.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "III.F.2 says late Notification/Validation requests are not approved for services before submission, but it ties to the 30/120-day Notification, not the election form, and does not state non-coverage through the date the form is accepted; doubtful, so not met.",
+    "general": false
+   },
+   {
+    "element": "The non-covered hospice days are the hospice Provider's liability.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause states that non-covered days are the hospice Provider's liability.",
+    "general": false
+   },
+   {
+    "element": "The hospice Provider cannot bill the Member for the non-covered hospice days.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause prohibits the hospice Provider from billing the Member for these days.",
+    "general": false
+   }
+  ],
+  "verdict": "conflict",
+  "explanation": "GG.1503 sets a 30-calendar-day (120 for retroactive eligibility) Notification deadline, which is weaker than the required five calendar days from certification and election. It declines approval of services rendered before a late Notification/Validation request, but does not state the non-coverage from admission date to acceptance of the election form, the provider liability, or the ban on billing the Member. GG.1503 section III.F is the natural place to correct the timeframe and add these provisions.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 6261,
+  "output_tokens": 689,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3546
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01977
+}

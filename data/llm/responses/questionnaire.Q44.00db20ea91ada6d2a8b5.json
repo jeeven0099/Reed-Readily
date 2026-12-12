@@ -1,0 +1,33 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "A Member who is a resident of a skilled nursing facility (SNF) or intermediate care facility (ICF) may elect hospice care.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause says that a Member residing in a SNF or ICF may elect hospice; election clauses cover Members generally and LTC reimbursement clauses assume it without stating the right to elect.",
+    "general": false
+   },
+   {
+    "element": "The MCP will provide payment to the hospice for hospice care services at the appropriate level of care for such a Member.",
+    "status": "met",
+    "clause_id": "GG.1503:III.C",
+    "quote": "For a Member residing in an LTC facility, reimbursement will follow the Level of Care table below:",
+    "note": "LTC residents are reimbursed by level of care (Routine, Continuous, Respite, General Inpatient) at the standard hospice per diem, which matches payment at the appropriate level of care; the clause is general for LTC and does not name SNF or ICF.",
+    "general": true
+   }
+  ],
+  "verdict": "partial",
+  "explanation": "The policy sets level-of-care reimbursement for hospice Members residing in LTC facilities, which covers the payment element. No clause states that a SNF or ICF resident may elect hospice care. The natural place to add it is GG.1503, in the hospice eligibility or election section.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 5453,
+  "output_tokens": 446,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3180
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01568
+}

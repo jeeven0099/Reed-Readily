@@ -1,0 +1,25 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "The MCP leverages any data source available to it to identify pregnant and postpartum (up to 12 months) individuals who may experience health disparities with maternal morbidity and mortality.",
+    "status": "met",
+    "clause_id": "GG.1354:III.B.11",
+    "quote": "CalOptima Health shall rely on referrals, analysis of its own data, or data feeds from ADT, and any applicable data sources to identify Members who may be eligible for this POF.",
+    "note": "Clause 11 covers identifying Birth Equity Members (pregnant or postpartum POF) using claims, provider records, local programs and any applicable data sources; the Birth Equity POF is defined in III.A.1.m as pregnant or postpartum through twelve months and subject to disparities in maternal morbidity and mortality.",
+    "general": false
+   }
+  ],
+  "verdict": "covered",
+  "explanation": "GG.1354 section III.B.11 requires CalOptima Health to identify Birth Equity Members using claims or encounter data, provider records, local programs, referrals, its own data, ADT feeds and any applicable data sources. Section III.A.1.m defines the Birth Equity POF as pregnant or postpartum members through twelve months who are subject to disparities in maternal morbidity and mortality, which matches the requirement.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 10468,
+  "output_tokens": 433,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3614
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.02563
+}

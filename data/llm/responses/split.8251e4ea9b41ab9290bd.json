@@ -1,0 +1,15 @@
+{
+ "parsed": {
+  "parts": [
+   "The policy must require the MSSP to send a written acknowledgment of a beneficiary grievance within five calendar days of receiving it."
+  ]
+ },
+ "usage": {
+  "input_tokens": 45,
+  "output_tokens": 52,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 544
+ },
+ "model": "haiku-5-5",
+ "cost_usd": 4e-05
+}

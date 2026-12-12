@@ -1,0 +1,33 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "The MCP has strategies in place to support timely identification of a Member's pregnancy.",
+    "status": "met",
+    "clause_id": "GG.1354:III.B.11",
+    "quote": "CalOptima Health shall identify Birth Equity Members as follows:",
+    "note": "The clause requires CalOptima Health to identify Birth Equity Members through several listed sources (provider records, local programs, referrals, ADT feeds); it does not mention timeliness, so this is a reasonable but not exact match.",
+    "general": false
+   },
+   {
+    "element": "The MCP does not rely solely on claims and encounter data, which have significant lag time.",
+    "status": "met",
+    "clause_id": "GG.1354:III.B.11",
+    "quote": "CalOptima Health shall rely on referrals, analysis of its own data, or data feeds from ADT, and any applicable data sources to identify Members who may be eligible for this POF.",
+    "note": "Identification of Birth Equity Members also uses provider records, local programs, referrals and ADT feeds, so claims and encounter data are not the sole source.",
+    "general": false
+   }
+  ],
+  "verdict": "covered",
+  "explanation": "GG.1354 III.B.11 lists several identification sources for the Birth Equity POF beyond claims or encounter data, including provider records, local pregnancy programs, referrals and ADT feeds. This meets the requirement not to rely solely on claims data. The clause does not say the strategies aim at timely identification, so the analyst may want to add explicit timeliness wording to GG.1354.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 9149,
+  "output_tokens": 498,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3614
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.02364
+}

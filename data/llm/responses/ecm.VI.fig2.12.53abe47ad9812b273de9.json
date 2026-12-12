@@ -1,0 +1,33 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "A Dual-Eligible Member who is a Medicare Advantage enrollee may be enrolled in both ECM and Medicare Advantage.",
+    "status": "met",
+    "clause_id": "GG.1354:III.A.3",
+    "quote": "c. Members enrolled in other Medicare Advantage Plans; or",
+    "note": "Dually eligible Members enrolled in Medicare Advantage Plans (and D-SNPs) may receive ECM if they meet POF criteria and services are not duplicated.",
+    "general": false
+   },
+   {
+    "element": "A Dual-Eligible Member who is an FFS Medicare enrollee may be enrolled in both ECM and FFS Medicare.",
+    "status": "met",
+    "clause_id": "GG.1354:III.A.3",
+    "quote": "d. Medicare Fee For Service (FFS).",
+    "note": "Dually eligible Members in Medicare FFS may receive ECM, subject to POF criteria and non-duplication.",
+    "general": false
+   }
+  ],
+  "verdict": "covered",
+  "explanation": "GG.1354 section III.A.3 allows dually eligible Members enrolled in other Medicare Advantage plans or Medicare FFS to receive ECM if they meet POF criteria, agree to participate and services are not duplicated. Both elements are met.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 9140,
+  "output_tokens": 425,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3614
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.02289
+}

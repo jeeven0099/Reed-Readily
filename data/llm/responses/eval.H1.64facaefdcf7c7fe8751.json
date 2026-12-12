@@ -1,0 +1,38 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "The plan must provide hospice services when a Member elects to start and receive hospice care.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "The shown clauses list eligibility criteria and say a Member may elect hospice, but none states that CalOptima Health is required to provide hospice services upon the Member's election."
+   },
+   {
+    "element": "Hospice coverage is provided in benefit periods of two 90-day periods followed by unlimited 60-day periods.",
+    "status": "met",
+    "clause_id": "GG.1503:II.D",
+    "quote": "A Member may elect to receive hospice benefits for two (2) election periods consisting of ninety (90) calendar days each and an unlimited number of subsequent periods of sixty (60) calendar days each.",
+    "note": "This states the same two 90-day periods followed by unlimited 60-day periods."
+   },
+   {
+    "element": "A benefit period begins on the date of hospice election, the day the Member receives hospice care, and ends when the 90-day or 60-day period ends.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No shown clause defines when a benefit period starts or ends."
+   }
+  ],
+  "verdict": "partial",
+  "explanation": "GG.1503 states the benefit period structure: two 90-day periods followed by unlimited 60-day periods. It does not expressly state that CalOptima Health must provide hospice services upon the Member's election. It also does not say that a benefit period starts the day hospice care begins and ends when the 90- or 60-day period ends. Both statements could be added to GG.1503, Section II.D.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 4341,
+  "output_tokens": 730,
+  "cache_creation_input_tokens": 1931,
+  "cache_read_input_tokens": 0
+ },
+ "model": "opus-5-5",
+ "cost_usd": 0.04162
+}

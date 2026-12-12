@@ -1,0 +1,41 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "The plan must examine documentation received from the hospice provider to determine the Member's qualification to receive hospice.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "Clauses list documents the hospice must submit and validation requirements, but none states that CalOptima Health examines them to determine the Member's qualification for hospice; the only review stated concerns Special Physician Services and General Inpatient Care level of care.",
+    "general": false
+   },
+   {
+    "element": "If appropriate, the plan must request additional documentation to determine the Member's qualification for hospice.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause states that CalOptima Health requests additional documentation to determine hospice qualification; the General Inpatient Care clause only lets the Medical Director reduce the level of care when documentation is inadequate.",
+    "general": false
+   },
+   {
+    "element": "The plan must request additional documentation so that claim payments and service authorizations are proper and not based on fraudulent submissions.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause states a purpose of ensuring proper payments and authorizations or preventing fraudulent submissions, and no request for additional documentation is stated.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "GG.1503 lists documents hospice providers must submit (Certification of Terminal Illness, face-to-face attestations, HNVF) and validation timeframes. It does not say CalOptima Health examines them to determine the Member's hospice qualification, requests additional documentation, or does so to prevent fraudulent submissions. The natural place to add this is GG.1503 section III.F (Hospice Notification and Validation), or a fraud, waste and abuse policy.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 5903,
+  "output_tokens": 578,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3180
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.0179
+}

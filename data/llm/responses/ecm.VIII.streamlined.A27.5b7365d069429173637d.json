@@ -1,0 +1,25 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "MCPs should encourage ECM Providers to submit their referral for ECM to MCPs as soon as possible and no later than five working days before the end of the streamlined authorization period (the 30 days), to limit gaps in authorization and reimbursement and ensure MCPs have sufficient time to authorize ECM before the end of the streamlined authorization timeframe.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause mentions streamlined authorization or encourages ECM Providers to submit referrals as soon as possible and no later than five working days before the 30-day period ends; the referral clauses only cover accepting and reviewing referrals.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "The ECM policies (GG.1354, GG.1356) say CalOptima Health accepts and reviews ECM referrals and sets 12-month initial authorization periods. None describes the 30-day streamlined authorization period or encourages providers to refer early, at least five working days before it ends. The natural place to add this is GG.1354 (ECM Eligibility and Outreach), in the referral section III.F, or GG.1356 (ECM Administration).",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 13743,
+  "output_tokens": 400,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3614
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.03185
+}

@@ -1,0 +1,57 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "A hospice day billed at the routine home care level in the first 60 days of a hospice election is paid at the high routine home care rate",
+    "status": "met",
+    "clause_id": "GG.1503:II.J",
+    "quote": "Routine Home Care high rate: defined as day one (1) to sixty (60) of an episode; and",
+    "note": "Clause sets the high RHC rate for days 1-60 for Medi-Cal primary Members.",
+    "general": false
+   },
+   {
+    "element": "A hospice day billed at routine home care level on day 61 or later is paid at the low routine home care rate",
+    "status": "met",
+    "clause_id": "GG.1503:II.J",
+    "quote": "Routine Home Care low rate: defined as day sixty-one (61) and beyond.",
+    "note": "Clause sets the low RHC rate from day 61 onward.",
+    "general": false
+   },
+   {
+    "element": "For a Member discharged and readmitted within 60 days, hospice days continue to follow the Member, with the first 60 days at the high rate and day 61 or later at the low rate",
+    "status": "met",
+    "clause_id": "GG.1503:II.J",
+    "quote": "For a Member who is discharged and readmitted to hospice within sixty (60) calendar days of that discharge, the Member’s hospice days will continue to follow the patient",
+    "note": "Days follow the Member and count toward determining high or low rate, which matches the requirement in substance.",
+    "general": false
+   },
+   {
+    "element": "If a Member is discharged for more than 60 days, a new election resets the 60-day window and is paid at the high rate upon new admission",
+    "status": "met",
+    "clause_id": "GG.1503:II.J",
+    "quote": "a new election to Hospice will initiate a reset of the Member’s sixty (60) calendar day window and it is considered at the Routine Home Care high rate upon the new Hospice election.",
+    "note": "States the reset and high rate on new election after more than 60 days.",
+    "general": false
+   },
+   {
+    "element": "Routine home care days in the last seven days of a hospice election ending in death are eligible for a service intensity add-on payment",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "The SIA clauses address notification and request criteria but do not state that such days are eligible for or paid an add-on payment, so eligibility for payment is not clearly stated.",
+    "general": false
+   }
+  ],
+  "verdict": "partial",
+  "explanation": "GG.1503 II.J clearly sets out the high and low Routine Home Care rates, the readmission-within-60-days rule and the reset after more than 60 days. The service intensity add-on is covered only as a notification and validation process (II.F.5 and the table). The policy does not say that those days are eligible for or paid the add-on, so that statement could be added to GG.1503 II.J.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 4951,
+  "output_tokens": 878,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 2393
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01892
+}

@@ -1,0 +1,49 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "The hospice Provider must submit the DHCS election form to the Member's MCP within five calendar days of certification and election of hospice care.",
+    "status": "conflict",
+    "clause_id": "GG.1503:III.F.1",
+    "quote": "A Hospice Provider shall submit Notification of Hospice election immediately and no later than thirty (30) calendar days after start of services.",
+    "note": "The clause allows 30 calendar days after start of services, which is weaker than the five calendar days after certification and election that DHCS requires.",
+    "general": false
+   },
+   {
+    "element": "If the hospice Provider does not timely submit the election form, the MCP is not obligated to cover and pay for hospice days from the hospice admission date to the date the form is submitted to and accepted by the MCP.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "III.F.2 denies approval only for services rendered before a late Notification/Validation request, on a 30-day deadline. It does not state non-coverage from the admission date to the date the election form is submitted and accepted.",
+    "general": false
+   },
+   {
+    "element": "The non-covered hospice days are the hospice Provider's liability.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause states that the non-covered days are the hospice Provider's liability.",
+    "general": false
+   },
+   {
+    "element": "The hospice Provider cannot bill the Member for the non-covered hospice days.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause prohibits the hospice Provider from billing the Member for the non-covered days.",
+    "general": false
+   }
+  ],
+  "verdict": "conflict",
+  "explanation": "GG.1503 sets a 30-calendar-day notification deadline after start of services, where DHCS requires the election form within five calendar days of certification and election. It also denies approval of late requests for services rendered before submission, but it does not state that the days are the hospice Provider's liability or that the Member cannot be billed. GG.1503 III.F is the natural place to correct the deadline and add the non-coverage, provider liability and member billing language.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 5581,
+  "output_tokens": 672,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3180
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.0182
+}

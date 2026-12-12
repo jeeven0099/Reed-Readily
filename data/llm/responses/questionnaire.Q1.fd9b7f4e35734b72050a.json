@@ -1,0 +1,41 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "MCPs must provide hospice services to Members upon the Member's election to start and receive such care services.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "Clauses describe election, access within 24 hours of Notification and no prior authorization for some levels, but none states that CalOptima Health must provide hospice services upon the Member's election.",
+    "general": false
+   },
+   {
+    "element": "Hospice coverage is provided in benefit periods: two 90-day periods beginning on the date of hospice election, followed by unlimited 60-day periods.",
+    "status": "met",
+    "clause_id": "GG.1503:II.D",
+    "quote": "A Member may elect to receive hospice benefits for two (2) election periods consisting of ninety (90) calendar days each and an unlimited number of subsequent periods of sixty (60) calendar days each.",
+    "note": "Two 90-day election periods followed by unlimited 60-day periods match the requirement; the clause does not say the first period begins on the date of election, but the periods are election periods.",
+    "general": false
+   },
+   {
+    "element": "A benefit period starts on the day the Member receives hospice care and ends when the 90-day or 60-day period ends.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause states when a benefit period starts (the day the Member receives hospice care) or that it ends when the 90- or 60-day period ends.",
+    "general": false
+   }
+  ],
+  "verdict": "partial",
+  "explanation": "GG.1503 II.D states the two 90-day then unlimited 60-day structure. No clause states that CalOptima Health must provide hospice upon election, or defines when a benefit period starts and ends. GG.1503 section II would be the natural place to add both statements.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 8820,
+  "output_tokens": 559,
+  "cache_creation_input_tokens": 3614,
+  "cache_read_input_tokens": 0
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.03227
+}

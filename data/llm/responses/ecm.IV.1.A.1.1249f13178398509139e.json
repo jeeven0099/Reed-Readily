@@ -1,0 +1,41 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "The P&P applies the criteria to adults, whether or not they have dependent children/youth living with them.",
+    "status": "met",
+    "clause_id": "GG.1354:III.A.1.a",
+    "quote": "Individuals (Adults) experiencing Homelessness, that meets one or more of the following conditions:",
+    "note": "Criteria apply to adults experiencing homelessness without any requirement about dependent children/youth; families and children are covered separately in III.A.1.b.",
+    "general": false
+   },
+   {
+    "element": "The P&P requires that the adult is experiencing homelessness, defined as meeting one or more of the listed conditions.",
+    "status": "met",
+    "clause_id": "GG.1354:III.A.1.a",
+    "quote": "Individuals (Adults) experiencing Homelessness, that meets one or more of the following conditions:",
+    "note": "Clause requires homelessness and lists the conditions (no fixed residence, shelter, exiting institution, imminent loss of housing, fleeing violence), any one of which suffices.",
+    "general": false
+   },
+   {
+    "element": "The P&P requires that the adult has at least one complex physical, behavioral, or developmental need, with inability to successfully self-manage, for whom coordination of services would likely result in improved health outcomes and/or decreased utilization of high-cost services.",
+    "status": "met",
+    "clause_id": "GG.1354:III.A.1.a",
+    "quote": "Have at least one (1) complex physical, behavioral, or developmental health need; and",
+    "note": "Items vii-ix require a complex need, inability to successfully manage health, and that coordination would likely improve outcomes and/or decrease high-cost services use.",
+    "general": false
+   }
+  ],
+  "verdict": "covered",
+  "explanation": "GG.1354 section III.A.1.a states the adult Homeless POF eligibility criteria, including the homelessness conditions, the complex-need requirement, inability to self-manage, and likely benefit from coordination. All three elements are met.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 11506,
+  "output_tokens": 632,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3614
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.02969
+}

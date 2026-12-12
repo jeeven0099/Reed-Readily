@@ -1,0 +1,49 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "The P&P must state that the MCP applies appropriate compliance review protocols and procedures to claim processing and Utilization Management systems upon receipt of a hospice election form or hospice claim.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "Clauses describe provider notification and validation documents but no compliance review protocols applied to claim processing or UM systems on receipt of an election form or claim.",
+    "general": false
+   },
+   {
+    "element": "The P&P must state that these protocols and procedures identify the Member as receiving hospice.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause states that the plan identifies or flags a Member as receiving hospice through such protocols.",
+    "general": false
+   },
+   {
+    "element": "The P&P must state that the protocols and procedures include informing the Member's PCP to notify them of the Member's election to hospice.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause requires informing the PCP of the Member's hospice election; the only PCP mention concerns services not related to the Terminal Illness.",
+    "general": false
+   },
+   {
+    "element": "The P&P must state that the protocols and procedures include adding any other system indicators to flag Members receiving hospice services.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause mentions system indicators or flags for Members receiving hospice.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "GG.1503 covers hospice notification, validation and documentation requirements for hospice providers, but nothing on compliance review protocols for claims and UM systems, PCP notification of hospice election, or system flags for hospice Members. The natural place to add this is GG.1503, in the Hospice Notification and Validation section (III.F), or a claims or UM policy.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 5977,
+  "output_tokens": 592,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3546
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01823
+}

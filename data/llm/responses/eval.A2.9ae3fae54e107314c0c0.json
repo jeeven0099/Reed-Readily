@@ -1,0 +1,33 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "Effective January 1, 2025, CalOptima Health operationalizes the DHCS ECM Referral Standards for referrals from ECM Providers, healthcare providers, community partners and other entities.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No shown clause mentions the DHCS ECM Referral Standards or a process for taking ECM referrals from these sources; the closed loop referral clauses in GG.1667 and GG.1830 cover referring Members out to ECM and other resources, not ECM referral intake standards."
+   },
+   {
+    "element": "CalOptima Health updates its existing ECM referral forms to align with the DHCS ECM Referral Standards.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No shown clause mentions ECM referral forms or updating them."
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "None of the shown clauses say that CalOptima Health has put the DHCS ECM Referral Standards into practice as of January 1, 2025, or that it has updated its ECM referral forms to match them. GG.1356 covers ECM authorization, provider network, training and reporting, and GG.1667 and GG.1830 cover closed loop referrals to outside resources, but none address ECM referral intake standards. GG.1354 (ECM Eligibility and Outreach) is referenced for identifying ECM-eligible Members and may hold referral detail. If it does not, GG.1354 or GG.1356 would be the natural place to add this language.",
+  "look_in": [
+   "GG.1354"
+  ]
+ },
+ "usage": {
+  "input_tokens": 4926,
+  "output_tokens": 795,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1931
+ },
+ "model": "opus-5-5",
+ "cost_usd": 0.03599
+}

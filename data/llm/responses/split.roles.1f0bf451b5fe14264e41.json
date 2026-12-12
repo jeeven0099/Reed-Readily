@@ -1,0 +1,24 @@
+{
+ "parsed": {
+  "parts": [
+   {
+    "text": "The P&P states that Medicaid children who have elected hospice services, or for whom hospice services have been elected, may continue to receive services to treat their terminal illness.",
+    "role": "demand",
+    "of": 0
+   },
+   {
+    "text": "The P&P states that this concurrent-care right applies under section 2302 of the Patient Protection and Affordable Care Act, effective March 23, 2010.",
+    "role": "detail",
+    "of": 1
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 258,
+  "output_tokens": 143,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 977
+ },
+ "model": "haiku-5-5",
+ "cost_usd": 0.00011
+}

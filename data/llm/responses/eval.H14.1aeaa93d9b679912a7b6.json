@@ -1,0 +1,38 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "The hospice Provider must obtain written certification of terminal illness for each hospice benefit period.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "GG.1503 requires a certification of Terminal Illness complying with 42 CFR 418.22 as a coverage criterion and mentions recertification with continued-service notifications, but no clause states that written certification is required for each benefit period."
+   },
+   {
+    "element": "For the initial 90-day benefit period, written certification must come from the hospice medical director, physician designee, or physician member of the hospice interdisciplinary group, and from the Member's attending physician if there is one.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "GG.1503 II.C.2 only says a 'hospice physician (and attending physician, if any)' certifies terminal illness as an eligibility condition; it does not name the three permitted hospice certifiers, does not tie this to the initial 90-day period, and does not require the certification to be written, so it is too vague to cite."
+   },
+   {
+    "element": "For subsequent benefit periods, certification must be done by the hospice medical director, physician designee, or physician member of the hospice interdisciplinary group.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "The recertification clauses (III.F.4, III.F.5) cover face-to-face encounters and attestation format but do not say who must perform the recertification for subsequent periods."
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "GG.1503 makes a physician certification of Terminal Illness a condition of hospice coverage, refers generally to 42 CFR 418.22, and says a hospice physician and any attending physician certify the illness. It also covers face-to-face recertification from the third benefit period on. None of this states that written certification is required for every benefit period, names the permitted certifiers (medical director, physician designee, IDG physician member), or separates initial-period from subsequent-period certifiers. GG.1503 (Section II.C or III.A/III.F) is the natural place to add this language, ideally alongside the benefit-period description in II.D.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 4808,
+  "output_tokens": 1118,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1931
+ },
+ "model": "opus-5-5",
+ "cost_usd": 0.04198
+}

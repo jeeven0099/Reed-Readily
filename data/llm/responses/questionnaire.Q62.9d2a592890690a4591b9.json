@@ -1,0 +1,41 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "The plan must examine documentation received from the hospice provider to determine the Member's qualification to receive hospice.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "Clauses list documents hospice providers must submit or retain but none says CalOptima Health examines them to determine the Member's qualification for hospice; clause II.K only covers review of Special Physician Services requests.",
+    "general": false
+   },
+   {
+    "element": "If appropriate, the plan must request additional documentation to determine the Member's qualification for hospice.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause states that CalOptima Health requests additional documentation to determine hospice qualification.",
+    "general": false
+   },
+   {
+    "element": "The plan must request additional documentation so that claim payments and service authorizations are proper and not based on fraudulent submissions.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause links documentation requests to ensuring proper payments and authorizations or to preventing fraudulent submissions; follows from element 2, which is not met.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "The shown GG.1503 clauses say what hospice providers must submit (Notification/Validation forms, Certification of Terminal Illness, attestations). They do not say CalOptima Health examines that documentation to determine hospice qualification, requests more when appropriate, or does so to prevent fraudulent claims and authorizations. GG.1503 would be the natural place to add this, possibly with a cross-reference to the fraud, waste and abuse policy.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 4817,
+  "output_tokens": 525,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3130
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.0152
+}

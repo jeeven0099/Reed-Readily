@@ -1,0 +1,38 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "Medi-Cal FFS does not permit prior authorization of hospice services except for inpatient admissions",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause refers to the Medi-Cal FFS program or its prohibition on hospice prior authorization; the clauses only set out CalOptima Health's own requirements."
+   },
+   {
+    "element": "MCPs adhere to the same Utilization Review standards as required by federal law",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause says utilization review standards follow federal law; GG.1503:II.Q only requires consistent application of authorizations across medical/surgical, mental health and SUD services, which is not the same obligation."
+   },
+   {
+    "element": "Prior authorization for hospice is limited to inpatient admissions (the practical effect of the rule)",
+    "status": "met",
+    "clause_id": "GG.1503:II.F.3",
+    "quote": "CalOptima Health shall not require prior authorization for Hospice Care services under Routine Home Care, Continuous Home Care, and Respite Care levels of Hospice Care.",
+    "note": "This bars prior authorization for non-inpatient hospice levels of care, and the General Inpatient Care authorization requirement is stated elsewhere, but the clause does not tie this to FFS or state law."
+   }
+  ],
+  "verdict": "partial",
+  "explanation": "GG.1503 states that no prior authorization is required for Routine Home Care, Continuous Home Care and Respite Care, and requires authorization only for General Inpatient Care, which matches the substance of the rule. It does not state that Medi-Cal FFS does not permit hospice prior authorization except for inpatient admissions under state law. It also does not say that CalOptima Health follows the same federal utilization review standards. The natural place to add this is GG.1503 section II.F.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 3999,
+  "output_tokens": 610,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1931
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01429
+}

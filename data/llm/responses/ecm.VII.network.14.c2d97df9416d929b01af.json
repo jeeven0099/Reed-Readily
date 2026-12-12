@@ -1,0 +1,49 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "School-based clinics/BH providers",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause says CalOptima Health is strongly encouraged to contract with school-based clinics or BH providers as ECM providers for this POF.",
+    "general": false
+   },
+   {
+    "element": "Public Health & Social Service Programs",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause addresses contracting with public health or social service programs as priority ECM provider types for this POF.",
+    "general": false
+   },
+   {
+    "element": "CBOs serving children and families with social needs",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause addresses contracting with CBOs serving children and families; the ECM Provider definition describes community-based entities but states no encouragement to contract with priority provider types.",
+    "general": false
+   },
+   {
+    "element": "County behavioral health services",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "Clauses mention county SMHS/DMC-ODS only as eligibility criteria, not as priority provider types to contract with.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "The shown clauses cover ECM eligibility and identification for the Children/Youth POF with serious mental health and/or SUD needs, but none states that CalOptima Health is strongly encouraged to contract with the priority provider types. The natural place to add this is a provider network or contracting policy for ECM, or GG.1354.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 8144,
+  "output_tokens": 481,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3614
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.02146
+}

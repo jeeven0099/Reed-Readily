@@ -1,0 +1,33 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "For out-of-Network hospice Providers, the MCP should seek an agreement, such as a single case agreement or a letter of agreement, to cover hospice care services.",
+    "status": "met",
+    "clause_id": "EE.1141:II.E",
+    "quote": "CalOptima Health shall execute a Single Case Agreement LOA with an out-of-network Provider where Medically Necessary, Covered Services to a Member are required as follows:",
+    "note": "General clause for all out-of-network Providers; hospice is not named. It requires a single case agreement/LOA with an out-of-network Provider when Medically Necessary Covered Services are needed, which is at least as strong as seeking an agreement.",
+    "general": true
+   },
+   {
+    "element": "Agreements with out-of-Network hospice Providers require the Provider to submit necessary documentation for the MCP to ensure hospice services are provided in accordance with coverage policy, including Medical Necessity.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "GG.1503 requires Hospice Providers to submit documentation for General Inpatient Care and Special Physician Services, but no clause says out-of-network hospice agreements require the Provider to submit documentation.",
+    "general": false
+   }
+  ],
+  "verdict": "partial",
+  "explanation": "EE.1141 requires CalOptima Health to execute a single case agreement/LOA with out-of-network Providers, which covers hospice in general, so the first element is met. No clause states that agreements with out-of-network hospice Providers require documentation submission to confirm coverage policy and Medical Necessity; GG.1503 documentation requirements are tied to specific services and not to such agreements. The natural place to add this is GG.1503 or the LOA process in EE.1141.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 19511,
+  "output_tokens": 576,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3614
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.04514
+}

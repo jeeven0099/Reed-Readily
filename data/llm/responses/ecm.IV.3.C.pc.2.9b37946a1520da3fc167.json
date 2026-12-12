@@ -1,0 +1,43 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "MCP coordinates with county behavioral health agencies and providers",
+    "status": "met",
+    "clause_id": "GG.1900:III.F.2",
+    "quote": "CalOptima Health’s Behavioral Health Integration (BHI) department shall ensure behavioral health care coordination with OCHCA OCMHP is addressed at the bimonthly interagency CalOptima Health/OCHCA Collaboration Meeting to ensure:",
+    "note": "CalOptima Health coordinates behavioral health care with the county behavioral health agency (OCHCA OCMHP) through a collaboration meeting.",
+    "general": false
+   },
+   {
+    "element": "Coordination is to ensure continuity of care",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "The OCHCA coordination clause ensures covered services and transition of care, but does not state continuity of care for ECM; the Continuity of Care definition covers only out-of-network provider relationships.",
+    "general": false
+   },
+   {
+    "element": "Coordination is to ensure non-duplication of care management services with ECM",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause states that coordination with county behavioral health avoids duplicating care management services with ECM; clauses only say Members receive appropriate and coordinated services.",
+    "general": false
+   }
+  ],
+  "verdict": "partial",
+  "explanation": "The policies show CalOptima Health coordinates with the county behavioral health agency (OCHCA OCMHP) through the interagency collaboration meeting. No clause ties that coordination to continuity of care for ECM or to non-duplication of care management services with ECM. The natural place to add this is GG.1900 (Behavioral Health Services, care coordination section) or GG.1353.",
+  "look_in": [
+   "GG.1353"
+  ]
+ },
+ "usage": {
+  "input_tokens": 14393,
+  "output_tokens": 575,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3614
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.0349
+}

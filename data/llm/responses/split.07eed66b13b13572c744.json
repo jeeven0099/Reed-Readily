@@ -1,0 +1,16 @@
+{
+ "parsed": {
+  "parts": [
+   "Beneficiaries must be able to opt out of the texting program by replying STOP to the initial greeting without charge.",
+   "The plan must send a free acknowledgment confirming the beneficiary's cancellation from the texting program."
+  ]
+ },
+ "usage": {
+  "input_tokens": 64,
+  "output_tokens": 80,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 544
+ },
+ "model": "haiku-5-5",
+ "cost_usd": 5e-05
+}

@@ -1,0 +1,45 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "MCP monitors ECM referral sources",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause says CalOptima Health monitors or tracks the sources of ECM referrals; GG.1354:III.F only describes accepting referrals."
+   },
+   {
+    "element": "MCP monitors Member engagement/acceptance levels",
+    "status": "met",
+    "clause_id": "GG.1356:III.G.10",
+    "quote": "CalOptima Health shall collect and aggregate ECM Provider level data to identify trends in outreach, engagement, quality of care plans, and Member contact on a quarterly basis:",
+    "note": "Quarterly trend analysis of outreach and engagement data covers engagement levels, though acceptance is not named explicitly."
+   },
+   {
+    "element": "MCP monitors referral and engagement patterns",
+    "status": "met",
+    "clause_id": "GG.1356:III.G.10",
+    "quote": "CalOptima Health shall analyze data for trends;",
+    "note": "Trend analysis of outreach and engagement data is monitoring of engagement patterns, but it does not cover referral patterns."
+   },
+   {
+    "element": "MCP tracks referral source mix toward a majority of community-based referrals",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause mentions tracking referral source mix or a goal of majority community-based referrals."
+   }
+  ],
+  "verdict": "partial",
+  "explanation": "Policy GG.1356 requires quarterly aggregation and trend analysis of ECM Provider outreach and engagement data, which covers engagement monitoring. No clause shows monitoring of ECM referral sources, referral patterns, or the referral source mix toward community-based referrals. The natural place to add this is GG.1356 section III.G, alongside the existing monitoring requirements.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 4362,
+  "output_tokens": 591,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1931
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01483
+}

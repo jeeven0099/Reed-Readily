@@ -1,0 +1,57 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "The hospice must designate an interdisciplinary group or groups to plan, provide, and/or supervise the care and services offered by the hospice provider.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause states that the hospice must designate an interdisciplinary group; GG.1503:III.B only mentions 'multi-disciplinary hospice services' as a Hospice Provider responsibility.",
+    "general": false
+   },
+   {
+    "element": "A written plan of care must be established by the attending physician, the medical director or physician designee, and the interdisciplinary group before care is provided.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "Clauses only list an 'Initial written Plan of Care' as a submission document and define Plan of Care as signed by a Physician; none requires establishment by the attending physician, medical director and interdisciplinary group before care.",
+    "general": false
+   },
+   {
+    "element": "The plan of care must be reviewed and updated at the intervals specified in the plan of care by the attending physician, the medical director or physician designee, and the hospice interdisciplinary group.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "Only the 'Physician Services' definition mentions periodic review and updating of plans of care, and it is a definition of a payable service, not a requirement on intervals or who reviews.",
+    "general": false
+   },
+   {
+    "element": "MCPs must assure coordination of care between the MCP and hospice providers.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "GG.1503:II.M says CalOptima 'may' provide care coordination for conditions unrelated to the Terminal Illness, which is permissive and does not state assured coordination with hospice providers; this is vague, not a clear weaker standard on the same point.",
+    "general": false
+   },
+   {
+    "element": "MCPs must allow the hospice interdisciplinary team to professionally manage the care of the Member as outlined in law.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause states that the hospice interdisciplinary team manages the Member's care or that CalOptima must allow it.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "The hospice policy GG.1503 covers notification, payment, election and inpatient care, but does not state the federal interdisciplinary group requirement, plan of care establishment and review, assured care coordination with hospices, or the hospice team's management of care. The natural place to add this is GG.1503, in the hospice coverage section.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 5191,
+  "output_tokens": 818,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3180
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01888
+}

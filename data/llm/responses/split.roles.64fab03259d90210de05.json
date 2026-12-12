@@ -1,0 +1,24 @@
+{
+ "parsed": {
+  "parts": [
+   {
+    "text": "Hospice providers must submit the DHCS hospice election and addendum forms to the member's managed care plan.",
+    "role": "demand",
+    "of": 0
+   },
+   {
+    "text": "The DHCS hospice election and addendum forms must contain the necessary information and appropriate signatures.",
+    "role": "detail",
+    "of": 1
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 327,
+  "output_tokens": 108,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 977
+ },
+ "model": "haiku-5-5",
+ "cost_usd": 0.0001
+}

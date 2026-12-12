@@ -1,0 +1,25 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "Medi-Cal FFS does not permit prior authorization of hospice services, except for inpatient admissions, as outlined in state law (so MCPs follow the same Utilization Review standards as federal law)",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "GG.1503:II.F.3 waives prior authorization for Routine, Continuous and Respite levels and GG.1503:II.F.3.¶1(table)#1 requires authorization for General Inpatient Care, but no clause states the FFS rule, its state-law basis, or that the plan follows the same federal Utilization Review standards.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "GG.1503 behaves consistently with the rule: it removes prior authorization for non-inpatient hospice levels of care and requires authorization only for General Inpatient Care. However, no clause says that Medi-Cal FFS does not permit hospice prior authorization except for inpatient admissions, or that the plan applies the same federal Utilization Review standards. The natural place to add this statement is GG.1503, in section II.F.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 4967,
+  "output_tokens": 379,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 2202
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01394
+}

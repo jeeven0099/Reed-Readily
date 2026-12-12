@@ -1,0 +1,41 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "MCPs must pay inpatient rates (general or respite) for the date of admission and all subsequent inpatient days, except the day on which a Member is discharged.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause states that hospice general or respite inpatient rates are paid for the admission date and subsequent inpatient days excluding the discharge day; GG.1503 only covers Routine Home Care high/low rates and the standard per diem.",
+    "general": false
+   },
+   {
+    "element": "For the day of discharge, MCPs must pay the appropriate home care rate (routine or continuous) unless the Member dies as an inpatient.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "GG.1503:II.J sets Routine Home Care high/low rates by episode day but says nothing about paying the home care rate on the day of discharge from inpatient care.",
+    "general": false
+   },
+   {
+    "element": "If the Member dies while an inpatient, MCPs must pay the inpatient rate (general or respite) for the discharge day.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause addresses payment of the inpatient rate for the discharge day when a hospice Member dies as an inpatient; GG.1810 concerns nursing facility bed hold, not hospice.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "The shown hospice policy (GG.1503) covers Routine Home Care high and low rates and the standard Medi-Cal per diem, but does not state how inpatient (general or respite) and home care rates apply on admission, inpatient, discharge and death days. The bed hold and hospital payment clauses concern other services. The natural place to add this is GG.1503 hospice payment section II.I/II.J.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 9207,
+  "output_tokens": 587,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3180
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.0246
+}

@@ -1,0 +1,97 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "Population 1a, Individuals Experiencing Homelessness: Adults without Dependent Children/Youth Living with Them Experiencing Homelessness, applies to Adults.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "The policy lists homelessness for adults and children/youth generally but does not separate Population 1a (adults without dependent children) from 1b.",
+    "general": false
+   },
+   {
+    "element": "Population 1b, Individuals Experiencing Homelessness: Homeless Families or Unaccompanied Children/Youth Experiencing Homelessness, applies to Adults and Children & Youth.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "Only unaccompanied children/youth are named; homeless families as a distinct Population 1b applying to adults and children is not stated, and the 1a/1b split is absent.",
+    "general": false
+   },
+   {
+    "element": "Population 2, Individuals At Risk for Avoidable Hospital or ED Utilization, applies to Adults and Children & Youth.",
+    "status": "met",
+    "clause_id": "GG.1354:def:Populations of Focus (POF)",
+    "quote": "b. Individuals At Risk for Avoidable Hospital or emergency department utilization;",
+    "note": "The definition lists this population under both the Adult and the Children and Youth lists.",
+    "general": false
+   },
+   {
+    "element": "Population 3, Individuals with Serious Mental Health and/or SUD Needs, applies to Adults and Children & Youth.",
+    "status": "met",
+    "clause_id": "GG.1354:def:Populations of Focus (POF)",
+    "quote": "c. Adults with Serious Mental Illness (SMI) and/or Substance Use Disorders (SUD);",
+    "note": "Serious mental illness/SUD is listed for adults and (item 2.c) for children and youth, corresponding to Population 3.",
+    "general": false
+   },
+   {
+    "element": "Population 4, Individuals Transitioning from Incarceration, applies to Adults and Children & Youth.",
+    "status": "met",
+    "clause_id": "GG.1354:def:Populations of Focus (POF)",
+    "quote": "d. Individuals transitioning from incarceration;",
+    "note": "Listed in both the Adult and the Children and Youth lists.",
+    "general": false
+   },
+   {
+    "element": "Population 5, Adults Living in the Community and At Risk for LTC Institutionalization, applies to Adults.",
+    "status": "met",
+    "clause_id": "GG.1354:II.A",
+    "quote": "For Adults Living in the Community and who are At Risk for Long Term Care (LTC) Institutionalization",
+    "note": "The clause names this population as an adult population.",
+    "general": false
+   },
+   {
+    "element": "Population 6, Adult Nursing Facility Residents Transitioning to the Community, applies to Adults.",
+    "status": "met",
+    "clause_id": "GG.1354:II.A",
+    "quote": "Adult Nursing Facility Residents Transitioning to the Community",
+    "note": "The clause names this population as adult.",
+    "general": false
+   },
+   {
+    "element": "Population 7, Children and Youth Enrolled in CCS or CCS WCM with Additional Needs Beyond the CCS Condition, applies to Children & Youth.",
+    "status": "met",
+    "clause_id": "GG.1354:II.A",
+    "quote": "d. Children and Youth Enrolled in California Children’s Services (CCS) or CCS Whole Child Model (WCM) with Additional Needs Beyond the CCS Condition; and",
+    "note": "Listed under the Children and Youth POF.",
+    "general": false
+   },
+   {
+    "element": "Population 8, Children and Youth Involved in Child Welfare, applies to Children & Youth.",
+    "status": "met",
+    "clause_id": "GG.1354:II.A",
+    "quote": "e. Children and Youth Involved in Child Welfare.",
+    "note": "Listed under the Children and Youth POF.",
+    "general": false
+   },
+   {
+    "element": "Population 9, Birth Equity Population of Focus, applies to Adults and Children & Youth.",
+    "status": "met",
+    "clause_id": "GG.1354:II.A",
+    "quote": "Birth Equity POF (Adults and Youth)",
+    "note": "Adults and Youth correspond to Adults and Children & Youth.",
+    "general": false
+   }
+  ],
+  "verdict": "partial",
+  "explanation": "The policy lists Populations 2 through 9 with their age groups (GG.1354 II.A and the POF definition). It does not separate Population 1a (adults without dependent children) from 1b (homeless families or unaccompanied children/youth); it only lists homelessness for adults and children/youth in general. GG.1354 Section III.A would be the place to add the 1a/1b distinction.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 9338,
+  "output_tokens": 1500,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3614
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.03404
+}

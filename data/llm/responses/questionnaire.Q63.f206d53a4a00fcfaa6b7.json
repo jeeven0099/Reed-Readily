@@ -1,0 +1,49 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "The P&P must acknowledge that MCPs remain contractually obligated to report complete, accurate, reasonable, and timely submission of Encounter Data.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "EE.1111 requires Health Networks to submit complete, timely, reasonable and accurate Encounter data to CalOptima Health, but no clause acknowledges CalOptima Health's own contractual obligation to DHCS; AA.1270 covers only certification of accuracy and completeness.",
+    "general": false
+   },
+   {
+    "element": "The P&P must state that MCPs provide the referring Provider (attending physician) data field in Encounter Data to assist DHCS in program integrity activities.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause mentions the referring Provider or attending physician data field.",
+    "general": false
+   },
+   {
+    "element": "The P&P must state that MCPs provide the rendering Provider (hospice Provider) data field in Encounter Data to assist DHCS in program integrity activities.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause mentions the rendering Provider or hospice Provider data field.",
+    "general": false
+   },
+   {
+    "element": "The P&P must state that MCPs provide the starting day of service data field in Encounter Data to assist DHCS in program integrity activities.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause mentions the starting day of service data field.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "The shown policies require Health Networks to submit complete, timely, reasonable and accurate Encounter data to CalOptima Health, and describe certification of data to DHCS. None acknowledges CalOptima Health's own contractual duty to DHCS for Encounter Data, and none mentions the referring Provider, rendering (hospice) Provider or starting day of service fields. EE.1111 (Health Network Encounter Reporting Requirements) is the natural place to add this.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 4114,
+  "output_tokens": 665,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3180
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.0152
+}

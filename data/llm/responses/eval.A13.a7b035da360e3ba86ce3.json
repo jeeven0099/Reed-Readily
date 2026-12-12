@@ -1,0 +1,25 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "The MCP maintains clear instructions for making referrals to ECM on its public-facing webpage(s)",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "Clauses say an ECM Referral form is on the website and that the website is one channel for informing about the referral process, but none states that clear instructions for making referrals are maintained on the public webpage.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "GG.1354 says the ECM Referral form is made available on the website, and GG.1356 says the website is one channel for informing Members and Providers about the referral process. Neither states that CalOptima Health maintains clear referral instructions on its public-facing webpages, and a form or an informing channel is not the same commitment. The natural place to add this is GG.1356 (ECM Administration) or GG.1354 section III.F.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 3535,
+  "output_tokens": 292,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 2393
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01023
+}

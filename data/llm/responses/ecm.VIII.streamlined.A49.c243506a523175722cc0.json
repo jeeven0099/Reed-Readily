@@ -1,0 +1,27 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "MCPs must train ECM Providers under streamlined authorization arrangements on how to review each Member's existing authorization status for ECM to confirm the Member is not already authorized for ECM with another Provider.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "GG.1356:III.F lists ECM trainings (program overview, POF, SDOH, data sharing, person-centered planning) but none on reviewing a Member's existing ECM authorization status, and streamlined authorization is not mentioned.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "The policies describe CalOptima Health's ECM Provider training topics, but none covers training on checking a Member's existing ECM authorization status to avoid duplicate authorization with another Provider. Streamlined authorization arrangements are not addressed in the clauses shown. The natural place to add this is the ECM training list in GG.1356 Section III.F, with reference to EE.1103 for Provider training.",
+  "look_in": [
+   "EE.1103"
+  ]
+ },
+ "usage": {
+  "input_tokens": 6569,
+  "output_tokens": 344,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3546
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01693
+}

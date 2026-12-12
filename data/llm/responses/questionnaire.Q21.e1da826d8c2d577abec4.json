@@ -1,0 +1,41 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "Payment and/or hospice care services coverage may be denied if it is determined, based on documentation, that the hospice care services are not medically necessary.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause states that payment or hospice coverage may be denied on documentation showing the services are not medically necessary; clauses only list documents to submit or Medical Necessity support.",
+    "general": false
+   },
+   {
+    "element": "Payment and/or hospice care services coverage may be denied if it is determined, based on documentation, that the Member is not terminally ill.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "Clauses describe the certification of terminal illness and eligibility but none states that payment or coverage may be denied if the Member is not terminally ill.",
+    "general": false
+   },
+   {
+    "element": "Liability for denied hospice care payment or services is placed on the hospice Provider.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause places liability on the Hospice Provider for denied payment or services; the clause on Hospice Provider responsibility concerns delivering terminal-illness-related services, not liability for denials.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "The shown clauses of GG.1503 cover eligibility, documents to submit and which services the Hospice Provider is responsible for. None states that payment or coverage may be denied for lack of medical necessity or terminal illness, or that liability falls on the hospice Provider. The natural place to add it is GG.1503, in the hospice notification and validation section.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 5260,
+  "output_tokens": 518,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3546
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01605
+}

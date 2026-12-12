@@ -1,0 +1,41 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "The P&P must state that MCPs instruct staff, Subcontractors, Downstream Subcontractors, Network Providers, other programs, and out-of-Network Providers on the importance of timely recognition of a Member's eligibility for hospice care services and election of hospice care services.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause states that CalOptima Health instructs staff, subcontractors, providers or others on the importance of timely recognition of hospice eligibility and election.",
+    "general": false
+   },
+   {
+    "element": "The P&P must state that once a Member elects hospice care services, MCP Network Providers and case management staff work closely with hospice Providers to transfer the Member's services from cure and/or life-prolonging services to palliative services.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "Clauses describe hospice responsibilities and palliative vs curative acknowledgement on the election form, but none requires Network Providers and case management staff to work with hospice Providers to transfer services.",
+    "general": false
+   },
+   {
+    "element": "The P&P must state that ongoing Care Coordination ensures services necessary to diagnose, treat, and follow up on conditions unrelated to the terminal illness continue to be provided or are initiated as necessary.",
+    "status": "conflict",
+    "clause_id": "GG.1503:II.M",
+    "quote": "may provide ongoing care coordination to a OneCare, or Medi-Cal primary Member receiving Hospice Care",
+    "note": "The clause says CalOptima Health \"may\" provide ongoing care coordination, whereas the requirement says it must be provided.",
+    "general": false
+   }
+  ],
+  "verdict": "conflict",
+  "explanation": "GG.1503 II.M covers ongoing care coordination for conditions unrelated to the terminal illness but makes it discretionary (\"may\"), which falls short of the mandatory requirement. No clause covers instructing staff, providers and others on timely recognition of hospice eligibility and election, or requires Network Providers and case managers to work with hospice Providers on the transition of services. GG.1503 is the natural place to add both and to change \"may\" to \"must\".",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 6270,
+  "output_tokens": 709,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3180
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01995
+}

@@ -1,0 +1,25 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "The MCP does not impose additional eligibility requirements for authorization of ECM for this Population of Focus beyond the criteria stated in the Guide.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "GG.1354:III.A.1.k lists the CCS/WCM criteria (enrollment plus a complex social factor) but no clause says CalOptima Health will not impose further criteria or that no other criteria are needed to qualify.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "GG.1354 sets out the eligibility criteria for children and youth enrolled in CCS/WCM with additional needs. Nothing states that CalOptima Health may not add other eligibility requirements or that no further criteria are needed. The natural place to add this is GG.1354 Section III.A.1.k.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 16574,
+  "output_tokens": 288,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3614
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.03639
+}

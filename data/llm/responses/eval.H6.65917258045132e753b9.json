@@ -1,0 +1,31 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "For out-of-Network hospice Providers, the plan should seek an agreement (such as a single case agreement or letter of agreement) to cover hospice care services.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "EE.1141 II.E and III.C.2 describe LOAs with out-of-network Providers in general under listed conditions, but no clause addresses out-of-Network hospice Providers or hospice services specifically, and GG.1503 is silent on out-of-network hospice agreements."
+   },
+   {
+    "element": "Agreements with out-of-Network hospice Providers require the Provider to submit necessary documentation so the plan can ensure hospice services follow coverage policy, including Medical Necessity.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause makes documentation submission a term of out-of-network hospice agreements; GG.1503 II.K covers notification with medical justification only for Special Physician Services, not as an agreement requirement."
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "The shown policies cover single case agreements and LOAs with out-of-network Providers generally (EE.1141). They also cover hospice coverage and notification (GG.1503). Neither states that the plan will seek an agreement with out-of-Network hospice Providers, or that such agreements require the hospice to submit documentation supporting coverage and Medical Necessity. The natural place to add both points is GG.1503, possibly with a cross-reference in EE.1141.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 4135,
+  "output_tokens": 872,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 1931
+ },
+ "model": "opus-5-5",
+ "cost_usd": 0.03437
+}

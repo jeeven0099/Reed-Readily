@@ -1,0 +1,29 @@
+{
+ "parsed": {
+  "parts": [
+   {
+    "text": "Election of hospice care occurs when the Member or Authorized Representative voluntarily files an election statement with the hospice Provider.",
+    "role": "demand",
+    "of": 0
+   },
+   {
+    "text": "The hospice Provider is responsible for coordinating hospice services.",
+    "role": "demand",
+    "of": 0
+   },
+   {
+    "text": "The hospice Provider must submit the DHCS Medi-Cal Hospice Program Election Notice to the Member's MCP within five calendar days of certification and election of hospice care.",
+    "role": "demand",
+    "of": 0
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 527,
+  "output_tokens": 178,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 977
+ },
+ "model": "haiku-5-5",
+ "cost_usd": 0.00015
+}

@@ -1,0 +1,33 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "For all Members with both Medicare and Medi-Cal coverage (dual eligibles), MCPs must ensure that Medicare remains the primary payor for hospice care services.",
+    "status": "met",
+    "clause_id": "FF.2003:III.F.3",
+    "quote": "If a Member has Medicare Part A and Part B, a Provider shall submit a claim to Medicare, the primary payer.",
+    "note": "General coordination-of-benefits clause making Medicare primary for Medicare/Medi-Cal Members (hospice is a Medicare Part A service per III.F.1.d); hospice is not named in this clause.",
+    "general": true
+   },
+   {
+    "element": "For dual eligible Members, MCPs must cover cost sharing for contracted services.",
+    "status": "met",
+    "clause_id": "FF.2003:III.F.3",
+    "quote": "CalOptima Health or a Health Network, as a secondary payer, shall pay the amount billed for the Medicare co-insurance or annual deductibles for Medicare Part A, Medicare Part B, or Medicare Part A and Part B coverage.",
+    "note": "General clause obliging CalOptima Health to pay Medicare co-insurance and deductibles as secondary payer; it does not name hospice or limit to contracted services.",
+    "general": true
+   }
+  ],
+  "verdict": "covered",
+  "explanation": "The Coordination of Benefits policy (FF.2003) makes Medicare the primary payer for Members with both Medicare and Medi-Cal and requires CalOptima Health to pay co-insurance and deductibles as secondary payer. Both clauses are general and do not name hospice or contracted services, though hospice is listed as a Medicare Part A service in the same policy. The hospice policy GG.1503 could state this explicitly.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 5252,
+  "output_tokens": 581,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3180
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01663
+}
