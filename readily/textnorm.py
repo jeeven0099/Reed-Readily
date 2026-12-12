@@ -10,17 +10,41 @@ import re
 
 import snowballstemmer
 
-_NUM = {w: i for i, w in enumerate(
-    "zero one two three four five six seven eight nine ten eleven twelve thirteen "
-    "fourteen fifteen sixteen seventeen eighteen nineteen twenty".split())}
-_NUM.update({"thirty": 30, "forty": 40, "forty-five": 45, "fifty": 50, "sixty": 60,
-             "seventy": 70, "eighty": 80, "ninety": 90, "hundred": 100,
-             "twenty-one": 21, "twenty-four": 24, "twenty-eight": 28, "thirty-one": 31})
-_NUMWORD = "|".join(sorted(map(re.escape, _NUM), key=len, reverse=True))
+_UNITS = ("zero one two three four five six seven eight nine ten eleven twelve thirteen "
+          "fourteen fifteen sixteen seventeen eighteen nineteen").split()
+_TENS = "twenty thirty forty fifty sixty seventy eighty ninety".split()
+_VALUE = {w: i for i, w in enumerate(_UNITS)} | {w: 20 + 10 * i for i, w in enumerate(_TENS)}
 
-# "twelve (12)" -> "12"; then any remaining number word -> digits
-_WORD_PAREN = re.compile(rf"\b(?:{_NUMWORD})\s*\((\d+)\)", re.I)
-_WORD = re.compile(rf"\b({_NUMWORD})\b", re.I)
+
+def _alt(words):
+    return "|".join(sorted(words, key=len, reverse=True))
+
+
+# one number written in words: "seventy-two", "one hundred twenty", "three hundred and
+# sixty-five", "one hundred fifty thousand", or a bare "hundred". Tens and units join
+# only with a hyphen ("twenty-four"); "twenty four" stays two numbers.
+_END = r"(?![a-z])"
+_SMALL = rf"(?:(?:{_alt(_TENS)})\s*-\s*(?:{_alt(_UNITS[1:10])}){_END}|(?:{_alt(_TENS)}){_END}|(?:{_alt(_UNITS)}){_END})"
+_HUNDREDS = rf"{_SMALL}\s+hundred{_END}(?:(?:\s+and\s+|\s*-\s*|\s+){_SMALL})?"
+_UPTO999 = rf"(?:{_HUNDREDS}|{_SMALL})"
+_PHRASE = rf"\b(?:{_UPTO999}(?:\s+thousand{_END}(?:(?:\s+and\s+|\s+){_UPTO999})?)?|hundred{_END})"
+
+# "seventy-two (72)" -> "72" (the digits win); then any other number in words -> digits
+_WORD_PAREN = re.compile(rf"{_PHRASE}\s*\((\d[\d,]*)\)", re.I)
+_WORD = re.compile(_PHRASE, re.I)
+
+
+def _value(phrase: str) -> int:
+    total = current = 0
+    for w in re.findall(r"[a-z]+", phrase.lower()):
+        if w == "hundred":
+            current = (current or 1) * 100
+        elif w == "thousand":
+            total, current = total + (current or 1) * 1000, 0
+        elif w != "and":
+            current += _VALUE[w]
+    return total + current
+
 
 # policy ids (gg.1503, aa.1207a), APL-style numbers (25-008), plain numbers, words
 _TOKEN = re.compile(r"[a-z]{2}\.\d{3,4}[a-z]?|\d+(?:-\d+)+|\d+(?:\.\d+)?|[a-z]+")
@@ -31,8 +55,8 @@ will with within any all each other than upon under""".split())
 
 
 def numbers(text: str) -> str:
-    text = _WORD_PAREN.sub(r"\1", text)
-    return _WORD.sub(lambda m: str(_NUM[m.group(1).lower()]), text)
+    text = _WORD_PAREN.sub(lambda m: m.group(1).replace(",", ""), text)
+    return _WORD.sub(lambda m: str(_value(m.group(0))), text)
 
 
 _STEMMER = snowballstemmer.stemmer("english")

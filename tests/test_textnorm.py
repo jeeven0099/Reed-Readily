@@ -41,11 +41,33 @@ def test_decimal_numbers_stay_whole():
     assert "1.5" in tokens("a 1.5 FTE ratio")
 
 
-@pytest.mark.xfail(strict=True, reason=(
-    "Known bug: compound number words outside the fixed list are split, so "
-    "'seventy-two (72)' becomes '70-72' and does not match '72'. About 200 policy "
-    "clauses use such words (seventy-two, sixty-five, forty-eight ...). Fixing it "
-    "changes the keyword index, so it waits for a search re-evaluation."))
-@pytest.mark.parametrize("text", ["seventy-two (72) hours", "forty-eight hours"])
-def test_compound_number_words(text):
-    assert tokens(text)[0] in ("72", "48")
+@pytest.mark.parametrize("text, expected", [
+    ("seventy-two (72) hours", "72 hours"),
+    ("Forty-eight hours", "48 hours"),
+    ("sixty-five (65) years", "65 years"),
+    ("three hundred sixty-five (365) days", "365 days"),
+    ("three hundred and sixty-five days", "365 days"),
+    ("One hundred twenty (120) days", "120 days"),
+    ("one hundred-eighty (180) days", "180 days"),
+    ("one hundred percent", "100 percent"),
+    ("one hundred fifty thousand dollars", "150000 dollars"),
+    ("one thousand (1,000) Members", "1000 Members"),
+])
+def test_compound_and_hundreds_number_words(text, expected):
+    """Every tens-and-units word and every hundreds form, not only a fixed list:
+    'seventy-two (72)' used to become '70-72' and miss a search for 72."""
+    assert numbers(text) == expected
+
+
+@pytest.mark.parametrize("text, expected", [
+    ("one of the following", "1 of the following"),   # as before: a lone number word
+    ("twenty four hours", "20 4 hours"),              # tens and units join only with a hyphen
+    ("five hundred-dollar limit", "500-dollar limit"),
+    ("twenty-first century", "20-first century"),     # ordinals are left as they were
+])
+def test_number_words_do_not_overreach(text, expected):
+    assert numbers(text) == expected
+
+
+def test_seventy_two_hours_matches_72_hours():
+    assert tokens("within seventy-two (72) hours") == tokens("within 72 hours")

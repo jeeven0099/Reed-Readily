@@ -291,7 +291,7 @@ The parts that decide without a model have unit tests in `tests/`:
 | `test_textnorm.py` | Word normalisation for keyword search: number words, stems, ids such as GG.1503 and APL 25-008 |
 | `test_split_gg1503.py` | Splitting one real policy (GG.1503): header, outline ids, the level-of-care table and definitions, compared with the committed `chunks.jsonl` |
 
-Two cases are marked as a known bug (`xfail`): compound number words outside a fixed list ("seventy-two (72) hours") are read as "70-72". The fix changes the keyword index, so it waits for a search re-evaluation.
+These tests found one bug, since fixed: number words outside a short fixed list were read wrongly, so "seventy-two (72) hours" became "70-72" and "three hundred sixty-five (365)" became "3 100 60-365", and a keyword search for 72 or 365 missed them (272 of 7,755 policy pieces). After the fix the search test gave the same rank for every labelled question on all three sets; of the 64 questionnaire questions, 57 send Reed exactly the same request as before, 4 see the same clauses in a different order, and 3 swap one clause that was not cited.
 
 ```
 .venv/Scripts/python.exe -m pip install -r requirements-dev.txt
