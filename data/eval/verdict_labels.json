@@ -1,5 +1,5 @@
 {
- "note": "Expected verdicts, hand-labelled by reading the correct clauses (with an AI coding assistant, Dec 2026). 'acceptable' lists other verdicts a careful reviewer could defend. Questionnaire answer: covered -> Yes, else No. Revised after an independent agent check (data/eval/agent_check.json): A8, A12, A13, A35, A36.",
+ "note": "Expected verdicts, hand-labelled by reading the correct clauses (with an AI coding assistant, Dec 2026). 'acceptable' lists other verdicts a careful reviewer could defend. Questionnaire answer: covered -> Yes, else No. Revised after an independent agent check (data/eval/agent_check.json): A8, A12, A13, A35, A36. H54 added after a run-to-run flip (stricter condition on providers read as met).",
  "labels": [
   {
    "id": "H1",
@@ -110,6 +110,15 @@
     "partial"
    ],
    "reason": "GG.1503 II.F.3: no prior authorization for routine, continuous or respite care; II.F.4: authorization for General Inpatient Care. Matches the FFS standard."
+  },
+  {
+   "id": "H54",
+   "kind": "answer",
+   "expected": "conflict",
+   "acceptable": [
+    "partial"
+   ],
+   "reason": "APL 25-008 p.14 lets Code 0657 be billed for immediate need OR missing special skills. GG.1503 II.K requires 'a. Immediate need; and b. ... does not have the required special skills': both, so hospices may bill in fewer cases than the APL allows. Added after Q54 flipped to covered between two runs."
   },
   {
    "id": "H57",

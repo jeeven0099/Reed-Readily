@@ -172,8 +172,8 @@ Sonnet 5.5 receives the question, its parts, the APL passage, the clauses found 
 
 | Status | Meaning |
 |---|---|
-| **met** | A clause states the same obligation. The wording may differ if the meaning is the same: a defined term, abbreviation, form name or billing code that stands for the same thing ("by the next business day" meets "within one working day"). A stricter standard than required is met. |
-| **conflict** | A clause covers the same thing but sets a **weaker** standard (14 days where 5 are required; "may" where "must" is required; a narrower group of members). |
+| **met** | A clause states the same obligation. The wording may differ if the meaning is the same: a defined term, abbreviation, form name or billing code that stands for the same thing ("by the next business day" meets "within one working day"). A stricter standard *on the plan* than required is met. |
+| **conflict** | A clause covers the same thing but sets a **weaker** standard (14 days where 5 are required; "may" where "must" is required; a narrower group of members). A stricter condition on members or providers also counts as a conflict: both of two conditions required where either one is enough ("and" where the requirement says "or"). |
 | **not_met** | No clause states it. Mentioning the topic, stating a purpose, or only pointing to another policy does not count. |
 
 ### Rules Reed follows
@@ -269,7 +269,7 @@ Alex can add, replace or retire a P&P. A new PDF is split (section 2) and previe
 | `data/eval/hospice_retrieval.json` | Hospice questions with the clauses that answer them, labelled by hand | `eval_search.py` (free) |
 | `data/eval/ecm_retrieval.json` | ECM requirements with their answering clauses | `eval_search.py` (free) |
 | `data/eval/paraphrase_retrieval.json` | The same requirements reworded by another model, to test that search finds meaning and not just matching words | `eval_search.py` (free) |
-| `data/eval/verdict_labels.json` | 33 items with the expected verdict, checked by a second model | `eval_verdict.py` (billed, about $1.00 on Sonnet) |
+| `data/eval/verdict_labels.json` | 34 items with the expected verdict: 33 checked by a second model, plus H54, added by hand (see below) | `eval_verdict.py` (billed, about $1.00 on Sonnet) |
 
 ```
 python readily/eval_search.py --set data/eval/hospice_retrieval.json --set data/eval/ecm_retrieval.json \
@@ -290,6 +290,8 @@ python readily/eval_verdict.py --model sonnet-5-5   # billed; results in data/ev
 
 Before Reed read whole items and links, the same test gave 26 of 33 (22 exact). Most of the gain came from reading whole items, not from the prompt.
 
+**Q54 and the "stricter" rule.** Q54 asks whether Code 0657 may be billed for *immediate need **or** missing special skills*. GG.1503 II.K requires both ("Immediate need; and …"), so hospices can bill in fewer cases than the APL allows: a conflict. Two runs over the same clauses gave two answers (conflict, then covered), because the strict instructions said only "a stricter standard is met". The rule now judges "stricter" by its effect, taken from the lenient experiment below: stricter on the plan is met, stricter on members or providers is a conflict. Q54 was added to the test as H54 (expected conflict). Re-running Q53 and Q54 ($0.08) gave Q54 conflict (right) and moved Q53 from conflict to partial (both "No"; GG.1503 is silent on the employed-or-arranged physician condition, which is not met rather than a conflict). The 33-item result above was measured before this change. None of those 33 answers relied on the rule (checked by searching their reasoning), and the next full run re-checks them.
+
 ### Tried: a lenient verdict mode (kept as an experiment)
 
 `readily/prompts/verdict_system_lenient.md`, run with `eval_verdict.py --mode lenient`. The app does not use it.
@@ -299,7 +301,7 @@ Before Reed read whole items and links, the same test gave 26 of 33 (22 exact). 
 | Evidence per element | 1 quote | Up to 3 quotes, each checked word for word |
 | Which clauses may be combined | — | Only related ones, checked in code: the same policy, the AA.1000 glossary, a policy a cited clause names by number, or the same program (e.g. two ECM policies). Anything else counts as not met and is flagged "combined from unrelated policies". A detail element's citation must also be related to its parent's. |
 | Split check | — | Reed reports when the stored elements change the requirement's meaning (for example, alternatives joined by "or" split into separate demands). The "follows" rule is then turned off. |
-| "Stricter" | A stricter standard is met | Judged by effect: stricter on the plan is met; stricter on members or providers (an extra condition, "and" for "or") is a conflict |
+| "Stricter" | Judged by effect since Q54 (above); a stricter standard was simply met before | Judged by effect: stricter on the plan is met; stricter on members or providers (an extra condition, "and" for "or") is a conflict |
 
 Result on the same 33 items, same evidence:
 
