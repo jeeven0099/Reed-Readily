@@ -1,0 +1,52 @@
+{
+ "parsed": {
+  "split_problem": "",
+  "elements": [
+   {
+    "element": "Member informed",
+    "status": "met",
+    "citations": [
+     {
+      "clause_id": "GG.1354:II.I",
+      "quote": "CalOptima Health shall provide notification of an ECM authorization decision to the requesting Provider and Member in accordance with CalOptima Health Policy GG.1507: Notification Requirements for Covered Services Requiring Prior Authorization."
+     }
+    ],
+    "note": "ECM authorization decisions, which include denials, must be notified to the Member. GG.1354:III.F.3 also covers denials.",
+    "general": false
+   },
+   {
+    "element": "Requesting individual or entity informed (as applicable)",
+    "status": "met",
+    "citations": [
+     {
+      "clause_id": "GG.1354:III.F.3",
+      "quote": "CalOptima Health shall notify the requesting Practitioner or Provider and/or Member or Member’s Authorized Representative, as appropriate, regarding any decision to deny, approve, modify, or delay an authorization request"
+     }
+    ],
+    "note": "The requesting Practitioner or Provider must be notified of an ECM denial. GG.1354:II.I also names the requesting Provider.",
+    "general": false
+   },
+   {
+    "element": "Right to appeal and appeals process via NOA",
+    "status": "not_met",
+    "citations": [],
+    "note": "The ECM policies defer the notice content to GG.1507, which is not shown. GG.1510:II.M says a NOA must inform the Member of the right to file an Appeal within 60 days, but it does not mention ECM, does not state the appeals process, and is not tied to ECM denials. It is a general clause, and the ECM-specific link to the NOA is missing.",
+    "general": false
+   }
+  ],
+  "verdict": "partial",
+  "explanation": "The ECM eligibility policy requires notice of ECM denials to the Member and the requesting Provider, by reference to GG.1507. No clause shown states that the ECM denial notice (NOA) must tell them of the right to appeal and the appeals process. GG.1510 covers NOA appeal rights generally, but the Member-facing content is in GG.1507, which was not shown.",
+  "look_in": [
+   "GG.1507",
+   "GG.1510"
+  ]
+ },
+ "usage": {
+  "input_tokens": 13925,
+  "output_tokens": 689,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 4493
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.03519
+}

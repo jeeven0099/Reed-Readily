@@ -1,0 +1,41 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "The P&P states that an MCP may require documentation of medical justification for continuous home care and/or respite home care following general inpatient and continuous care.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "GG.1503:II.F.3 says the hospice must provide documentation to support these levels, but it does not state that CalOptima Health may require medical justification for continuous or respite home care following general inpatient and continuous care.",
+    "general": false
+   },
+   {
+    "element": "The P&P states that if the documentation does not support the continuous or respite home care level of care, or is inadequate, reimbursement may be reduced to the routine home care rate.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "III.F.3 lets the Medical Director modify the request to a lower level for continuous home care, with no mention of respite or reduction of reimbursement to routine home care; II.F.4 reduces to routine home care only for general inpatient care.",
+    "general": false
+   },
+   {
+    "element": "The P&P states that the hospice Provider may submit an appeal for reconsideration of payment by including additional documentation of medical necessity for the increased level of care.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "The clauses give a right to appeal the level of care decision, but do not say the appeal is for reconsideration of payment or that additional documentation of medical necessity may be included; GG.1510 clauses shown do not address hospice payment appeals.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "GG.1503 covers documentation of medical justification and lets the Medical Director lower the level of care, with an appeal right for hospice providers. It does not state the specific points: that documentation may be required for continuous or respite home care after general inpatient care, that reimbursement may be reduced to the routine home care rate, or that the appeal for reconsideration of payment may include additional documentation. GG.1503 section III.F is the natural place to add this language.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 16395,
+  "output_tokens": 642,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3614
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.03957
+}

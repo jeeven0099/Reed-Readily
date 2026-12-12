@@ -1,0 +1,49 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "Health care utilization",
+    "status": "met",
+    "clause_id": "GG.1354:III.B.1",
+    "quote": "CalOptima Health shall consider the following when identifying non-transitioning Members that may benefit from ECM:",
+    "note": "Item a, 'Healthcare utilization', is one of the listed considerations when identifying Members for ECM.",
+    "general": false
+   },
+   {
+    "element": "Needs across physical, behavioral, developmental and oral health",
+    "status": "met",
+    "clause_id": "GG.1354:III.B.1",
+    "quote": "Physical, behavioral, developmental, and oral health care needs and risks, including those due to Social Drivers of Health (SDOH); and",
+    "note": "Item b lists the same four health domains as considerations for identifying Members.",
+    "general": false
+   },
+   {
+    "element": "Health risks and needs due to SDOH",
+    "status": "met",
+    "clause_id": "GG.1354:III.B.1",
+    "quote": "Physical, behavioral, developmental, and oral health care needs and risks, including those due to Social Drivers of Health (SDOH); and",
+    "note": "Item b covers needs and risks including those due to SDOH, which corresponds to the SDOH element.",
+    "general": false
+   },
+   {
+    "element": "LTSS needs",
+    "status": "met",
+    "clause_id": "GG.1354:III.B.1",
+    "quote": "Long-Term Services and Supports (LTSS) needs.",
+    "note": "Item c lists LTSS needs as a consideration when identifying Members.",
+    "general": false
+   }
+  ],
+  "verdict": "covered",
+  "explanation": "GG.1354 section III.B.1 requires CalOptima Health to consider healthcare utilization, physical, behavioral, developmental and oral health needs and risks (including those due to SDOH), and LTSS needs when identifying Members for ECM. All four elements are stated. The clause is worded for non-transitioning Members, and no clause shown covers the identification of transitioning Members, so the analyst may want to confirm that scope.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 13835,
+  "output_tokens": 637,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3614
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.0344
+}

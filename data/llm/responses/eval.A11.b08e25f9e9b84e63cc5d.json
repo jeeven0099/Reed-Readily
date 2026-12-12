@@ -1,0 +1,49 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "Monitor sources of referrals for ECM",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause says CalOptima Health monitors or tracks the sources of ECM referrals; the clauses cover accepting referrals and tracking Community Supports referrals only.",
+    "general": false
+   },
+   {
+    "element": "Monitor levels of Member engagement/acceptance of ECM",
+    "status": "met",
+    "clause_id": "GG.1356:III.G.10",
+    "quote": "CalOptima Health shall collect and aggregate ECM Provider level data to identify trends in outreach, engagement, quality of care plans, and Member contact on a quarterly basis:",
+    "note": "Quarterly collection and trend analysis of engagement and outreach data corresponds to monitoring Member engagement, though acceptance is not named.",
+    "general": false
+   },
+   {
+    "element": "Improve overall referral and engagement patterns",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "The clause on working with ECM Providers to address gaps covers outreach and engagement data, but no clause addresses improving referral patterns, so the element is not fully stated.",
+    "general": false
+   },
+   {
+    "element": "Track referral source mix in pursuit of a majority of community-based referrals rather than MCP-originated",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause mentions tracking referral source mix or a goal of majority community-based referrals.",
+    "general": false
+   }
+  ],
+  "verdict": "partial",
+  "explanation": "GG.1356 III.G.10 requires quarterly collection and trend analysis of ECM Provider outreach and engagement data, which covers engagement monitoring. No clause states monitoring of ECM referral sources, improving referral patterns, or tracking the referral source mix toward community-based referrals. GG.1356 (ECM Administration) is the natural place to add these.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 12627,
+  "output_tokens": 614,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3614
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.03176
+}

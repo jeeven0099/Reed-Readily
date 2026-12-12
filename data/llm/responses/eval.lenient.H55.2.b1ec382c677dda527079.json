@@ -1,0 +1,32 @@
+{
+ "parsed": {
+  "split_problem": "",
+  "elements": [
+   {
+    "element": "The P&P must state that the Medi-Cal FFS program does not permit prior authorization of hospice services, except for inpatient admissions.",
+    "status": "not_met",
+    "citations": [],
+    "note": "GG.1503:II.F.3 says CalOptima Health does not require prior authorization for Routine Home Care, Continuous Home Care and Respite Care, and requires authorization for General Inpatient Care. It never mentions the Medi-Cal FFS program or says FFS does not permit prior authorization of hospice except for inpatient admissions. The requirement is about the FFS rule, not the plan's own practice, so this is not met.",
+    "general": false
+   },
+   {
+    "element": "The P&P must state that MCPs adhere to the same utilization review standards required by federal law, 42 CFR 438.210(a).",
+    "status": "not_met",
+    "citations": [],
+    "note": "No clause says CalOptima Health follows the same utilization review standards as federal law (42 CFR 438.210(a)), or ties its hospice authorization practice to FFS or federal standards. The clauses on level-of-care modification and prior authorization exclusions do not state this.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "GG.1503 sets out the plan's own hospice rules: no prior authorization for routine, continuous and respite care, and authorization required for general inpatient care. That is consistent in effect with the FFS rule. It never states that FFS does not permit prior authorization of hospice except for inpatient admissions, nor that the plan adheres to the same utilization review standards under federal law (42 CFR 438.210(a)). The natural place to add this is GG.1503 section II.F, the notification and validation requirements.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 15328,
+  "output_tokens": 571,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 4493
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.03682
+}

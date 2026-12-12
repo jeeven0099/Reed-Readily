@@ -1,0 +1,78 @@
+{
+ "parsed": {
+  "split_problem": "",
+  "elements": [
+   {
+    "element": "Members and their families, guardians and caregivers",
+    "status": "met",
+    "citations": [
+     {
+      "clause_id": "GG.1354:II.F",
+      "quote": "CalOptima Health shall allow a Member and/or a family member, guardian, Authorized Representative, caregiver, a Member’s authorized support person, ECM Providers, Community Supports Providers, other Providers, and community-based organizations (CBOs) and/or external entity to request ECM on the Member’s behalf"
+     }
+    ],
+    "note": "GG.1354 II.F requires CalOptima Health to allow a Member, family member, guardian and caregiver to request ECM on the Member's behalf.",
+    "general": false
+   },
+   {
+    "element": "ECM Providers",
+    "status": "met",
+    "citations": [
+     {
+      "clause_id": "GG.1354:II.F",
+      "quote": "CalOptima Health shall allow a Member and/or a family member, guardian, Authorized Representative, caregiver, a Member’s authorized support person, ECM Providers, Community Supports Providers, other Providers, and community-based organizations (CBOs) and/or external entity to request ECM on the Member’s behalf"
+     }
+    ],
+    "note": "The clause names ECM Providers among those who may request ECM on the Member's behalf.",
+    "general": false
+   },
+   {
+    "element": "Community Supports Providers",
+    "status": "met",
+    "citations": [
+     {
+      "clause_id": "GG.1354:II.F",
+      "quote": "CalOptima Health shall allow a Member and/or a family member, guardian, Authorized Representative, caregiver, a Member’s authorized support person, ECM Providers, Community Supports Providers, other Providers, and community-based organizations (CBOs) and/or external entity to request ECM on the Member’s behalf"
+     }
+    ],
+    "note": "The clause names Community Supports Providers expressly.",
+    "general": false
+   },
+   {
+    "element": "Other Providers",
+    "status": "met",
+    "citations": [
+     {
+      "clause_id": "GG.1354:II.F",
+      "quote": "CalOptima Health shall allow a Member and/or a family member, guardian, Authorized Representative, caregiver, a Member’s authorized support person, ECM Providers, Community Supports Providers, other Providers, and community-based organizations (CBOs) and/or external entity to request ECM on the Member’s behalf"
+     }
+    ],
+    "note": "The clause names other Providers expressly. II.E also lists other Providers who serve potential ECM Members.",
+    "general": false
+   },
+   {
+    "element": "CBOs",
+    "status": "met",
+    "citations": [
+     {
+      "clause_id": "GG.1354:II.F",
+      "quote": "CalOptima Health shall allow a Member and/or a family member, guardian, Authorized Representative, caregiver, a Member’s authorized support person, ECM Providers, Community Supports Providers, other Providers, and community-based organizations (CBOs) and/or external entity to request ECM on the Member’s behalf"
+     }
+    ],
+    "note": "The clause names community-based organizations (CBOs) expressly.",
+    "general": false
+   }
+  ],
+  "verdict": "covered",
+  "explanation": "GG.1354 section II.F requires CalOptima Health to allow every listed requester type to request ECM on the Member's behalf. It names Members, families, guardians, caregivers, ECM Providers, Community Supports Providers, other Providers and CBOs, and it requires accepting referrals. All five elements are met by this one clause.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 14244,
+  "output_tokens": 1088,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 4493
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.03982
+}

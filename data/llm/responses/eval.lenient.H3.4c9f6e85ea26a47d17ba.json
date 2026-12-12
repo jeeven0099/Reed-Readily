@@ -1,0 +1,46 @@
+{
+ "parsed": {
+  "split_problem": "",
+  "elements": [
+   {
+    "element": "MCP P&Ps should clarify and detail how Members may access hospice care services in a timely manner.",
+    "status": "met",
+    "citations": [
+     {
+      "clause_id": "GG.1503:II.F.3",
+      "quote": "Medi-Cal primary Members may access Hospice Care within twenty-four (24) hours of Notification of Hospice request."
+     },
+     {
+      "clause_id": "GG.1503:II.F.3",
+      "quote": "CalOptima Health shall not require prior authorization for Hospice Care services under Routine Home Care, Continuous Home Care, and Respite Care levels of Hospice Care."
+     }
+    ],
+    "note": "The policy states the access timeframe for Medi-Cal primary Members and removes prior authorization for the main home-based and respite levels, so it details how Members access hospice care in a timely way.",
+    "general": false
+   },
+   {
+    "element": "The timely access process should preferably allow access within 24 hours of the request from in-Network hospice Providers.",
+    "status": "met",
+    "citations": [
+     {
+      "clause_id": "GG.1503:II.F.3",
+      "quote": "Medi-Cal primary Members may access Hospice Care within twenty-four (24) hours of Notification of Hospice request."
+     }
+    ],
+    "note": "The 24-hour access standard is stated directly. It is measured from Notification of the hospice request, which corresponds to the request from the hospice Provider. The policy is about Hospice Providers generally and does not separately say in-Network.",
+    "general": false
+   }
+  ],
+  "verdict": "covered",
+  "explanation": "GG.1503 section II.F.3 says Medi-Cal primary Members may access Hospice Care within 24 hours of Notification of the hospice request. It also waives prior authorization for Routine Home Care, Continuous Home Care and Respite Care. This matches the APL's preferred 24-hour timeframe and the expectation that the policy detail timely access.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 6042,
+  "output_tokens": 616,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 4493
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.01869
+}

@@ -1,0 +1,272 @@
+{
+ "parsed": {
+  "split_problem": "",
+  "elements": [
+   {
+    "element": "Enrollment data",
+    "status": "met",
+    "citations": [
+     {
+      "clause_id": "GG.1354:III.B.2",
+      "quote": "a. Enrollment data;"
+     }
+    ],
+    "note": "GG.1354 III.B.2 lists enrollment data among the stored Member data used to identify Members for ECM.",
+    "general": false
+   },
+   {
+    "element": "Encounter data",
+    "status": "met",
+    "citations": [
+     {
+      "clause_id": "GG.1354:III.B.2",
+      "quote": "b. encounter data;"
+     }
+    ],
+    "note": "Listed in III.B.2.",
+    "general": false
+   },
+   {
+    "element": "Utilization/claims data",
+    "status": "met",
+    "citations": [
+     {
+      "clause_id": "GG.1354:III.B.2",
+      "quote": "c. Utilization/claims data;"
+     }
+    ],
+    "note": "Listed in III.B.2.",
+    "general": false
+   },
+   {
+    "element": "Pharmacy data",
+    "status": "met",
+    "citations": [
+     {
+      "clause_id": "GG.1354:III.B.2",
+      "quote": "d. Pharmacy data;"
+     }
+    ],
+    "note": "Listed in III.B.2.",
+    "general": false
+   },
+   {
+    "element": "Laboratory results data",
+    "status": "met",
+    "citations": [
+     {
+      "clause_id": "GG.1354:III.B.2",
+      "quote": "e. Laboratory results data;"
+     }
+    ],
+    "note": "Listed in III.B.2.",
+    "general": false
+   },
+   {
+    "element": "Assessment data",
+    "status": "met",
+    "citations": [
+     {
+      "clause_id": "GG.1354:III.B.2",
+      "quote": "f. Assessment data;"
+     }
+    ],
+    "note": "Listed in III.B.2.",
+    "general": false
+   },
+   {
+    "element": "Clinical information on physical and/or behavioral health",
+    "status": "met",
+    "citations": [
+     {
+      "clause_id": "GG.1354:III.B.2",
+      "quote": "l. Clinical information on physical/behavioral health;"
+     }
+    ],
+    "note": "Listed in III.B.2.",
+    "general": false
+   },
+   {
+    "element": "ADT feed data",
+    "status": "met",
+    "citations": [
+     {
+      "clause_id": "GG.1354:III.B.2",
+      "quote": "g. ADT feed data;"
+     }
+    ],
+    "note": "Listed in III.B.2.",
+    "general": false
+   },
+   {
+    "element": "Local Health Information Exchange data",
+    "status": "met",
+    "citations": [
+     {
+      "clause_id": "GG.1354:III.B.2",
+      "quote": "h. Local Health Information Exchange Data;"
+     }
+    ],
+    "note": "Listed in III.B.2.",
+    "general": false
+   },
+   {
+    "element": "Health Information Form (HIF)/Member Evaluation Tool (MET) data",
+    "status": "met",
+    "citations": [
+     {
+      "clause_id": "GG.1354:III.B.2",
+      "quote": "i. Health Information Form (HIF)/Member Evaluation Tool (MET);"
+     }
+    ],
+    "note": "Listed in III.B.2.",
+    "general": false
+   },
+   {
+    "element": "Utilization data from PCPs, including results of the Individual Health Appointment, services, and screenings recommended by USPSTF and AAP/Bright Futures",
+    "status": "met",
+    "citations": [
+     {
+      "clause_id": "GG.1354:III.B.2",
+      "quote": "j. Utilization data from PCPs, including but not limited to results of the Individual Health Assessment, services, and screenings recommendation by the U.S. Preventive Services Task Force and American Academy of Pediatrics/Bright Futures;"
+     }
+    ],
+    "note": "Listed in III.B.2. The policy says Individual Health Assessment, which is the former name of the Initial Health Appointment.",
+    "general": false
+   },
+   {
+    "element": "Health Risk Stratification and Assessment survey for SPD",
+    "status": "met",
+    "citations": [
+     {
+      "clause_id": "GG.1354:III.B.2",
+      "quote": "k. Health Risk Stratification and Assessment survey for Seniors and Persons with Disabilities (SPD);"
+     }
+    ],
+    "note": "Listed in III.B.2.",
+    "general": false
+   },
+   {
+    "element": "Behavioral Health/SUD data, as available",
+    "status": "met",
+    "citations": [
+     {
+      "clause_id": "GG.1354:III.B.2",
+      "quote": "m. Behavioral health/SUD data, as available;"
+     }
+    ],
+    "note": "Listed in III.B.2.",
+    "general": false
+   },
+   {
+    "element": "Regional Center data",
+    "status": "met",
+    "citations": [
+     {
+      "clause_id": "GG.1354:III.B.2",
+      "quote": "n. Regional Center data;"
+     }
+    ],
+    "note": "Listed in III.B.2.",
+    "general": false
+   },
+   {
+    "element": "Child Welfare data (foster care, Adoption Assistance Program, Family Maintenance)",
+    "status": "met",
+    "citations": [
+     {
+      "clause_id": "GG.1354:III.B.2",
+      "quote": "o. Child Welfare data (including foster care, Adoption Assistance Program, and Family Maintenance)"
+     }
+    ],
+    "note": "Listed in III.B.2.",
+    "general": false
+   },
+   {
+    "element": "First 5 program data",
+    "status": "not_met",
+    "citations": [],
+    "note": "None of the clauses mention First 5 program data. III.B.2 omits it from its list.",
+    "general": false
+   },
+   {
+    "element": "School-based health centers data and school absences data, as available",
+    "status": "met",
+    "citations": [
+     {
+      "clause_id": "GG.1354:III.B.2",
+      "quote": "p. School-based health centers data and school absences data, as available;"
+     }
+    ],
+    "note": "Listed in III.B.2.",
+    "general": false
+   },
+   {
+    "element": "School district McKinney-Vento Program eligibility screenings",
+    "status": "met",
+    "citations": [
+     {
+      "clause_id": "GG.1354:III.B.2",
+      "quote": "q. School district McKinney-Vento Program eligibility screenings to identify students experiencing homelessness;"
+     }
+    ],
+    "note": "Listed in III.B.2.",
+    "general": false
+   },
+   {
+    "element": "Risk stratification information for children in COHS counties with CCS WCM programs",
+    "status": "met",
+    "citations": [
+     {
+      "clause_id": "GG.1354:III.B.2",
+      "quote": "r. Risk stratification information for children in County Organized Health System (COHS) counties with CCS WCM programs;"
+     }
+    ],
+    "note": "Listed in III.B.2.",
+    "general": false
+   },
+   {
+    "element": "Information about SDOH, including standardized assessment tools and/or ICD-10 codes",
+    "status": "met",
+    "citations": [
+     {
+      "clause_id": "GG.1354:III.B.2",
+      "quote": "s. Information about SDOH, including standardized assessment tools and/or ICD-10 codes;"
+     }
+    ],
+    "note": "Listed in III.B.2.",
+    "general": false
+   },
+   {
+    "element": "Results from any available ACEs screening",
+    "status": "met",
+    "citations": [
+     {
+      "clause_id": "GG.1354:III.B.2",
+      "quote": "t. Results from any Adverse Childhood Experiences (ACEs) screening; and"
+     }
+    ],
+    "note": "Listed in III.B.2. It matches the element's ACEs screening wording.",
+    "general": false
+   },
+   {
+    "element": "Other cross-sector data (housing, social services, criminal justice history, HMIS, education system data)",
+    "status": "not_met",
+    "citations": [],
+    "note": "III.B.2.u covers housing, social services, foster care and criminal justice history, but does not name HMIS or education system data. GG.1667 mentions HMIS but concerns the PHM program, not ECM identification, so it cannot be combined.",
+    "general": false
+   }
+  ],
+  "verdict": "partial",
+  "explanation": "GG.1354 III.B.2 lists nearly all the required data sources for identifying Members for ECM. First 5 program data is not mentioned. The cross-sector item names only some of the required examples and omits HMIS and education system data. Add these to GG.1354 III.B.2.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 14211,
+  "output_tokens": 2384,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 4493
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.05271
+}

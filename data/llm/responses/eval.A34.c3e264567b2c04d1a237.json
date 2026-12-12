@@ -1,0 +1,33 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "Initial authorization period: 12 months",
+    "status": "met",
+    "clause_id": "GG.1354:II.G",
+    "quote": "For all Members authorized to receive ECM, the initial authorization period shall be twelve (12) months, and the reauthorization period shall be six (6) months.",
+    "note": "The clause sets the initial ECM authorization period at twelve (12) months.",
+    "general": false
+   },
+   {
+    "element": "Reauthorization period: 6 months",
+    "status": "met",
+    "clause_id": "GG.1354:II.G",
+    "quote": "For all Members authorized to receive ECM, the initial authorization period shall be twelve (12) months, and the reauthorization period shall be six (6) months.",
+    "note": "The same clause sets the ECM reauthorization period at six (6) months.",
+    "general": false
+   }
+  ],
+  "verdict": "covered",
+  "explanation": "CalOptima Health's ECM Eligibility and Outreach policy (GG.1354) and its ECM Service Delivery policy (GG.1353) both state that the initial ECM authorization period is 12 months and the reauthorization period is 6 months. Both elements are met.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 15526,
+  "output_tokens": 369,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3614
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.0351
+}

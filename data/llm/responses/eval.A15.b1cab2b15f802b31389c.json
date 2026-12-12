@@ -1,0 +1,35 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "Call center staff training on ECM",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "The only call center training clause (GG.1325:II.Q) is about Continuity of Care requests; the ECM training clauses are for ECM Providers and Provider care management staff, not call center staff.",
+    "general": false
+   },
+   {
+    "element": "Prepared to complete an ECM referral or route callers to MCP staff who can support completing a referral",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause says call center staff are trained to complete ECM referrals or route callers; GG.1356:III.E only says Members are informed through Customer Service staff, which is not training.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "The policies require training for ECM Providers and call center training on Continuity of Care, but none requires training call center staff on ECM or on completing or routing ECM referrals. The natural place to add it is GG.1356 (ECM Administration), Section III.F or II.H, or the Provider/staff training policy EE.1103.",
+  "look_in": [
+   "EE.1103"
+  ]
+ },
+ "usage": {
+  "input_tokens": 12860,
+  "output_tokens": 364,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3614
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.02972
+}

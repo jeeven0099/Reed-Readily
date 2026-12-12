@@ -1,0 +1,193 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "Enrollment data",
+    "status": "met",
+    "clause_id": "GG.1354:III.B.2",
+    "quote": "a. Enrollment data;",
+    "note": "Listed as a stored Member data source used to identify ECM Members.",
+    "general": false
+   },
+   {
+    "element": "Encounter data",
+    "status": "met",
+    "clause_id": "GG.1354:III.B.2",
+    "quote": "b. encounter data;",
+    "note": "Listed as a data source.",
+    "general": false
+   },
+   {
+    "element": "Utilization/claims data",
+    "status": "met",
+    "clause_id": "GG.1354:III.B.2",
+    "quote": "c. Utilization/claims data;",
+    "note": "Listed as a data source.",
+    "general": false
+   },
+   {
+    "element": "Pharmacy data",
+    "status": "met",
+    "clause_id": "GG.1354:III.B.2",
+    "quote": "d. Pharmacy data;",
+    "note": "Listed as a data source.",
+    "general": false
+   },
+   {
+    "element": "Laboratory results data",
+    "status": "met",
+    "clause_id": "GG.1354:III.B.2",
+    "quote": "e. Laboratory results data;",
+    "note": "Listed as a data source.",
+    "general": false
+   },
+   {
+    "element": "Assessment data",
+    "status": "met",
+    "clause_id": "GG.1354:III.B.2",
+    "quote": "f. Assessment data;",
+    "note": "Listed as a data source.",
+    "general": false
+   },
+   {
+    "element": "Clinical information on physical and/or behavioral health",
+    "status": "met",
+    "clause_id": "GG.1354:III.B.2",
+    "quote": "l. Clinical information on physical/behavioral health;",
+    "note": "Listed as a data source.",
+    "general": false
+   },
+   {
+    "element": "ADT feed data",
+    "status": "met",
+    "clause_id": "GG.1354:III.B.2",
+    "quote": "g. ADT feed data;",
+    "note": "Listed as a data source.",
+    "general": false
+   },
+   {
+    "element": "Local Health Information Exchange data",
+    "status": "met",
+    "clause_id": "GG.1354:III.B.2",
+    "quote": "h. Local Health Information Exchange Data;",
+    "note": "Listed as a data source.",
+    "general": false
+   },
+   {
+    "element": "Health Information Form (HIF)/Member Evaluation Tool (MET) data",
+    "status": "met",
+    "clause_id": "GG.1354:III.B.2",
+    "quote": "i. Health Information Form (HIF)/Member Evaluation Tool (MET);",
+    "note": "Listed as a data source.",
+    "general": false
+   },
+   {
+    "element": "Utilization data from PCPs, including results of the Individual Health Appointment, services, and screenings recommended by USPSTF and AAP/Bright Futures",
+    "status": "met",
+    "clause_id": "GG.1354:III.B.2",
+    "quote": "j. Utilization data from PCPs, including but not limited to results of the Individual Health Assessment, services, and screenings recommendation by the U.S. Preventive Services Task Force and American Academy of Pediatrics/Bright Futures;",
+    "note": "Same data source; the clause says Individual Health Assessment, the older name for the Individual Health Appointment.",
+    "general": false
+   },
+   {
+    "element": "Health Risk Stratification and Assessment survey for SPD",
+    "status": "met",
+    "clause_id": "GG.1354:III.B.2",
+    "quote": "k. Health Risk Stratification and Assessment survey for Seniors and Persons with Disabilities (SPD);",
+    "note": "Listed as a data source.",
+    "general": false
+   },
+   {
+    "element": "Behavioral Health/SUD data, as available",
+    "status": "met",
+    "clause_id": "GG.1354:III.B.2",
+    "quote": "m. Behavioral health/SUD data, as available;",
+    "note": "Listed as a data source.",
+    "general": false
+   },
+   {
+    "element": "Regional Center data",
+    "status": "met",
+    "clause_id": "GG.1354:III.B.2",
+    "quote": "n. Regional Center data;",
+    "note": "Listed as a data source.",
+    "general": false
+   },
+   {
+    "element": "Child Welfare data (foster care, Adoption Assistance Program, Family Maintenance)",
+    "status": "met",
+    "clause_id": "GG.1354:III.B.2",
+    "quote": "Child Welfare data (including foster care, Adoption Assistance Program, and Family Maintenance)",
+    "note": "Listed with the same sub-items.",
+    "general": false
+   },
+   {
+    "element": "First 5 program data",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause mentions First 5 program data.",
+    "general": false
+   },
+   {
+    "element": "School-based health centers data and school absences data, as available",
+    "status": "met",
+    "clause_id": "GG.1354:III.B.2",
+    "quote": "p. School-based health centers data and school absences data, as available;",
+    "note": "Listed as a data source.",
+    "general": false
+   },
+   {
+    "element": "School district McKinney-Vento Program eligibility screenings",
+    "status": "met",
+    "clause_id": "GG.1354:III.B.2",
+    "quote": "q. School district McKinney-Vento Program eligibility screenings to identify students experiencing homelessness;",
+    "note": "Listed as a data source.",
+    "general": false
+   },
+   {
+    "element": "Risk stratification information for children in COHS counties with CCS WCM programs",
+    "status": "met",
+    "clause_id": "GG.1354:III.B.2",
+    "quote": "r. Risk stratification information for children in County Organized Health System (COHS) counties with CCS WCM programs;",
+    "note": "Listed as a data source.",
+    "general": false
+   },
+   {
+    "element": "Information about SDOH, including standardized assessment tools and/or ICD-10 codes",
+    "status": "met",
+    "clause_id": "GG.1354:III.B.2",
+    "quote": "s. Information about SDOH, including standardized assessment tools and/or ICD-10 codes;",
+    "note": "Listed as a data source.",
+    "general": false
+   },
+   {
+    "element": "Results from any available ACEs screening",
+    "status": "met",
+    "clause_id": "GG.1354:III.B.2",
+    "quote": "t. Results from any Adverse Childhood Experiences (ACEs) screening; and",
+    "note": "Listed as a data source.",
+    "general": false
+   },
+   {
+    "element": "Other cross-sector data (housing, social services, criminal justice history, HMIS, education system data)",
+    "status": "met",
+    "clause_id": "GG.1354:III.B.2",
+    "quote": "u. Other available cross-sector data and information, including housing, social services, foster care, criminal justice history and other information relevant to the ECM POF.",
+    "note": "Covers other cross-sector data with the same examples; HMIS and education data are not named in this clause, but education data appear in items p and q.",
+    "general": false
+   }
+  ],
+  "verdict": "partial",
+  "explanation": "GG.1354 section III.B.2 lists nearly all the required data sources for identifying ECM Members, in the same terms as the requirement. The clause says CalOptima Health \"may\" use them, which describes the sources but does not commit the plan to use them. First 5 program data is not mentioned anywhere, so GG.1354 III.B.2 is the natural place to add it.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 14211,
+  "output_tokens": 2780,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3614
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.05658
+}

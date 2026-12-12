@@ -1,0 +1,49 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "The P&P must state that the MCP applies appropriate compliance review protocols and procedures to claim processing and Utilization Management systems upon receipt of a hospice election form or hospice claim.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "The clauses describe hospice notification and validation documents and timelines but do not state compliance review protocols applied to claim processing or UM systems on receipt of an election form or claim.",
+    "general": false
+   },
+   {
+    "element": "The P&P must state that these protocols and procedures identify the Member as receiving hospice.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause says protocols or procedures identify a Member as receiving hospice; validation criteria for providing Hospice Care are not the same thing.",
+    "general": false
+   },
+   {
+    "element": "The P&P must state that the protocols and procedures include informing the Member's PCP to notify them of the Member's election to hospice.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause requires informing the Member's PCP of the hospice election; the PCP is mentioned only for services unrelated to the terminal illness.",
+    "general": false
+   },
+   {
+    "element": "The P&P must state that the protocols and procedures include adding any other system indicators to flag Members receiving hospice services.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause mentions system indicators or flags for Members receiving hospice.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "The hospice policy GG.1503 covers notification, validation and documentation requirements for hospice providers, but it does not state compliance review protocols for claims and UM systems, PCP notification of hospice election, or system flags. The natural place to add this is GG.1503, or the claims and UM system policies.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 10789,
+  "output_tokens": 594,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3614
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.02788
+}

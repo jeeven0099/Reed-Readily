@@ -1,0 +1,33 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "For out-of-Network hospice Providers, the MCP should seek an agreement, such as a single case agreement or a letter of agreement, to cover hospice care services.",
+    "status": "met",
+    "clause_id": "EE.1141:II.E",
+    "quote": "CalOptima Health shall execute a Single Case Agreement LOA with an out-of-network Provider where Medically Necessary, Covered Services to a Member are required as follows:",
+    "note": "General clause for all out-of-network Providers; hospice is not named. It requires a single case agreement/LOA where Covered Services are needed and the Provider will not accept Non-Contracted rates, or for access or continuity needs. Hospice Care is a Covered Service.",
+    "general": true
+   },
+   {
+    "element": "Agreements with out-of-Network hospice Providers require the Provider to submit necessary documentation for the MCP to ensure hospice services are provided in accordance with coverage policy, including Medical Necessity.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause says single case agreements or LOAs with out-of-network hospice Providers require documentation submission. GG.1503:III.D lists documents for General Inpatient Care from a Hospice Provider, but it is not tied to out-of-network agreements and covers one level of care only.",
+    "general": false
+   }
+  ],
+  "verdict": "partial",
+  "explanation": "EE.1141 requires a single case agreement/LOA with out-of-network Providers, which covers hospice in general terms. No clause makes documentation submission a term of agreements with out-of-network hospice Providers. GG.1503 or EE.1141 would be the natural place to add that language.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 19511,
+  "output_tokens": 547,
+  "cache_creation_input_tokens": 3614,
+  "cache_read_input_tokens": 0
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.05353
+}

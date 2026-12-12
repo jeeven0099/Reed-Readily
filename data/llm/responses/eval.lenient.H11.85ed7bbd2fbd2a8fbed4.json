@@ -1,0 +1,44 @@
+{
+ "parsed": {
+  "split_problem": "",
+  "elements": [
+   {
+    "element": "Election of hospice care occurs when the Member or Authorized Representative voluntarily files an election statement with the hospice Provider",
+    "status": "not_met",
+    "citations": [],
+    "note": "GG.1503 II.C.4 says the Member or Authorized Representative signs a statement choosing Hospice Care, and II.D says a signed statement is filed with the Hospice Provider to revoke. Neither says that election occurs when a statement is voluntarily filed with the Hospice Provider. III.A requires a signed Notice of Election, but does not say it is filed with the provider or that this is when election occurs.",
+    "general": false
+   },
+   {
+    "element": "The hospice Provider is responsible for the coordination of hospice services",
+    "status": "not_met",
+    "citations": [],
+    "note": "III.B makes the Hospice Provider responsible for services related to the Terminal Illness. It does not say the provider is responsible for coordinating hospice services, so this is not established.",
+    "general": false
+   },
+   {
+    "element": "The hospice Provider must submit the DHCS election form (Medi-Cal Hospice Program Election Notice) to the Member's MCP within five calendar days of certification and election of hospice care",
+    "status": "conflict",
+    "citations": [
+     {
+      "clause_id": "GG.1503:III.F.1",
+      "quote": "A Hospice Provider shall submit Notification of Hospice election immediately and no later than thirty (30) calendar days after start of services."
+     }
+    ],
+    "note": "The policy gives 30 calendar days from start of services for the election notification, where the requirement says five calendar days from certification and election. That is a weaker deadline. The policy also does not name the DHCS Medi-Cal Hospice Program Election Notice.",
+    "general": false
+   }
+  ],
+  "verdict": "conflict",
+  "explanation": "The policy requires a signed election statement and makes the Hospice Provider responsible for services. It does not say that election occurs when the statement is filed with the provider, and it does not say the provider coordinates hospice services. Its 30-day notification deadline conflicts with the five-calendar-day deadline for the DHCS election form. GG.1503 section III.F should be revised to add the five-day deadline and the DHCS form.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 7708,
+  "output_tokens": 713,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 4493
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.023
+}

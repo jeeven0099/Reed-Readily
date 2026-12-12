@@ -1,0 +1,41 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "Member informed",
+    "status": "met",
+    "clause_id": "GG.1354:II.I",
+    "quote": "CalOptima Health shall provide notification of an ECM authorization decision to the requesting Provider and Member in accordance with CalOptima Health Policy GG.1507: Notification Requirements for Covered Services Requiring Prior Authorization.",
+    "note": "ECM authorization decisions, including denials, must be notified to the Member; GG.1354:III.F.3 also covers denials expressly.",
+    "general": false
+   },
+   {
+    "element": "Requesting individual or entity informed (as applicable)",
+    "status": "met",
+    "clause_id": "GG.1354:III.F.3",
+    "quote": "CalOptima Health shall notify the requesting Practitioner or Provider and/or Member or Member’s Authorized Representative, as appropriate, regarding any decision to deny, approve, modify, or delay an authorization request",
+    "note": "Requires notice of a denial to the requesting Practitioner or Provider, as appropriate.",
+    "general": false
+   },
+   {
+    "element": "Right to appeal and appeals process via NOA",
+    "status": "met",
+    "clause_id": "GG.1510:II.M",
+    "quote": "A NABD/ NOA sent by CalOptima Health or a Health Network notifying a Provider or a Member of a CalOptima Health or Health Network decision to delay, deny, modify, or recommend an alternative option to a requested service, shall inform a Member of their right to file an Appeal within sixty (60) calendar days of the date of the NABD/NOA.",
+    "note": "General clause for all denied requested services; ECM is not named. It requires the NOA to inform the Member of the right to appeal and the filing timeframe.",
+    "general": true
+   }
+  ],
+  "verdict": "covered",
+  "explanation": "GG.1354 requires notice of ECM authorization decisions, including denials, to the Member and the requesting Provider. GG.1510 requires the NOA for a denial to tell the Member of the right to appeal and the 60-day filing deadline. The appeal right is covered by a general clause, not an ECM-specific one.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 13925,
+  "output_tokens": 683,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3614
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.03504
+}

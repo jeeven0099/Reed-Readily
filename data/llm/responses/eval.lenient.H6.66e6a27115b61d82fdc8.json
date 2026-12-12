@@ -1,0 +1,37 @@
+{
+ "parsed": {
+  "split_problem": "",
+  "elements": [
+   {
+    "element": "For out-of-Network hospice Providers, the MCP should seek an agreement, such as a single case agreement or a letter of agreement, to cover hospice care services.",
+    "status": "met",
+    "citations": [
+     {
+      "clause_id": "EE.1141:II.E",
+      "quote": "CalOptima Health shall execute a Single Case Agreement LOA with an out-of-network Provider where Medically Necessary, Covered Services to a Member are required as follows:"
+     }
+    ],
+    "note": "General clause for all out-of-network Providers; hospice is not named. It requires a single case agreement/LOA with an out-of-network Provider for Medically Necessary Covered Services, which covers hospice care. The listed conditions are broad and its mandatory wording is at least as strong as the 'should seek' standard.",
+    "general": true
+   },
+   {
+    "element": "Agreements with out-of-Network hospice Providers require the Provider to submit necessary documentation for the MCP to ensure hospice services are provided in accordance with coverage policy, including Medical Necessity.",
+    "status": "not_met",
+    "citations": [],
+    "note": "GG.1503:III.D requires Hospice Providers to submit documents, but only for General Inpatient Care and without tying it to agreements with out-of-network hospice Providers. No shown clause says an LOA or single case agreement requires the Provider to submit documentation for coverage and Medical Necessity review.",
+    "general": false
+   }
+  ],
+  "verdict": "partial",
+  "explanation": "EE.1141 requires a single case agreement/LOA with out-of-network Providers for Medically Necessary Covered Services, which generally covers hospice. No clause states that these agreements require the out-of-network hospice Provider to submit documentation so CalOptima Health can verify coverage and Medical Necessity. The documentation requirement in GG.1503 applies only to General Inpatient Care. GG.1503 or EE.1141 would be the natural place to add this.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 17527,
+  "output_tokens": 640,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 4493
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.0419
+}

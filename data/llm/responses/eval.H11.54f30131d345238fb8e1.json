@@ -1,0 +1,41 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "Election of hospice care occurs when the Member or Authorized Representative voluntarily files an election statement with the hospice Provider",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "Clauses describe signing a statement and filing a revocation with the Hospice Provider, but none states that election occurs when the Member or Authorized Representative voluntarily files an election statement with the Hospice Provider.",
+    "general": false
+   },
+   {
+    "element": "The hospice Provider is responsible for the coordination of hospice services",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "III.B makes the Hospice Provider responsible for services related to the Terminal Illness, but does not say it is responsible for coordinating hospice services.",
+    "general": false
+   },
+   {
+    "element": "The hospice Provider must submit the DHCS election form (Medi-Cal Hospice Program Election Notice) to the Member's respective MCP within five calendar days of certification and election of hospice care",
+    "status": "conflict",
+    "clause_id": "GG.1503:III.F.1",
+    "quote": "A Hospice Provider shall submit Notification of Hospice election immediately and no later than thirty (30) calendar days after start of services.",
+    "note": "The clause sets a 30-day deadline from start of services for Notification, which is weaker than five calendar days from certification and election, and the DHCS Election Notice form is not named.",
+    "general": false
+   }
+  ],
+  "verdict": "conflict",
+  "explanation": "The policy does not state that election occurs when the Member files an election statement with the hospice Provider, nor that the Provider coordinates hospice services. Its Notification deadline of 30 calendar days after start of services is weaker than the required five calendar days from certification and election. GG.1503 section III.F is the natural place to correct the deadline and name the DHCS Medi-Cal Hospice Program Election Notice.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 7708,
+  "output_tokens": 611,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3614
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.02189
+}

@@ -1,0 +1,39 @@
+{
+ "parsed": {
+  "split_problem": "",
+  "elements": [
+   {
+    "element": "MCPs must provide hospice services to Members upon the Member's election to start and receive such care services.",
+    "status": "not_met",
+    "citations": [],
+    "note": "GG.1503 II.D says a Member may elect hospice and II.F.3 says Members may access Hospice Care within 24 hours of Notification, with no prior authorization for certain levels. None of these clauses states that CalOptima Health must provide hospice services upon the Member's election. They describe eligibility, notification and access, not the plan's duty to provide.",
+    "general": false
+   },
+   {
+    "element": "Hospice coverage is provided in benefit periods: two 90-day periods beginning on the date of hospice election, followed by unlimited 60-day periods.",
+    "status": "not_met",
+    "citations": [],
+    "note": "GG.1503 II.D gives two 90-day election periods followed by unlimited 60-day periods, which matches the period structure. It does not say the periods begin on the date of hospice election, and it does not say coverage is provided in those periods, so the element is not fully shown.",
+    "general": false
+   },
+   {
+    "element": "A benefit period starts on the day the Member receives hospice care and ends when the 90-day or 60-day period ends.",
+    "status": "not_met",
+    "citations": [],
+    "note": "No clause says when a benefit period starts (the day the Member receives hospice care) or that it ends when the 90-day or 60-day period ends. III.F.6 only mentions a recertification clock starting at intake in a transfer situation, which is a different point.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "GG.1503 describes the 90/90/60-day election period structure and hospice access and notification. It never states the plan's duty to provide hospice upon election, and it does not state that periods begin on the date of election or when a benefit period starts and ends. The natural place to add these statements is the Policy section of GG.1503.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 8820,
+  "output_tokens": 617,
+  "cache_creation_input_tokens": 4493,
+  "cache_read_input_tokens": 0
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.03504
+}

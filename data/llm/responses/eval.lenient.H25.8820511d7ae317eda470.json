@@ -1,0 +1,52 @@
+{
+ "parsed": {
+  "split_problem": "",
+  "elements": [
+   {
+    "element": "Upon Member election of hospice services, MCPs must ensure provision of and payment for the 12 listed hospice care services provided by a hospice Provider: nursing, physical/occupational/speech therapy, medical social services, home health aide and homemaker services, medical supplies and appliances, drugs and biologicals, physician services, counseling (bereavement, grief, dietary, spiritual), 24-hour crisis continuous nursing, inpatient respite care, short-term inpatient pain or symptom care, and other palliative Medi-Cal items in the hospice plan of care.",
+    "status": "met",
+    "citations": [
+     {
+      "clause_id": "GG.1503:II.A",
+      "quote": "CalOptima Health and its Health Networks shall be responsible for ensuring the provision of Hospice Care services for Terminally Ill Members who meet the requirements outlined in Section II.C of this policy."
+     },
+     {
+      "clause_id": "GG.1503:def:Hospice Care",
+      "quote": "1. Nursing services; 2. Physical or occupational therapy, or speech-language pathology; 3. Medical social services under the direction of a physician; 4. Home health aide and homemaker services; 5. Medical supplies and appliances; 6. Drugs and biologicals; 7. Physician services;"
+     },
+     {
+      "clause_id": "GG.1503:II.I",
+      "quote": "shall pay the standard per diem set by Medi-Cal to all Hospice Providers for Medi-Cal primary Members."
+     }
+    ],
+    "note": "II.A requires CalOptima Health to ensure provision of Hospice Care for eligible Members. The Hospice Care definition lists the services, including physician services, counseling, continuous nursing, respite, short-term inpatient care and other palliative items. II.I requires payment to Hospice Providers. All 12 items are in the definition.",
+    "general": false
+   },
+   {
+    "element": "MCPs may require that the Member use an in-Network hospice Provider.",
+    "status": "not_met",
+    "citations": [],
+    "note": "No clause says Members may be required to use an in-Network hospice Provider. The requirement is only permissive, so there is no conflict.",
+    "general": false
+   },
+   {
+    "element": "The in-Network requirement may apply only unless Medically Necessary services are not available in-Network.",
+    "status": "not_met",
+    "citations": [],
+    "note": "No clause addresses the exception for Medically Necessary services that are unavailable in-Network.",
+    "general": false
+   }
+  ],
+  "verdict": "partial",
+  "explanation": "The policy requires CalOptima Health and its Health Networks to ensure Hospice Care. The Hospice Care definition lists all 12 services, and the policy requires payment to Hospice Providers. Nothing in the clauses covers using an in-Network hospice Provider or the exception when Medically Necessary services are unavailable in-Network. GG.1503 would be the natural place to add this.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 10419,
+  "output_tokens": 941,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 4493
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.0307
+}

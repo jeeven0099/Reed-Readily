@@ -1,0 +1,40 @@
+{
+ "parsed": {
+  "split_problem": "",
+  "elements": [
+   {
+    "element": "No additional requirements beyond DHCS POF eligibility criteria",
+    "status": "met",
+    "citations": [
+     {
+      "clause_id": "GG.1354:II.G.1",
+      "quote": "CalOptima health shall base eligibility on the specific ECM POF criteria and no further criteria shall be required."
+     }
+    ],
+    "note": "The clause bases ECM eligibility on the POF criteria and says no further criteria are required. POF is defined as the groups defined by DHCS (see the POF definition). However, the lead-in to II.G also bases authorization on the Member's agreement to receive services, which is a consent step, but the specific clause states the no-further-criteria rule.",
+    "general": false
+   },
+   {
+    "element": "Authorization not withheld until a care plan has been completed",
+    "status": "not_met",
+    "citations": [],
+    "note": "No clause says authorization is not withheld or delayed pending a care plan. GG.1354:II.G only says that no further eligibility criteria are required, and II.H defers request processing to GG.1500 and GG.1508 without stating this. The care plan is mentioned only in a training clause.",
+    "general": false
+   }
+  ],
+  "verdict": "partial",
+  "explanation": "GG.1354 II.G.1 states that ECM eligibility rests on the POF criteria with no further criteria required, which meets the first demand. No clause says authorization cannot be held until a care plan is completed. The natural place to add this is GG.1354 II.G, with GG.1508 as a possible location of the processing detail.",
+  "look_in": [
+   "GG.1508",
+   "GG.1500"
+  ]
+ },
+ "usage": {
+  "input_tokens": 10534,
+  "output_tokens": 505,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 4493
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.02657
+}

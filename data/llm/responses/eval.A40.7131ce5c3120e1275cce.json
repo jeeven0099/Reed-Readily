@@ -1,0 +1,27 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "To inform Members that ECM has been authorized, the MCP must follow its standard notice process outlined in Exhibit A, Attachment 13, Provision 8, and APL 21-011.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "GG.1354 II.I and III.F.3 require notice of ECM authorization decisions in accordance with GG.1507, but the content of the standard notice process is not shown, and neither clause cites the Exhibit A provision or APL 21-011.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "GG.1354 requires CalOptima Health to notify the Provider and Member of an ECM authorization decision, and says to do so under GG.1507. The notice process itself is in GG.1507, which is not shown, so it cannot be confirmed that this is the standard notice process required. GG.1354 is the natural place to state it, or the GG.1507 clauses can be reviewed to confirm it.",
+  "look_in": [
+   "GG.1507"
+  ]
+ },
+ "usage": {
+  "input_tokens": 12252,
+  "output_tokens": 338,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3614
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.02825
+}

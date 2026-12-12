@@ -1,0 +1,34 @@
+{
+ "parsed": {
+  "split_problem": "",
+  "elements": [
+   {
+    "element": "Operationalize guidance in the ECM Referral Standards",
+    "status": "not_met",
+    "citations": [],
+    "note": "No clause mentions the DHCS ECM Referral Standards or says that CalOptima Health accepts or processes ECM referrals from ECM Providers, healthcare providers, community partners or other entities. GG.1667 and GG.1830 cover closed loop referrals by January 1, 2025, but these are outbound referrals to community resources, not the ECM referral standards. GG.1356 covers authorization and eligibility, not the referral standards.",
+    "general": false
+   },
+   {
+    "element": "Update existing ECM referral forms to align with the ECM Referral Standards",
+    "status": "not_met",
+    "citations": [],
+    "note": "No clause mentions ECM referral forms or updating them to align with DHCS guidance.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "The clauses shown cover ECM administration, authorization and closed loop referrals to community resources, but none states that CalOptima Health operationalizes the DHCS ECM Referral Standards or updated its ECM referral forms. The natural place to add this is GG.1354 (ECM Eligibility and Outreach) or GG.1356 (ECM Administration).",
+  "look_in": [
+   "GG.1354"
+  ]
+ },
+ "usage": {
+  "input_tokens": 13882,
+  "output_tokens": 431,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 4493
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.03252
+}

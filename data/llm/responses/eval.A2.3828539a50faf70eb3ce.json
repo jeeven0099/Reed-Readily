@@ -1,0 +1,35 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "Operationalize guidance in the ECM Referral Standards",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause mentions the DHCS ECM Referral Standards or sets a process for accepting ECM referrals from ECM Providers, healthcare providers, community partners or other entities; the closed loop referral clauses cover outbound referrals, not these standards.",
+    "general": false
+   },
+   {
+    "element": "Update existing ECM referral forms to align with the ECM Referral Standards",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause addresses ECM referral forms or updating them to align with DHCS guidance.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "The shown policies cover ECM authorization, provider training, payment and closed loop referrals to community resources. None adopts the DHCS ECM Referral Standards or addresses updating ECM referral forms. The natural place to add this is GG.1354 (ECM Eligibility and Outreach) or GG.1356 (ECM Administration).",
+  "look_in": [
+   "GG.1354"
+  ]
+ },
+ "usage": {
+  "input_tokens": 13882,
+  "output_tokens": 367,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3614
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.0318
+}

@@ -1,0 +1,25 @@
+{
+ "parsed": {
+  "split_problem": "",
+  "elements": [
+   {
+    "element": "In 2026, DHCS renamed 'presumptive authorization' to 'streamlined authorization'; the underlying streamlined authorization policy requirements did not change.",
+    "status": "not_met",
+    "citations": [],
+    "note": "None of the clauses uses the term 'streamlined authorization' or 'presumptive authorization'. GG.1354:III.D automatically authorizes ECM for Members transitioning from other MCPs, and GG.1354:II.G sets authorization periods, but neither adopts the renamed term.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "The shown ECM policies describe automatic authorization for transitioning Members and the standard authorization periods, but they never use the term 'streamlined authorization' (or 'presumptive authorization'). The natural place to add the term is GG.1354, CalAIM Enhanced Care Management - Eligibility and Outreach, in the automatic authorization section.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 12700,
+  "output_tokens": 329,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 4493
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.02914
+}

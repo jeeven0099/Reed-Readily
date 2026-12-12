@@ -1,0 +1,41 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "ECM Provider may initiate ECM services",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause describes streamlined authorization or lets an ECM Provider start ECM before CalOptima Health authorizes it; the clauses say CalOptima Health authorizes ECM.",
+    "general": false
+   },
+   {
+    "element": "30 calendar day timeframe",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "The only 30-day periods shown concern ECM Provider changes and PCP assignment, not a streamlined authorization window.",
+    "general": false
+   },
+   {
+    "element": "MCP pays for ECM services delivered during the 30 days",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "The payment clauses cover supplemental payment for Members authorized for ECM, with no commitment to pay for services delivered in a 30-day streamlined authorization period.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "None of the clauses describe streamlined authorization. They state that CalOptima Health authorizes ECM through a centralized system and set out the supplemental payment for authorized Members. Nothing lets an ECM Provider start services and be paid for a 30-day period before authorization. GG.1356 (ECM Administration) is the natural place to add this.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 12821,
+  "output_tokens": 437,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3614
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.03037
+}

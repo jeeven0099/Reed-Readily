@@ -1,0 +1,25 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "In 2026, DHCS renamed 'presumptive authorization' to 'streamlined authorization'; the underlying streamlined authorization policy requirements did not change.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause uses the term 'streamlined authorization' or 'presumptive authorization'; GG.1354:III.D only describes automatic authorization for Members transitioning from other MCPs, without that name.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "None of the shown clauses use the term 'streamlined authorization' (or 'presumptive authorization') for ECM. GG.1354 section III.D describes automatic authorization for transitioning Members, but does not use the renamed term. The natural place to add the terminology is GG.1354 (ECM Eligibility and Outreach).",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 12700,
+  "output_tokens": 291,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3614
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.02867
+}

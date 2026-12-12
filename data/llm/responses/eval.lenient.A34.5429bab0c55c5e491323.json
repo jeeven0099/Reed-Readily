@@ -1,0 +1,50 @@
+{
+ "parsed": {
+  "split_problem": "",
+  "elements": [
+   {
+    "element": "Initial authorization period: 12 months",
+    "status": "met",
+    "citations": [
+     {
+      "clause_id": "GG.1354:II.G",
+      "quote": "the initial authorization period shall be twelve (12) months"
+     },
+     {
+      "clause_id": "GG.1353:II.B",
+      "quote": "the initial authorization period will be twelve (12) months"
+     }
+    ],
+    "note": "Both ECM policies (GG.1354 and GG.1353) set the initial ECM authorization period at twelve months for all Members authorized to receive ECM.",
+    "general": false
+   },
+   {
+    "element": "Reauthorization period: 6 months",
+    "status": "met",
+    "citations": [
+     {
+      "clause_id": "GG.1354:II.G",
+      "quote": "the reauthorization period shall be six (6) months"
+     },
+     {
+      "clause_id": "GG.1353:II.B",
+      "quote": "the reauthorization period will be six (6) months"
+     }
+    ],
+    "note": "Both ECM policies state the reauthorization period is six months for all Members authorized to receive ECM.",
+    "general": false
+   }
+  ],
+  "verdict": "covered",
+  "explanation": "GG.1354 (Eligibility and Outreach) and GG.1353 (Service Delivery) each state that for all Members authorized to receive ECM, the initial authorization period is 12 months and the reauthorization period is 6 months. Both elements are met by ECM-specific clauses.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 15526,
+  "output_tokens": 446,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 4493
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.03596
+}

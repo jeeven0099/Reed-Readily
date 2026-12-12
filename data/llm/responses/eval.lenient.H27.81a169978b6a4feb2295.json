@@ -1,0 +1,63 @@
+{
+ "parsed": {
+  "split_problem": "",
+  "elements": [
+   {
+    "element": "A Member's voluntary election of hospice may be revoked or modified at any time during a benefit period.",
+    "status": "met",
+    "citations": [
+     {
+      "clause_id": "GG.1503:II.D",
+      "quote": "At any time during an election period, a Member may elect to revoke or modify Hospice Care."
+     }
+    ],
+    "note": "\"Election period\" corresponds to the benefit period; the clause allows revocation or modification at any time during it.",
+    "general": false
+   },
+   {
+    "element": "To revoke, the Member or Authorized Representative must file a signed statement with the hospice Provider revoking the election for the remainder of that benefit period.",
+    "status": "met",
+    "citations": [
+     {
+      "clause_id": "GG.1503:II.D",
+      "quote": "A Member or Member’s Authorized Representative must file a signed statement with the Hospice Provider revoking the Member election for the remainder of the election period."
+     }
+    ],
+    "note": "Same obligation: signed statement filed with the Hospice Provider, revoking for the remainder of the election period.",
+    "general": false
+   },
+   {
+    "element": "The signed revocation statement must include the effective date of the revocation.",
+    "status": "not_met",
+    "citations": [],
+    "note": "GG.1503:III.A lists the effective date as a required item on the Notice of Election or Revocation Statement, but it refers to the effective date of election, not of revocation. GG.1503:II.D does not mention an effective date. No clause requires the revocation effective date.",
+    "general": false
+   },
+   {
+    "element": "The hospice Provider must submit the Member's signed hospice revocation statement to the Member's MCP within five calendar days.",
+    "status": "not_met",
+    "citations": [],
+    "note": "No clause sets a five-calendar-day deadline for submitting the revocation statement. The 30-day Notification timeframe in III.F.1 concerns notification of election, not revocation.",
+    "general": false
+   },
+   {
+    "element": "The revocation effective date may not be retroactive.",
+    "status": "not_met",
+    "citations": [],
+    "note": "No clause states that the revocation effective date cannot be retroactive.",
+    "general": false
+   }
+  ],
+  "verdict": "partial",
+  "explanation": "GG.1503 section II.D covers revocation or modification at any time during the election period and the signed statement filed with the Hospice Provider. It does not require the revocation effective date, the five-calendar-day submission to CalOptima Health, or the ban on retroactive revocation. GG.1503 is the natural place to add these.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 11316,
+  "output_tokens": 781,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 4493
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.03089
+}

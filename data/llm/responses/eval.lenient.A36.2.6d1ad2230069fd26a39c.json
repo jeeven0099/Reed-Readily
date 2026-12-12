@@ -1,0 +1,41 @@
+{
+ "parsed": {
+  "split_problem": "",
+  "elements": [
+   {
+    "element": "Routine authorizations: within five working days",
+    "status": "not_met",
+    "citations": [],
+    "note": "GG.1354:II.H sends ECM requests to GG.1500 and GG.1508. The only routine-request timeframe shown (GG.1508:III.H.5.c) is a 14-calendar-day default denial, not a five-working-day decision standard. No clause sets five working days for routine ECM decisions.",
+    "general": false
+   },
+   {
+    "element": "Expedited requests: within 72 hours",
+    "status": "met",
+    "citations": [
+     {
+      "clause_id": "GG.1354:II.H",
+      "quote": "CalOptima Health shall process a request for ECM in accordance with CalOptima Health Policies GG.1500: Authorization Instructions for CalOptima Health Direct and CalOptima Health Community Network Providers and GG.1508: Authorization and Processing of Referrals."
+     },
+     {
+      "clause_id": "GG.1508:III.C",
+      "quote": "Such request is required to be decided within seventy-two (72) hours or as soon as the Member’s health condition requires."
+     }
+    ],
+    "note": "GG.1354:II.H requires ECM requests to be processed under GG.1508. GG.1508:III.C requires urgent authorization requests to be decided within 72 hours. This is a general authorization clause; ECM is not named in it.",
+    "general": true
+   }
+  ],
+  "verdict": "partial",
+  "explanation": "The ECM policy GG.1354 sends ECM requests to GG.1500 and GG.1508. GG.1508 sets a 72-hour decision time for urgent requests, which covers expedited ECM requests. No clause states a five-working-day decision time for routine ECM authorizations. GG.1508:III.H.5.c gives a 14-calendar-day default-denial period instead. The natural place to add a five-working-day standard is GG.1354 or GG.1508.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 20894,
+  "output_tokens": 619,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 4493
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.04843
+}

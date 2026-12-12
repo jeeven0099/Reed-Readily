@@ -1,0 +1,39 @@
+{
+ "parsed": {
+  "split_problem": "",
+  "elements": [
+   {
+    "element": "For out-of-Network hospice Providers, the MCP must ensure the hospice Provider has Medicare certification prior to payment of claims.",
+    "status": "not_met",
+    "citations": [],
+    "note": "No clause requires CalOptima Health to confirm Medicare certification of an out-of-network hospice Provider before paying claims. The clauses cover per diem payment, notification and validation, and the physician's certification of terminal illness, which is not the Provider's Medicare certification.",
+    "general": false
+   },
+   {
+    "element": "For out-of-Network hospice Providers, the MCP must ensure the hospice Provider is licensed by the California Department of Public Health (CDPH) prior to payment of claims.",
+    "status": "not_met",
+    "citations": [],
+    "note": "No clause requires verifying that an out-of-network hospice Provider holds a CDPH license before claims are paid. The only CDPH mention is in the SNF definition, which is unrelated.",
+    "general": false
+   },
+   {
+    "element": "For out-of-Network hospice Providers, the MCP must ensure the hospice Provider has a National Provider Identifier prior to payment of claims.",
+    "status": "not_met",
+    "citations": [],
+    "note": "The NPI definition only says NPIs are used in transactions. No clause requires an out-of-network hospice Provider to have an NPI before claims are paid.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "GG.1503 covers hospice coverage, payment rates, notification and validation for Medi-Cal Members. It does not say that out-of-network hospice Providers must be verified for Medicare certification, CDPH licensure and an NPI before claims are paid. The natural place to add this is GG.1503, in the hospice payment or out-of-network provisions.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 9762,
+  "output_tokens": 583,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 4493
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.0258
+}

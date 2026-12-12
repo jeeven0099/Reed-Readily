@@ -1,0 +1,48 @@
+{
+ "parsed": {
+  "split_problem": "",
+  "elements": [
+   {
+    "element": "A hospice Provider must obtain written certification of terminal illness for each hospice benefit period.",
+    "status": "met",
+    "citations": [
+     {
+      "clause_id": "GG.1503:III.A",
+      "quote": "The physician has executed a certification of Terminal Illness that complies with Title 42 Code of Federal Regulations (CFR), Section 418.22."
+     },
+     {
+      "clause_id": "GG.1503:II.F.3",
+      "quote": "Validation: Required for each certification period – two (2) ninety (90) calendar day periods, then unlimited 60 calendar day periods."
+     }
+    ],
+    "note": "III.A requires a physician-executed certification of Terminal Illness before CalOptima Health covers Hospice Care. II.F.3 requires validation for each certification period, with Certification of Terminal Illness documentation presented before the current period expires. Together they show certification for each benefit period.",
+    "general": false
+   },
+   {
+    "element": "For the initial 90-day benefit period, the hospice Provider must obtain written certification statements from the medical director of the hospice, the physician designee, or the physician member of the hospice interdisciplinary group, as well as the Member's attending physician if the Member has one.",
+    "status": "not_met",
+    "citations": [],
+    "note": "II.C.2 says only that 'a hospice physician (and attending physician, if any) certifies'. It does not name the medical director, the physician designee or the physician member of the interdisciplinary group, and it does not require written statements from each. This is too vague to establish the element.",
+    "general": false
+   },
+   {
+    "element": "For subsequent benefit periods, the certification must be done by the medical director of the hospice, the physician designee, or the physician member of the hospice interdisciplinary group.",
+    "status": "not_met",
+    "citations": [],
+    "note": "No clause says who must certify for subsequent benefit periods. The clauses on recertification address only face-to-face encounters and timing, and do not name the medical director, physician designee or interdisciplinary group physician.",
+    "general": false
+   }
+  ],
+  "verdict": "partial",
+  "explanation": "The policy requires a physician certification of terminal illness and validation for each certification period. It does not say who must sign the certification, either for the initial 90-day period (medical director, physician designee or interdisciplinary group physician, plus the attending physician) or for later periods. GG.1503 would be the place to add the certifier roles.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 9558,
+  "output_tokens": 765,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 4493
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.02722
+}

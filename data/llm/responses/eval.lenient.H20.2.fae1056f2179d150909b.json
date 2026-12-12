@@ -1,0 +1,39 @@
+{
+ "parsed": {
+  "split_problem": "",
+  "elements": [
+   {
+    "element": "The P&P states that an MCP may require documentation of medical justification for continuous home care and/or respite home care following general inpatient and continuous care.",
+    "status": "not_met",
+    "citations": [],
+    "note": "GG.1503:II.F.3 says the hospice provider shall provide documentation to support these levels of care and sets validation requirements, but it does not say CalOptima may require medical justification following general inpatient and continuous care. GG.1503:III.F.3 deals with inadequate justification, not the right to require it for respite care.",
+    "general": false
+   },
+   {
+    "element": "The P&P states that if the documentation does not support the continuous or respite home care level of care, or is inadequate, reimbursement may be reduced to the routine home care rate.",
+    "status": "not_met",
+    "citations": [],
+    "note": "GG.1503:III.F.3 lets the Medical Director modify to a lower level of care when justification is inadequate for Continuous Home Care or General Inpatient Care. It does not cover Respite Care or name the Routine Home Care rate. GG.1503:II.F.4 reduces General Inpatient Care to Routine Home Care, not continuous or respite care, and neither clause mentions reduced reimbursement.",
+    "general": false
+   },
+   {
+    "element": "The P&P states that the hospice Provider may submit an appeal for reconsideration of payment by including additional documentation of medical necessity for the increased level of care.",
+    "status": "not_met",
+    "citations": [],
+    "note": "GG.1503:III.F.3 gives the Hospice Provider a right to appeal the Level of Care decision, but it does not say the appeal is for reconsideration of payment or that additional documentation of medical necessity may be included. GG.1510 describes general appeal processing and does not address this hospice situation.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "GG.1503 requires hospice documentation to validate the levels of care. It also lets the Medical Director lower the level of care when documentation is inadequate and gives hospices a right to appeal. It does not state that CalOptima may require medical justification for continuous or respite home care following general inpatient care, that reimbursement may be reduced to the routine home care rate, or that the hospice can submit additional documentation in a payment reconsideration appeal. The natural place to add this is GG.1503 section III.F.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 16395,
+  "output_tokens": 767,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 4493
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.04091
+}

@@ -1,0 +1,35 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "The P&P must state that the Medi-Cal FFS program does not permit prior authorization of hospice services, except for inpatient admissions.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "GG.1503:II.F.3 says CalOptima Health does not require prior authorization for Routine, Continuous and Respite care and requires authorization for General Inpatient Care, but it never says the Medi-Cal FFS program does not permit prior authorization of hospice services; it states the plan's own rule, not the FFS rule.",
+    "general": false
+   },
+   {
+    "element": "The P&P must state that MCPs adhere to the same utilization review standards required by federal law, 42 CFR 438.210(a).",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause says CalOptima Health follows the same utilization review standards required by federal law or cites 42 CFR 438.210(a).",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "GG.1503 sets CalOptima Health's own hospice authorization rules: no prior authorization for routine, continuous and respite care, and authorization required for General Inpatient Care. It does not state that Medi-Cal FFS bars prior authorization of hospice except for inpatient admissions, and it does not say the plan follows the federal utilization review standards of 42 CFR 438.210(a). The natural place to add both statements is GG.1503, in the Notification and Validation section, or the utilization management policy GG.1508.",
+  "look_in": [
+   "GG.1508"
+  ]
+ },
+ "usage": {
+  "input_tokens": 10816,
+  "output_tokens": 509,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3614
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.02708
+}

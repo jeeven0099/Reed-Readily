@@ -1,0 +1,49 @@
+{
+ "parsed": {
+  "elements": [
+   {
+    "element": "The hospice Provider must submit the DHCS election form to the Member's MCP within five calendar days of certification and election of hospice care.",
+    "status": "conflict",
+    "clause_id": "GG.1503:III.F.1",
+    "quote": "A Hospice Provider shall submit Notification of Hospice election immediately and no later than thirty (30) calendar days after start of services.",
+    "note": "The clause sets a 30-calendar-day deadline from start of services, which is weaker than the required five calendar days from certification and election.",
+    "general": false
+   },
+   {
+    "element": "If the hospice Provider does not timely submit the election form, the MCP is not obligated to cover and pay for hospice days from the hospice admission date to the date the form is submitted to and accepted by the MCP.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "GG.1503:III.F.2 only says late Notification/Validation requests are not approved for services rendered before submission, tied to the 30-day and 120-day deadlines; it does not address the election form or the five-day rule, so the doubt is resolved as not met.",
+    "general": false
+   },
+   {
+    "element": "The non-covered hospice days are the hospice Provider's liability.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause states that the non-covered days are the hospice Provider's liability.",
+    "general": false
+   },
+   {
+    "element": "The hospice Provider cannot bill the Member for the non-covered hospice days.",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause prohibits the hospice Provider from billing the Member for these days.",
+    "general": false
+   }
+  ],
+  "verdict": "conflict",
+  "explanation": "GG.1503 sets a 30-calendar-day Notification deadline (120 days for retroactive eligibility), which is weaker than the five-calendar-day election form deadline. It says nothing about the hospice Provider's liability for the non-covered days or about a ban on billing the Member. The late-submission non-payment language is tied to Notification/Validation rather than the election form. GG.1503 is the natural place to align the deadline and add the missing statements.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 9709,
+  "output_tokens": 689,
+  "cache_creation_input_tokens": 3614,
+  "cache_read_input_tokens": 0
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.03534
+}

@@ -1,0 +1,39 @@
+{
+ "parsed": {
+  "split_problem": "",
+  "elements": [
+   {
+    "element": "Actively assess pre-existing Member relationships with ECM Providers",
+    "status": "not_met",
+    "citations": [],
+    "note": "No ECM clause says CalOptima Health assesses or checks a Member's existing relationships with ECM Providers. DD.2006b covers PCP relationships for CHCN, which is a different activity and a different program.",
+    "general": false
+   },
+   {
+    "element": "Prioritize assignment to provider known and trusted by the Member",
+    "status": "not_met",
+    "citations": [],
+    "note": "GG.1356:II.D says CalOptima Health honors Member choice in assigning Members to ECM Providers, but it does not require prioritizing a provider the Member already knows and trusts. Member choice is not the same as prioritizing an existing relationship. The PCP continuity clauses in DD.2006b concern primary care, not ECM.",
+    "general": false
+   },
+   {
+    "element": "Independent of referral source",
+    "status": "not_met",
+    "citations": [],
+    "note": "No clause says the assignment to a known and trusted provider applies regardless of who made the referral. GG.1354:II.F only lets various parties request ECM and accept referrals.",
+    "general": false
+   }
+  ],
+  "verdict": "not_covered",
+  "explanation": "The ECM policies say CalOptima Health honors Member choice in assigning ECM Providers. They do not require assessing a Member's existing relationships with ECM Providers, prioritizing a known and trusted provider, or doing so regardless of the referral source. The continuity-of-relationship language in DD.2006b is about PCPs, not ECM. The natural place to add this is GG.1356 (ECM Administration) or GG.1354 (ECM Eligibility and Outreach), where ECM Provider assignment is described.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 11192,
+  "output_tokens": 572,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 4493
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.02855
+}

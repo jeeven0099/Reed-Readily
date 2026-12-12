@@ -1,0 +1,51 @@
+{
+ "parsed": {
+  "split_problem": "",
+  "elements": [
+   {
+    "element": "Monitor sources of referrals for ECM",
+    "status": "not_met",
+    "citations": [],
+    "note": "No clause requires CalOptima Health to monitor where ECM referrals come from. GG.1356:III.D and GG.1354:II.F describe who may refer and how referrals are accepted, and the tracking clauses in GG.1355 concern Community Supports, not ECM.",
+    "general": false
+   },
+   {
+    "element": "Monitor levels of Member engagement/acceptance of ECM",
+    "status": "met",
+    "citations": [
+     {
+      "clause_id": "GG.1356:III.G.10",
+      "quote": "CalOptima Health shall collect and aggregate ECM Provider level data to identify trends in outreach, engagement, quality of care plans, and Member contact on a quarterly basis"
+     }
+    ],
+    "note": "The clause requires quarterly collection and trend analysis of ECM Provider data on outreach and engagement, which corresponds to monitoring Member engagement levels. Acceptance is not named separately, but engagement is the closest match.",
+    "general": false
+   },
+   {
+    "element": "Improve overall referral and engagement patterns",
+    "status": "not_met",
+    "citations": [],
+    "note": "GG.1356:III.G.10 says CalOptima Health works with ECM Providers to address gaps or disparities in outreach and engagement. It does not mention referral patterns, so it does not establish improving referral and engagement patterns overall.",
+    "general": false
+   },
+   {
+    "element": "Track referral source mix in pursuit of a majority of community-based referrals rather than MCP-originated",
+    "status": "not_met",
+    "citations": [],
+    "note": "No clause tracks the mix of referral sources or sets a goal of mostly community-based referrals.",
+    "general": false
+   }
+  ],
+  "verdict": "partial",
+  "explanation": "The policies require quarterly collection and trend analysis of ECM Provider engagement data and work with providers on gaps. They do not require monitoring of ECM referral sources, tracking of the community-based versus MCP-originated referral mix, or improvement of referral patterns. GG.1356 (ECM Administration) is the natural place to add these.",
+  "look_in": []
+ },
+ "usage": {
+  "input_tokens": 12627,
+  "output_tokens": 688,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 4493
+ },
+ "model": "sonnet-5-5",
+ "cost_usd": 0.03258
+}
