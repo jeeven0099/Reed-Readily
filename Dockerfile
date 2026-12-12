@@ -1,0 +1,39 @@
+# The Readily app as one container: FastAPI + the static page, local search, Reed through the API.
+# Built and smoke-tested by CI (.github/workflows/ci.yml), then run as a Hugging Face Space.
+#
+# Secrets come from the environment (Space settings), never from the image:
+#   ANTHROPIC_API_KEY   the API key for Reed's paid calls
+#   APP_PASSCODE        unlocks paid and saving actions in the app
+# Without them the app still opens read-only.
+
+FROM python:3.14-slim
+
+ENV PYTHONDONTWRITEBYTECODE=1 \
+    PYTHONUNBUFFERED=1 \
+    PIP_NO_CACHE_DIR=1 \
+    PIP_DISABLE_PIP_VERSION_CHECK=1 \
+    HF_HUB_DISABLE_TELEMETRY=1
+
+# Hugging Face Spaces run the container as user 1000.
+RUN useradd -m -u 1000 user && mkdir /app && chown user:user /app
+WORKDIR /app
+
+# CPU-only torch first (the default wheel pulls in GPU libraries the Space does not have),
+# then the pinned rest.
+COPY requirements.txt .
+RUN pip install torch==2.15.0 --index-url https://download.pytorch.org/whl/cpu \
+ && pip install -r requirements.txt
+
+USER user
+ENV HOME=/home/user HF_HOME=/home/user/.cache/huggingface
+
+# Bake in the search model (about 1.3 GB) so a cold start does not download it.
+# Must be build_index.MODEL (tests/test_index_inputs.py checks this line).
+RUN python -c "from sentence_transformers import SentenceTransformer; SentenceTransformer('BAAI/bge-large-en-v1.5', device='cpu')"
+ENV HF_HUB_OFFLINE=1
+
+COPY --chown=user:user . .
+
+EXPOSE 7860
+# One worker: jobs and their progress live in this process's memory.
+CMD ["python", "-m", "uvicorn", "app.server:app", "--host", "0.0.0.0", "--port", "7860"]

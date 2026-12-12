@@ -1,11 +1,15 @@
-pymupdf
-sentence-transformers
-torch
-bm25s
-snowballstemmer
-truststore
-numpy
-anthropic
-fastapi
-uvicorn
-python-multipart
+# What the app and the command-line scripts need. Pinned to the versions the results were made with;
+# the Docker image (Hugging Face Space) installs exactly these. torch is installed from the CPU-only
+# index in the Dockerfile first (no GPU on the Space), which satisfies the pin below.
+torch==2.15.0
+sentence-transformers==6.3.0
+transformers==5.27.0
+pymupdf==2.2
+bm25s==0.3.17
+snowballstemmer==3.2.1
+truststore==0.10.5
+numpy==2.5.5
+anthropic==2.20.0
+fastapi==0.168.0
+uvicorn==0.56.0
+python-multipart==0.0.34

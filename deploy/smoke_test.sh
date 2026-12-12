@@ -1,0 +1,38 @@
+#!/usr/bin/env bash
+# Start the built image and check that the app works before it is deployed. Free: no API key,
+# no passcode, no model calls. Usage: deploy/smoke_test.sh <image>
+set -euo pipefail
+IMAGE="${1:-readily}"
+URL=http://localhost:7860
+
+docker run -d --name readily-smoke -p 7860:7860 "$IMAGE" >/dev/null
+trap 'docker logs readily-smoke 2>&1 | tail -40; docker rm -f readily-smoke >/dev/null' EXIT
+
+echo "waiting for the server"
+for _ in $(seq 60); do curl -sf "$URL/" >/dev/null && break; sleep 2; done
+curl -sf "$URL/" | grep -q "<title>" || { echo "FAIL: the page did not load"; exit 1; }
+echo "ok   page"
+
+for path in /api/guides /api/questionnaires /api/policies /api/journal /static/app.js; do
+  code=$(curl -s -o /dev/null -w "%{http_code}" "$URL$path")
+  [ "$code" = 200 ] || { echo "FAIL: $path returned $code"; exit 1; }
+  echo "ok   $path"
+done
+
+# No passcode is set in this container, so paid and saving actions must be refused.
+code=$(curl -s -o /dev/null -w "%{http_code}" -X POST "$URL/api/unlock" \
+       -H "content-type: application/json" -d '{"passcode": "guess"}')
+[ "$code" = 403 ] || { echo "FAIL: unlock without a server passcode returned $code, expected 403"; exit 1; }
+echo "ok   paid actions locked without a passcode"
+
+# Search: the baked-in model and the committed index must load on Linux and find the right policy.
+docker exec -i readily-smoke python - <<'EOF'
+import sys
+sys.path.insert(0, "readily")
+from search import Searcher
+s = Searcher("data/app/library/index", "data/app/library/policies")
+ids = [r["id"] for r in s.search("notify CalOptima when a Member elects hospice", 5)]
+print("     top results:", ids[:3])
+assert ids and ids[0].startswith("GG.1503"), ids
+print("ok   search")
+EOF

@@ -1,0 +1,6 @@
+# The Space repository's .gitattributes (the deploy job puts it in place of the GitHub one):
+# large binary files are stored as large-file objects, and PDFs never get line-ending changes.
+*.npy filter=lfs diff=lfs merge=lfs -text
+*.pdf filter=lfs diff=lfs merge=lfs -text
+*.safetensors filter=lfs diff=lfs merge=lfs -text
+*.bin filter=lfs diff=lfs merge=lfs -text
