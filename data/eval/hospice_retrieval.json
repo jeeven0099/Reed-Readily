@@ -1,0 +1,173 @@
+{
+  "note": "Questionnaire questions (APL 25-008) with the clause(s) that answer them, labelled by reading the policies with grep, independently of the search. A hit is any gold id in the top k.",
+  "questions": [
+    {
+      "q": 1,
+      "text": "Does the P&P state that under existing Contract requirements and state law, MCPs are required to provide hospice services upon Member election to start and receive such care services? Hospice coverage is provided in benefit periods: Two 90-day periods, beginning on the date of hospice election; followed by unlimited 60-day periods. A benefit period starts the day the Member receives hospice care and ends when the 90-day or 60-day period ends.",
+      "gold": [
+        "GG.1503:II.D"
+      ]
+    },
+    {
+      "q": 3,
+      "text": "Does the P&P state that to avoid problems caused by late referrals, MCP P&Ps should clarify and detail how Members may access hospice care services in a timely manner, preferably within 24 hours of the request from in-Network hospice Providers?",
+      "gold": [
+        "GG.1503:II.F.3"
+      ]
+    },
+    {
+      "q": 5,
+      "text": "Does the P&P state Members who elect hospice care are entitled to curative treatment for conditions unrelated to their terminal illness?",
+      "gold": [
+        "GG.1503:II.L",
+        "GG.1503:III.F.8",
+        "GG.1503:II.F.2"
+      ]
+    },
+    {
+      "q": 6,
+      "text": "Does the P&P state that for out-of-Network hospice Providers, the MCP should seek an agreement, such as a single case agreement or a letter of agreement, to cover hospice care services, and that agreements with the out-of-Network hospice Provider require the Provider to submit necessary documentation for the MCP to ensure that hospice services are provided in accordance with coverage policy, including Medical Necessity?",
+      "gold": [
+        "GG.1508:III.G.5",
+        "EE.1141:II.E"
+      ]
+    },
+    {
+      "q": 10,
+      "text": "Does the P&P state that requirements for the initiation of outpatient hospice services include a certification by the attending physician and/or the hospice medical director that a Member has a terminal illness with a life expectancy of six months or less, and the Member's election of hospice services in lieu of curative care for the terminal illness?",
+      "gold": [
+        "GG.1503:II.C",
+        "GG.1503:III.A"
+      ]
+    },
+    {
+      "q": 11,
+      "text": "Does the P&P state that election of hospice care occurs when the Member or Authorized Representative voluntarily files an election statement with the hospice Provider, and that the hospice Provider is responsible for the coordination of hospice services and must submit the appropriate Department of Health Care Services' (DHCS) election form (Medi-Cal Hospice Program Election Notice) to the Member's respective MCP within five calendar days of certification and election of hospice care?",
+      "gold": [
+        "GG.1503:III.F.1",
+        "GG.1503:III.A"
+      ],
+      "parts_gold": [
+        [
+          "GG.1503:III.A",
+          "GG.1503:II.C"
+        ],
+        [
+          "GG.1503:III.F.1"
+        ]
+      ]
+    },
+    {
+      "q": 14,
+      "text": "Does the P&P state that a hospice Provider must obtain written certification of terminal illness for each hospice benefit period? For the initial 90-day benefit period, the hospice Provider must obtain written certification statements from the medical director of the hospice, the physician designee (as defined in 42 CFR 418.3), or the physician member of the hospice interdisciplinary group; as well as the Member's attending physician (generally the Member's Primary Care Physician and/or referring physician), if the Member has an attending physician. For subsequent benefit periods, the certification must be done by the medical director of the hospice, the physician designee, or the physician member of the hospice interdisciplinary group.",
+      "gold": [
+        "GG.1503:III.F.4",
+        "GG.1503:III.F.5",
+        "GG.1503:III.A"
+      ],
+      "parts_gold": [
+        [
+          "GG.1503:II.C",
+          "GG.1503:III.A"
+        ],
+        [
+          "GG.1503:III.F.4",
+          "GG.1503:III.F.5"
+        ]
+      ]
+    },
+    {
+      "q": 20,
+      "text": "Does the P&P state an MCP may require documentation of medical justification for continuous home care and/or respite home care following the provision of general inpatient and continuous care, and that if the documentation does not support the continuous home care or respite home care levels of care, or if the documentation included is inadequate, reimbursement may be reduced to the rate for routine home care? Also, the hospice Provider may submit an appeal for reconsideration of payment by including additional documentation of the medical necessity for the increased level of care?",
+      "gold": [
+        "GG.1503:III.F.3"
+      ]
+    },
+    {
+      "q": 25,
+      "text": "Does the P&P state that upon Member election of hospice services, MCPs must ensure provision of, and payment for, the 12 listed hospice care services as provided by a hospice Provider, and that MCPs may require that the Member use an in-Network hospice Provider, unless Medically Necessary services are not available in-Network?",
+      "gold": [
+        "GG.1503:III.B",
+        "GG.1503:II.A.1"
+      ]
+    },
+    {
+      "q": 27,
+      "text": "Does the P&P state a Member's voluntary election may be revoked or modified at any time during a benefit period, and that to revoke the election of hospice care, the Member or Authorized Representative must file a signed statement with the hospice Provider revoking the individual election for the remainder of that benefit period, including the effective date of the revocation? Also, the hospice Provider must submit the MCP Member's signed hospice revocation statement to the Member's respective MCP within five calendar days, and the revocation effective date may not be retroactive?",
+      "gold": [
+        "GG.1503:II.D"
+      ]
+    },
+    {
+      "q": 30,
+      "text": "Does the P&P state a Member or Authorized Representative may change the designation of a hospice Provider once in each benefit period from the original hospice Provider with which the election was made, and that this change of the designated hospice Provider is not a revocation of the hospice benefit?",
+      "gold": [
+        "GG.1503:II.G",
+        "GG.1503:II.D"
+      ]
+    },
+    {
+      "q": 40,
+      "text": "Does the P&P state a hospice day billed at the routine home care level in the first 60 days of a hospice election is paid at the high routine home care rate? That a hospice day billed at the routine home care level on day 61 or later of the hospice election is paid at the low routine home care rate? And for a hospice Member that is discharged and readmitted to hospice services within 60 days of the discharge, the hospice days will continue to follow the Member at the routine home care rates outlined above (i.e. the first 60 days paid at the high routine home care rate and day 61 or later paid at the low routine home care rate)? Also, if the hospice Member is discharged from hospice care for more than 60 days, a new election to hospice will initiate a reset of the Member's 60-day window, paid at the routine home care high rate upon the new admission? Additionally, routine home care days that occur during the last seven days of a hospice election ending with a patient discharged due to death are eligible for a service intensity add-on payment?",
+      "gold": [
+        "GG.1503:II.J"
+      ],
+      "parts_gold": [
+        [
+          "GG.1503:II.J"
+        ],
+        [
+          "GG.1503:II.F.5"
+        ]
+      ]
+    },
+    {
+      "q": 47,
+      "text": "Does the P&P state that for all Members with both Medicare and Medi-Cal coverage (dual eligibles), MCPs must ensure that Medicare remains the primary payor for the hospice care services, and MCPs must cover cost sharing for contracted services?",
+      "gold": [
+        "GG.1503:II.I"
+      ],
+      "parts_gold": [
+        [
+          "GG.1503:II.I",
+          "GG.1503:II.A.1",
+          "FF.2003:III.F.3"
+        ],
+        [
+          "FF.2003:III.F.3",
+          "FF.2003:III.F.1"
+        ]
+      ]
+    },
+    {
+      "q": 55,
+      "text": "Does the P&P state that the Medi-Cal Fee-For-Service (FFS) program does not permit Prior Authorization of hospice services, except for inpatient admissions, as outlined in state law; therefore, MCPs adhere to the same Utilization Review standards as required by federal law?",
+      "gold": [
+        "GG.1503:II.F.3",
+        "GG.1503:II.F.4"
+      ]
+    },
+    {
+      "q": 57,
+      "text": "Does the P&P state that per Medicare policy (Medicare Benefit Policy Manual (Chapter 9) section 40.1.5), general inpatient care may be required for procedures necessary for pain control or acute or chronic symptom management that cannot appropriately be provided in other settings? And that skilled nursing care may be needed by a Member whose home support has broken down, making it no longer appropriate to furnish needed care in the home setting? Also, general inpatient care under the hospice benefit is not equivalent to a hospital level of care under the Medicare hospital benefit? (P&P may include examples provided in APL)",
+      "gold": [
+        "GG.1503:III.D",
+        "GG.1503:III.E"
+      ]
+    }
+  ],
+  "expected_gaps": [
+    {
+      "q": 2,
+      "text": "Does the P&P state that Members who qualify for and elect to receive hospice care services remain enrolled in an MCP while receiving such services?",
+      "why": "no Medi-Cal policy says hospice Members stay enrolled"
+    },
+    {
+      "q": 9,
+      "text": "Does the P&P state that for out-of-Network hospice Providers, MCPs must ensure the hospice Provider has Medicare certification, is licensed by the California Department of Public Health (CDPH), and has a National Provider Identifier prior to payments of claims?",
+      "why": "no policy requires Medicare certification / CDPH licence / NPI of out-of-network hospices"
+    }
+  ],
+  "prefer_note": "Tested favouring GG.1503 (the only policy with Hospice in the title): Q6 fell from rank 6 to 12 and Q25 from 13 to 15, so the questionnaire runs without a program.",
+  "parts_note": "parts_gold: for questions whose parts are answered by different clauses, one list of acceptable clauses per part. 'all parts' counts a question only if every part has a clause in what Reed reads. Q11: election by signed statement / 5-day election notice. Q14: initial certification / recertification for later periods. Q40: high and low routine home care rates / service intensity add-on. Q47: Medicare is primary / plan pays cost sharing."
+}

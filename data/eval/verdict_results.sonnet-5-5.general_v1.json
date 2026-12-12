@@ -1,0 +1,3572 @@
+[
+ {
+  "id": "H1",
+  "expected": "partial",
+  "acceptable": [
+   "covered"
+  ],
+  "got": "partial",
+  "model_verdict": "partial",
+  "mark": "exact",
+  "rounds": 1,
+  "looked_in": [],
+  "bad_quotes": 0,
+  "cost_usd": 0.0194,
+  "explanation": "GG.1503 II.D sets out the two 90-day and unlimited 60-day election periods. The shown clauses do not state that CalOptima Health must provide hospice upon Member election, nor when a benefit period starts and ends. GG.1503 is the natural place to add both statements.",
+  "elements": [
+   {
+    "element": "MCP must provide hospice services upon Member election to start and receive such care (under Contract and state law)",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause states that CalOptima Health is required to provide hospice services upon Member election; clauses describe eligibility, election, notification and payment only.",
+    "general": false
+   },
+   {
+    "element": "Hospice coverage is provided in benefit periods: two 90-day periods followed by unlimited 60-day periods",
+    "status": "met",
+    "clause_id": "GG.1503:II.D",
+    "quote": "A Member may elect to receive hospice benefits for two (2) election periods consisting of ninety (90) calendar days each and an unlimited number of subsequent periods of sixty (60) calendar days each.",
+    "note": "Same period structure, stated as election periods rather than benefit periods, with the same meaning.",
+    "general": false,
+    "quote_verified": true,
+    "policy": "GG.1503",
+    "title": "CalOptima Health Hospice Coverage, Notification and Validation Requirements",
+    "pages": [
+     2,
+     2
+    ]
+   },
+   {
+    "element": "A benefit period starts the day the Member receives hospice care (date of hospice election) and ends when the 90-day or 60-day period ends",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause says when a benefit period starts (date of election or first day of hospice care) or that it ends when the 90/60-day period ends.",
+    "general": false
+   }
+  ],
+  "requirement": "Does the P&P state that under existing Contract requirements and state law, MCPs are required to provide hospice services upon Member election to start and receive such care services? Hospice coverage is provided in benefit periods: Two 90-day periods, beginning on the date of hospice election; followed by unlimited 60-day periods. A benefit period starts the day the Member receives hospice care and ends when the 90-day or 60-day period ends.",
+  "source": "DHCS Regulatory Questionnaire Q1 (APL 25-008)",
+  "clauses": [
+   {
+    "id": "GG.1503:II.D",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1503:III.F.1",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1503:III.F.7",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1503:II.C",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1503:II.F.3.¶2(table)",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1503:II.J",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1503:III.F.2",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1503:III.F.6",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1503:II.E",
+    "how": "neighbour",
+    "via": "GG.1503:II.D"
+   },
+   {
+    "id": "GG.1503:III.F.8",
+    "how": "neighbour",
+    "via": "GG.1503:III.F.7"
+   },
+   {
+    "id": "GG.1503:II.B",
+    "how": "neighbour",
+    "via": "GG.1503:II.C"
+   },
+   {
+    "id": "GG.1503:II.F.3.¶1(table)#2",
+    "how": "neighbour",
+    "via": "GG.1503:II.F.3.¶2(table)"
+   }
+  ]
+ },
+ {
+  "id": "H3",
+  "expected": "covered",
+  "acceptable": [],
+  "got": "covered",
+  "model_verdict": "covered",
+  "mark": "exact",
+  "rounds": 1,
+  "looked_in": [],
+  "bad_quotes": 0,
+  "cost_usd": 0.0127,
+  "explanation": "GG.1503 section II.F.3 states Medi-Cal Members may access Hospice Care within 24 hours of the hospice request notification. It also waives prior authorization for the main levels of care, which supports timely access. The clause does not name in-Network hospice Providers, but the requirement is about timely access and the policy meets it.",
+  "elements": [
+   {
+    "element": "P&P clarifies and details how Members may access hospice care services in a timely manner, preferably within 24 hours of the request, from in-Network hospice Providers",
+    "status": "met",
+    "clause_id": "GG.1503:II.F.3",
+    "quote": "Medi-Cal primary Members may access Hospice Care within twenty-four (24) hours of Notification of Hospice request.",
+    "note": "The clause sets 24-hour access for Medi-Cal Members after a hospice request and removes prior authorization for routine, continuous and respite levels; it does not say 'in-Network' providers explicitly, but it covers Hospice Care generally.",
+    "general": false,
+    "quote_verified": true,
+    "policy": "GG.1503",
+    "title": "CalOptima Health Hospice Coverage, Notification and Validation Requirements",
+    "pages": [
+     3,
+     3
+    ]
+   }
+  ],
+  "requirement": "Does the P&P state that to avoid problems caused by late referrals, MCP P&Ps should clarify and detail how Members may access hospice care services in a timely manner, preferably within 24 hours of the request from in-Network hospice Providers?",
+  "source": "DHCS Regulatory Questionnaire Q3 (APL 25-008)",
+  "clauses": [
+   {
+    "id": "GG.1503:II.F.3",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1503:II.F.3.¶1(table)#2",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1503:II.F.3.¶2(table)",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1503:II.F.3.¶1(table)#1",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1503:II.F.4",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1503:III.F.1",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1503:III.F.7",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1503:III.F.3",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1503:II.F.2",
+    "how": "neighbour",
+    "via": "GG.1503:II.F.3"
+   },
+   {
+    "id": "GG.1503:II.F.5",
+    "how": "neighbour",
+    "via": "GG.1503:II.F.4"
+   },
+   {
+    "id": "GG.1503:III.F.2",
+    "how": "neighbour",
+    "via": "GG.1503:III.F.1"
+   },
+   {
+    "id": "GG.1503:III.F.6",
+    "how": "neighbour",
+    "via": "GG.1503:III.F.7"
+   }
+  ]
+ },
+ {
+  "id": "H5",
+  "expected": "covered",
+  "acceptable": [
+   "partial"
+  ],
+  "got": "covered",
+  "model_verdict": "covered",
+  "mark": "exact",
+  "rounds": 1,
+  "looked_in": [],
+  "bad_quotes": 0,
+  "cost_usd": 0.0127,
+  "explanation": "GG.1503 III.F.8 states that Medically Necessary Covered Services for conditions unrelated to the terminal illness are provided to hospice Members under the same prior authorization rules as other Members. This indicates the entitlement, though it does not use the word 'curative' and is framed through authorization rules. Another clause (II.N) is Medicare-specific and was not relied on. The analyst may wish to add an explicit statement in GG.1503 II.C that Medi-Cal Members electing hospice keep entitlement to curative treatment for unrelated conditions.",
+  "elements": [
+   {
+    "element": "Members who elect hospice care are entitled to curative treatment for conditions unrelated to their terminal illness",
+    "status": "met",
+    "clause_id": "GG.1503:III.F.8",
+    "quote": "Medically Necessary Covered Services for conditions not related to a Member’s Terminal Illness that are provided to a Member receiving Hospice Care services shall require the same prior authorizations as required for a Member not receiving Hospice Care services.",
+    "note": "Clause confirms Members in hospice receive Medically Necessary Covered Services for unrelated conditions on the same terms as non-hospice Members, which is general and does not use the words 'curative treatment' but covers it.",
+    "general": true,
+    "quote_verified": true,
+    "policy": "GG.1503",
+    "title": "CalOptima Health Hospice Coverage, Notification and Validation Requirements",
+    "pages": [
+     10,
+     10
+    ]
+   }
+  ],
+  "requirement": "Does the P&P state Members who elect hospice care are entitled to curative treatment for conditions unrelated to their terminal illness?",
+  "source": "DHCS Regulatory Questionnaire Q5 (APL 25-008)",
+  "clauses": [
+   {
+    "id": "GG.1503:II.B",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1503:II.C",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1550:II.G",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1503:III.A",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1550:II.I",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1503:II.D",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1503:II.N",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1503:III.F.8",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1503:II.A.3",
+    "how": "neighbour",
+    "via": "GG.1503:II.B"
+   },
+   {
+    "id": "GG.1550:II.F",
+    "how": "neighbour",
+    "via": "GG.1550:II.G"
+   },
+   {
+    "id": "GG.1550:II.H",
+    "how": "neighbour",
+    "via": "GG.1550:II.G"
+   },
+   {
+    "id": "GG.1503:III.B",
+    "how": "neighbour",
+    "via": "GG.1503:III.A"
+   }
+  ]
+ },
+ {
+  "id": "H6",
+  "expected": "partial",
+  "acceptable": [],
+  "got": "partial",
+  "model_verdict": "partial",
+  "mark": "exact",
+  "rounds": 1,
+  "looked_in": [],
+  "bad_quotes": 0,
+  "cost_usd": 0.0141,
+  "explanation": "EE.1141 requires CalOptima Health to execute a single case agreement LOA with out-of-network Providers in certain circumstances, which is a general clause covering hospice without naming it. None of the clauses shown says these agreements require the Provider to submit documentation so CalOptima Health can verify hospice services meet coverage policy and Medical Necessity. The natural place to add this is GG.1503 (hospice coverage) or EE.1141 (LOA terms).",
+  "elements": [
+   {
+    "element": "For out-of-Network hospice Providers, the MCP should seek an agreement (e.g., single case agreement or letter of agreement) to cover hospice care services",
+    "status": "met",
+    "clause_id": "EE.1141:II.E",
+    "quote": "CalOptima Health shall execute a Single Case Agreement LOA with an out-of-network Provider where Medically Necessary, Covered Services to a Member are required as follows:",
+    "note": "General clause for all out-of-network Providers; hospice is not named, but it requires a single case agreement LOA for Medically Necessary Covered Services in listed circumstances.",
+    "general": true,
+    "quote_verified": true,
+    "policy": "EE.1141",
+    "title": "CalOptima Health Provider Contracts",
+    "pages": [
+     2,
+     2
+    ]
+   },
+   {
+    "element": "Agreements with the out-of-Network hospice Provider require the Provider to submit necessary documentation so the MCP can ensure hospice services are provided in accordance with coverage policy, including Medical Necessity",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause shown requires an out-of-network provider agreement to obligate the provider to submit documentation for coverage policy or Medical Necessity review; GG.1503 Special Physician Services notification relates to a different matter and is not about agreements.",
+    "general": false
+   }
+  ],
+  "requirement": "Does the P&P state that for out-of-Network hospice Providers, the MCP should seek an agreement, such as a single case agreement or a letter of agreement, to cover hospice care services, and that agreements with the out-of-Network hospice Provider require the Provider to submit necessary documentation for the MCP to ensure that hospice services are provided in accordance with coverage policy, including Medical Necessity?",
+  "source": "DHCS Regulatory Questionnaire Q6 (APL 25-008)",
+  "clauses": [
+   {
+    "id": "GG.1325:III.G",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1503:II.M",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1503:II.L",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1503:II.I",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "EE.1141:III.C.1",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "EE.1141:II.E",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1503:II.F.2",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1550:II.I",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1503:II.N",
+    "how": "neighbour",
+    "via": "GG.1503:II.M"
+   },
+   {
+    "id": "GG.1503:II.K",
+    "how": "neighbour",
+    "via": "GG.1503:II.L"
+   },
+   {
+    "id": "GG.1503:II.H",
+    "how": "neighbour",
+    "via": "GG.1503:II.I"
+   },
+   {
+    "id": "EE.1141:III.C.2",
+    "how": "neighbour",
+    "via": "EE.1141:III.C.1"
+   }
+  ]
+ },
+ {
+  "id": "H10",
+  "expected": "covered",
+  "acceptable": [],
+  "got": "covered",
+  "model_verdict": "covered",
+  "mark": "exact",
+  "rounds": 1,
+  "looked_in": [],
+  "bad_quotes": 0,
+  "cost_usd": 0.0148,
+  "explanation": "GG.1503 section II.C sets out Medi-Cal hospice eligibility requirements: physician certification of terminal illness with a life expectancy of six months or less, and the Member's signed election of hospice instead of curative care. Section III.A also requires these to be validated before CalOptima Health or its Health Networks are responsible for hospice care. Both elements are stated.",
+  "elements": [
+   {
+    "element": "Hospice initiation requires certification by the attending physician and/or hospice medical director that the Member has a terminal illness with life expectancy of six months or less",
+    "status": "met",
+    "clause_id": "GG.1503:II.C",
+    "quote": "A hospice physician (and attending physician, if any) certifies the Member’s illness is terminal (life expectancy is six (6) months or less if the disease is to run its normal course);",
+    "note": "Medi-Cal hospice eligibility requires physician certification of terminal illness with six months or less life expectancy; 'hospice physician' is used rather than 'medical director' but is equivalent in substance.",
+    "general": false,
+    "quote_verified": true,
+    "policy": "GG.1503",
+    "title": "CalOptima Health Hospice Coverage, Notification and Validation Requirements",
+    "pages": [
+     2,
+     2
+    ]
+   },
+   {
+    "element": "Hospice initiation requires the Member's election of hospice services in lieu of curative care for the terminal illness",
+    "status": "met",
+    "clause_id": "GG.1503:II.C",
+    "quote": "The Member or Authorized Representative signs a statement choosing Hospice Care instead of other Medi-Cal covered treatments for the Terminal Illness and related conditions.",
+    "note": "Medi-Cal eligibility requires a signed election of hospice instead of other covered treatments, alongside acceptance of palliative rather than curative care in item 3.",
+    "general": false,
+    "quote_verified": true,
+    "policy": "GG.1503",
+    "title": "CalOptima Health Hospice Coverage, Notification and Validation Requirements",
+    "pages": [
+     2,
+     2
+    ]
+   }
+  ],
+  "requirement": "Does the P&P state that requirements for the initiation of outpatient hospice services include a certification by the attending physician and/or the hospice medical director that a Member has a terminal illness with a life expectancy of six months or less, and the Member's election of hospice services in lieu of curative care for the terminal illness?",
+  "source": "DHCS Regulatory Questionnaire Q10 (APL 25-008)",
+  "clauses": [
+   {
+    "id": "GG.1503:II.B",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1503:II.C",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1503:III.F.5",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1503:III.A",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1550:II.G",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1503:III.F.6",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1503:II.K",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1503:III.B",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1503:II.A.3",
+    "how": "neighbour",
+    "via": "GG.1503:II.B"
+   },
+   {
+    "id": "GG.1503:II.D",
+    "how": "neighbour",
+    "via": "GG.1503:II.C"
+   },
+   {
+    "id": "GG.1503:III.F.4",
+    "how": "neighbour",
+    "via": "GG.1503:III.F.5"
+   },
+   {
+    "id": "GG.1503:III.F.7",
+    "how": "neighbour",
+    "via": "GG.1503:III.F.6"
+   }
+  ]
+ },
+ {
+  "id": "H11",
+  "expected": "conflict",
+  "acceptable": [
+   "partial"
+  ],
+  "got": "conflict",
+  "model_verdict": "conflict",
+  "mark": "exact",
+  "rounds": 1,
+  "looked_in": [],
+  "bad_quotes": 0,
+  "cost_usd": 0.0156,
+  "explanation": "The policy requires a signed election statement and gives hospice Providers up to 30 calendar days after start of services to notify CalOptima Health, rather than five calendar days from certification and election. It does not name the DHCS Medi-Cal Hospice Program Election Notice, and does not state that the hospice Provider coordinates hospice services. GG.1503 section III.F.1 is the natural place to correct the timeline and add the form and coordination language.",
+  "elements": [
+   {
+    "element": "Election of hospice care occurs when the Member or Authorized Representative voluntarily files an election statement with the hospice Provider",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "GG.1503:II.C.4 and II.D mention signing a statement choosing hospice and filing a revocation statement with the Hospice Provider, but no clause states that election occurs by voluntarily filing an election statement with the hospice Provider.",
+    "general": false
+   },
+   {
+    "element": "The hospice Provider is responsible for coordination of hospice services",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "The clause on Hospice Provider responsibility lists responsibility for services related to the Terminal Illness but does not state responsibility for coordination of hospice services.",
+    "general": false
+   },
+   {
+    "element": "The hospice Provider must submit the DHCS Medi-Cal Hospice Program Election Notice to the Member's MCP within five calendar days of certification and election",
+    "status": "conflict",
+    "clause_id": "GG.1503:III.F.1",
+    "quote": "A Hospice Provider shall submit Notification of Hospice election immediately and no later than thirty (30) calendar days after start of services.",
+    "note": "The policy allows 30 calendar days after start of services for notification, which is longer than the required five calendar days, and does not name the DHCS Election Notice form.",
+    "general": false,
+    "quote_verified": true,
+    "policy": "GG.1503",
+    "title": "CalOptima Health Hospice Coverage, Notification and Validation Requirements",
+    "pages": [
+     9,
+     9
+    ]
+   }
+  ],
+  "requirement": "Does the P&P state that election of hospice care occurs when the Member or Authorized Representative voluntarily files an election statement with the hospice Provider, and that the hospice Provider is responsible for the coordination of hospice services and must submit the appropriate Department of Health Care Services' (DHCS) election form (Medi-Cal Hospice Program Election Notice) to the Member's respective MCP within five calendar days of certification and election of hospice care?",
+  "source": "DHCS Regulatory Questionnaire Q11 (APL 25-008)",
+  "clauses": [
+   {
+    "id": "GG.1503:II.D",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1503:III.F.1",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1503:III.A",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1503:III.D",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1503:II.F.3",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1503:III.F.4",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1503:III.F.9",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1503:II.F.3.¶2(table)",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1503:II.C",
+    "how": "neighbour",
+    "via": "GG.1503:II.D"
+   },
+   {
+    "id": "GG.1503:III.E",
+    "how": "neighbour",
+    "via": "GG.1503:III.F.1"
+   },
+   {
+    "id": "GG.1503:III.F.2",
+    "how": "neighbour",
+    "via": "GG.1503:III.F.1"
+   },
+   {
+    "id": "GG.1503:III.B",
+    "how": "neighbour",
+    "via": "GG.1503:III.A"
+   }
+  ]
+ },
+ {
+  "id": "H14",
+  "expected": "partial",
+  "acceptable": [],
+  "got": "partial",
+  "model_verdict": "partial",
+  "mark": "exact",
+  "rounds": 1,
+  "looked_in": [],
+  "bad_quotes": 0,
+  "cost_usd": 0.0166,
+  "explanation": "GG.1503 says a hospice physician and the attending physician (if any) certify terminal illness for Medi-Cal hospice eligibility, and that certification must comply with 42 CFR 418.22. It does not state that the Hospice Provider must obtain written certification for each benefit period, name the medical director, physician designee or IDG physician as certifiers, or distinguish the initial period from later ones. The natural place to add this is GG.1503 section II.C or III.A.1.",
+  "elements": [
+   {
+    "element": "Hospice Provider must obtain written certification of terminal illness for each hospice benefit period",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "Clauses say a physician has executed a certification as a validation criterion, but none states that the Hospice Provider must obtain written certification for each benefit period.",
+    "general": false
+   },
+   {
+    "element": "Initial 90-day period: written certification from the hospice medical director, physician designee (42 CFR 418.3) or physician member of the interdisciplinary group",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "Clauses only refer to 'a hospice physician' and do not list the medical director, physician designee or IDG physician member.",
+    "general": false
+   },
+   {
+    "element": "Initial 90-day period: also certification from the Member's attending physician, if the Member has one",
+    "status": "met",
+    "clause_id": "GG.1503:II.C",
+    "quote": "A hospice physician (and attending physician, if any) certifies the Member’s illness is terminal",
+    "note": "Medi-Cal eligibility clause requires attending physician certification if any, though it does not limit this to the initial 90-day period or say it is in writing.",
+    "general": false,
+    "quote_verified": true,
+    "policy": "GG.1503",
+    "title": "CalOptima Health Hospice Coverage, Notification and Validation Requirements",
+    "pages": [
+     2,
+     2
+    ]
+   },
+   {
+    "element": "Subsequent benefit periods: certification by the medical director, physician designee or physician member of the IDG (attending physician not required)",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "Recertification is mentioned only for the face-to-face encounter in the third period onward; the required certifying roles for subsequent periods are not stated.",
+    "general": false
+   }
+  ],
+  "requirement": "Does the P&P state that a hospice Provider must obtain written certification of terminal illness for each hospice benefit period? For the initial 90-day benefit period, the hospice Provider must obtain written certification statements from the medical director of the hospice, the physician designee (as defined in 42 CFR 418.3), or the physician member of the hospice interdisciplinary group; as well as the Member's attending physician (generally the Member's Primary Care Physician and/or referring physician), if the Member has an attending physician. For subsequent benefit periods, the certification must be done by the medical director of the hospice, the physician designee, or the physician member of the hospice interdisciplinary group.",
+  "source": "DHCS Regulatory Questionnaire Q14 (APL 25-008)",
+  "clauses": [
+   {
+    "id": "GG.1503:II.B",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1503:III.F.6",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1503:III.F.5",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1503:II.C",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1503:II.D",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1503:III.B",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1503:III.A",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1503:II.G",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1503:II.A.3",
+    "how": "neighbour",
+    "via": "GG.1503:II.B"
+   },
+   {
+    "id": "GG.1503:III.F.7",
+    "how": "neighbour",
+    "via": "GG.1503:III.F.6"
+   },
+   {
+    "id": "GG.1503:III.F.4",
+    "how": "neighbour",
+    "via": "GG.1503:III.F.5"
+   },
+   {
+    "id": "GG.1503:II.E",
+    "how": "neighbour",
+    "via": "GG.1503:II.D"
+   }
+  ]
+ },
+ {
+  "id": "H20",
+  "expected": "partial",
+  "acceptable": [
+   "covered"
+  ],
+  "got": "conflict",
+  "model_verdict": "conflict",
+  "mark": "WRONG",
+  "rounds": 2,
+  "looked_in": [
+   "GG.1510"
+  ],
+  "bad_quotes": 0,
+  "cost_usd": 0.0379,
+  "explanation": "GG.1503 lets the Medical Director lower the level of care when justification is missing, but for Continuous Home Care and General Inpatient Care, not Respite Care, and it does not mention reducing payment to the routine home care rate. The hospice appeal right is stated, but not as a payment reconsideration with additional documentation. GG.1503 section III.F.3 is the natural place to align the wording with the DHCS requirement.",
+  "elements": [
+   {
+    "element": "MCP may require documentation of medical justification for continuous home care and/or respite home care following general inpatient and continuous care",
+    "status": "conflict",
+    "clause_id": "GG.1503:II.F.3",
+    "quote": "CalOptima Health shall not require prior authorization for Hospice Care services under Routine Home Care, Continuous Home Care, and Respite Care levels of Hospice Care. A Hospice Provider shall provide documentation to support these levels of care.",
+    "note": "Documentation is required for continuous home care and respite care, but the clause does not state the requirement as following general inpatient care; it only partly aligns, and the specific respite justification is not addressed in the reduction clause.",
+    "general": false,
+    "quote_verified": true,
+    "policy": "GG.1503",
+    "title": "CalOptima Health Hospice Coverage, Notification and Validation Requirements",
+    "pages": [
+     3,
+     3
+    ]
+   },
+   {
+    "element": "If documentation does not support or is inadequate for continuous home care or respite home care, reimbursement may be reduced to the routine home care rate",
+    "status": "conflict",
+    "clause_id": "GG.1503:III.F.3",
+    "quote": "If medical justification is not included or is inadequate for Continuous Home Care or General Inpatient Care, a CalOptima Health Medical Director may modify the request to a lower Level of Care",
+    "note": "Covers continuous home care but not respite care (names general inpatient instead), and says a lower level of care, not reduction to the routine home care rate or reimbursement.",
+    "general": false,
+    "quote_verified": true,
+    "policy": "GG.1503",
+    "title": "CalOptima Health Hospice Coverage, Notification and Validation Requirements",
+    "pages": [
+     9,
+     9
+    ]
+   },
+   {
+    "element": "Hospice provider may appeal for reconsideration of payment by submitting additional documentation of medical necessity for the increased level of care",
+    "status": "conflict",
+    "clause_id": "GG.1503:III.F.3",
+    "quote": "A Hospice Provider shall have the right to appeal the Level of Care decision",
+    "note": "Gives an appeal right on the level of care decision, but does not state that it is an appeal for payment reconsideration with additional medical necessity documentation; GG.1510 clauses are about Member appeals.",
+    "general": false,
+    "quote_verified": true,
+    "policy": "GG.1503",
+    "title": "CalOptima Health Hospice Coverage, Notification and Validation Requirements",
+    "pages": [
+     9,
+     9
+    ]
+   }
+  ],
+  "requirement": "Does the P&P state an MCP may require documentation of medical justification for continuous home care and/or respite home care following the provision of general inpatient and continuous care, and that if the documentation does not support the continuous home care or respite home care levels of care, or if the documentation included is inadequate, reimbursement may be reduced to the rate for routine home care? Also, the hospice Provider may submit an appeal for reconsideration of payment by including additional documentation of the medical necessity for the increased level of care?",
+  "source": "DHCS Regulatory Questionnaire Q20 (APL 25-008)",
+  "clauses": [
+   {
+    "id": "GG.1503:III.F.3",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1503:II.F.4",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1503:III.D",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1503:II.F.3.¶1(table)#1",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1503:III.C",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1503:III.E",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1503:II.F.3",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1503:II.J",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1503:III.F.4",
+    "how": "neighbour",
+    "via": "GG.1503:III.F.3"
+   },
+   {
+    "id": "GG.1503:II.F.3.¶2(table)",
+    "how": "neighbour",
+    "via": "GG.1503:II.F.4"
+   },
+   {
+    "id": "GG.1503:II.F.5",
+    "how": "neighbour",
+    "via": "GG.1503:II.F.4"
+   },
+   {
+    "id": "GG.1503:II.F.3.¶1(table)#2",
+    "how": "neighbour",
+    "via": "GG.1503:II.F.3.¶1(table)#1"
+   },
+   {
+    "id": "GG.1510:III.C.2.e",
+    "how": "look_in",
+    "via": "GG.1510"
+   },
+   {
+    "id": "GG.1510:III.E.6",
+    "how": "look_in",
+    "via": "GG.1510"
+   },
+   {
+    "id": "GG.1510:III.D.1",
+    "how": "look_in",
+    "via": "GG.1510"
+   }
+  ]
+ },
+ {
+  "id": "H25",
+  "expected": "partial",
+  "acceptable": [],
+  "got": "partial",
+  "model_verdict": "partial",
+  "mark": "exact",
+  "rounds": 1,
+  "looked_in": [],
+  "bad_quotes": 0,
+  "cost_usd": 0.0144,
+  "explanation": "GG.1503 makes CalOptima Health and its Health Networks responsible for ensuring hospice care and paying the Medi-Cal per diem to hospice providers. It does not set out the 12 required hospice services as a complete list tied to election, and says nothing about requiring an in-Network hospice provider or the exception when Medically Necessary services are not available in-Network. GG.1503 is the natural place to add both points.",
+  "elements": [
+   {
+    "element": "Upon Member election of hospice, the MCP must ensure provision of the 12 listed hospice care services as provided by a hospice Provider",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "GG.1503:III.B lists many hospice services and II.A says CalOptima Health ensures hospice care, but no clause ties provision to election or lists all 12 required services (e.g., it omits the full list), so this is not clearly met.",
+    "general": false
+   },
+   {
+    "element": "Upon Member election of hospice, the MCP must ensure payment for the hospice care services",
+    "status": "met",
+    "clause_id": "GG.1503:II.I",
+    "quote": "shall pay the standard per diem set by Medi-Cal to all Hospice Providers for Medi-Cal primary Members",
+    "note": "Clause states payment duty to hospice providers for Medi-Cal primary Members, though it does not tie it explicitly to election or the 12 services.",
+    "general": true,
+    "quote_verified": true,
+    "policy": "GG.1503",
+    "title": "CalOptima Health Hospice Coverage, Notification and Validation Requirements",
+    "pages": [
+     5,
+     5
+    ]
+   },
+   {
+    "element": "MCPs may require the Member to use an in-Network hospice Provider, unless Medically Necessary services are not available in-Network",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause addresses requiring use of an in-Network hospice Provider or the exception when services are unavailable in-Network.",
+    "general": false
+   }
+  ],
+  "requirement": "Does the P&P state that upon Member election of hospice services, MCPs must ensure provision of, and payment for, the 12 listed hospice care services as provided by a hospice Provider, and that MCPs may require that the Member use an in-Network hospice Provider, unless Medically Necessary services are not available in-Network?",
+  "source": "DHCS Regulatory Questionnaire Q25 (APL 25-008)",
+  "clauses": [
+   {
+    "id": "GG.1503:III.A",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1503:II.A.2",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1503:II.L",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1503:III.F.8",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1503:II.A.3",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1503:II.I",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1503:II.A",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1503:II.M",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1503:III.B",
+    "how": "neighbour",
+    "via": "GG.1503:III.A"
+   },
+   {
+    "id": "GG.1503:II.A.1",
+    "how": "neighbour",
+    "via": "GG.1503:II.A.2"
+   },
+   {
+    "id": "GG.1503:II.K",
+    "how": "neighbour",
+    "via": "GG.1503:II.L"
+   },
+   {
+    "id": "GG.1503:III.F.7",
+    "how": "neighbour",
+    "via": "GG.1503:III.F.8"
+   }
+  ]
+ },
+ {
+  "id": "H27",
+  "expected": "partial",
+  "acceptable": [],
+  "got": "partial",
+  "model_verdict": "partial",
+  "mark": "exact",
+  "rounds": 1,
+  "looked_in": [],
+  "bad_quotes": 0,
+  "cost_usd": 0.0167,
+  "explanation": "GG.1503 section II.D covers the right to revoke or modify at any time and the signed statement filed with the hospice Provider. It does not state that the statement must include the revocation effective date, the five-calendar-day submission to CalOptima Health, or that the revocation cannot be retroactive. GG.1503 section II.D or III.A would be the natural place to add these.",
+  "elements": [
+   {
+    "element": "A Member's voluntary election may be revoked or modified at any time during a benefit period",
+    "status": "met",
+    "clause_id": "GG.1503:II.D",
+    "quote": "At any time during an election period, a Member may elect to revoke or modify Hospice Care.",
+    "note": "Same obligation; 'election period' is used for 'benefit period'.",
+    "general": false,
+    "quote_verified": true,
+    "policy": "GG.1503",
+    "title": "CalOptima Health Hospice Coverage, Notification and Validation Requirements",
+    "pages": [
+     2,
+     2
+    ]
+   },
+   {
+    "element": "To revoke, the Member or Authorized Representative must file a signed statement with the hospice Provider revoking the election for the remainder of that benefit period",
+    "status": "met",
+    "clause_id": "GG.1503:II.D",
+    "quote": "A Member or Member’s Authorized Representative must file a signed statement with the Hospice Provider revoking the Member election for the remainder of the election period.",
+    "note": "States the signed statement filed with the hospice Provider for the remainder of the period.",
+    "general": false,
+    "quote_verified": true,
+    "policy": "GG.1503",
+    "title": "CalOptima Health Hospice Coverage, Notification and Validation Requirements",
+    "pages": [
+     2,
+     2
+    ]
+   },
+   {
+    "element": "The signed revocation statement must include the effective date of the revocation",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "GG.1503:III.A lists an effective date for the election on the Notice of Election or Revocation Statement form, but not the effective date of the revocation, so this is not clearly stated.",
+    "general": false
+   },
+   {
+    "element": "The hospice Provider must submit the Member's signed revocation statement to the MCP within five calendar days",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "The shown clauses give a 30-day notification timeframe for election, but no five-calendar-day deadline for submitting revocations.",
+    "general": false
+   },
+   {
+    "element": "The revocation effective date may not be retroactive",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause prohibits a retroactive revocation effective date.",
+    "general": false
+   }
+  ],
+  "requirement": "Does the P&P state a Member's voluntary election may be revoked or modified at any time during a benefit period, and that to revoke the election of hospice care, the Member or Authorized Representative must file a signed statement with the hospice Provider revoking the individual election for the remainder of that benefit period, including the effective date of the revocation? Also, the hospice Provider must submit the MCP Member's signed hospice revocation statement to the Member's respective MCP within five calendar days, and the revocation effective date may not be retroactive?",
+  "source": "DHCS Regulatory Questionnaire Q27 (APL 25-008)",
+  "clauses": [
+   {
+    "id": "GG.1503:II.D",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1503:III.F.1",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1503:III.A",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1503:III.F.7",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "HH.3015:III.E",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1503:III.F.6",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1503:II.F.4",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1503:II.F.3.¶1(table)#1",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1503:II.C",
+    "how": "neighbour",
+    "via": "GG.1503:II.D"
+   },
+   {
+    "id": "GG.1503:III.F.2",
+    "how": "neighbour",
+    "via": "GG.1503:III.F.1"
+   },
+   {
+    "id": "GG.1503:III.F.8",
+    "how": "neighbour",
+    "via": "GG.1503:III.F.7"
+   },
+   {
+    "id": "HH.3015:III.G",
+    "how": "neighbour",
+    "via": "HH.3015:III.E"
+   }
+  ]
+ },
+ {
+  "id": "H30",
+  "expected": "partial",
+  "acceptable": [],
+  "got": "partial",
+  "model_verdict": "partial",
+  "mark": "exact",
+  "rounds": 1,
+  "looked_in": [],
+  "bad_quotes": 0,
+  "cost_usd": 0.0154,
+  "explanation": "GG.1503 states that a change from one designated Hospice Provider to another is not a revocation of the hospice election. It does not say that a Member or Authorized Representative may change the designated hospice once per benefit period; the only 'once' limit (II.H) is per election period and tied to a move out of county. The natural place to add this is GG.1503 section II.D or II.G.",
+  "elements": [
+   {
+    "element": "A Member or Authorized Representative may change the designation of a hospice Provider once in each benefit period (from the original hospice Provider with which the election was made)",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause grants the Member or Authorized Representative a right to change the designated hospice once per benefit period; II.H limits 'change in designated hospice' to once per election period but only in the context of moving out of county, and II.G only says a transfer summary is given when a Member requests a change.",
+    "general": false
+   },
+   {
+    "element": "A change of designated hospice Provider is not a revocation of the hospice benefit/election",
+    "status": "met",
+    "clause_id": "GG.1503:II.D",
+    "quote": "A change from one designated Hospice Provider to another is not considered a revocation of the hospice election.",
+    "note": "States the same principle that changing hospice providers is not a revocation of the election.",
+    "general": false,
+    "quote_verified": true,
+    "policy": "GG.1503",
+    "title": "CalOptima Health Hospice Coverage, Notification and Validation Requirements",
+    "pages": [
+     2,
+     2
+    ]
+   }
+  ],
+  "requirement": "Does the P&P state a Member or Authorized Representative may change the designation of a hospice Provider once in each benefit period from the original hospice Provider with which the election was made, and that this change of the designated hospice Provider is not a revocation of the hospice benefit?",
+  "source": "DHCS Regulatory Questionnaire Q30 (APL 25-008)",
+  "clauses": [
+   {
+    "id": "GG.1503:II.D",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1503:II.G",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1503:III.F.6",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1503:II.B",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1503:III.A",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1503:II.H",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1503:II.K",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1503:III.F.1",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1503:II.C",
+    "how": "neighbour",
+    "via": "GG.1503:II.D"
+   },
+   {
+    "id": "GG.1503:III.F.5",
+    "how": "neighbour",
+    "via": "GG.1503:III.F.6"
+   },
+   {
+    "id": "GG.1503:III.F.7",
+    "how": "neighbour",
+    "via": "GG.1503:III.F.6"
+   },
+   {
+    "id": "GG.1503:III.B",
+    "how": "neighbour",
+    "via": "GG.1503:III.A"
+   }
+  ]
+ },
+ {
+  "id": "H40",
+  "expected": "covered",
+  "acceptable": [],
+  "got": "covered",
+  "model_verdict": "covered",
+  "mark": "exact",
+  "rounds": 1,
+  "looked_in": [],
+  "bad_quotes": 0,
+  "cost_usd": 0.0192,
+  "explanation": "GG.1503 section II.J sets the high and low Routine Home Care rates, the readmission-within-60-days rule and the reset after more than 60 days. GG.1503 II.F.5 addresses SIA eligibility for RHC days in the last seven days of life when the Member dies. The SIA element is framed as a notification and request process rather than an explicit payment statement, but the eligibility criteria are stated.",
+  "elements": [
+   {
+    "element": "A hospice day billed at the routine home care level in the first 60 days of a hospice election is paid at the high routine home care rate",
+    "status": "met",
+    "clause_id": "GG.1503:II.J",
+    "quote": "Routine Home Care high rate: defined as day one (1) to sixty (60) of an episode; and",
+    "note": "Clause sets the high RHC rate for days 1-60 for Medi-Cal primary Members.",
+    "general": false,
+    "quote_verified": true,
+    "policy": "GG.1503",
+    "title": "CalOptima Health Hospice Coverage, Notification and Validation Requirements",
+    "pages": [
+     5,
+     6
+    ]
+   },
+   {
+    "element": "A hospice day billed at the routine home care level on day 61 or later is paid at the low routine home care rate",
+    "status": "met",
+    "clause_id": "GG.1503:II.J",
+    "quote": "Routine Home Care low rate: defined as day sixty-one (61) and beyond.",
+    "note": "Clause sets the low RHC rate from day 61 onward.",
+    "general": false,
+    "quote_verified": true,
+    "policy": "GG.1503",
+    "title": "CalOptima Health Hospice Coverage, Notification and Validation Requirements",
+    "pages": [
+     5,
+     6
+    ]
+   },
+   {
+    "element": "For a Member discharged and readmitted within 60 days, hospice days continue to follow the Member for purposes of high/low RHC rates",
+    "status": "met",
+    "clause_id": "GG.1503:II.J",
+    "quote": "For a Member who is discharged and readmitted to hospice within sixty (60) calendar days of that discharge, the Member’s hospice days will continue to follow the patient and count toward the Member days for the receiving hospice",
+    "note": "Clause states days follow the Member and count toward the high or low rate determination.",
+    "general": false,
+    "quote_verified": true,
+    "policy": "GG.1503",
+    "title": "CalOptima Health Hospice Coverage, Notification and Validation Requirements",
+    "pages": [
+     5,
+     6
+    ]
+   },
+   {
+    "element": "If discharged for more than 60 days, a new election resets the 60-day window, paid at the RHC high rate upon new admission",
+    "status": "met",
+    "clause_id": "GG.1503:II.J",
+    "quote": "a new election to Hospice will initiate a reset of the Member’s sixty (60) calendar day window and it is considered at the Routine Home Care high rate upon the new Hospice election.",
+    "note": "Clause matches the reset requirement.",
+    "general": false,
+    "quote_verified": true,
+    "policy": "GG.1503",
+    "title": "CalOptima Health Hospice Coverage, Notification and Validation Requirements",
+    "pages": [
+     5,
+     6
+    ]
+   },
+   {
+    "element": "Routine home care days in the last seven days of a hospice election ending in death are eligible for a service intensity add-on payment",
+    "status": "met",
+    "clause_id": "GG.1503:II.F.5",
+    "quote": "The day was a Routine Home Care Level of Care day;",
+    "note": "Clause sets criteria for requesting SIA for RHC days in the last 7 days of life when the Member expired, so eligibility is stated, though framed as a notification process.",
+    "general": false,
+    "quote_verified": true,
+    "policy": "GG.1503",
+    "title": "CalOptima Health Hospice Coverage, Notification and Validation Requirements",
+    "pages": [
+     4,
+     4
+    ]
+   }
+  ],
+  "requirement": "Does the P&P state a hospice day billed at the routine home care level in the first 60 days of a hospice election is paid at the high routine home care rate? That a hospice day billed at the routine home care level on day 61 or later of the hospice election is paid at the low routine home care rate? And for a hospice Member that is discharged and readmitted to hospice services within 60 days of the discharge, the hospice days will continue to follow the Member at the routine home care rates outlined above (i.e. the first 60 days paid at the high routine home care rate and day 61 or later paid at the low routine home care rate)? Also, if the hospice Member is discharged from hospice care for more than 60 days, a new election to hospice will initiate a reset of the Member's 60-day window, paid at the routine home care high rate upon the new admission? Additionally, routine home care days that occur during the last seven days of a hospice election ending with a patient discharged due to death are eligible for a service intensity add-on payment?",
+  "source": "DHCS Regulatory Questionnaire Q40 (APL 25-008)",
+  "clauses": [
+   {
+    "id": "GG.1503:II.J",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1503:II.F.3.¶1(table)#1",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1503:III.C",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1503:II.D",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1503:II.F.5",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1503:II.F.3.¶1(table)#2",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1503:III.F.1",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1503:II.F.3",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1503:II.I",
+    "how": "neighbour",
+    "via": "GG.1503:II.J"
+   },
+   {
+    "id": "GG.1503:II.K",
+    "how": "neighbour",
+    "via": "GG.1503:II.J"
+   },
+   {
+    "id": "GG.1503:III.B",
+    "how": "neighbour",
+    "via": "GG.1503:III.C"
+   },
+   {
+    "id": "GG.1503:III.D",
+    "how": "neighbour",
+    "via": "GG.1503:III.C"
+   }
+  ]
+ },
+ {
+  "id": "H47",
+  "expected": "covered",
+  "acceptable": [
+   "partial"
+  ],
+  "got": "conflict",
+  "model_verdict": "conflict",
+  "mark": "WRONG",
+  "rounds": 1,
+  "looked_in": [],
+  "bad_quotes": 0,
+  "cost_usd": 0.0146,
+  "explanation": "GG.1503 shows hospice for dual eligible Members is billed to Medicare, which supports Medicare as primary, though the table is limited to OneCare and COD-A rather than all dual Members. For cost sharing, FF.2003 has a general secondary-payer duty for Medicare co-insurance and deductibles, but the hospice policy shows CalOptima Health as not responsible for hospice services for duals (except room and board), and nothing states it covers hospice cost sharing for contracted services. GG.1503 is the natural place to add an explicit statement for all dual Members that Medicare is primary and CalOptima Health covers cost sharing for contracted hospice services.",
+  "elements": [
+   {
+    "element": "For dual eligible Members, Medicare remains the primary payor for hospice care services",
+    "status": "met",
+    "clause_id": "GG.1503:II.A.1",
+    "quote": "*Billed to Medicare Fee-For-Service/Original Medicare.",
+    "note": "The hospice table shows that for OneCare and COD-A dual eligible Members, hospice services are billed to Medicare, but it does not state the Medi-Cal managed care dual population in general terms; this is the closest statement of Medicare as primary for hospice.",
+    "general": false,
+    "quote_verified": true,
+    "policy": "GG.1503",
+    "title": "CalOptima Health Hospice Coverage, Notification and Validation Requirements",
+    "pages": [
+     1,
+     1
+    ]
+   },
+   {
+    "element": "MCPs must cover cost sharing (Medicare co-insurance and deductibles) for contracted services for dual eligible Members",
+    "status": "conflict",
+    "clause_id": "FF.2003:III.F.3",
+    "quote": "CalOptima Health or a Health Network, as a secondary payer, shall pay the amount billed for the Medicare co-insurance or annual deductibles for Medicare Part A, Medicare Part B, or Medicare Part A and Part B coverage.",
+    "note": "General cost-sharing clause covers Medicare Part A/B, but it does not name hospice or limit payment to contracted services, and GG.1503 shows hospice as 'No*' for dual Members, so the cost-sharing duty for hospice is not clearly stated.",
+    "general": true,
+    "quote_verified": true,
+    "policy": "FF.2003",
+    "title": "Coordination of Benefits",
+    "pages": [
+     7,
+     7
+    ]
+   }
+  ],
+  "requirement": "Does the P&P state that for all Members with both Medicare and Medi-Cal coverage (dual eligibles), MCPs must ensure that Medicare remains the primary payor for the hospice care services, and MCPs must cover cost sharing for contracted services?",
+  "source": "DHCS Regulatory Questionnaire Q47 (APL 25-008)",
+  "clauses": [
+   {
+    "id": "GG.1503:II.I",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "FF.2003:III.F.4",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "FF.2003:III.F.3",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1503:II.A.1",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "FF.2003:III.F.5",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "FF.2003:III.F.1",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1503:II.M",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1503:III.F.8",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1503:II.J",
+    "how": "neighbour",
+    "via": "GG.1503:II.I"
+   },
+   {
+    "id": "FF.2003:III.F.2.f",
+    "how": "neighbour",
+    "via": "FF.2003:III.F.3"
+   },
+   {
+    "id": "GG.1503:II.A.2",
+    "how": "neighbour",
+    "via": "GG.1503:II.A.1"
+   },
+   {
+    "id": "FF.2003:III.F.6",
+    "how": "neighbour",
+    "via": "FF.2003:III.F.5"
+   }
+  ]
+ },
+ {
+  "id": "H55",
+  "expected": "covered",
+  "acceptable": [
+   "partial"
+  ],
+  "got": "not_covered",
+  "model_verdict": "not_covered",
+  "mark": "WRONG",
+  "rounds": 2,
+  "looked_in": [
+   "GG.1508"
+  ],
+  "bad_quotes": 0,
+  "cost_usd": 0.0288,
+  "explanation": "GG.1503 behaves consistently with the rule: it removes prior authorization for non-inpatient hospice levels of care and requires authorization only for General Inpatient Care. However, no clause says that Medi-Cal FFS does not permit hospice prior authorization except for inpatient admissions, or that the plan applies the same federal Utilization Review standards. The natural place to add this statement is GG.1503, in section II.F.",
+  "elements": [
+   {
+    "element": "Medi-Cal FFS does not permit prior authorization of hospice services, except for inpatient admissions, as outlined in state law (so MCPs follow the same Utilization Review standards as federal law)",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "GG.1503:II.F.3 waives prior authorization for Routine, Continuous and Respite levels and GG.1503:II.F.3.¶1(table)#1 requires authorization for General Inpatient Care, but no clause states the FFS rule, its state-law basis, or that the plan follows the same federal Utilization Review standards.",
+    "general": false
+   }
+  ],
+  "requirement": "Does the P&P state that the Medi-Cal Fee-For-Service (FFS) program does not permit Prior Authorization of hospice services, except for inpatient admissions, as outlined in state law; therefore, MCPs adhere to the same Utilization Review standards as required by federal law?",
+  "source": "DHCS Regulatory Questionnaire Q55 (APL 25-008)",
+  "clauses": [
+   {
+    "id": "GG.1503:II.F.4",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1503:II.K",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1503:III.F.8",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1503:III.F.3",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1503:II.I",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1503:II.F.3",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1503:II.F.3.¶2(table)",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1503:II.Q",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1503:II.L",
+    "how": "neighbour",
+    "via": "GG.1503:II.K"
+   },
+   {
+    "id": "GG.1503:II.F.3.¶1(table)#1",
+    "how": "neighbour",
+    "via": "GG.1503:II.F.3"
+   },
+   {
+    "id": "GG.1503:II.F.3.¶1(table)#2",
+    "how": "neighbour",
+    "via": "GG.1503:II.F.3.¶2(table)"
+   },
+   {
+    "id": "GG.1508:III.A.1.f",
+    "how": "look_in",
+    "via": "GG.1508"
+   },
+   {
+    "id": "GG.1508:III.H.4.c",
+    "how": "look_in",
+    "via": "GG.1508"
+   },
+   {
+    "id": "GG.1508:III.A.1.a",
+    "how": "look_in",
+    "via": "GG.1508"
+   }
+  ]
+ },
+ {
+  "id": "H57",
+  "expected": "partial",
+  "acceptable": [],
+  "got": "partial",
+  "model_verdict": "partial",
+  "mark": "exact",
+  "rounds": 1,
+  "looked_in": [],
+  "bad_quotes": 0,
+  "cost_usd": 0.0155,
+  "explanation": "GG.1503 section III.E lists pain control, symptom management and collapse of family support as reasons for General Inpatient Care, which covers the first two elements in substance. None of the clauses states that hospice general inpatient care is not equivalent to a hospital level of care under the Medicare hospital benefit, and the Medicare Benefit Policy Manual is not cited. The natural place to add this statement is GG.1503, near section III.E.",
+  "elements": [
+   {
+    "element": "General inpatient care may be required for procedures necessary for pain control or acute or chronic symptom management that cannot appropriately be provided in other settings",
+    "status": "met",
+    "clause_id": "GG.1503:III.E",
+    "quote": "Need more aggressive treatment to control pain than can be attained in a home setting; or",
+    "note": "Medi-Cal members may be admitted to General Inpatient Care for pain control and symptom management when that cannot be achieved at home; the Medicare Benefit Policy Manual is not cited but the substance matches.",
+    "general": false,
+    "quote_verified": true,
+    "policy": "GG.1503",
+    "title": "CalOptima Health Hospice Coverage, Notification and Validation Requirements",
+    "pages": [
+     8,
+     9
+    ]
+   },
+   {
+    "element": "Skilled nursing care may be needed by a Member whose home support has broken down, making it no longer appropriate to furnish care in the home setting",
+    "status": "met",
+    "clause_id": "GG.1503:III.E",
+    "quote": "Collapse of family support resulting from the disease process which requires intensive skilled care in other than the home environment; and",
+    "note": "Collapse of family support requiring skilled care outside the home matches the home-support-breakdown criterion, although skilled nursing care is not named specifically.",
+    "general": false,
+    "quote_verified": true,
+    "policy": "GG.1503",
+    "title": "CalOptima Health Hospice Coverage, Notification and Validation Requirements",
+    "pages": [
+     8,
+     9
+    ]
+   },
+   {
+    "element": "General inpatient care under the hospice benefit is not equivalent to a hospital level of care under the Medicare hospital benefit",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause states that hospice general inpatient care differs from a hospital level of care under the Medicare hospital benefit.",
+    "general": false
+   }
+  ],
+  "requirement": "Does the P&P state that per Medicare policy (Medicare Benefit Policy Manual (Chapter 9) section 40.1.5), general inpatient care may be required for procedures necessary for pain control or acute or chronic symptom management that cannot appropriately be provided in other settings? And that skilled nursing care may be needed by a Member whose home support has broken down, making it no longer appropriate to furnish needed care in the home setting? Also, general inpatient care under the hospice benefit is not equivalent to a hospital level of care under the Medicare hospital benefit? (P&P may include examples provided in APL)",
+  "source": "DHCS Regulatory Questionnaire Q57 (APL 25-008)",
+  "clauses": [
+   {
+    "id": "GG.1503:III.E",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1503:III.C",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1503:III.D",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1503:II.F.4",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1503:II.A.1",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1503:III.F.3",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1503:II.B",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1550:III.A.2",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1503:II.C",
+    "how": "neighbour",
+    "via": "GG.1503:II.B"
+   }
+  ]
+ },
+ {
+  "id": "H2",
+  "expected": "not_covered",
+  "acceptable": [],
+  "got": "not_covered",
+  "model_verdict": "not_covered",
+  "mark": "exact",
+  "rounds": 2,
+  "looked_in": [
+   "DD.2006"
+  ],
+  "bad_quotes": 0,
+  "cost_usd": 0.0252,
+  "explanation": "The hospice policy (GG.1503) covers eligibility, election forms, financial responsibility and care coordination for hospice Members, but none of the clauses state that a Member who elects hospice remains enrolled in the plan. Responsibility for hospice services implies continued enrollment, but that is not an express statement. The natural place to add it is GG.1503 (Section II, near the hospice eligibility or care coordination provisions).",
+  "elements": [
+   {
+    "element": "Members who qualify for and elect hospice care remain enrolled in the MCP (Medi-Cal managed care plan) while receiving hospice services",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause says a Member who elects hospice stays enrolled in CalOptima Health; the clauses cover hospice eligibility, election, financial responsibility and care coordination only, and the DD.2006 clauses concern PCP assignment, not hospice enrollment.",
+    "general": false
+   }
+  ],
+  "requirement": "Does the P&P state that Members who qualify for and elect to receive hospice care services remain enrolled in an MCP while receiving such services?",
+  "source": "DHCS Regulatory Questionnaire Q2 (APL 25-008)",
+  "clauses": [
+   {
+    "id": "GG.1503:III.F.8",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1503:II.A.2",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1503:III.A",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1503:II.A.3",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1503:II.C",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1503:II.M",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1503:II.N",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1503:III.F.9",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1503:III.F.7",
+    "how": "neighbour",
+    "via": "GG.1503:III.F.8"
+   },
+   {
+    "id": "GG.1503:II.A.1",
+    "how": "neighbour",
+    "via": "GG.1503:II.A.2"
+   },
+   {
+    "id": "GG.1503:III.B",
+    "how": "neighbour",
+    "via": "GG.1503:III.A"
+   },
+   {
+    "id": "GG.1503:II.B",
+    "how": "neighbour",
+    "via": "GG.1503:II.A.3"
+   },
+   {
+    "id": "DD.2006:III.J.1",
+    "how": "look_in",
+    "via": "DD.2006"
+   },
+   {
+    "id": "DD.2006:III.J.2",
+    "how": "look_in",
+    "via": "DD.2006"
+   },
+   {
+    "id": "DD.2006:III.J.4",
+    "how": "look_in",
+    "via": "DD.2006"
+   }
+  ]
+ },
+ {
+  "id": "H9",
+  "expected": "not_covered",
+  "acceptable": [],
+  "got": "not_covered",
+  "model_verdict": "not_covered",
+  "mark": "exact",
+  "rounds": 1,
+  "looked_in": [],
+  "bad_quotes": 0,
+  "cost_usd": 0.0141,
+  "explanation": "The shown clauses of GG.1503 address hospice payment rates, election and certification of terminal illness, and levels of care. None requires CalOptima Health to verify Medicare certification, CDPH licensure, or an NPI for out-of-network hospice Providers before paying claims. GG.1503 would be the natural place to add this requirement, possibly alongside the payment clause (II.I).",
+  "elements": [
+   {
+    "element": "For out-of-Network hospice Providers, CalOptima Health must ensure the hospice Provider has Medicare certification before paying claims",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause requires verifying Medicare certification of an out-of-network hospice Provider before claim payment; the payment clause only sets the per diem rate.",
+    "general": false
+   },
+   {
+    "element": "For out-of-Network hospice Providers, CalOptima Health must ensure the hospice Provider is licensed by CDPH before paying claims",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause mentions CDPH licensure as a condition of payment.",
+    "general": false
+   },
+   {
+    "element": "For out-of-Network hospice Providers, CalOptima Health must ensure the hospice Provider has a National Provider Identifier before paying claims",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause mentions an NPI requirement.",
+    "general": false
+   }
+  ],
+  "requirement": "Does the P&P state that for out-of-Network hospice Providers, MCPs must ensure the hospice Provider has Medicare certification, is licensed by the California Department of Public Health (CDPH), and has a National Provider Identifier prior to payments of claims?",
+  "source": "DHCS Regulatory Questionnaire Q9 (APL 25-008)",
+  "clauses": [
+   {
+    "id": "GG.1503:II.I",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1503:III.F.4",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1503:III.F.5",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1503:III.F.6",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1503:III.A",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1503:II.M",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1503:III.F.8",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1503:III.D",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1503:II.H",
+    "how": "neighbour",
+    "via": "GG.1503:II.I"
+   },
+   {
+    "id": "GG.1503:II.J",
+    "how": "neighbour",
+    "via": "GG.1503:II.I"
+   },
+   {
+    "id": "GG.1503:III.F.3",
+    "how": "neighbour",
+    "via": "GG.1503:III.F.4"
+   },
+   {
+    "id": "GG.1503:III.F.7",
+    "how": "neighbour",
+    "via": "GG.1503:III.F.6"
+   }
+  ]
+ },
+ {
+  "id": "A1",
+  "expected": "covered",
+  "acceptable": [],
+  "got": "covered",
+  "model_verdict": "covered",
+  "mark": "exact",
+  "rounds": 1,
+  "looked_in": [],
+  "bad_quotes": 0,
+  "cost_usd": 0.0155,
+  "explanation": "GG.1354 section III.B.1 lists healthcare utilization, physical, behavioral, developmental and oral health needs and risks including SDOH, and LTSS needs as considerations when identifying Members for ECM. One caveat: the clause says 'non-transitioning Members', so transitioning Members (for example those leaving incarceration) are not explicitly addressed. The analyst may want to confirm whether DHCS expects the statement to cover all Members.",
+  "elements": [
+   {
+    "element": "When identifying Members for ECM, the plan considers Members' health care utilization",
+    "status": "met",
+    "clause_id": "GG.1354:III.B.1",
+    "quote": "CalOptima Health shall consider the following when identifying non-transitioning Members that may benefit from ECM:",
+    "note": "Item a of this clause lists healthcare utilization, but the clause is limited to non-transitioning Members, so the quote is the lead-in to the list.",
+    "general": false,
+    "quote_verified": true,
+    "policy": "GG.1354",
+    "title": "CalAIM Enhanced Care Management - Eligibility and Outreach",
+    "pages": [
+     8,
+     9
+    ]
+   },
+   {
+    "element": "The plan considers needs across physical, behavioral, developmental and oral health, and health risks and needs due to SDOH",
+    "status": "met",
+    "clause_id": "GG.1354:III.B.1",
+    "quote": "Physical, behavioral, developmental, and oral health care needs and risks, including those due to Social Drivers of Health (SDOH); and",
+    "note": "Covers physical, behavioral, developmental and oral health needs and risks, including SDOH, though only for non-transitioning Members.",
+    "general": false,
+    "quote_verified": true,
+    "policy": "GG.1354",
+    "title": "CalAIM Enhanced Care Management - Eligibility and Outreach",
+    "pages": [
+     8,
+     9
+    ]
+   },
+   {
+    "element": "The plan considers Members' LTSS needs",
+    "status": "met",
+    "clause_id": "GG.1354:III.B.1",
+    "quote": "Long-Term Services and Supports (LTSS) needs.",
+    "note": "LTSS needs are listed as a consideration when identifying Members.",
+    "general": false,
+    "quote_verified": true,
+    "policy": "GG.1354",
+    "title": "CalAIM Enhanced Care Management - Eligibility and Outreach",
+    "pages": [
+     8,
+     9
+    ]
+   }
+  ],
+  "requirement": "Does the P&P state that, when identifying Members for ECM, the MCP considers Members' health care utilization, needs across physical, behavioral, developmental and oral health, health risks and needs due to SDOH, and LTSS needs?",
+  "source": "ECM Policy Guide, Section VIII (Updated January 2026), item A1",
+  "clauses": [
+   {
+    "id": "GG.1354:III.B.1",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1354:III.B.2",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1354:III.A.1.f",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "HH.3023:III.B",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1356:III.F",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1353:III.A",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1354:III.A.1.m",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1324:III.C.1",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1354:III.A.1.e",
+    "how": "neighbour",
+    "via": "GG.1354:III.A.1.f"
+   },
+   {
+    "id": "GG.1354:III.A.1.g",
+    "how": "neighbour",
+    "via": "GG.1354:III.A.1.f"
+   },
+   {
+    "id": "GG.1324:III.C.2",
+    "how": "neighbour",
+    "via": "GG.1324:III.C.1"
+   }
+  ]
+ },
+ {
+  "id": "A8",
+  "expected": "covered",
+  "acceptable": [
+   "partial"
+  ],
+  "got": "partial",
+  "model_verdict": "partial",
+  "mark": "ok",
+  "rounds": 1,
+  "looked_in": [],
+  "bad_quotes": 0,
+  "cost_usd": 0.0159,
+  "explanation": "GG.1356 requires CalOptima Health to inform Members, families, guardians, caregivers, network Providers and CBOs about the ECM referral process. No clause says these groups are informed about ECM itself or the Populations of Focus. GG.1356 section III.D/E would be the natural place to add this.",
+  "elements": [
+   {
+    "element": "MCP informs Members and their families, guardians, and caregivers about ECM and the process to request ECM",
+    "status": "met",
+    "clause_id": "GG.1356:III.E",
+    "quote": "CalOptima Health shall inform Members, their family member(s), guardian, caregiver, and/or a Member’s authorized support person(s) about the referral process, including how to submit a request for ECM",
+    "note": "Members, families, guardians and caregivers are informed about the ECM referral and request process.",
+    "general": false,
+    "quote_verified": true,
+    "policy": "GG.1356",
+    "title": "CalAIM Enhanced Care Management Administration",
+    "pages": [
+     5,
+     5
+    ]
+   },
+   {
+    "element": "MCP informs Members and their families, guardians, and caregivers about the ECM Populations of Focus",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause says Members or families are informed about the Populations of Focus; only the request process is mentioned.",
+    "general": false
+   },
+   {
+    "element": "MCP informs ECM Providers, Community Supports Providers, other Providers, and CBOs about ECM and the process to request ECM",
+    "status": "met",
+    "clause_id": "GG.1356:III.D",
+    "quote": "CalOptima Health shall inform CalOptima Health network Providers and community-based organizations about the referral process and the CalOptima Health ECM Referral form",
+    "note": "Network Providers and CBOs are informed of the referral process; ECM and Community Supports Providers are not named separately, and the clause is limited to network Providers.",
+    "general": true,
+    "quote_verified": true,
+    "policy": "GG.1356",
+    "title": "CalAIM Enhanced Care Management Administration",
+    "pages": [
+     4,
+     4
+    ]
+   },
+   {
+    "element": "MCP informs Providers and CBOs about the ECM Populations of Focus",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause states that Providers or CBOs are informed about the Populations of Focus; training on POF in GG.1356:III.F is for ECM Providers only and is not an outreach or information duty.",
+    "general": false
+   }
+  ],
+  "requirement": "Does the P&P state that the MCP informs Members and their families, guardians and caregivers, ECM Providers, Community Supports Providers, other Providers, and CBOs about ECM, the ECM Populations of Focus, and the process to request ECM?",
+  "source": "ECM Policy Guide, Section VIII (Updated January 2026), item A8",
+  "clauses": [
+   {
+    "id": "GG.1354:II.F",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1356:III.E",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1356:III.D",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1355:III.D.1",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1356:III.G.9",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1354:III.E.9",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1356:III.G.1.i",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1355:III.A.1",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1354:II.E",
+    "how": "neighbour",
+    "via": "GG.1354:II.F"
+   },
+   {
+    "id": "GG.1356:III.F",
+    "how": "neighbour",
+    "via": "GG.1356:III.E"
+   },
+   {
+    "id": "GG.1356:III.C",
+    "how": "neighbour",
+    "via": "GG.1356:III.D"
+   },
+   {
+    "id": "GG.1356:III.G.8",
+    "how": "neighbour",
+    "via": "GG.1356:III.G.9"
+   }
+  ]
+ },
+ {
+  "id": "A9",
+  "expected": "covered",
+  "acceptable": [],
+  "got": "covered",
+  "model_verdict": "covered",
+  "mark": "exact",
+  "rounds": 1,
+  "looked_in": [],
+  "bad_quotes": 0,
+  "cost_usd": 0.0142,
+  "explanation": "GG.1354 section II.F says CalOptima Health allows Members, families, guardians, caregivers, ECM Providers, Community Supports Providers, other Providers and CBOs to request ECM on the Member's behalf and accepts referrals. This matches every requester type named in the requirement.",
+  "elements": [
+   {
+    "element": "MCP considers/accepts ECM requests on behalf of Members from Members and their families, guardians, and caregivers",
+    "status": "met",
+    "clause_id": "GG.1354:II.F",
+    "quote": "CalOptima Health shall allow a Member and/or a family member, guardian, Authorized Representative, caregiver, a Member’s authorized support person, ECM Providers, Community Supports Providers, other Providers, and community-based organizations (CBOs) and/or external entity to request ECM on the Member’s behalf",
+    "note": "Clause names Member, family member, guardian and caregiver as permitted requesters of ECM.",
+    "general": false,
+    "quote_verified": true,
+    "policy": "GG.1354",
+    "title": "CalAIM Enhanced Care Management - Eligibility and Outreach",
+    "pages": [
+     2,
+     2
+    ]
+   },
+   {
+    "element": "MCP considers/accepts ECM requests from ECM Providers, Community Supports Providers, other Providers, and CBOs",
+    "status": "met",
+    "clause_id": "GG.1354:II.F",
+    "quote": "ECM Providers, Community Supports Providers, other Providers, and community-based organizations (CBOs) and/or external entity to request ECM on the Member’s behalf",
+    "note": "Clause lists each of the required provider and CBO requester types and requires acceptance of referrals.",
+    "general": false,
+    "quote_verified": true,
+    "policy": "GG.1354",
+    "title": "CalAIM Enhanced Care Management - Eligibility and Outreach",
+    "pages": [
+     2,
+     2
+    ]
+   }
+  ],
+  "requirement": "Does the P&P state that the MCP considers requests for ECM on behalf of Members from Members and their families, guardians and caregivers, ECM Providers, Community Supports Providers, other Providers, and CBOs?",
+  "source": "ECM Policy Guide, Section VIII (Updated January 2026), item A9",
+  "clauses": [
+   {
+    "id": "GG.1354:II.F",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1356:III.E",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1354:II.E",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1355:III.D.1",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1356:II.B",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1354:III.F",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1356:III.G.2.a",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1355:II.P",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1356:III.F",
+    "how": "neighbour",
+    "via": "GG.1356:III.E"
+   },
+   {
+    "id": "GG.1356:III.G.2",
+    "how": "neighbour",
+    "via": "GG.1356:III.G.2.a"
+   },
+   {
+    "id": "GG.1356:III.G.3",
+    "how": "neighbour",
+    "via": "GG.1356:III.G.2.a"
+   }
+  ]
+ },
+ {
+  "id": "A11",
+  "expected": "partial",
+  "acceptable": [
+   "not_covered"
+  ],
+  "got": "partial",
+  "model_verdict": "partial",
+  "mark": "exact",
+  "rounds": 1,
+  "looked_in": [],
+  "bad_quotes": 0,
+  "cost_usd": 0.014,
+  "explanation": "GG.1356 requires quarterly trend analysis of ECM outreach and engagement data, which partly meets the engagement monitoring element. No clause monitors ECM referral sources or tracks the mix toward community-based referrals, and acceptance levels and referral patterns are not named. The natural place to add this is GG.1356 section III.G, alongside the existing monitoring.",
+  "elements": [
+   {
+    "element": "Monitors ECM referral sources",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause states that CalOptima Health monitors or tracks the sources of ECM referrals; GG.1355:II.Q tracks Community Supports referrals, not ECM.",
+    "general": false
+   },
+   {
+    "element": "Monitors Member engagement/acceptance levels and referral and engagement patterns",
+    "status": "met",
+    "clause_id": "GG.1356:III.G.10",
+    "quote": "CalOptima Health shall collect and aggregate ECM Provider level data to identify trends in outreach, engagement, quality of care plans, and Member contact on a quarterly basis:",
+    "note": "Quarterly trend analysis of outreach and engagement data covers engagement monitoring, though acceptance levels and referral patterns are not named.",
+    "general": false,
+    "quote_verified": true,
+    "policy": "GG.1356",
+    "title": "CalAIM Enhanced Care Management Administration",
+    "pages": [
+     7,
+     7
+    ]
+   },
+   {
+    "element": "Tracks referral source mix toward a majority of community-based referrals",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause mentions tracking the referral source mix or a goal of a majority of community-based referrals.",
+    "general": false
+   }
+  ],
+  "requirement": "Does the P&P state that the MCP monitors ECM referral sources, Member engagement/acceptance levels and referral and engagement patterns, including tracking referral source mix toward a majority of community-based referrals?",
+  "source": "ECM Policy Guide, Section VIII (Updated January 2026), item A11",
+  "clauses": [
+   {
+    "id": "GG.1356:III.D",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1356:III.G.10",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1354:III.F",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1355:II.Q",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1356:III.G.2.a",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1354:III.B.10",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1354:III.B.11",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1355:II.P",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1356:III.C",
+    "how": "neighbour",
+    "via": "GG.1356:III.D"
+   },
+   {
+    "id": "GG.1356:III.E",
+    "how": "neighbour",
+    "via": "GG.1356:III.D"
+   },
+   {
+    "id": "GG.1356:III.G.9",
+    "how": "neighbour",
+    "via": "GG.1356:III.G.10"
+   },
+   {
+    "id": "GG.1356:III.G.2",
+    "how": "neighbour",
+    "via": "GG.1356:III.G.2.a"
+   }
+  ]
+ },
+ {
+  "id": "A12",
+  "expected": "partial",
+  "acceptable": [
+   "not_covered"
+  ],
+  "got": "not_covered",
+  "model_verdict": "not_covered",
+  "mark": "ok",
+  "rounds": 1,
+  "looked_in": [],
+  "bad_quotes": 0,
+  "cost_usd": 0.0129,
+  "explanation": "The ECM policies say CalOptima Health honors Member choice in assigning Members to ECM Providers, but they do not say it assesses existing relationships or prioritizes assignment to a known and trusted provider regardless of referral source. The PCP continuity clauses in DD.2006b apply to primary care, not ECM. The natural place to add this is the ECM assignment provisions of GG.1356 (CalAIM Enhanced Care Management Administration) or GG.1354 (Eligibility and Outreach).",
+  "elements": [
+   {
+    "element": "The MCP assesses Members' pre-existing relationships with ECM Providers",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No ECM clause says CalOptima Health assesses a Member's existing relationships with ECM Providers; the PCP-relationship clauses in DD.2006b concern primary care, not ECM.",
+    "general": false
+   },
+   {
+    "element": "The MCP prioritizes assigning Members to a provider already known and trusted by the Member, independent of the referral source",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "GG.1356:II.D only says Member choice is honored; it does not state prioritizing assignment to a known and trusted ECM Provider regardless of referral source.",
+    "general": false
+   }
+  ],
+  "requirement": "Does the P&P state that the MCP assesses Members' pre-existing relationships with ECM Providers and prioritizes assigning Members to a provider already known and trusted by the Member, independent of the referral source?",
+  "source": "ECM Policy Guide, Section VIII (Updated January 2026), item A12",
+  "clauses": [
+   {
+    "id": "GG.1356:II.B",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1356:III.G.2.a",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1356:III.G.2",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "DD.2006b:II.H",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1354:III.B.11",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1356:II.D",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1354:II.F",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "DD.2006b:III.C",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1356:III.G.3",
+    "how": "neighbour",
+    "via": "GG.1356:III.G.2.a"
+   },
+   {
+    "id": "GG.1356:III.G.1.k",
+    "how": "neighbour",
+    "via": "GG.1356:III.G.2"
+   },
+   {
+    "id": "GG.1354:III.B.10",
+    "how": "neighbour",
+    "via": "GG.1354:III.B.11"
+   },
+   {
+    "id": "GG.1354:III.B.12",
+    "how": "neighbour",
+    "via": "GG.1354:III.B.11"
+   }
+  ]
+ },
+ {
+  "id": "A13",
+  "expected": "partial",
+  "acceptable": [
+   "covered"
+  ],
+  "got": "not_covered",
+  "model_verdict": "not_covered",
+  "mark": "WRONG",
+  "rounds": 1,
+  "looked_in": [],
+  "bad_quotes": 0,
+  "cost_usd": 0.0104,
+  "explanation": "GG.1354 says the ECM Referral form is available on the website, and GG.1356 says Members and Providers are informed about the referral process through the website among other channels. Neither clause states that CalOptima Health maintains clear instructions for making ECM referrals on its public-facing webpages, and a form or a general channel for information is not the same thing. The natural place to add this is GG.1356 III.D/E or GG.1354 III.F.1.",
+  "elements": [
+   {
+    "element": "The MCP maintains clear instructions for making referrals to ECM on its public-facing webpage(s)",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "Clauses say the ECM Referral form is on the website and that the website is used to inform Members and Providers about the referral process, but none says the website maintains clear instructions for making referrals; this is close but not an explicit match.",
+    "general": false
+   }
+  ],
+  "requirement": "Does the P&P state that the MCP maintains clear instructions for making referrals to ECM on its public-facing webpage(s)?",
+  "source": "ECM Policy Guide, Section VIII (Updated January 2026), item A13",
+  "clauses": [
+   {
+    "id": "GG.1354:III.F",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1356:III.E",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1356:III.D",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "HH.3023:III.B",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1354:II.H",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1356:II.P",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1356:III.F",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1409:III.C",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1356:III.C",
+    "how": "neighbour",
+    "via": "GG.1356:III.D"
+   }
+  ]
+ },
+ {
+  "id": "A17",
+  "expected": "covered",
+  "acceptable": [],
+  "got": "covered",
+  "model_verdict": "covered",
+  "mark": "exact",
+  "rounds": 1,
+  "looked_in": [],
+  "bad_quotes": 0,
+  "cost_usd": 0.0131,
+  "explanation": "GG.1354 section III.B.2 lists the data sources CalOptima Health uses to identify ECM Members beyond referrals, and III.B.4.c also names its own data analysis and ADT feeds. The requirement is met by this single element.",
+  "elements": [
+   {
+    "element": "The P&P describes the data sources the plan leverages, in addition to referrals, to identify Members for ECM (e.g., claims/encounter data, ADT feeds, other data)",
+    "status": "met",
+    "clause_id": "GG.1354:III.B.2",
+    "quote": "On a monthly basis, CalOptima Health may also use the following stored Member data, as available, to identify Members appropriate for ECM:",
+    "note": "The clause lists specific data sources (enrollment, encounter, claims, pharmacy, lab, ADT feed, HIE, child welfare data, etc.) used to identify ECM Members in addition to referrals.",
+    "general": false,
+    "quote_verified": true,
+    "policy": "GG.1354",
+    "title": "CalAIM Enhanced Care Management - Eligibility and Outreach",
+    "pages": [
+     9,
+     10
+    ]
+   }
+  ],
+  "requirement": "Does the P&P describe the data sources the MCP leverages, in addition to referrals, to identify Members for ECM?",
+  "source": "ECM Policy Guide, Section VIII (Updated January 2026), item A17",
+  "clauses": [
+   {
+    "id": "GG.1354:III.B.4.c",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1354:III.B.11",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1356:III.C",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1324:III.A",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1354:III.B.2",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1356:II.P",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1354:III.B.10",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1667:III.C.2",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1354:III.B.12",
+    "how": "neighbour",
+    "via": "GG.1354:III.B.11"
+   },
+   {
+    "id": "GG.1356:III.B",
+    "how": "neighbour",
+    "via": "GG.1356:III.C"
+   },
+   {
+    "id": "GG.1356:III.D",
+    "how": "neighbour",
+    "via": "GG.1356:III.C"
+   },
+   {
+    "id": "GG.1354:III.B.9",
+    "how": "neighbour",
+    "via": "GG.1354:III.B.10"
+   }
+  ]
+ },
+ {
+  "id": "A34",
+  "expected": "covered",
+  "acceptable": [],
+  "got": "covered",
+  "model_verdict": "covered",
+  "mark": "exact",
+  "rounds": 1,
+  "looked_in": [],
+  "bad_quotes": 0,
+  "cost_usd": 0.0118,
+  "explanation": "GG.1353 (II.B.7) and GG.1354 (II.G.2) both state that ECM's initial authorization period is 12 months and the reauthorization period is 6 months. Both elements are met by clauses specific to ECM.",
+  "elements": [
+   {
+    "element": "The initial ECM authorization period is 12 months",
+    "status": "met",
+    "clause_id": "GG.1353:II.B.7",
+    "quote": "the initial authorization period will be twelve (12) months",
+    "note": "Clause names ECM members and sets the initial authorization period at 12 months.",
+    "general": false,
+    "quote_verified": true,
+    "policy": "GG.1353",
+    "title": "CalAIM Enhanced Care Management Service Delivery",
+    "pages": [
+     2,
+     2
+    ]
+   },
+   {
+    "element": "The ECM reauthorization period is 6 months",
+    "status": "met",
+    "clause_id": "GG.1353:II.B.7",
+    "quote": "the reauthorization period will be six (6) months",
+    "note": "Same clause sets the ECM reauthorization period at 6 months.",
+    "general": false,
+    "quote_verified": true,
+    "policy": "GG.1353",
+    "title": "CalAIM Enhanced Care Management Service Delivery",
+    "pages": [
+     2,
+     2
+    ]
+   }
+  ],
+  "requirement": "Does the P&P state that the initial ECM authorization period is 12 months and the reauthorization period is 6 months?",
+  "source": "ECM Policy Guide, Section VIII (Updated January 2026), item A34",
+  "clauses": [
+   {
+    "id": "GG.1353:II.B.7",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1354:II.G",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1356:III.A.2",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1803:II.G",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "FF.4002:III.A",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1354:III.A.1.m",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1354:III.B.4.a",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1828:II.E",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1354:III.A.1.l",
+    "how": "neighbour",
+    "via": "GG.1354:III.A.1.m"
+   },
+   {
+    "id": "GG.1354:III.B.4.b",
+    "how": "neighbour",
+    "via": "GG.1354:III.B.4.a"
+   },
+   {
+    "id": "GG.1828:II.D",
+    "how": "neighbour",
+    "via": "GG.1828:II.E"
+   },
+   {
+    "id": "GG.1828:II.F",
+    "how": "neighbour",
+    "via": "GG.1828:II.E"
+   }
+  ]
+ },
+ {
+  "id": "A35",
+  "expected": "covered",
+  "acceptable": [
+   "partial"
+  ],
+  "got": "partial",
+  "model_verdict": "partial",
+  "mark": "ok",
+  "rounds": 2,
+  "looked_in": [
+   "GG.1508"
+  ],
+  "bad_quotes": 0,
+  "cost_usd": 0.0247,
+  "explanation": "GG.1354 section II.G.1 says eligibility is based on the specific ECM POF criteria and no further criteria are required, which meets the general demand of not adding requirements. No clause says authorization will not be withheld until a care plan is completed. GG.1354 II.G would be the natural place to add that statement.",
+  "elements": [
+   {
+    "element": "MCP does not impose ECM authorization requirements beyond the DHCS Population of Focus eligibility criteria",
+    "status": "met",
+    "clause_id": "GG.1354:II.G",
+    "quote": "CalOptima health shall base eligibility on the specific ECM POF criteria and no further criteria shall be required.",
+    "note": "States eligibility rests on POF criteria with no further criteria required.",
+    "general": false,
+    "cited_as": "GG.1354:II.G.1",
+    "quote_verified": true,
+    "policy": "GG.1354",
+    "title": "CalAIM Enhanced Care Management - Eligibility and Outreach",
+    "pages": [
+     2,
+     2
+    ]
+   },
+   {
+    "element": "MCP does not withhold ECM authorization until a care plan has been completed",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause says authorization is not withheld pending completion of a care plan; the no-further-criteria clause is implied coverage only, so this is not stated explicitly.",
+    "general": false
+   }
+  ],
+  "requirement": "Does the P&P state that the MCP does not impose ECM authorization requirements beyond the DHCS Population of Focus eligibility criteria, including not withholding authorization until a care plan has been completed?",
+  "source": "ECM Policy Guide, Section VIII (Updated January 2026), item A35",
+  "clauses": [
+   {
+    "id": "GG.1354:II.A.3",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1354:II.A",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1354:II.A.2",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1651:III.A.3.a",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1354:II.G",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1354:II.A.4",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1356:II.A",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1355:III.E.2.a.iv",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1354:II.A.1",
+    "how": "neighbour",
+    "via": "GG.1354:II.A"
+   },
+   {
+    "id": "GG.1354:II.H",
+    "how": "neighbour",
+    "via": "GG.1354:II.G"
+   },
+   {
+    "id": "GG.1356:II.B",
+    "how": "neighbour",
+    "via": "GG.1356:II.A"
+   },
+   {
+    "id": "GG.1508:II.F",
+    "how": "look_in",
+    "via": "GG.1508"
+   },
+   {
+    "id": "GG.1508:III.H.4.c",
+    "how": "look_in",
+    "via": "GG.1508"
+   },
+   {
+    "id": "GG.1508:III.E.1.h",
+    "how": "look_in",
+    "via": "GG.1508"
+   }
+  ]
+ },
+ {
+  "id": "A36",
+  "expected": "conflict",
+  "acceptable": [],
+  "got": "partial",
+  "model_verdict": "partial",
+  "mark": "WRONG",
+  "rounds": 2,
+  "looked_in": [
+   "GG.1508",
+   "GG.1500"
+  ],
+  "bad_quotes": 0,
+  "cost_usd": 0.0319,
+  "explanation": "The 72-hour expedited standard appears in GG.1508 for all urgent authorization requests, though it does not name ECM. No clause sets a five-working-day routine timeframe for ECM; the only routine timeframe shown is 14 calendar days in GG.1508, and GG.1354 only refers ECM requests to GG.1500 and GG.1508. The natural place to add the ECM-specific five-working-day and 72-hour standards is GG.1354 (Eligibility and Outreach).",
+  "elements": [
+   {
+    "element": "MCP makes ECM authorization decisions as soon as possible, within five working days for routine authorizations",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "GG.1354 sends ECM requests to GG.1500/GG.1508, and GG.1508 shows a 14-calendar-day routine default-denial timeframe, not five working days; no clause states the five-working-day standard for ECM.",
+    "general": false
+   },
+   {
+    "element": "MCP makes ECM authorization decisions within 72 hours for expedited requests",
+    "status": "met",
+    "clause_id": "GG.1508:III.C.3",
+    "quote": "Such request is required to be decided within seventy-two (72) hours or as soon as the Member’s health condition requires.",
+    "note": "General clause for all urgent authorization requests; ECM is not named, but it states the 72-hour expedited standard.",
+    "general": true,
+    "quote_verified": true,
+    "policy": "GG.1508",
+    "title": "Authorization and Processing of Referrals",
+    "pages": [
+     7,
+     7
+    ]
+   }
+  ],
+  "requirement": "Does the P&P state that the MCP makes ECM authorization decisions as soon as possible, within five working days for routine authorizations and within 72 hours for expedited requests, per Exhibit A, Attachment 5, Provision 3 and APL 21-011?",
+  "source": "ECM Policy Guide, Section VIII (Updated January 2026), item A36",
+  "clauses": [
+   {
+    "id": "GG.1354:III.F",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1356:III.A.6",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1354:II.G",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1401:III.C.5",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1356:III.G.2",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1354:II.I",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1356:II.E",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1401:II.C",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1356:III.A.5",
+    "how": "neighbour",
+    "via": "GG.1356:III.A.6"
+   },
+   {
+    "id": "GG.1356:III.B",
+    "how": "neighbour",
+    "via": "GG.1356:III.A.6"
+   },
+   {
+    "id": "GG.1354:II.H",
+    "how": "neighbour",
+    "via": "GG.1354:II.G"
+   },
+   {
+    "id": "GG.1356:III.G.2.a",
+    "how": "neighbour",
+    "via": "GG.1356:III.G.2"
+   },
+   {
+    "id": "GG.1508:III.H.5.c",
+    "how": "look_in",
+    "via": "GG.1508"
+   },
+   {
+    "id": "GG.1508:III.C.3",
+    "how": "look_in",
+    "via": "GG.1508"
+   },
+   {
+    "id": "GG.1508:II.D",
+    "how": "look_in",
+    "via": "GG.1508"
+   },
+   {
+    "id": "GG.1500:III.C.5",
+    "how": "look_in",
+    "via": "GG.1500"
+   },
+   {
+    "id": "GG.1500:II.A.2",
+    "how": "look_in",
+    "via": "GG.1500"
+   },
+   {
+    "id": "GG.1500:III.E",
+    "how": "look_in",
+    "via": "GG.1500"
+   }
+  ]
+ },
+ {
+  "id": "A38",
+  "expected": "partial",
+  "acceptable": [
+   "covered"
+  ],
+  "got": "covered",
+  "model_verdict": "partial",
+  "mark": "ok",
+  "rounds": 2,
+  "looked_in": [
+   "GG.1507"
+  ],
+  "bad_quotes": 0,
+  "cost_usd": 0.026,
+  "explanation": "I could not confirm the element is fully met, so please see the element note. GG.1354 sends ECM authorization decision notices to GG.1507, and GG.1507 requires the NOA to tell the Member of the right to appeal for denials of Covered Services, with the Your Rights attachment explaining the appeal process. However, the appeal-rights statement is directed to the Member only; the Your Rights attachment mentions the Prescriber/PCP, but the requesting individual or entity is not clearly covered for ECM, and ECM is not named. Because of this doubt, the element should be treated cautiously; the natural place to add explicit wording is GG.1354 (ECM Eligibility and Outreach) section F.3 or II.I.",
+  "elements": [
+   {
+    "element": "When ECM is not authorized (denied), the MCP informs the Member and the requesting individual or entity of the right to appeal and the appeals process through the NOA process",
+    "status": "met",
+    "clause_id": "GG.1507:III.A.2",
+    "quote": "The NOA and Coverage Decision Letter shall inform a Member of the Member’s right to file for an Appeal for services covered by Medi-Cal, or an Independent Review for services covered by Medicare, upon receiving a notification of denial, delay, modification, reduction, suspension, or termination of Covered Services.",
+    "note": "General clause for all Covered Services (ECM not named) via NOA; GG.1354 routes ECM notifications to GG.1507, but this clause only names the Member, not the requesting individual or entity.",
+    "general": true,
+    "quote_verified": true,
+    "policy": "GG.1507",
+    "title": "Notification Requirements for Covered Services Requiring Prior Authorization",
+    "pages": [
+     3,
+     3
+    ]
+   }
+  ],
+  "requirement": "Does the P&P state that when ECM is not authorized, the MCP informs the Member and the requesting individual or entity of the Member's right to appeal and the appeals process through the NOA process per Exhibit A, Attachment 13, Provision 8, Attachment 14, and APL 21-011?",
+  "source": "ECM Policy Guide, Section VIII (Updated January 2026), item A38",
+  "clauses": [
+   {
+    "id": "GG.1354:III.F",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1354:II.I",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1354:II.G",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1401:II.I",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1356:III.G.2",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1356:III.E",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1354:III.B.4",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1510:II.M",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1354:II.H",
+    "how": "neighbour",
+    "via": "GG.1354:II.I"
+   },
+   {
+    "id": "GG.1354:II.F",
+    "how": "neighbour",
+    "via": "GG.1354:II.G"
+   },
+   {
+    "id": "GG.1356:III.G.2.a",
+    "how": "neighbour",
+    "via": "GG.1356:III.G.2"
+   },
+   {
+    "id": "GG.1507:III.A.3.f",
+    "how": "look_in",
+    "via": "GG.1507"
+   },
+   {
+    "id": "GG.1507:III.B.1",
+    "how": "look_in",
+    "via": "GG.1507"
+   },
+   {
+    "id": "GG.1507:III.A.2",
+    "how": "look_in",
+    "via": "GG.1507"
+   }
+  ]
+ },
+ {
+  "id": "A40",
+  "expected": "covered",
+  "acceptable": [],
+  "got": "covered",
+  "model_verdict": "covered",
+  "mark": "exact",
+  "rounds": 1,
+  "looked_in": [],
+  "bad_quotes": 0,
+  "cost_usd": 0.0123,
+  "explanation": "GG.1354 requires CalOptima Health to notify the Member of an ECM authorization decision under its standard prior authorization notice policy GG.1507. This matches the requirement to inform Members of ECM authorization using the standard notice process. The policy does not cite APL 21-011 or the contract provision by name.",
+  "elements": [
+   {
+    "element": "CalOptima Health informs Members that ECM has been authorized, using its standard notice process (per Exhibit A, Att. 13, Provision 8 and APL 21-011)",
+    "status": "met",
+    "clause_id": "GG.1354:II.I",
+    "quote": "CalOptima Health shall provide notification of an ECM authorization decision to the requesting Provider and Member in accordance with CalOptima Health Policy GG.1507: Notification Requirements for Covered Services Requiring Prior Authorization.",
+    "note": "The clause names ECM and requires notice of the authorization decision to the Member through the standard prior authorization notice policy (GG.1507); APL 21-011 is not cited, but the standard notice process is invoked.",
+    "general": false,
+    "quote_verified": true,
+    "policy": "GG.1354",
+    "title": "CalAIM Enhanced Care Management - Eligibility and Outreach",
+    "pages": [
+     2,
+     2
+    ]
+   }
+  ],
+  "requirement": "Does the P&P state that the MCP informs Members that ECM has been authorized using its standard notice process per Exhibit A, Attachment 13, Provision 8 and APL 21-011?",
+  "source": "ECM Policy Guide, Section VIII (Updated January 2026), item A40",
+  "clauses": [
+   {
+    "id": "GG.1356:III.G.2",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1356:III.G.2.a",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1356:II.E",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "HH.3020:III.C.2.a",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1356:II.P",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1354:III.F",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1354:II.I",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1510:III.C.4.c",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1356:III.G.1.k",
+    "how": "neighbour",
+    "via": "GG.1356:III.G.2"
+   },
+   {
+    "id": "GG.1356:III.G.3",
+    "how": "neighbour",
+    "via": "GG.1356:III.G.2.a"
+   },
+   {
+    "id": "HH.3020:III.C.2.a.i",
+    "how": "neighbour",
+    "via": "HH.3020:III.C.2.a"
+   }
+  ]
+ },
+ {
+  "id": "A2",
+  "expected": "not_covered",
+  "acceptable": [],
+  "got": "not_covered",
+  "model_verdict": "not_covered",
+  "mark": "exact",
+  "rounds": 2,
+  "looked_in": [
+   "GG.1354"
+  ],
+  "bad_quotes": 0,
+  "cost_usd": 0.0292,
+  "explanation": "The policies say CalOptima Health accepts ECM referrals by fax, email or other electronic means and posts an ECM Referral form on its website. They do not mention the DHCS ECM Referral Standards, a January 1, 2025 effective date, or updating the referral form to align with the guidance. The natural place to add this is GG.1354 (ECM Eligibility and Outreach), Section III.F.",
+  "elements": [
+   {
+    "element": "Effective January 1, 2025, the MCP operationalizes the DHCS ECM Referral Standards for referrals from ECM Providers, healthcare providers, community partners and other entities",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause mentions the DHCS ECM Referral Standards or states that CalOptima Health operationalizes them from January 1, 2025; GG.1354:III.F only covers accepting referrals and the closed loop referral clauses are about other processes.",
+    "general": false
+   },
+   {
+    "element": "The MCP updates existing ECM referral forms to align with the DHCS guidance",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "GG.1354:III.F only says an ECM Referral form is available on the website; it does not say the form is updated to align with DHCS referral standards.",
+    "general": false
+   }
+  ],
+  "requirement": "Does the P&P state that, effective January 1, 2025, the MCP operationalizes the DHCS ECM Referral Standards for referrals from ECM Providers, healthcare providers, community partners and other entities, including updating existing ECM referral forms to align with the guidance?",
+  "source": "ECM Policy Guide, Section VIII (Updated January 2026), item A2",
+  "clauses": [
+   {
+    "id": "GG.1356:III.H",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1356:II.E",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1356:III.A.6",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1830:III.G.5",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "FF.4002:II.A",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1356:III.F",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1356:II.B",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1667:III.F.2",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1356:II.F",
+    "how": "neighbour",
+    "via": "GG.1356:II.E"
+   },
+   {
+    "id": "GG.1356:III.A.5",
+    "how": "neighbour",
+    "via": "GG.1356:III.A.6"
+   },
+   {
+    "id": "GG.1830:III.G.6",
+    "how": "neighbour",
+    "via": "GG.1830:III.G.5"
+   },
+   {
+    "id": "FF.4002:II.B",
+    "how": "neighbour",
+    "via": "FF.4002:II.A"
+   },
+   {
+    "id": "GG.1354:II.A.2",
+    "how": "look_in",
+    "via": "GG.1354"
+   },
+   {
+    "id": "GG.1354:II.A.4",
+    "how": "look_in",
+    "via": "GG.1354"
+   },
+   {
+    "id": "GG.1354:III.F",
+    "how": "look_in",
+    "via": "GG.1354"
+   }
+  ]
+ },
+ {
+  "id": "A15",
+  "expected": "not_covered",
+  "acceptable": [],
+  "got": "not_covered",
+  "model_verdict": "not_covered",
+  "mark": "exact",
+  "rounds": 1,
+  "looked_in": [],
+  "bad_quotes": 0,
+  "cost_usd": 0.0108,
+  "explanation": "The ECM policy requires training for ECM Providers and their care management staff, and the only call center training clause is about Continuity of Care requests. Nothing states that call center staff are trained on ECM to complete referrals or route callers. GG.1356 (ECM Administration) would be the natural place to add this, possibly with reference to EE.1103 on Provider education and training.",
+  "elements": [
+   {
+    "element": "The MCP trains call center staff on ECM so they can complete an ECM referral or efficiently route callers to staff who can support completing a referral",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "The ECM training clauses (GG.1356:III.F, II.H) cover ECM Providers and care management staff, not call center staff; GG.1325:II.Q covers call center training only on Continuity of Care; GG.1356:III.E only says Members are informed through Customer Service staff, without any training.",
+    "general": false
+   }
+  ],
+  "requirement": "Does the P&P state that the MCP trains call center staff on ECM so they can either complete an ECM referral or efficiently route callers to MCP staff who can support completing a referral?",
+  "source": "ECM Policy Guide, Section VIII (Updated January 2026), item A15",
+  "clauses": [
+   {
+    "id": "GG.1356:III.F",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1356:II.H",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1356:III.E",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1325:II.Q",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1356:III.A.5",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1354:III.F",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1356:II.B",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1355:III.C",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1356:III.D",
+    "how": "neighbour",
+    "via": "GG.1356:III.E"
+   },
+   {
+    "id": "GG.1356:III.A.6",
+    "how": "neighbour",
+    "via": "GG.1356:III.A.5"
+   }
+  ]
+ },
+ {
+  "id": "A22",
+  "expected": "not_covered",
+  "acceptable": [],
+  "got": "not_covered",
+  "model_verdict": "not_covered",
+  "mark": "exact",
+  "rounds": 1,
+  "looked_in": [],
+  "bad_quotes": 0,
+  "cost_usd": 0.0119,
+  "explanation": "The shown ECM policies never use the term 'streamlined authorization' (or 'presumptive authorization'). GG.1354 Section III.D covers automatic authorization for members transitioning from other MCPs, but this does not name the term. The natural place to add the term is GG.1354 Section III.D, with a check of GG.1356 for consistency.",
+  "elements": [
+   {
+    "element": "The P&P uses the term 'streamlined authorization' (formerly 'presumptive authorization') for ECM",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause uses the term 'streamlined authorization' or 'presumptive authorization'; the transition clause only says 'automatically authorize ECM'.",
+    "general": false
+   },
+   {
+    "element": "Underlying requirements for streamlined authorization are unchanged",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "Clauses on authorizing members who transitioned from another MCP exist, but without the term and without a streamlined authorization framework, so it cannot be confirmed they correspond to the requirement.",
+    "general": false
+   }
+  ],
+  "requirement": "Does the P&P use the term 'streamlined authorization' (formerly 'presumptive authorization') for ECM, with unchanged underlying requirements?",
+  "source": "ECM Policy Guide, Section VIII (Updated January 2026), item A22",
+  "clauses": [
+   {
+    "id": "GG.1354:II.G",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1354:III.F",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1356:III.A.2",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1409:II.D",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1354:III.D.1",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1356:II.F",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1356:II.P",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1409:III.C",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1354:II.H",
+    "how": "neighbour",
+    "via": "GG.1354:II.G"
+   },
+   {
+    "id": "GG.1356:III.A.1",
+    "how": "neighbour",
+    "via": "GG.1356:III.A.2"
+   },
+   {
+    "id": "GG.1409:II.C",
+    "how": "neighbour",
+    "via": "GG.1409:II.D"
+   },
+   {
+    "id": "GG.1354:III.D",
+    "how": "neighbour",
+    "via": "GG.1354:III.D.1"
+   }
+  ]
+ },
+ {
+  "id": "A24",
+  "expected": "not_covered",
+  "acceptable": [],
+  "got": "not_covered",
+  "model_verdict": "not_covered",
+  "mark": "exact",
+  "rounds": 1,
+  "looked_in": [],
+  "bad_quotes": 0,
+  "cost_usd": 0.0132,
+  "explanation": "The shown policies cover centralized authorization, continuity of care for transitioning Members, and ECM supplemental payment, but none describes streamlined authorization. They do not say the ECM Provider may begin services during a 30-calendar-day period or that CalOptima Health pays for services delivered in it. The natural place to add this is GG.1356 (ECM Administration), with a matching payment provision in FF.4002.",
+  "elements": [
+   {
+    "element": "Under streamlined authorization, the network ECM Provider may initiate ECM services for a Member during a 30 calendar day timeframe",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "No clause describes streamlined authorization or a 30-day window in which the ECM Provider may start services before authorization; the 30-day clause shown concerns ECM Provider change requests.",
+    "general": false
+   },
+   {
+    "element": "The MCP pays the ECM Provider for ECM services delivered during those 30 days",
+    "status": "not_met",
+    "clause_id": "",
+    "quote": "",
+    "note": "FF.4002 covers monthly supplemental payment for authorized Members but says nothing about payment for services delivered during a 30-day streamlined authorization window.",
+    "general": false
+   }
+  ],
+  "requirement": "Does the P&P state that under streamlined authorization the network ECM Provider may initiate ECM services for a Member during a 30 calendar day timeframe and be paid by the MCP for ECM services delivered during those 30 days?",
+  "source": "ECM Policy Guide, Section VIII (Updated January 2026), item A24",
+  "clauses": [
+   {
+    "id": "GG.1356:II.E",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1354:III.D.1",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1356:III.A.2",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "EE.1112:II.E",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1354:II.N",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "FF.4002:III.A",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1356:III.A.6",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1325:III.C",
+    "how": null,
+    "via": null
+   },
+   {
+    "id": "GG.1356:II.F",
+    "how": "neighbour",
+    "via": "GG.1356:II.E"
+   },
+   {
+    "id": "GG.1354:III.D",
+    "how": "neighbour",
+    "via": "GG.1354:III.D.1"
+   },
+   {
+    "id": "GG.1354:III.D.2",
+    "how": "neighbour",
+    "via": "GG.1354:III.D.1"
+   },
+   {
+    "id": "GG.1356:III.A.1",
+    "how": "neighbour",
+    "via": "GG.1356:III.A.2"
+   }
+  ]
+ }
+]

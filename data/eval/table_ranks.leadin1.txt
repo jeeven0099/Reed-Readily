@@ -1,0 +1,5 @@
+Q14 needs 'Routine Home Care' row -> rank 6 GG.1503:II.F.3.¶1(table)#1 | read by Reed: True | all GG.1503 t
+Q20 needs 'Respite Care' row -> rank 11 GG.1503:II.F.3.¶1(table)#3 | read by Reed: False | all GG.1503 tabl
+Q55 needs 'General Inpatient Care' row -> rank 12 GG.1503:II.F.3.¶1(table)#4 | read by Reed: False | all GG
+Q40 needs 'Service Intensity' row -> rank 5 GG.1503:II.F.3.¶1(table)#5 | read by Reed: True | all GG.1503 t
+Q3 needs 'Routine Home Care' row -> rank 11 GG.1503:II.F.3.¶1(table)#1 | read by Reed: True | all GG.1503 t

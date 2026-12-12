@@ -1,0 +1,1922 @@
+[
+ {
+  "n": 1,
+  "term": "Notification",
+  "meaning": 0.778,
+  "new": false
+ },
+ {
+  "n": 1,
+  "term": "Continuous Home Care",
+  "meaning": 0.729,
+  "new": false
+ },
+ {
+  "n": 1,
+  "term": "Hospice Care",
+  "meaning": 0.728,
+  "new": false
+ },
+ {
+  "n": 1,
+  "term": "Hospice Care",
+  "meaning": 0.727,
+  "new": false
+ },
+ {
+  "n": 1,
+  "term": "Twenty-one (21) Day List",
+  "meaning": 0.726,
+  "new": true
+ },
+ {
+  "n": 2,
+  "term": "Member",
+  "meaning": 0.759,
+  "new": true
+ },
+ {
+  "n": 2,
+  "term": "Member",
+  "meaning": 0.752,
+  "new": true
+ },
+ {
+  "n": 2,
+  "term": "Potential Member",
+  "meaning": 0.739,
+  "new": true
+ },
+ {
+  "n": 2,
+  "term": "Member",
+  "meaning": 0.739,
+  "new": true
+ },
+ {
+  "n": 2,
+  "term": "Provisional Letter of Agreement (LOA)",
+  "meaning": 0.715,
+  "new": true
+ },
+ {
+  "n": 3,
+  "term": "Notification",
+  "meaning": 0.743,
+  "new": false
+ },
+ {
+  "n": 3,
+  "term": "CalOptima Health Behavioral Health Phone Line",
+  "meaning": 0.71,
+  "new": true
+ },
+ {
+  "n": 3,
+  "term": "CalOptima Health Behavioral Health Phone Line",
+  "meaning": 0.71,
+  "new": true
+ },
+ {
+  "n": 3,
+  "term": "Population Health Management Strategy (PHMS)",
+  "meaning": 0.708,
+  "new": true
+ },
+ {
+  "n": 3,
+  "term": "Organization Determination",
+  "meaning": 0.705,
+  "new": true
+ },
+ {
+  "n": 4,
+  "term": "Network Provider",
+  "meaning": 0.8,
+  "new": true
+ },
+ {
+  "n": 4,
+  "term": "Network Provider",
+  "meaning": 0.796,
+  "new": true
+ },
+ {
+  "n": 4,
+  "term": "Network",
+  "meaning": 0.794,
+  "new": false
+ },
+ {
+  "n": 4,
+  "term": "Network Provider",
+  "meaning": 0.793,
+  "new": true
+ },
+ {
+  "n": 4,
+  "term": "Network Provider",
+  "meaning": 0.793,
+  "new": true
+ },
+ {
+  "n": 5,
+  "term": "Hospice Care",
+  "meaning": 0.7,
+  "new": false
+ },
+ {
+  "n": 5,
+  "term": "Hospice Care",
+  "meaning": 0.699,
+  "new": false
+ },
+ {
+  "n": 5,
+  "term": "Hospice Provider",
+  "meaning": 0.66,
+  "new": true
+ },
+ {
+  "n": 5,
+  "term": "Routine Home Care",
+  "meaning": 0.66,
+  "new": true
+ },
+ {
+  "n": 5,
+  "term": "Special Physician Services",
+  "meaning": 0.645,
+  "new": true
+ },
+ {
+  "n": 6,
+  "term": "Qualified Licensed Physician",
+  "meaning": 0.782,
+  "new": true
+ },
+ {
+  "n": 6,
+  "term": "Out-of-Network Provider [CalOptima Health]",
+  "meaning": 0.77,
+  "new": true
+ },
+ {
+  "n": 6,
+  "term": "Out-of-Network Provider",
+  "meaning": 0.768,
+  "new": true
+ },
+ {
+  "n": 6,
+  "term": "Existing Out-of- Network Provider",
+  "meaning": 0.767,
+  "new": true
+ },
+ {
+  "n": 6,
+  "term": "Network Provider Agreement",
+  "meaning": 0.754,
+  "new": true
+ },
+ {
+  "n": 7,
+  "term": "Prior Authorization",
+  "meaning": 0.755,
+  "new": false
+ },
+ {
+  "n": 7,
+  "term": "Prior Authorization",
+  "meaning": 0.748,
+  "new": false
+ },
+ {
+  "n": 7,
+  "term": "Prior Authorization",
+  "meaning": 0.748,
+  "new": false
+ },
+ {
+  "n": 7,
+  "term": "Prior Authorization",
+  "meaning": 0.72,
+  "new": false
+ },
+ {
+  "n": 7,
+  "term": "Appeal",
+  "meaning": 0.715,
+  "new": true
+ },
+ {
+  "n": 8,
+  "term": "Pharmacy Benefit Manager (PBM) Services Agreement",
+  "meaning": 0.74,
+  "new": true
+ },
+ {
+  "n": 8,
+  "term": "Out-of-Network Provider [CalOptima Health]",
+  "meaning": 0.729,
+  "new": true
+ },
+ {
+  "n": 8,
+  "term": "CalOptima Health Community Network",
+  "meaning": 0.727,
+  "new": true
+ },
+ {
+  "n": 8,
+  "term": "Organization Determination",
+  "meaning": 0.726,
+  "new": true
+ },
+ {
+  "n": 8,
+  "term": "Existing Out-of- Network Provider",
+  "meaning": 0.722,
+  "new": true
+ },
+ {
+  "n": 9,
+  "term": "National Provider Identifier (NPI)",
+  "meaning": 0.815,
+  "new": true
+ },
+ {
+  "n": 9,
+  "term": "Out-of-Network Provider [CalOptima Health]",
+  "meaning": 0.777,
+  "new": true
+ },
+ {
+  "n": 9,
+  "term": "Existing Out-of- Network Provider",
+  "meaning": 0.775,
+  "new": true
+ },
+ {
+  "n": 9,
+  "term": "Out-of-Network Provider",
+  "meaning": 0.774,
+  "new": true
+ },
+ {
+  "n": 9,
+  "term": "Out-of-Network Provider (CalOptima Health)",
+  "meaning": 0.76,
+  "new": true
+ },
+ {
+  "n": 10,
+  "term": "Hospice Intensity Service (Add- On)",
+  "meaning": 0.731,
+  "new": true
+ },
+ {
+  "n": 10,
+  "term": "Terminally Ill",
+  "meaning": 0.718,
+  "new": false
+ },
+ {
+  "n": 10,
+  "term": "Hospice Care",
+  "meaning": 0.714,
+  "new": true
+ },
+ {
+  "n": 10,
+  "term": "Hospice Care",
+  "meaning": 0.714,
+  "new": true
+ },
+ {
+  "n": 10,
+  "term": "Special Physician Services",
+  "meaning": 0.688,
+  "new": true
+ },
+ {
+  "n": 11,
+  "term": "Notification",
+  "meaning": 0.776,
+  "new": false
+ },
+ {
+  "n": 11,
+  "term": "Hospice Provider",
+  "meaning": 0.775,
+  "new": false
+ },
+ {
+  "n": 11,
+  "term": "Provisional Letter of Agreement (LOA)",
+  "meaning": 0.742,
+  "new": true
+ },
+ {
+  "n": 11,
+  "term": "Physician Services",
+  "meaning": 0.74,
+  "new": true
+ },
+ {
+  "n": 11,
+  "term": "Twenty-one (21) Day List",
+  "meaning": 0.74,
+  "new": true
+ },
+ {
+  "n": 12,
+  "term": "Twenty-one (21) Day List",
+  "meaning": 0.758,
+  "new": true
+ },
+ {
+  "n": 12,
+  "term": "Notification",
+  "meaning": 0.757,
+  "new": false
+ },
+ {
+  "n": 12,
+  "term": "21-Day List",
+  "meaning": 0.752,
+  "new": true
+ },
+ {
+  "n": 12,
+  "term": "Provisional Letter of Agreement (LOA)",
+  "meaning": 0.712,
+  "new": true
+ },
+ {
+  "n": 12,
+  "term": "Organization Determination",
+  "meaning": 0.708,
+  "new": true
+ },
+ {
+  "n": 13,
+  "term": "Site Review",
+  "meaning": 0.798,
+  "new": true
+ },
+ {
+  "n": 13,
+  "term": "Payment",
+  "meaning": 0.787,
+  "new": true
+ },
+ {
+  "n": 13,
+  "term": "Payment",
+  "meaning": 0.777,
+  "new": true
+ },
+ {
+  "n": 13,
+  "term": "Payment",
+  "meaning": 0.766,
+  "new": true
+ },
+ {
+  "n": 13,
+  "term": "Payment",
+  "meaning": 0.766,
+  "new": true
+ },
+ {
+  "n": 14,
+  "term": "Physician Services",
+  "meaning": 0.737,
+  "new": true
+ },
+ {
+  "n": 14,
+  "term": "Hospice Provider",
+  "meaning": 0.728,
+  "new": false
+ },
+ {
+  "n": 14,
+  "term": "Hospice Care",
+  "meaning": 0.717,
+  "new": true
+ },
+ {
+  "n": 14,
+  "term": "Hospice Care",
+  "meaning": 0.717,
+  "new": true
+ },
+ {
+  "n": 14,
+  "term": "Continuous Home Care",
+  "meaning": 0.713,
+  "new": true
+ },
+ {
+  "n": 15,
+  "term": "Terminally Ill",
+  "meaning": 0.846,
+  "new": false
+ },
+ {
+  "n": 15,
+  "term": "Terminal Illness",
+  "meaning": 0.751,
+  "new": false
+ },
+ {
+  "n": 15,
+  "term": "Terminal Illness",
+  "meaning": 0.748,
+  "new": false
+ },
+ {
+  "n": 15,
+  "term": "Medical Necessity or Medically Necessary",
+  "meaning": 0.64,
+  "new": true
+ },
+ {
+  "n": 15,
+  "term": "Hospice Care",
+  "meaning": 0.634,
+  "new": true
+ },
+ {
+  "n": 16,
+  "term": "No Wrong Door",
+  "meaning": 0.701,
+  "new": true
+ },
+ {
+  "n": 16,
+  "term": "Prior Authorization",
+  "meaning": 0.7,
+  "new": true
+ },
+ {
+  "n": 16,
+  "term": "Hospice Care",
+  "meaning": 0.687,
+  "new": false
+ },
+ {
+  "n": 16,
+  "term": "Hospice Care",
+  "meaning": 0.683,
+  "new": false
+ },
+ {
+  "n": 16,
+  "term": "Non-Covered Medical Services",
+  "meaning": 0.681,
+  "new": true
+ },
+ {
+  "n": 17,
+  "term": "Retroactive Terminations of Eligibility",
+  "meaning": 0.719,
+  "new": true
+ },
+ {
+  "n": 17,
+  "term": "Organization Determination",
+  "meaning": 0.708,
+  "new": true
+ },
+ {
+  "n": 17,
+  "term": "Terminally Ill",
+  "meaning": 0.706,
+  "new": false
+ },
+ {
+  "n": 17,
+  "term": "Hospice Care",
+  "meaning": 0.702,
+  "new": false
+ },
+ {
+  "n": 17,
+  "term": "Hospice Care",
+  "meaning": 0.698,
+  "new": false
+ },
+ {
+  "n": 18,
+  "term": "Prior Authorization",
+  "meaning": 0.767,
+  "new": false
+ },
+ {
+  "n": 18,
+  "term": "Prior Authorization",
+  "meaning": 0.762,
+  "new": false
+ },
+ {
+  "n": 18,
+  "term": "Authorization Request Form",
+  "meaning": 0.76,
+  "new": true
+ },
+ {
+  "n": 18,
+  "term": "Prior Authorization",
+  "meaning": 0.759,
+  "new": false
+ },
+ {
+  "n": 18,
+  "term": "Prior Authorization",
+  "meaning": 0.755,
+  "new": false
+ },
+ {
+  "n": 19,
+  "term": "Notification",
+  "meaning": 0.757,
+  "new": false
+ },
+ {
+  "n": 19,
+  "term": "Provisional Letter of Agreement (LOA)",
+  "meaning": 0.688,
+  "new": true
+ },
+ {
+  "n": 19,
+  "term": "CalOptima Health Behavioral Health Phone Line",
+  "meaning": 0.68,
+  "new": true
+ },
+ {
+  "n": 19,
+  "term": "No Wrong Door",
+  "meaning": 0.675,
+  "new": true
+ },
+ {
+  "n": 19,
+  "term": "Twenty-one (21) Day List",
+  "meaning": 0.669,
+  "new": true
+ },
+ {
+  "n": 20,
+  "term": "Validation",
+  "meaning": 0.787,
+  "new": false
+ },
+ {
+  "n": 20,
+  "term": "Provisional Letter of Agreement (LOA)",
+  "meaning": 0.743,
+  "new": true
+ },
+ {
+  "n": 20,
+  "term": "Document Review",
+  "meaning": 0.741,
+  "new": true
+ },
+ {
+  "n": 20,
+  "term": "Comprehensive Medical Case Management",
+  "meaning": 0.727,
+  "new": true
+ },
+ {
+  "n": 20,
+  "term": "Comprehensive Medical Case Management",
+  "meaning": 0.725,
+  "new": true
+ },
+ {
+  "n": 21,
+  "term": "Non-Covered Medical Services",
+  "meaning": 0.722,
+  "new": true
+ },
+ {
+  "n": 21,
+  "term": "Non-Covered Medical Services",
+  "meaning": 0.718,
+  "new": true
+ },
+ {
+  "n": 21,
+  "term": "Hospice Provider",
+  "meaning": 0.699,
+  "new": false
+ },
+ {
+  "n": 21,
+  "term": "Special Physician Services",
+  "meaning": 0.683,
+  "new": true
+ },
+ {
+  "n": 21,
+  "term": "Adverse Benefit Determination",
+  "meaning": 0.683,
+  "new": true
+ },
+ {
+  "n": 22,
+  "term": "Abuse",
+  "meaning": 0.745,
+  "new": true
+ },
+ {
+  "n": 22,
+  "term": "Abuse",
+  "meaning": 0.74,
+  "new": true
+ },
+ {
+  "n": 22,
+  "term": "Organization Determination",
+  "meaning": 0.736,
+  "new": true
+ },
+ {
+  "n": 22,
+  "term": "Validation",
+  "meaning": 0.734,
+  "new": false
+ },
+ {
+  "n": 22,
+  "term": "Prior Authorization",
+  "meaning": 0.733,
+  "new": true
+ },
+ {
+  "n": 23,
+  "term": "Notification",
+  "meaning": 0.733,
+  "new": false
+ },
+ {
+  "n": 23,
+  "term": "Hospice Care",
+  "meaning": 0.717,
+  "new": false
+ },
+ {
+  "n": 23,
+  "term": "Hospice Care",
+  "meaning": 0.715,
+  "new": false
+ },
+ {
+  "n": 23,
+  "term": "Provisional Letter of Agreement (LOA)",
+  "meaning": 0.715,
+  "new": true
+ },
+ {
+  "n": 23,
+  "term": "Continuous Home Care",
+  "meaning": 0.703,
+  "new": false
+ },
+ {
+  "n": 24,
+  "term": "Continuous Home Care",
+  "meaning": 0.728,
+  "new": true
+ },
+ {
+  "n": 24,
+  "term": "Continuous Home Care",
+  "meaning": 0.726,
+  "new": true
+ },
+ {
+  "n": 24,
+  "term": "Hospice Care",
+  "meaning": 0.716,
+  "new": false
+ },
+ {
+  "n": 24,
+  "term": "Hospice Care",
+  "meaning": 0.716,
+  "new": false
+ },
+ {
+  "n": 24,
+  "term": "Special Physician Services",
+  "meaning": 0.698,
+  "new": true
+ },
+ {
+  "n": 25,
+  "term": "Hospice Care",
+  "meaning": 0.82,
+  "new": false
+ },
+ {
+  "n": 25,
+  "term": "Hospice Care",
+  "meaning": 0.82,
+  "new": false
+ },
+ {
+  "n": 25,
+  "term": "Notification",
+  "meaning": 0.777,
+  "new": false
+ },
+ {
+  "n": 25,
+  "term": "CalOptima Health Community Network",
+  "meaning": 0.772,
+  "new": true
+ },
+ {
+  "n": 25,
+  "term": "Out-of-Network Provider [CalOptima Health]",
+  "meaning": 0.772,
+  "new": true
+ },
+ {
+  "n": 26,
+  "term": "Physician Services",
+  "meaning": 0.824,
+  "new": false
+ },
+ {
+  "n": 26,
+  "term": "Hospice Care",
+  "meaning": 0.747,
+  "new": true
+ },
+ {
+  "n": 26,
+  "term": "Hospice Care",
+  "meaning": 0.743,
+  "new": true
+ },
+ {
+  "n": 26,
+  "term": "Qualified Licensed Physician",
+  "meaning": 0.735,
+  "new": true
+ },
+ {
+  "n": 26,
+  "term": "Special Physician Services",
+  "meaning": 0.734,
+  "new": true
+ },
+ {
+  "n": 27,
+  "term": "Provisional Letter of Agreement (LOA)",
+  "meaning": 0.699,
+  "new": true
+ },
+ {
+  "n": 27,
+  "term": "Appeal",
+  "meaning": 0.698,
+  "new": true
+ },
+ {
+  "n": 27,
+  "term": "Retroactive Terminations of Eligibility",
+  "meaning": 0.696,
+  "new": true
+ },
+ {
+  "n": 27,
+  "term": "Adverse Benefit Determination",
+  "meaning": 0.689,
+  "new": true
+ },
+ {
+  "n": 27,
+  "term": "Adverse Benefit Determination",
+  "meaning": 0.689,
+  "new": true
+ },
+ {
+  "n": 28,
+  "term": "Continuous Home Care",
+  "meaning": 0.68,
+  "new": true
+ },
+ {
+  "n": 28,
+  "term": "Continuous Home Care",
+  "meaning": 0.678,
+  "new": true
+ },
+ {
+  "n": 28,
+  "term": "Hospice Care",
+  "meaning": 0.657,
+  "new": false
+ },
+ {
+  "n": 28,
+  "term": "Hospice Care",
+  "meaning": 0.656,
+  "new": false
+ },
+ {
+  "n": 28,
+  "term": "Special Physician Services",
+  "meaning": 0.653,
+  "new": true
+ },
+ {
+  "n": 29,
+  "term": "Hospice Care",
+  "meaning": 0.671,
+  "new": false
+ },
+ {
+  "n": 29,
+  "term": "Hospice Care",
+  "meaning": 0.669,
+  "new": false
+ },
+ {
+  "n": 29,
+  "term": "Special Physician Services",
+  "meaning": 0.663,
+  "new": true
+ },
+ {
+  "n": 29,
+  "term": "Continuous Home Care",
+  "meaning": 0.657,
+  "new": true
+ },
+ {
+  "n": 29,
+  "term": "Routine Home Care",
+  "meaning": 0.64,
+  "new": false
+ },
+ {
+  "n": 30,
+  "term": "Special Physician Services",
+  "meaning": 0.675,
+  "new": false
+ },
+ {
+  "n": 30,
+  "term": "Authorized Representative",
+  "meaning": 0.647,
+  "new": false
+ },
+ {
+  "n": 30,
+  "term": "Physician Services",
+  "meaning": 0.647,
+  "new": false
+ },
+ {
+  "n": 30,
+  "term": "Authorized Representative",
+  "meaning": 0.641,
+  "new": false
+ },
+ {
+  "n": 30,
+  "term": "Hospice Provider",
+  "meaning": 0.638,
+  "new": false
+ },
+ {
+  "n": 31,
+  "term": "CalOptima Health Program",
+  "meaning": 0.747,
+  "new": true
+ },
+ {
+  "n": 31,
+  "term": "Out-of-Network Provider [CalOptima Health]",
+  "meaning": 0.743,
+  "new": true
+ },
+ {
+  "n": 31,
+  "term": "Provisional Letter of Agreement (LOA)",
+  "meaning": 0.743,
+  "new": true
+ },
+ {
+  "n": 31,
+  "term": "Primary Care Provider (PCP)",
+  "meaning": 0.742,
+  "new": true
+ },
+ {
+  "n": 31,
+  "term": "CalOptima Health Community Network",
+  "meaning": 0.74,
+  "new": true
+ },
+ {
+  "n": 32,
+  "term": "Medi-Cal Provider Manual",
+  "meaning": 0.685,
+  "new": true
+ },
+ {
+  "n": 32,
+  "term": "Medi-Cal Provider Manual",
+  "meaning": 0.685,
+  "new": true
+ },
+ {
+  "n": 32,
+  "term": "Hospice Care",
+  "meaning": 0.642,
+  "new": true
+ },
+ {
+  "n": 32,
+  "term": "Formulary",
+  "meaning": 0.642,
+  "new": true
+ },
+ {
+  "n": 32,
+  "term": "Hospice Care",
+  "meaning": 0.64,
+  "new": true
+ },
+ {
+  "n": 33,
+  "term": "Subcontractor Agreement",
+  "meaning": 0.753,
+  "new": true
+ },
+ {
+  "n": 33,
+  "term": "Downstream Subcontractor Agreement",
+  "meaning": 0.749,
+  "new": true
+ },
+ {
+  "n": 33,
+  "term": "Health Network",
+  "meaning": 0.746,
+  "new": true
+ },
+ {
+  "n": 33,
+  "term": "Network",
+  "meaning": 0.744,
+  "new": true
+ },
+ {
+  "n": 33,
+  "term": "Hospice Care",
+  "meaning": 0.737,
+  "new": false
+ },
+ {
+  "n": 34,
+  "term": "Terminally Ill",
+  "meaning": 0.728,
+  "new": false
+ },
+ {
+  "n": 34,
+  "term": "Palliative Care",
+  "meaning": 0.728,
+  "new": false
+ },
+ {
+  "n": 34,
+  "term": "Hospice Care",
+  "meaning": 0.717,
+  "new": false
+ },
+ {
+  "n": 34,
+  "term": "Hospice Care",
+  "meaning": 0.716,
+  "new": false
+ },
+ {
+  "n": 34,
+  "term": "Early and Periodic Screening, Diagnosis and Treatment (EPSDT) Services",
+  "meaning": 0.715,
+  "new": true
+ },
+ {
+  "n": 35,
+  "term": "Member",
+  "meaning": 0.779,
+  "new": true
+ },
+ {
+  "n": 35,
+  "term": "Whole-Child Model (WCM)",
+  "meaning": 0.767,
+  "new": false
+ },
+ {
+  "n": 35,
+  "term": "Whole-Child Model (WCM)",
+  "meaning": 0.766,
+  "new": false
+ },
+ {
+  "n": 35,
+  "term": "Whole-Child Model (WCM)",
+  "meaning": 0.766,
+  "new": false
+ },
+ {
+  "n": 35,
+  "term": "Whole Child Model (WCM)",
+  "meaning": 0.765,
+  "new": true
+ },
+ {
+  "n": 36,
+  "term": "Hospice Care",
+  "meaning": 0.703,
+  "new": true
+ },
+ {
+  "n": 36,
+  "term": "Hospice Care",
+  "meaning": 0.7,
+  "new": true
+ },
+ {
+  "n": 36,
+  "term": "Health Insurance Portability and Accountability Act (HIPAA)",
+  "meaning": 0.693,
+  "new": true
+ },
+ {
+  "n": 36,
+  "term": "Hospice Provider",
+  "meaning": 0.675,
+  "new": true
+ },
+ {
+  "n": 36,
+  "term": "Physician Services",
+  "meaning": 0.659,
+  "new": true
+ },
+ {
+  "n": 37,
+  "term": "Physician Services",
+  "meaning": 0.773,
+  "new": true
+ },
+ {
+  "n": 37,
+  "term": "Care Coordination",
+  "meaning": 0.756,
+  "new": true
+ },
+ {
+  "n": 37,
+  "term": "Care Coordination",
+  "meaning": 0.756,
+  "new": true
+ },
+ {
+  "n": 37,
+  "term": "Care Coordination",
+  "meaning": 0.755,
+  "new": true
+ },
+ {
+  "n": 37,
+  "term": "Plan of Care",
+  "meaning": 0.729,
+  "new": false
+ },
+ {
+  "n": 38,
+  "term": "Hospice Intensity Service (Add- On)",
+  "meaning": 0.783,
+  "new": true
+ },
+ {
+  "n": 38,
+  "term": "Hospice Care",
+  "meaning": 0.749,
+  "new": false
+ },
+ {
+  "n": 38,
+  "term": "Hospice Care",
+  "meaning": 0.746,
+  "new": false
+ },
+ {
+  "n": 38,
+  "term": "Capitation Rate",
+  "meaning": 0.709,
+  "new": true
+ },
+ {
+  "n": 38,
+  "term": "Continuous Home Care",
+  "meaning": 0.704,
+  "new": true
+ },
+ {
+  "n": 39,
+  "term": "Hospice Intensity Service (Add- On)",
+  "meaning": 0.769,
+  "new": true
+ },
+ {
+  "n": 39,
+  "term": "Payment",
+  "meaning": 0.712,
+  "new": true
+ },
+ {
+  "n": 39,
+  "term": "Payment",
+  "meaning": 0.712,
+  "new": true
+ },
+ {
+  "n": 39,
+  "term": "Community Supports",
+  "meaning": 0.707,
+  "new": true
+ },
+ {
+  "n": 39,
+  "term": "Community Supports",
+  "meaning": 0.707,
+  "new": true
+ },
+ {
+  "n": 40,
+  "term": "Hospice Intensity Service (Add- On)",
+  "meaning": 0.794,
+  "new": true
+ },
+ {
+  "n": 40,
+  "term": "Continuous Home Care",
+  "meaning": 0.749,
+  "new": false
+ },
+ {
+  "n": 40,
+  "term": "Routine Home Care",
+  "meaning": 0.713,
+  "new": false
+ },
+ {
+  "n": 40,
+  "term": "Hospice Care",
+  "meaning": 0.703,
+  "new": false
+ },
+ {
+  "n": 40,
+  "term": "Hospice Care",
+  "meaning": 0.702,
+  "new": false
+ },
+ {
+  "n": 41,
+  "term": "Length of Stay Assignment",
+  "meaning": 0.733,
+  "new": true
+ },
+ {
+  "n": 41,
+  "term": "Care Coordination",
+  "meaning": 0.715,
+  "new": true
+ },
+ {
+  "n": 41,
+  "term": "Notification",
+  "meaning": 0.713,
+  "new": true
+ },
+ {
+  "n": 41,
+  "term": "Provisional Letter of Agreement (LOA)",
+  "meaning": 0.712,
+  "new": true
+ },
+ {
+  "n": 41,
+  "term": "Capitation Payments",
+  "meaning": 0.711,
+  "new": true
+ },
+ {
+  "n": 42,
+  "term": "Contract for Health Care Services",
+  "meaning": 0.753,
+  "new": true
+ },
+ {
+  "n": 42,
+  "term": "Contract for Health Care Services",
+  "meaning": 0.753,
+  "new": true
+ },
+ {
+  "n": 42,
+  "term": "Nursing Facility Resident",
+  "meaning": 0.749,
+  "new": true
+ },
+ {
+  "n": 42,
+  "term": "Contract with the Department of Health Care Services (DHCS)",
+  "meaning": 0.736,
+  "new": true
+ },
+ {
+  "n": 42,
+  "term": "CalOptima Health Hospital Services Contract",
+  "meaning": 0.734,
+  "new": true
+ },
+ {
+  "n": 43,
+  "term": "Twenty-one (21) Day List",
+  "meaning": 0.747,
+  "new": true
+ },
+ {
+  "n": 43,
+  "term": "Length of Stay Assignment",
+  "meaning": 0.74,
+  "new": true
+ },
+ {
+  "n": 43,
+  "term": "No Wrong Door",
+  "meaning": 0.729,
+  "new": true
+ },
+ {
+  "n": 43,
+  "term": "21-Day List",
+  "meaning": 0.72,
+  "new": true
+ },
+ {
+  "n": 43,
+  "term": "Qualified Licensed Physician",
+  "meaning": 0.706,
+  "new": true
+ },
+ {
+  "n": 44,
+  "term": "Respite Care",
+  "meaning": 0.748,
+  "new": true
+ },
+ {
+  "n": 44,
+  "term": "Payment",
+  "meaning": 0.742,
+  "new": true
+ },
+ {
+  "n": 44,
+  "term": "Payment",
+  "meaning": 0.741,
+  "new": true
+ },
+ {
+  "n": 44,
+  "term": "Payment",
+  "meaning": 0.74,
+  "new": true
+ },
+ {
+  "n": 44,
+  "term": "Respite Care",
+  "meaning": 0.739,
+  "new": true
+ },
+ {
+  "n": 45,
+  "term": "Hospice Care",
+  "meaning": 0.7,
+  "new": true
+ },
+ {
+  "n": 45,
+  "term": "Hospice Care",
+  "meaning": 0.696,
+  "new": true
+ },
+ {
+  "n": 45,
+  "term": "Covered Services",
+  "meaning": 0.681,
+  "new": true
+ },
+ {
+  "n": 45,
+  "term": "CalOptima Health Medi-Cal Fee Schedule",
+  "meaning": 0.679,
+  "new": true
+ },
+ {
+  "n": 45,
+  "term": "CalOptima Health Medi- Cal Fee Schedule",
+  "meaning": 0.679,
+  "new": true
+ },
+ {
+  "n": 46,
+  "term": "Potential Member",
+  "meaning": 0.713,
+  "new": true
+ },
+ {
+  "n": 46,
+  "term": "Member",
+  "meaning": 0.709,
+  "new": true
+ },
+ {
+  "n": 46,
+  "term": "Covered Services",
+  "meaning": 0.698,
+  "new": true
+ },
+ {
+  "n": 46,
+  "term": "CalOptima Health Medi- Cal Fee Schedule",
+  "meaning": 0.693,
+  "new": true
+ },
+ {
+  "n": 46,
+  "term": "CalOptima Health Medi-Cal Fee Schedule",
+  "meaning": 0.693,
+  "new": true
+ },
+ {
+  "n": 47,
+  "term": "CalOptima Health Hospital Services Contract",
+  "meaning": 0.774,
+  "new": true
+ },
+ {
+  "n": 47,
+  "term": "Eligible Contracted Provider",
+  "meaning": 0.764,
+  "new": true
+ },
+ {
+  "n": 47,
+  "term": "Health Network",
+  "meaning": 0.758,
+  "new": true
+ },
+ {
+  "n": 47,
+  "term": "CalOptima Health Contracted Hospital",
+  "meaning": 0.742,
+  "new": true
+ },
+ {
+  "n": 47,
+  "term": "Health Network",
+  "meaning": 0.74,
+  "new": true
+ },
+ {
+  "n": 48,
+  "term": "Fee-For-Service Amounts",
+  "meaning": 0.728,
+  "new": true
+ },
+ {
+  "n": 48,
+  "term": "Member",
+  "meaning": 0.721,
+  "new": true
+ },
+ {
+  "n": 48,
+  "term": "Covered Services",
+  "meaning": 0.719,
+  "new": true
+ },
+ {
+  "n": 48,
+  "term": "Member",
+  "meaning": 0.718,
+  "new": true
+ },
+ {
+  "n": 48,
+  "term": "Adverse Benefit Determination",
+  "meaning": 0.711,
+  "new": true
+ },
+ {
+  "n": 49,
+  "term": "Qualified Licensed Physician",
+  "meaning": 0.741,
+  "new": true
+ },
+ {
+  "n": 49,
+  "term": "Covered Services",
+  "meaning": 0.738,
+  "new": true
+ },
+ {
+  "n": 49,
+  "term": "Covered Services",
+  "meaning": 0.737,
+  "new": true
+ },
+ {
+  "n": 49,
+  "term": "Prior Authorization",
+  "meaning": 0.737,
+  "new": true
+ },
+ {
+  "n": 49,
+  "term": "Non-Covered Medical Services",
+  "meaning": 0.735,
+  "new": true
+ },
+ {
+  "n": 50,
+  "term": "First Tier Entity",
+  "meaning": 0.742,
+  "new": true
+ },
+ {
+  "n": 50,
+  "term": "Member",
+  "meaning": 0.74,
+  "new": false
+ },
+ {
+  "n": 50,
+  "term": "Potential Member",
+  "meaning": 0.738,
+  "new": true
+ },
+ {
+  "n": 50,
+  "term": "Member",
+  "meaning": 0.732,
+  "new": false
+ },
+ {
+  "n": 50,
+  "term": "Member",
+  "meaning": 0.731,
+  "new": false
+ },
+ {
+  "n": 51,
+  "term": "Member",
+  "meaning": 0.758,
+  "new": true
+ },
+ {
+  "n": 51,
+  "term": "Member",
+  "meaning": 0.756,
+  "new": true
+ },
+ {
+  "n": 51,
+  "term": "Member",
+  "meaning": 0.756,
+  "new": true
+ },
+ {
+  "n": 51,
+  "term": "Member",
+  "meaning": 0.755,
+  "new": true
+ },
+ {
+  "n": 51,
+  "term": "Member",
+  "meaning": 0.754,
+  "new": true
+ },
+ {
+  "n": 52,
+  "term": "Covered Services",
+  "meaning": 0.743,
+  "new": true
+ },
+ {
+  "n": 52,
+  "term": "Covered Services",
+  "meaning": 0.74,
+  "new": true
+ },
+ {
+  "n": 52,
+  "term": "Covered Services",
+  "meaning": 0.736,
+  "new": true
+ },
+ {
+  "n": 52,
+  "term": "Covered Services",
+  "meaning": 0.731,
+  "new": true
+ },
+ {
+  "n": 52,
+  "term": "Covered Service",
+  "meaning": 0.731,
+  "new": true
+ },
+ {
+  "n": 53,
+  "term": "Special Physician Services",
+  "meaning": 0.806,
+  "new": true
+ },
+ {
+  "n": 53,
+  "term": "Physician Services",
+  "meaning": 0.729,
+  "new": false
+ },
+ {
+  "n": 53,
+  "term": "Hospice Provider",
+  "meaning": 0.721,
+  "new": false
+ },
+ {
+  "n": 53,
+  "term": "Hospice Intensity Service (Add- On)",
+  "meaning": 0.716,
+  "new": true
+ },
+ {
+  "n": 53,
+  "term": "Notification",
+  "meaning": 0.688,
+  "new": true
+ },
+ {
+  "n": 54,
+  "term": "Special Physician Services",
+  "meaning": 0.817,
+  "new": false
+ },
+ {
+  "n": 54,
+  "term": "Urgently Needed Services",
+  "meaning": 0.672,
+  "new": true
+ },
+ {
+  "n": 54,
+  "term": "Urgent Care Service",
+  "meaning": 0.655,
+  "new": true
+ },
+ {
+  "n": 54,
+  "term": "Urgent Care Services",
+  "meaning": 0.653,
+  "new": true
+ },
+ {
+  "n": 54,
+  "term": "Specialist Physician",
+  "meaning": 0.65,
+  "new": true
+ },
+ {
+  "n": 55,
+  "term": "Medi-Cal Fee-For- Service (FFS) Amounts",
+  "meaning": 0.789,
+  "new": true
+ },
+ {
+  "n": 55,
+  "term": "Payment",
+  "meaning": 0.761,
+  "new": true
+ },
+ {
+  "n": 55,
+  "term": "Payment",
+  "meaning": 0.761,
+  "new": true
+ },
+ {
+  "n": 55,
+  "term": "Payment",
+  "meaning": 0.761,
+  "new": true
+ },
+ {
+  "n": 55,
+  "term": "Payment",
+  "meaning": 0.758,
+  "new": true
+ },
+ {
+  "n": 56,
+  "term": "Mandatory Provider",
+  "meaning": 0.665,
+  "new": true
+ },
+ {
+  "n": 56,
+  "term": "Physician Services",
+  "meaning": 0.661,
+  "new": true
+ },
+ {
+  "n": 56,
+  "term": "Base MOU Template",
+  "meaning": 0.644,
+  "new": true
+ },
+ {
+  "n": 56,
+  "term": "Hospice Care",
+  "meaning": 0.641,
+  "new": false
+ },
+ {
+  "n": 56,
+  "term": "Hospice Care",
+  "meaning": 0.639,
+  "new": false
+ },
+ {
+  "n": 57,
+  "term": "General Inpatient Care",
+  "meaning": 0.809,
+  "new": false
+ },
+ {
+  "n": 57,
+  "term": "Skilled Nursing Care",
+  "meaning": 0.759,
+  "new": true
+ },
+ {
+  "n": 57,
+  "term": "Respite Care",
+  "meaning": 0.75,
+  "new": true
+ },
+ {
+  "n": 57,
+  "term": "Respite Care",
+  "meaning": 0.737,
+  "new": true
+ },
+ {
+  "n": 57,
+  "term": "General Acute Care Hospital",
+  "meaning": 0.72,
+  "new": true
+ },
+ {
+  "n": 58,
+  "term": "Special Physician Services",
+  "meaning": 0.691,
+  "new": true
+ },
+ {
+  "n": 58,
+  "term": "Hospice Care",
+  "meaning": 0.68,
+  "new": true
+ },
+ {
+  "n": 58,
+  "term": "Hospice Care",
+  "meaning": 0.68,
+  "new": true
+ },
+ {
+  "n": 58,
+  "term": "Respite Care",
+  "meaning": 0.662,
+  "new": true
+ },
+ {
+  "n": 58,
+  "term": "Covered Services",
+  "meaning": 0.66,
+  "new": true
+ },
+ {
+  "n": 59,
+  "term": "Compliance Program",
+  "meaning": 0.763,
+  "new": true
+ },
+ {
+  "n": 59,
+  "term": "Compliance Program",
+  "meaning": 0.762,
+  "new": true
+ },
+ {
+  "n": 59,
+  "term": "Compliance Training",
+  "meaning": 0.736,
+  "new": true
+ },
+ {
+  "n": 59,
+  "term": "CalOptima Health Program",
+  "meaning": 0.728,
+  "new": true
+ },
+ {
+  "n": 59,
+  "term": "Subcontractor Agreement",
+  "meaning": 0.728,
+  "new": true
+ },
+ {
+  "n": 60,
+  "term": "Payment",
+  "meaning": 0.743,
+  "new": true
+ },
+ {
+  "n": 60,
+  "term": "Payment",
+  "meaning": 0.742,
+  "new": true
+ },
+ {
+  "n": 60,
+  "term": "Payment",
+  "meaning": 0.727,
+  "new": true
+ },
+ {
+  "n": 60,
+  "term": "Payment",
+  "meaning": 0.727,
+  "new": true
+ },
+ {
+  "n": 60,
+  "term": "Payment",
+  "meaning": 0.726,
+  "new": true
+ },
+ {
+  "n": 61,
+  "term": "Qualified Licensed Physician",
+  "meaning": 0.774,
+  "new": true
+ },
+ {
+  "n": 61,
+  "term": "Member",
+  "meaning": 0.762,
+  "new": true
+ },
+ {
+  "n": 61,
+  "term": "Member",
+  "meaning": 0.752,
+  "new": true
+ },
+ {
+  "n": 61,
+  "term": "Member",
+  "meaning": 0.751,
+  "new": true
+ },
+ {
+  "n": 61,
+  "term": "Document Review",
+  "meaning": 0.751,
+  "new": true
+ },
+ {
+  "n": 62,
+  "term": "Validation",
+  "meaning": 0.743,
+  "new": false
+ },
+ {
+  "n": 62,
+  "term": "Payment",
+  "meaning": 0.74,
+  "new": true
+ },
+ {
+  "n": 62,
+  "term": "Document Review",
+  "meaning": 0.728,
+  "new": true
+ },
+ {
+  "n": 62,
+  "term": "Payment",
+  "meaning": 0.726,
+  "new": true
+ },
+ {
+  "n": 62,
+  "term": "Payment",
+  "meaning": 0.726,
+  "new": true
+ },
+ {
+  "n": 63,
+  "term": "Contract with the Department of Health Care Services (DHCS)",
+  "meaning": 0.78,
+  "new": true
+ },
+ {
+  "n": 63,
+  "term": "DHCS Contract",
+  "meaning": 0.77,
+  "new": true
+ },
+ {
+  "n": 63,
+  "term": "Contract for Health Care Services",
+  "meaning": 0.753,
+  "new": true
+ },
+ {
+  "n": 63,
+  "term": "Network Provider Data",
+  "meaning": 0.748,
+  "new": true
+ },
+ {
+  "n": 63,
+  "term": "CalOptima Health Program",
+  "meaning": 0.747,
+  "new": true
+ },
+ {
+  "n": 64,
+  "term": "Audit (Pharmacy)",
+  "meaning": 0.751,
+  "new": true
+ },
+ {
+  "n": 64,
+  "term": "Pharmacy Auditors",
+  "meaning": 0.748,
+  "new": true
+ },
+ {
+  "n": 64,
+  "term": "Site Review",
+  "meaning": 0.742,
+  "new": true
+ },
+ {
+  "n": 64,
+  "term": "DHCS Contract",
+  "meaning": 0.742,
+  "new": true
+ },
+ {
+  "n": 64,
+  "term": "Document Review",
+  "meaning": 0.734,
+  "new": true
+ }
+]

@@ -1,0 +1,260 @@
+{
+ "note": "Expected verdicts, hand-labelled by reading the correct clauses (with an AI coding assistant, Dec 2026). 'acceptable' lists other verdicts a careful reviewer could defend. Questionnaire answer: covered -> Yes, else No.",
+ "labels": [
+  {
+   "id": "H1",
+   "kind": "answer",
+   "expected": "partial",
+   "acceptable": [
+    "covered"
+   ],
+   "reason": "GG.1503 II.D has the 90/90/60-day periods and III.A the duty to provide; nothing says a benefit period starts the day care is received."
+  },
+  {
+   "id": "H3",
+   "kind": "answer",
+   "expected": "covered",
+   "acceptable": [],
+   "reason": "GG.1503 II.F.3: access within 24 hours of notification."
+  },
+  {
+   "id": "H5",
+   "kind": "answer",
+   "expected": "covered",
+   "acceptable": [
+    "partial"
+   ],
+   "reason": "GG.1503 II.L: plan covers all Medically Necessary services not related to the Terminal Illness (same meaning as curative care for unrelated conditions)."
+  },
+  {
+   "id": "H6",
+   "kind": "answer",
+   "expected": "partial",
+   "acceptable": [],
+   "reason": "Agreement with out-of-network providers: GG.1508 III.G.5 (LOA), EE.1141 II.E (single case agreement). Nothing requires the agreement to make the provider submit documentation of Medical Necessity."
+  },
+  {
+   "id": "H10",
+   "kind": "answer",
+   "expected": "covered",
+   "acceptable": [],
+   "reason": "GG.1503 II.C: physician certifies terminal illness with 6-month life expectancy; Member signs election instead of curative treatment."
+  },
+  {
+   "id": "H11",
+   "kind": "answer",
+   "expected": "conflict",
+   "acceptable": [
+    "partial"
+   ],
+   "reason": "Election filed with hospice: III.A.2. Notification deadline is 30 calendar days in GG.1503 III.F.1 vs 5 calendar days required: looser standard."
+  },
+  {
+   "id": "H14",
+   "kind": "answer",
+   "expected": "partial",
+   "acceptable": [],
+   "reason": "III.A.1 requires certification compliant with 42 CFR 418.22 and III.F.4/5 cover recertification, but who must certify each period is not stated."
+  },
+  {
+   "id": "H20",
+   "kind": "answer",
+   "expected": "partial",
+   "acceptable": [
+    "covered"
+   ],
+   "reason": "GG.1503 III.F.3: inadequate justification for Continuous Home Care or GIP -> lower Level of Care, with appeal rights. Respite care not mentioned."
+  },
+  {
+   "id": "H25",
+   "kind": "answer",
+   "expected": "partial",
+   "acceptable": [],
+   "reason": "GG.1503 III.B lists hospice services; nothing on requiring in-network hospice providers unless unavailable."
+  },
+  {
+   "id": "H27",
+   "kind": "answer",
+   "expected": "partial",
+   "acceptable": [],
+   "reason": "GG.1503 II.D: revoke anytime, signed statement for remainder of period. Missing: effective date in the statement, 5-day submission to plan, no retroactive date."
+  },
+  {
+   "id": "H30",
+   "kind": "answer",
+   "expected": "partial",
+   "acceptable": [],
+   "reason": "GG.1503 II.D: a change of provider is not a revocation. Missing: once per benefit period."
+  },
+  {
+   "id": "H40",
+   "kind": "answer",
+   "expected": "covered",
+   "acceptable": [],
+   "reason": "GG.1503 II.J has the high/low rates, readmission and reset rules; II.F.5 covers the SIA for RHC days in the last 7 days of life. (Relabelled after the first test: I had missed II.F.5.)"
+  },
+  {
+   "id": "H47",
+   "kind": "answer",
+   "expected": "covered",
+   "acceptable": [
+    "partial"
+   ],
+   "reason": "FF.2003 III.F.3: Medicare is primary payer and the plan pays co-insurance and deductibles; III.F.1 lists hospice as Part A. GG.1503 II.I itself only covers duals in LTC. (Relabelled after the first test: I had only looked in GG.1503.)"
+  },
+  {
+   "id": "H55",
+   "kind": "answer",
+   "expected": "covered",
+   "acceptable": [
+    "partial"
+   ],
+   "reason": "GG.1503 II.F.3: no prior authorization for routine, continuous or respite care; II.F.4: authorization for General Inpatient Care. Matches the FFS standard."
+  },
+  {
+   "id": "H57",
+   "kind": "answer",
+   "expected": "partial",
+   "acceptable": [],
+   "reason": "GG.1503 III.D/III.E: GIP for pain control and symptom management, including collapse of family support. Missing: GIP is not equivalent to hospital level of care."
+  },
+  {
+   "id": "H2",
+   "kind": "gap",
+   "expected": "not_covered",
+   "acceptable": [],
+   "reason": "Nothing on Members staying enrolled in the plan during hospice."
+  },
+  {
+   "id": "H9",
+   "kind": "gap",
+   "expected": "not_covered",
+   "acceptable": [],
+   "reason": "Nothing on Medicare certification, CDPH licence and NPI for out-of-network hospices."
+  },
+  {
+   "id": "A1",
+   "kind": "answer",
+   "expected": "covered",
+   "acceptable": [],
+   "reason": "GG.1354 III.B.1 lists utilization, physical/behavioral/developmental/oral needs incl. SDOH, and LTSS."
+  },
+  {
+   "id": "A8",
+   "kind": "answer",
+   "expected": "covered",
+   "acceptable": [
+    "partial"
+   ],
+   "reason": "GG.1356 III.D (providers, CBOs), III.E (Members, family, guardians, caregivers), II.H (educate providers on ECM and eligibility)."
+  },
+  {
+   "id": "A9",
+   "kind": "answer",
+   "expected": "covered",
+   "acceptable": [],
+   "reason": "GG.1354 II.F lists every requester type."
+  },
+  {
+   "id": "A11",
+   "kind": "answer",
+   "expected": "partial",
+   "acceptable": [
+    "not_covered"
+   ],
+   "reason": "GG.1356 III.G.10 tracks outreach and engagement trends by ECM Provider. Missing: referral source mix toward community-based referrals."
+  },
+  {
+   "id": "A12",
+   "kind": "answer",
+   "expected": "partial",
+   "acceptable": [
+    "not_covered"
+   ],
+   "reason": "GG.1356 II.D honours Member choice and III.A.3 respects existing relationships, but nothing on prioritising assignment to a known provider independent of referral source."
+  },
+  {
+   "id": "A13",
+   "kind": "answer",
+   "expected": "partial",
+   "acceptable": [
+    "covered"
+   ],
+   "reason": "GG.1354 III.F.1: referral form on the website; GG.1356 III.D: referral process shared through the website. Clear instructions not stated."
+  },
+  {
+   "id": "A17",
+   "kind": "answer",
+   "expected": "covered",
+   "acceptable": [],
+   "reason": "GG.1354 III.B.2 lists the data sources."
+  },
+  {
+   "id": "A34",
+   "kind": "answer",
+   "expected": "covered",
+   "acceptable": [],
+   "reason": "GG.1353 II.B.7 and GG.1354 II.G.2: 12 months initial, 6 months reauthorization."
+  },
+  {
+   "id": "A35",
+   "kind": "answer",
+   "expected": "covered",
+   "acceptable": [
+    "partial"
+   ],
+   "reason": "GG.1354 II.G.1: eligibility on POF criteria and no further criteria. The care-plan example is not named."
+  },
+  {
+   "id": "A36",
+   "kind": "answer",
+   "expected": "conflict",
+   "acceptable": [],
+   "reason": "GG.1354 II.H defers to GG.1508: routine 14 calendar days (III.H.5.c) vs 5 working days required; 72 hours urgent matches."
+  },
+  {
+   "id": "A38",
+   "kind": "answer",
+   "expected": "partial",
+   "acceptable": [
+    "covered"
+   ],
+   "reason": "GG.1354 II.I / III.F.3: notify of denial per GG.1507; GG.1353 II.F: appeal rights exist. Informing of appeal rights in the notice is not stated in the clauses."
+  },
+  {
+   "id": "A40",
+   "kind": "answer",
+   "expected": "covered",
+   "acceptable": [],
+   "reason": "GG.1354 II.I: notify Provider and Member of the authorization decision per GG.1507."
+  },
+  {
+   "id": "A2",
+   "kind": "gap",
+   "expected": "not_covered",
+   "acceptable": [],
+   "reason": "ECM Referral Standards are not mentioned anywhere."
+  },
+  {
+   "id": "A15",
+   "kind": "gap",
+   "expected": "not_covered",
+   "acceptable": [],
+   "reason": "GG.1356 III.E only names Customer Service as a contact; no call-center training."
+  },
+  {
+   "id": "A22",
+   "kind": "gap",
+   "expected": "not_covered",
+   "acceptable": [],
+   "reason": "Neither 'streamlined' nor 'presumptive' authorization appears."
+  },
+  {
+   "id": "A24",
+   "kind": "gap",
+   "expected": "not_covered",
+   "acceptable": [],
+   "reason": "No 30-day streamlined window."
+  }
+ ]
+}
