@@ -8,7 +8,7 @@ import re
 import pytest
 
 from conftest import FIXTURES, ROOT
-from split_policies import split_policy
+from split_policies import split_policy, text_sha
 
 PDF = FIXTURES / "GG.1503_CEO20240924_v20240901.pdf"
 
@@ -67,3 +67,18 @@ def test_clause_ids_follow_the_outline(split):
     ids = [c["id"] for c in chunks if c["kind"] == "clause"]
     assert "GG.1503:II.A" in ids and "GG.1503:II.A.1" in ids
     assert all(re.match(r"GG\.1503:[IVX]+(\.|$)", i) for i in ids)
+
+
+def test_level_of_care_table_keeps_its_grid(split):
+    """The Policies tab draws a table as a grid: the cells are kept as the PDF has them,
+    and each search piece says which rows it holds (short rows are merged into a neighbour)."""
+    _, chunks, diag = split
+    grid = next(t for t in diag["tables"] if t["label"] == "II.F.3.¶1(table)")
+    assert grid["header"][0] == "Level of Care"
+    assert any(c == "Routine Home Care" for c in grid["rows"][0])
+    by_id = {c["id"]: c for c in chunks}
+    held = [i for x in grid["pieces"] for i in x["rows"]]
+    assert len(grid["pieces"]) == 5
+    assert sorted(held) == list(range(len(grid["rows"])))      # every row is in exactly one piece
+    for x in grid["pieces"]:
+        assert x["sha"] == text_sha(by_id[x["id"]]["text"])

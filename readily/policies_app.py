@@ -3,7 +3,8 @@
 The library lives in the app's data folder (READILY_DATA/library), so policies Alex adds
 survive restarts. On first use it is copied from the built data (data/policies, data/index).
 
-    library/policies/   chunks.jsonl, policies.jsonl, definitions.jsonl, split_report.json
+    library/policies/   chunks.jsonl, policies.jsonl, definitions.jsonl, split_report.json,
+                        tables.json (each table's grid, to show it as a table)
     library/index/      the search index over them (build_index.py)
     library/pdfs/       PDFs Alex uploaded, by folder (GG/GG.1503_....pdf)
     library/staging/    an upload being previewed, and the next library while it is built
@@ -22,13 +23,13 @@ from pathlib import Path
 
 import guide_update as gu
 from build_index import build, read_jsonl
-from split_policies import applies_medi_cal, merge_definitions, split_policy, write_jsonl
+from split_policies import applies_medi_cal, merge_definitions, split_policy, text_sha, write_jsonl
 
 LIB = gu.DATA / "library"
 LIB_POL, LIB_IDX, LIB_PDF, STAGE = LIB / "policies", LIB / "index", LIB / "pdfs", LIB / "staging"
 CHANGES = LIB / "changes.jsonl"
 BASE_POL, BASE_IDX = gu.ROOT / "data" / "policies", gu.ROOT / "data" / "index"
-POL_FILES = ("chunks.jsonl", "policies.jsonl", "definitions.jsonl", "split_report.json")
+POL_FILES = ("chunks.jsonl", "policies.jsonl", "definitions.jsonl", "split_report.json", "tables.json")
 PID = re.compile(r"^[A-Z]{2,3}\.\d{4}[a-z]?$")
 
 
@@ -92,6 +93,22 @@ def chunks_by_policy() -> dict[str, list[dict]]:
             by[c["policy"]].append(c)
         _CACHE["by"] = (key, by)
     return _CACHE["by"][1]
+
+
+def tables() -> dict[str, list[dict]]:
+    """Table grids by policy. A library made before grids were kept has no tables.json: the
+    built one is used, and policy_view shows a grid only while its pieces' text still matches."""
+    ensure_library()
+    f = LIB_POL / "tables.json"
+    return gu._read(f if f.exists() else BASE_POL / "tables.json", {})
+
+
+def _tables_of(pid: str, chunks: list[dict]) -> list[dict]:
+    have = {c["id"]: text_sha(c["text"]) for c in chunks}
+    return [{"label": t["label"], "page": t["page"], "header": t["header"], "rows": t["rows"],
+             "pieces": [{"id": x["id"], "rows": x["rows"]} for x in t["pieces"]]}
+            for t in tables().get(pid) or []
+            if t["pieces"] and all(have.get(x["id"]) == x["sha"] for x in t["pieces"])]
 
 
 def titles() -> dict[str, str]:
@@ -167,10 +184,12 @@ def policy_view(pid: str) -> dict:
         raise KeyError(pid)
     defs = {d["id"]: d for d in _cached("definitions.jsonl")}
     report = gu._read(LIB_POL / "split_report.json", {}).get(pid, {})
+    mine = chunks_by_policy().get(pid, [])
     return {"policy": p,
             "clauses": [{"id": c["id"], "label": c["label"], "section": c["section"], "kind": c["kind"],
                          "pages": [c["page_start"], c["page_end"]], "words": c["words"], "text": c["text"]}
-                        for c in chunks_by_policy().get(pid, [])],
+                        for c in mine],
+            "tables": _tables_of(pid, mine),
             "definitions": [{"term": defs[i]["term"], "definition": defs[i]["definition"]}
                             for i in p.get("defines") or [] if i in defs],
             "warnings": report.get("warnings") or [], "coverage": report.get("coverage"),
@@ -281,6 +300,7 @@ def _rebuild(pid: str, new_policy: dict | None, new_chunks: list[dict], diag: di
     pols = read_jsonl(LIB_POL / "policies.jsonl")
     defs = read_jsonl(LIB_POL / "definitions.jsonl")
     report = gu._read(LIB_POL / "split_report.json", {})
+    grids = tables()
 
     evidence = [c for c in new_chunks if c["kind"] != "definition"]
     at = next((i for i, c in enumerate(chunks) if c["policy"] == pid), None)
@@ -302,7 +322,12 @@ def _rebuild(pid: str, new_policy: dict | None, new_chunks: list[dict], diag: di
     for p in pols:
         p["defines"] = defines.get(p["policy"], [])
     report.pop(pid, None)
+    grids.pop(pid, None)
     if diag is not None:
+        diag = dict(diag)
+        if diag.get("tables"):
+            grids[pid] = diag.pop("tables")
+        diag.pop("tables", None)
         report[pid] = diag
 
     write_jsonl(work / "policies" / "chunks.jsonl", chunks)
@@ -310,6 +335,7 @@ def _rebuild(pid: str, new_policy: dict | None, new_chunks: list[dict], diag: di
     write_jsonl(work / "policies" / "definitions.jsonl", defs)
     (work / "policies" / "split_report.json").write_text(json.dumps(report, indent=1, ensure_ascii=False),
                                                          encoding="utf-8")
+    (work / "policies" / "tables.json").write_text(json.dumps(grids, indent=1, ensure_ascii=False), encoding="utf-8")
     progress(message="Updating the search index (only new or changed clauses are embedded)")
     shutil.copytree(LIB_IDX, work / "index", ignore=shutil.ignore_patterns("parts"))
     old = _SEARCHER

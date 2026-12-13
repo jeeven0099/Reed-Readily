@@ -57,7 +57,7 @@ The splitter reads each P&P PDF with PyMuPDF. It splits by **layout** (position,
 | **Clause depth** | Depth comes from indentation: `A.` at x≈90, `1.` at ≈109, `a.` at ≈127, `i.` at ≈145. Markers within 6 pt count as the same level; a slightly misaligned marker still joins a level if it is that level's next marker (14 pt). |
 | **Piece size** | A clause and its sub-clauses stay together as one piece up to **200 words** (`MAX_WORDS`). A longer clause is cut at its sub-clauses, at the lowest level that still reads as one rule. |
 | **Lead-ins** | A short "...shall:" lead-in (≤15 words) is not a piece of its own. It is carried into each child's search text, so "a. within 5 days" still says *what* must happen within 5 days. |
-| **Tables** | One table row = one clause (for example, one hospice level of care with its own notification rule). Rows shorter than 12 words (headers, wrapped cells) are not treated as rules. |
+| **Tables** | One table row = one clause (for example, one hospice level of care with its own notification rule). Rows shorter than 12 words (headers, wrapped cells) are not treated as rules; they join the next row. The table's cells are also kept as a grid, so the Policies tab can show it as a table. |
 | **Labels** | Every clause gets its outline label, e.g. `GG.1503:III.A.1.a`, plus its page numbers. Citations use these. |
 | **Context text** | The text that gets embedded is: `policy number – title`, the section name, the parent clauses' lead-ins, then the clause itself. A clause never loses track of what it belongs to. |
 | **References** | Other policies (`GG.1508`) and APLs (`APL 25-008`) named in a clause are recorded for each clause. |
@@ -70,6 +70,7 @@ The splitter reads each P&P PDF with PyMuPDF. It splits by **layout** (position,
 | `policies.jsonl` | One line per policy: id, title, dates, programs, purpose, headings, references, revision history. Currently **251 Medi-Cal policies**. |
 | `definitions.jsonl` | Every defined term with its definition and the policies and pages that define it (each P&P's own DEFINITIONS section, plus the AA.1000 Glossary of Terms). |
 | `split_report.json` | What was skipped or looked odd, for checking. |
+| `tables.json` | Each table's cells as the PDF lays them out, and which rows each search piece holds (with a fingerprint of the piece's text). Display only: search never reads it. |
 
 ---
 
@@ -260,6 +261,8 @@ Before glossary definitions were added, the gap tier was 26 / 8 / 2 / 34 (44 gap
 ## 10. Policies tab (`readily/policies_app.py`)
 
 Alex can add, replace or retire a P&P. A new PDF is split (section 2) and previewed first. Only new clause texts are embedded, so it is local and free. The new library replaces the old one in one step, and every change is logged in `library/changes.jsonl`.
+
+Tables are shown as tables: column headings, then the rows, with a darker line between the groups of rows that are searched as one piece. A link to one of those pieces ("Open in full P&P") marks its rows. A grid is shown only while its pieces' text still matches the library; otherwise the rows are shown as text, one piece each, as before.
 
 ---
 

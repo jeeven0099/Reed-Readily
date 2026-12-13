@@ -5,7 +5,9 @@ For every policy PDF this produces:
     purpose, top-level clause headings, references (APLs, other policies), revision history;
   * pieces ("chunks"): the policy's clauses, cut at the lowest level that still reads as one
     rule, each with its outline label (e.g. III.A.1.a), pages, and a context string (policy
-    title + parent clauses) for embedding; plus the glossary's definitions.
+    title + parent clauses) for embedding; plus the glossary's definitions;
+  * tables.json: each table inside a clause kept as a grid (header, rows, and which rows each
+    search piece holds, with a hash of that piece's text) so the Policies tab can draw it.
 
 Layout facts this relies on (checked across the Medi-Cal set):
   * sections are bold roman-numeral headings at the left margin: I. PURPOSE, II. POLICY, ...
@@ -22,6 +24,7 @@ from __future__ import annotations
 
 import argparse
 import collections
+import hashlib
 import json
 import re
 import sys
@@ -231,6 +234,7 @@ class Node:
     parts: list[tuple[str, int]] = field(default_factory=list)   # (text, page)
     children: list["Node"] = field(default_factory=list)
     table: bool = False
+    grid: dict | None = None       # a table's cells as the PDF has them: page, header, rows (one per part)
 
     @property
     def text(self) -> str:
@@ -286,9 +290,11 @@ def build_tree(section_label: str, items: list, diag: dict) -> Node:
             host = stack[-1]
             t = Node(None, child_label(host, None) + "(table)", host.x + 1, table=True)
             header = it.rows[0] if it.rows else []
-            for r in it.rows[1:] if len(it.rows) > 1 else it.rows:
+            body = it.rows[1:] if len(it.rows) > 1 else it.rows
+            for r in body:
                 cells = [f"{h}: {c}" if h and h != c else c for h, c in zip(header, r) if c]
                 t.parts.append(("; ".join(cells), it.page))
+            t.grid = {"page": it.page, "header": header if len(it.rows) > 1 else [], "rows": body}
             if t.parts:
                 host.children.append(t)
             continue
@@ -364,20 +370,32 @@ def lead_in_of(text: str) -> str:
     return " ".join(words[:LEAD_SENTENCE_MAX]) + (" …" if len(words) > LEAD_SENTENCE_MAX or first != text else "")
 
 
-def table_rows(parts: list[tuple[str, int]]) -> list[tuple[str, int]]:
+def table_row_groups(parts: list[tuple[str, int]]) -> list[tuple[str, int, list[int]]]:
     """Table rows as pieces; a short row (header, section title, cell text wrapped onto its own
-    row, a stray footnote word) joins the next row, or the previous one if it is the last."""
+    row, a stray footnote word) joins the next row, or the previous one if it is the last.
+    Each piece also says which rows (indexes into parts) it holds, so the page can show it in its grid."""
     rows, carry = [], None
-    for text, page in parts:
+    for i, (text, page) in enumerate(parts):
+        held = [i]
         if carry:
-            text, page, carry = carry[0] + " " + text, carry[1], None
+            text, page, held, carry = carry[0] + " " + text, carry[1], carry[2] + held, None
         if len(text.split()) < SHORT_ROW_WORDS:
-            carry = (text, page)
+            carry = (text, page, held)
             continue
-        rows.append((text, page))
+        rows.append((text, page, held))
     if carry:
-        rows = rows[:-1] + [(rows[-1][0] + " " + carry[0], rows[-1][1])] if rows else [carry]
+        rows = (rows[:-1] + [(rows[-1][0] + " " + carry[0], rows[-1][1], rows[-1][2] + carry[2])]
+                if rows else [carry])
     return rows
+
+
+def text_sha(text: str) -> str:
+    """Short fingerprint of a piece's text: a stored table grid is shown only while its pieces still match."""
+    return hashlib.sha1(text.encode("utf-8")).hexdigest()[:12]
+
+
+def table_rows(parts: list[tuple[str, int]]) -> list[tuple[str, int]]:
+    return [(text, page) for text, page, _ in table_row_groups(parts)]
 
 
 def pieces_for(section: str, root: Node, policy: dict, diag: dict) -> list[dict]:
@@ -406,15 +424,34 @@ def pieces_for(section: str, root: Node, policy: dict, diag: dict) -> list[dict]
             "apls_cited": sorted(set(APL.findall(body_text))),
         })
 
-    def emit(node: Node, ancestors: list[Node]):
-        if node.table and len(node.parts) > 1:
+    def emit_table(node: Node, ancestors: list[Node]) -> list[list[int]]:
+        """A table's pieces; returns, per piece made, the grid rows it holds."""
+        held, everything = [], list(range(len(node.parts)))
+        if len(node.parts) > 1:
             # one row per piece: each row is one rule (e.g. one level of care with its own
             # notification and validation), and a piece mixing rows matches no question well
-            rows = table_rows(node.parts)
-            if len(rows) == 1:
-                make(node, rows, ancestors, "table", node.label)
-            for i, (row, page) in enumerate(rows if len(rows) > 1 else [], 1):
-                make(node, [(row, page)], ancestors, "table", f"{node.label}#{i}")
+            rows = table_row_groups(node.parts)
+            for i, (row, page, idx) in enumerate(rows, 1):
+                n = len(chunks)
+                make(node, [(row, page)], ancestors, "table", node.label if len(rows) == 1 else f"{node.label}#{i}")
+                held += [idx] * (len(chunks) - n)
+            return held
+        n = len(chunks)
+        if node.words() > MAX_WORDS:
+            split_long(node, ancestors)
+        else:
+            make(node, render(node), ancestors, "table", node.label)
+        return [everything] * (len(chunks) - n)
+
+    def emit(node: Node, ancestors: list[Node]):
+        if node.table:
+            n = len(chunks)
+            held = emit_table(node, ancestors)
+            if node.grid and held:
+                diag.setdefault("tables", []).append({
+                    "label": node.label, **node.grid,
+                    "pieces": [{"id": c["id"], "rows": r, "sha": text_sha(c["text"])}
+                               for c, r in zip(chunks[n:], held)]})
             return
         if node.words() <= MAX_WORDS or not node.children:
             if node.words() > MAX_WORDS and not node.children:
@@ -706,7 +743,9 @@ def main() -> int:
     write_jsonl(out / "policies.jsonl", policies)
     write_jsonl(out / "chunks.jsonl", all_chunks)
     write_jsonl(out / "definitions.jsonl", defs)
+    tables = {k: d.pop("tables") for k, d in report.items() if d.get("tables")}
     (out / "split_report.json").write_text(json.dumps(report, indent=1, ensure_ascii=False), encoding="utf-8")
+    (out / "tables.json").write_text(json.dumps(tables, indent=1, ensure_ascii=False), encoding="utf-8")
 
     kinds = collections.Counter(c["kind"] for c in all_chunks)
     print(f"definitions: {sum(d['n_policies'] for d in defs)} glossary entries -> {len(defs)} distinct "

@@ -1,0 +1,1848 @@
+{
+ "EE.1101": [
+  {
+   "label": "III.O.2.¶1(table)",
+   "page": 13,
+   "header": [
+    "",
+    "Provider Definition",
+    "Information Collection and Validation"
+   ],
+   "rows": [
+    [
+     "Name",
+     "The alternative name preferred by and as specified by the practitioner, provider, or Facility which may be familiar to patients and can be published on provider directory.",
+     "Information is self-reported and updated at least annually by the provider. Changes may occur between validation time frames."
+    ],
+    [
+     "Provider Type",
+     "Includes: Physicians and surgeons; Nurse practitioners, physician assistants, psychologists, acupuncturists, optometrists, podiatrists, chiropractors, licensed clinical social workers, marriage and family therapists, professional clinical counselors, qualified autism service providers, nurse midwives, and dentists; Federally Qualified Health Centers (FQHCs) or primary care clinics; Facilities, including but not limited to, general acute care hospitals, skilled nursing facilities, urgent care clinics, ambulatory surgery centers, inpatient hospice, residential care facilities, freestanding birth centers or alternative birthing centers, and inpatient rehabilitation facilities; and Pharmacies, clinical laboratories, imaging centers, and other facilities providing contracted health care services.",
+     "Information is self-reported and updated at least annually by the provider. Changes may occur between validation time frames."
+    ]
+   ],
+   "pieces": [
+    {
+     "id": "EE.1101:III.O.2.¶1(table)#1",
+     "rows": [
+      0
+     ],
+     "sha": "8ecf2dd0ad71"
+    },
+    {
+     "id": "EE.1101:III.O.2.¶1(table)#2",
+     "rows": [
+      1
+     ],
+     "sha": "8ed8a17a3ecf"
+    }
+   ]
+  },
+  {
+   "label": "III.O.2.¶2(table)",
+   "page": 14,
+   "header": [
+    "",
+    "Provider Definition",
+    "Information Collection and Validation"
+   ],
+   "rows": [
+    [
+     "License Number",
+     "California license number of the practitioner. Catenate the license type letter (NP, CNM, and PA for mid-level; A, C, G, and 20A for MD and DO; E for DPM) and license number together and no space in between.",
+     "Information is self-reported and updated at least annually by the provider. Changes may occur between validation time frames."
+    ],
+    [
+     "NPI",
+     "National provider identifier of the practitioner (NPI type 1, 10 digits) National provider identifier of the hospital (NPI type 2, 10 digits)",
+     "Information is self-reported and updated at least annually by the provider. Changes may occur between validation time frames."
+    ],
+    [
+     "Gender",
+     "N/A",
+     "Information is self-reported and updated at least annually by the provider. Changes may occur between validation time frames."
+    ],
+    [
+     "Practice Address",
+     "N/A",
+     "Information is self-reported and updated at least annually by the provider. Changes may occur between validation time frames."
+    ],
+    [
+     "Practice City",
+     "N/A",
+     "Information is self-reported and updated at least annually by the provider. Changes may occur between validation time frames."
+    ],
+    [
+     "Practice State",
+     "N/A",
+     "Information is self-reported and updated at least annually by the provider. Changes may occur between validation time frames."
+    ],
+    [
+     "Practice Zip Code",
+     "N/A",
+     "Information is self-reported and updated at least annually by the provider. Changes may occur between validation time frames."
+    ],
+    [
+     "Phone Number",
+     "N/A",
+     "Information is self-reported and updated at least annually by the provider. Changes may occur between the validation time frames."
+    ],
+    [
+     "After Hours Phone Number",
+     "N/A",
+     "Information is self-reported and updated at least annually by the provider. Changes may occur between validation time frames."
+    ],
+    [
+     "Age Limits",
+     "Member age minimum, member age maximum and gender restriction.",
+     "Information is self-reported and updated at least annually by the provider. Changes may occur between validation time frames."
+    ],
+    [
+     "Specialty",
+     "The clinical area in which the CalOptima Health contracted physician received specialized training, such as a residency or fellowship.",
+     "Information is self-reported and updated at least annually by the provider. Changes may occur between validation time frames."
+    ],
+    [
+     "Taxonomy (primary, secondary, tertiary)",
+     "The taxonomy code of the specialty for which the practitioner has.",
+     "Information is self-reported and updated at least annually by the provider. Changes may occur between validation time frames."
+    ],
+    [
+     "Area of Focus",
+     "The specific focus of the specialty for which the practitioner has.",
+     "Information is self-reported and updated at least annually by the provider. Changes may occur between validation time frames."
+    ]
+   ],
+   "pieces": [
+    {
+     "id": "EE.1101:III.O.2.¶2(table)#1",
+     "rows": [
+      0
+     ],
+     "sha": "ca45dc71cfdb"
+    },
+    {
+     "id": "EE.1101:III.O.2.¶2(table)#2",
+     "rows": [
+      1
+     ],
+     "sha": "e95c8c2a8817"
+    },
+    {
+     "id": "EE.1101:III.O.2.¶2(table)#3",
+     "rows": [
+      2
+     ],
+     "sha": "311415d414fb"
+    },
+    {
+     "id": "EE.1101:III.O.2.¶2(table)#4",
+     "rows": [
+      3
+     ],
+     "sha": "a5573b00f422"
+    },
+    {
+     "id": "EE.1101:III.O.2.¶2(table)#5",
+     "rows": [
+      4
+     ],
+     "sha": "72a77dd7ca82"
+    },
+    {
+     "id": "EE.1101:III.O.2.¶2(table)#6",
+     "rows": [
+      5
+     ],
+     "sha": "b49f4916e8cb"
+    },
+    {
+     "id": "EE.1101:III.O.2.¶2(table)#7",
+     "rows": [
+      6
+     ],
+     "sha": "8f2265f45a1f"
+    },
+    {
+     "id": "EE.1101:III.O.2.¶2(table)#8",
+     "rows": [
+      7
+     ],
+     "sha": "f66857cd3de9"
+    },
+    {
+     "id": "EE.1101:III.O.2.¶2(table)#9",
+     "rows": [
+      8
+     ],
+     "sha": "1c7d905b6b49"
+    },
+    {
+     "id": "EE.1101:III.O.2.¶2(table)#10",
+     "rows": [
+      9
+     ],
+     "sha": "70d128fb591b"
+    },
+    {
+     "id": "EE.1101:III.O.2.¶2(table)#11",
+     "rows": [
+      10
+     ],
+     "sha": "f9f06181c1f8"
+    },
+    {
+     "id": "EE.1101:III.O.2.¶2(table)#12",
+     "rows": [
+      11
+     ],
+     "sha": "6030aed4e13a"
+    },
+    {
+     "id": "EE.1101:III.O.2.¶2(table)#13",
+     "rows": [
+      12
+     ],
+     "sha": "62a686734b5a"
+    }
+   ]
+  },
+  {
+   "label": "III.O.2.¶3(table)",
+   "page": 15,
+   "header": [
+    "",
+    "Provider Definition",
+    "Information Collection and Validation"
+   ],
+   "rows": [
+    [
+     "Facility Hospital Affiliations (Hospital Name)",
+     "The name of CalOptima Health contracted hospital where the practitioner him/herself is on staff and/or having admitting privilege.",
+     "Information is self-reported and updated at least annually by the provider. Changes may occur between validation time frames"
+    ],
+    [
+     "Hospital Admitting Privileges",
+     "Includes: Active, Provisional, Courtesy, Surgical, Consultant, Suspended, Limited, Associate Staff, Honorary Staff, and Senior Attending.",
+     "Information is self-reported and updated at least annually by the provider. Changes may occur between validation time frames."
+    ],
+    [
+     "Board Certification",
+     "When a health care practitioner is board certified, it means that he or she has applied for and been awarded certification from the American Board of Medical Specialties (ABMS), American Osteopathic Association, or other recognized board. Board certification is a voluntary process. To become board certified, a physician must: • Graduate from an accredited professional school • Complete a specific type and length of training in a specialty • Practice for a specified amount of time in that specialty • Pass an examination given by the professional specialty board For more information about your physician’s board certification, visit the ABMS website at www.abms.org",
+     "Information is self-reported and updated every three (3) years during re- credentialing. Changes may occur between validation time frames."
+    ],
+    [
+     "Acceptance of New Patients",
+     "Indicates whether the provider is accepting new patients, accepting existing patients, accepting new and existing patients, accepting through referral only, accepting through a hospital or Facility, not accepting new patients.",
+     "Information is self-reported and updated at least annually by the provider. Changes may occur between validation time frames."
+    ],
+    [
+     "Provider Language or Languages including American Sign Language",
+     "The languages other than English that the provider speaks and understands.",
+     "Information is self-reported and updated at least annually by the provider. Changes may occur between validation time frames."
+    ]
+   ],
+   "pieces": [
+    {
+     "id": "EE.1101:III.O.2.¶3(table)#1",
+     "rows": [
+      0
+     ],
+     "sha": "fbb51f46e815"
+    },
+    {
+     "id": "EE.1101:III.O.2.¶3(table)#2",
+     "rows": [
+      1
+     ],
+     "sha": "77b6f7f663c1"
+    },
+    {
+     "id": "EE.1101:III.O.2.¶3(table)#3",
+     "rows": [
+      2
+     ],
+     "sha": "18c6153920f6"
+    },
+    {
+     "id": "EE.1101:III.O.2.¶3(table)#4",
+     "rows": [
+      3
+     ],
+     "sha": "66c2573fc09f"
+    },
+    {
+     "id": "EE.1101:III.O.2.¶3(table)#5",
+     "rows": [
+      4
+     ],
+     "sha": "15e7d1067139"
+    }
+   ]
+  },
+  {
+   "label": "III.O.2.¶4(table)",
+   "page": 16,
+   "header": [
+    "",
+    "Provider Definition",
+    "Information Collection and Validation"
+   ],
+   "rows": [
+    [
+     "Clinical Staff Languages",
+     "The languages other than English that the clinical staff speaks and understands.",
+     "Information is self-reported and updated at least annually by the provider. Changes may occur between validation time frames."
+    ],
+    [
+     "Telehealth Provider indicators (only Telehealth, no Telehealth, or both – Telehealth and in-person)",
+     "Provider indicator: only Telehealth, no Telehealth, or both – Telehealth and in-person",
+     "Information is self-reported and updated at least annually by the provider. Changes may occur between validation time frames."
+    ],
+    [
+     "Telehealth site indicators (only Telehealth, no Telehealth, or both – Telehealth and in-person)",
+     "Site indicator: only Telehealth, no Telehealth, or both – Telehealth and in-person",
+     "Information is self-reported and updated at least annually by the provider. Changes may occur between validation time frames."
+    ],
+    [
+     "Facility Physical Accessibility Compliance",
+     "Refers to a site, Facility, work environment, service, or program that is easy to approach, enter, operate, participate in, and/or use safely and with dignity by a person with a disability.",
+     "Upon completion of a provider Facility site review, by using the data obtained through Attachment C of the FSR tool to determine and identify physical accessibility indicators."
+    ],
+    [
+     "Medical Group Affiliations",
+     "A group of contracted physicians that provides health care services to CalOptima Health Members.",
+     "Information is self-reported and updated at least annually by the provider. Changes may occur between validation time frames."
+    ],
+    [
+     "Health Network Affiliations",
+     "A group of doctors and hospitals that provides health care services and has a contract with CalOptima Health.",
+     "Information is self-reported and updated at least annually by the provider. Changes may occur between validation time frames."
+    ],
+    [
+     "CalOptima Health Program (product)",
+     "The line of business the provider and/or Facility participates in",
+     "Information is self-reported and updated at least annually by the provider. Changes may occur between validation time frames."
+    ],
+    [
+     "Special Services",
+     "Services that the provider is certified in such as CCS.",
+     "Information is self-reported and updated at least annually by the provider. Changes may occur between validation time frames."
+    ],
+    [
+     "Administrative Email Address",
+     "For office contact only.",
+     "Information is self-reported and updated at least annually by the provider. Changes may occur between validation time frames."
+    ],
+    [
+     "Web URL Address",
+     "If applicable.",
+     "Information is self-reported and updated at least annually by the provider. Changes may occur between validation time frames."
+    ],
+    [
+     "Public Email Addresses",
+     "Public email address (if applicable and attestation is completed) for patient communications.",
+     "Information is self-reported and updated at least annually by the provider. Changes may occur between validation time frames."
+    ],
+    [
+     "Office Days and Hours",
+     "Days and times the provider and/or Facility is open for business.",
+     "Information is self-reported and updated at least annually by the provider. Changes may occur between validation time frames."
+    ]
+   ],
+   "pieces": [
+    {
+     "id": "EE.1101:III.O.2.¶4(table)#1",
+     "rows": [
+      0
+     ],
+     "sha": "cf5ef9b71ba2"
+    },
+    {
+     "id": "EE.1101:III.O.2.¶4(table)#2",
+     "rows": [
+      1
+     ],
+     "sha": "0888e75c6d97"
+    },
+    {
+     "id": "EE.1101:III.O.2.¶4(table)#3",
+     "rows": [
+      2
+     ],
+     "sha": "5051836d0307"
+    },
+    {
+     "id": "EE.1101:III.O.2.¶4(table)#4",
+     "rows": [
+      3
+     ],
+     "sha": "77c4f5380131"
+    },
+    {
+     "id": "EE.1101:III.O.2.¶4(table)#5",
+     "rows": [
+      4
+     ],
+     "sha": "7129bf841396"
+    },
+    {
+     "id": "EE.1101:III.O.2.¶4(table)#6",
+     "rows": [
+      5
+     ],
+     "sha": "e8abeb1e4e1b"
+    },
+    {
+     "id": "EE.1101:III.O.2.¶4(table)#7",
+     "rows": [
+      6
+     ],
+     "sha": "650b78f1fa00"
+    },
+    {
+     "id": "EE.1101:III.O.2.¶4(table)#8",
+     "rows": [
+      7
+     ],
+     "sha": "a2c159e873a0"
+    },
+    {
+     "id": "EE.1101:III.O.2.¶4(table)#9",
+     "rows": [
+      8
+     ],
+     "sha": "8a1e8394cc79"
+    },
+    {
+     "id": "EE.1101:III.O.2.¶4(table)#10",
+     "rows": [
+      9
+     ],
+     "sha": "0313af64bf26"
+    },
+    {
+     "id": "EE.1101:III.O.2.¶4(table)#11",
+     "rows": [
+      10
+     ],
+     "sha": "4b90b17ee41d"
+    },
+    {
+     "id": "EE.1101:III.O.2.¶4(table)#12",
+     "rows": [
+      11
+     ],
+     "sha": "9dc917759b6c"
+    }
+   ]
+  },
+  {
+   "label": "III.O.2.¶5(table)",
+   "page": 17,
+   "header": [
+    "",
+    "Provider Definition",
+    "Information Collection and Validation"
+   ],
+   "rows": [
+    [
+     "Supervising Physician Full Name and License Number for Mid-level Practitioners",
+     "N/A",
+     "Information is self-reported and updated at least annually by the provider. Changes may occur between validation time frames."
+    ]
+   ],
+   "pieces": [
+    {
+     "id": "EE.1101:III.O.2.¶5(table)",
+     "rows": [
+      0
+     ],
+     "sha": "0aaa1674ea43"
+    }
+   ]
+  }
+ ],
+ "EE.1144": [
+  {
+   "label": "II.E.¶1(table)",
+   "page": 2,
+   "header": [
+    "",
+    "MOUs Effective January 1, 2024",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "rows": [
+    [
+     "",
+     "Third-Party Entity",
+     "",
+     "",
+     "",
+     "MOU Program(s)",
+     ""
+    ],
+    [
+     "County Behavioral Health Departments",
+     "",
+     "",
+     "",
+     "Specialty Mental Health Services",
+     "",
+     ""
+    ],
+    [
+     "County Behavioral Health Departments",
+     "",
+     "",
+     "",
+     "Substance Use Disorder Services - Drug Medi-Cal Organized Delivery System (DMC-ODS)",
+     "",
+     ""
+    ],
+    [
+     "Local Health Departments",
+     "",
+     "",
+     "",
+     "Including, without limitation: • California Children’s Services (CCS)*, • Maternal, Child, and Adolescent Health (MCAH), • Tuberculosis Direct Observed Therapy",
+     "",
+     ""
+    ],
+    [
+     "WIC Local Agencies or Non-Profit Entities",
+     "",
+     "",
+     "",
+     "Women, Infant and Children",
+     "",
+     ""
+    ],
+    [
+     "Regional Center",
+     "",
+     "",
+     "",
+     "Includes Behavioral Health Treatment (BHT), Intermediate Care Facilities, Developmentally Disabled (ICF-DD), Early Intervention Services and Lanterman Developmental Disability Act provisions",
+     "",
+     ""
+    ],
+    [
+     "Local Government Agency",
+     "",
+     "",
+     "",
+     "In-Home Supportive Services (IHSS)",
+     "",
+     ""
+    ],
+    [
+     "Local Government Agency",
+     "",
+     "",
+     "",
+     "County Social Services programs and Child Welfare",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "*MCPs participating in the Whole Child Model (WCM) Program should not utilize",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "the California Children’s Services Exhibit F of the LHD MOU and instead should utilize the",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "WCM MOU.",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "The WCM MOU can be found at the California Children’s Services Whole Child Model",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "website.",
+     "",
+     "",
+     "",
+     ""
+    ]
+   ],
+   "pieces": [
+    {
+     "id": "EE.1144:II.E.¶1(table)#1",
+     "rows": [
+      0,
+      1
+     ],
+     "sha": "0ebc6e33343b"
+    },
+    {
+     "id": "EE.1144:II.E.¶1(table)#2",
+     "rows": [
+      2
+     ],
+     "sha": "7d0e33300133"
+    },
+    {
+     "id": "EE.1144:II.E.¶1(table)#3",
+     "rows": [
+      3
+     ],
+     "sha": "90f3c8499a7a"
+    },
+    {
+     "id": "EE.1144:II.E.¶1(table)#4",
+     "rows": [
+      4,
+      5
+     ],
+     "sha": "097334e9cacb"
+    },
+    {
+     "id": "EE.1144:II.E.¶1(table)#5",
+     "rows": [
+      6,
+      7
+     ],
+     "sha": "297901501398"
+    },
+    {
+     "id": "EE.1144:II.E.¶1(table)#6",
+     "rows": [
+      8,
+      9
+     ],
+     "sha": "cecde7029ab1"
+    },
+    {
+     "id": "EE.1144:II.E.¶1(table)#7",
+     "rows": [
+      10
+     ],
+     "sha": "1938eecbfeb8"
+    },
+    {
+     "id": "EE.1144:II.E.¶1(table)#8",
+     "rows": [
+      11,
+      12,
+      13
+     ],
+     "sha": "f1f7586fe66f"
+    }
+   ]
+  },
+  {
+   "label": "II.E.¶2(table)",
+   "page": 2,
+   "header": [
+    "",
+    "MOUs Effective July 1, 2024",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "rows": [
+    [
+     "",
+     "Third-Party Entity",
+     "",
+     "",
+     "Program/Services",
+     ""
+    ],
+    [
+     "Local Government Agency",
+     "",
+     "",
+     "County-Based Targeted Case Management (TCM)",
+     "",
+     ""
+    ],
+    [
+     "County Behavioral Health Departments",
+     "",
+     "",
+     "Substance Use Disorder Treatment Services in Drug Medi-Cal State Plan Counties",
+     "",
+     ""
+    ]
+   ],
+   "pieces": [
+    {
+     "id": "EE.1144:II.E.¶2(table)#1",
+     "rows": [
+      0,
+      1
+     ],
+     "sha": "5504f2a36567"
+    },
+    {
+     "id": "EE.1144:II.E.¶2(table)#2",
+     "rows": [
+      2
+     ],
+     "sha": "f6a27cab3448"
+    }
+   ]
+  }
+ ],
+ "GG.1503": [
+  {
+   "label": "II.F.3.¶1(table)",
+   "page": 3,
+   "header": [
+    "Level of Care",
+    "Notification",
+    "Validation"
+   ],
+   "rows": [
+    [
+     "Routine Home Care",
+     "Notification Required – within thirty (30) calendar days of start of service.",
+     "Required for each certification period – two (2) ninety (90) calendar day periods, then unlimited 60 calendar day periods. Certification of Terminal Illness documentation must be presented prior to the expiration of the current certification period."
+    ],
+    [
+     "Continuous Home Care",
+     "Notification Required – within thirty (30) calendar days of start of service.",
+     "Submit documentation to validate the Member has received a minimum of eight (8) hours of direct care within a twenty-four (24)-hour period."
+    ],
+    [
+     "Respite Care",
+     "Notification Required – within thirty (30) calendar days of start of service.",
+     "Submit documentation to validate that Member received Respite Care. Retroactive approval will be granted on an intermittent, non-routine basis, up to five (5) consecutive days at a time."
+    ],
+    [
+     "General Inpatient Care",
+     "Authorization Required. Notification required within one (1) business day but no more than seven (7) calendar days of start of service.",
+     "Required – authorization will be granted in seven (7) day intervals upon Validation of medical needs justification"
+    ],
+    [
+     "Service Intensity Add-on",
+     "Notification required within twenty-four (24) hours after Member’s death",
+     "Submit documentation to validate the Member has received service provided by a Social Worker or Registered Nurse during the last seven (7) days of life for a minimum of fifteen (15) minutes and a maximum of four (4) hours per day up to seven (7) days"
+    ]
+   ],
+   "pieces": [
+    {
+     "id": "GG.1503:II.F.3.¶1(table)#1",
+     "rows": [
+      0
+     ],
+     "sha": "e65e619a5d11"
+    },
+    {
+     "id": "GG.1503:II.F.3.¶1(table)#2",
+     "rows": [
+      1
+     ],
+     "sha": "9f6e248ba4b2"
+    },
+    {
+     "id": "GG.1503:II.F.3.¶1(table)#3",
+     "rows": [
+      2
+     ],
+     "sha": "a3c1bb425d8c"
+    },
+    {
+     "id": "GG.1503:II.F.3.¶1(table)#4",
+     "rows": [
+      3
+     ],
+     "sha": "10452d32aa8a"
+    },
+    {
+     "id": "GG.1503:II.F.3.¶1(table)#5",
+     "rows": [
+      4
+     ],
+     "sha": "9e174c40fced"
+    }
+   ]
+  },
+  {
+   "label": "II.F.3.¶2(table)",
+   "page": 4,
+   "header": [
+    "Level of Care",
+    "Notification",
+    "Validation"
+   ],
+   "rows": [
+    [
+     "Special Physician Services",
+     "Notification required within thirty (30) calendar days of start of service",
+     "Submit documentation to validate the Member has received services provided by a physician specializing in services that meets the Member’s specific needs, and the hospice employed physician is unable to meet the Member’s needs, and limited to one (1) visit per day per Member"
+    ]
+   ],
+   "pieces": [
+    {
+     "id": "GG.1503:II.F.3.¶2(table)",
+     "rows": [
+      0
+     ],
+     "sha": "a6fd4def306c"
+    }
+   ]
+  }
+ ],
+ "GG.1608": [
+  {
+   "label": "III.J.2.¶1(table)",
+   "page": 18,
+   "header": [
+    "Initial Certification Requirements",
+    "Certified Master Trainer",
+    "Certified Site Reviewer"
+   ],
+   "rows": [
+    [
+     "Possess current and valid California RN, Doctor of Medicine (MD) or Doctor of Osteopathic Medicine (DO), NP, or PA license",
+     "X",
+     "X"
+    ],
+    [
+     "Be employed by or subcontracted with CalOptima Health",
+     "X",
+     "X"
+    ],
+    [
+     "Submit Attachment A, Application for DHCS Site Review Master Trainer Certification",
+     "X",
+     ""
+    ],
+    [
+     "Have experience in conducting training in a health- related field, or conducting quality improvement activities such as medical audits, site reviews, or utilization management activities within the past three (3) years",
+     "X",
+     ""
+    ],
+    [
+     "Complete twenty (20) FSRs and twenty (20) MRRs, and one (1) year of experience as a CSR",
+     "X",
+     ""
+    ],
+    [
+     "Achieve an inter-rater score within five percent (5%) of FSR and five percent (5%) of MRR from the DHCS Nurse Evaluator",
+     "X",
+     ""
+    ],
+    [
+     "Attend didactic site review training or completion of DHCS site review training modules on the current site review tools under supervision of a CMT",
+     "",
+     "X"
+    ],
+    [
+     "Completion ten (10) FSRs and ten (10) MRRs with a CSR or CMT",
+     "",
+     "X"
+    ],
+    [
+     "Achieve an inter-rater score of ten percent (10%) in FSR and ten percent (10%) in MRR with designated CMT",
+     "",
+     "X"
+    ]
+   ],
+   "pieces": [
+    {
+     "id": "GG.1608:III.J.2.¶1(table)#1",
+     "rows": [
+      0
+     ],
+     "sha": "e06bcab6f3bf"
+    },
+    {
+     "id": "GG.1608:III.J.2.¶1(table)#2",
+     "rows": [
+      1
+     ],
+     "sha": "33f8d265798a"
+    },
+    {
+     "id": "GG.1608:III.J.2.¶1(table)#3",
+     "rows": [
+      2
+     ],
+     "sha": "c44f8cc1d1fa"
+    },
+    {
+     "id": "GG.1608:III.J.2.¶1(table)#4",
+     "rows": [
+      3
+     ],
+     "sha": "12e61ee3d1ad"
+    },
+    {
+     "id": "GG.1608:III.J.2.¶1(table)#5",
+     "rows": [
+      4
+     ],
+     "sha": "800c1e514112"
+    },
+    {
+     "id": "GG.1608:III.J.2.¶1(table)#6",
+     "rows": [
+      5
+     ],
+     "sha": "aa19f4681f50"
+    },
+    {
+     "id": "GG.1608:III.J.2.¶1(table)#7",
+     "rows": [
+      6
+     ],
+     "sha": "5817b00b9a84"
+    },
+    {
+     "id": "GG.1608:III.J.2.¶1(table)#8",
+     "rows": [
+      7
+     ],
+     "sha": "1656def95c8e"
+    },
+    {
+     "id": "GG.1608:III.J.2.¶1(table)#9",
+     "rows": [
+      8
+     ],
+     "sha": "3b3474d0050b"
+    }
+   ]
+  },
+  {
+   "label": "III.J.3.¶1(table)",
+   "page": 18,
+   "header": [
+    "Re-Certification Criteria",
+    "Certified Master Trainer",
+    "Certified Site Reviewer"
+   ],
+   "rows": [
+    [
+     "Possess a current and valid California RN, MD, DO, NP, or PA license.",
+     "X",
+     "X"
+    ],
+    [
+     "Be employed or subcontracted with an MCP.",
+     "X",
+     "X"
+    ],
+    [
+     "Be responsible for staff training on the most current DHCS site review tools and standards.",
+     "X",
+     ""
+    ],
+    [
+     "Participate in DHCS-sponsored site review trainings as well as site review work group (SRWG) meetings and teleconferences.",
+     "X",
+     ""
+    ],
+    [
+     "Maintain CMT certification.",
+     "X",
+     ""
+    ],
+    [
+     "Complete a minimum of thirty (30) site reviews following initial certification or recertification.",
+     "X",
+     "X"
+    ],
+    [
+     "Attend DHCS-sponsored inter-rater workshops in person every three (3) years.",
+     "X",
+     "X"
+    ],
+    [
+     "Achieve a five percent (5%) variance on the MRR, on the inter-rater score as defined by the SRWG and DHCS.",
+     "X",
+     ""
+    ]
+   ],
+   "pieces": [
+    {
+     "id": "GG.1608:III.J.3.¶1(table)#1",
+     "rows": [
+      0
+     ],
+     "sha": "b3b94e043f88"
+    },
+    {
+     "id": "GG.1608:III.J.3.¶1(table)#2",
+     "rows": [
+      1
+     ],
+     "sha": "609789cd5fd5"
+    },
+    {
+     "id": "GG.1608:III.J.3.¶1(table)#3",
+     "rows": [
+      2
+     ],
+     "sha": "5269b9c77bd2"
+    },
+    {
+     "id": "GG.1608:III.J.3.¶1(table)#4",
+     "rows": [
+      3
+     ],
+     "sha": "275116b4edce"
+    },
+    {
+     "id": "GG.1608:III.J.3.¶1(table)#5",
+     "rows": [
+      4,
+      5
+     ],
+     "sha": "bbb9a8a703ac"
+    },
+    {
+     "id": "GG.1608:III.J.3.¶1(table)#6",
+     "rows": [
+      6
+     ],
+     "sha": "951d59cb6e30"
+    },
+    {
+     "id": "GG.1608:III.J.3.¶1(table)#7",
+     "rows": [
+      7
+     ],
+     "sha": "cdfff83db911"
+    }
+   ]
+  },
+  {
+   "label": "III.J.3.¶2(table)",
+   "page": 19,
+   "header": [
+    "Re-Certification Criteria",
+    "Certified Master Trainer",
+    "Certified Site Reviewer"
+   ],
+   "rows": [
+    [
+     "Achieve within a ten percent (10%) variance on the MRR, on the statewide inter-rater score as defined by the SRWG and DHCS.",
+     "",
+     "X"
+    ]
+   ],
+   "pieces": [
+    {
+     "id": "GG.1608:III.J.3.¶2(table)",
+     "rows": [
+      0
+     ],
+     "sha": "6116ce4b09a6"
+    }
+   ]
+  }
+ ],
+ "GG.1806": [
+  {
+   "label": "II.¶2(table)",
+   "page": 4,
+   "header": [
+    "CATEGORY OF RESIDENT",
+    "REQUIRES LEVEL I",
+    "EXEMPT"
+   ],
+   "rows": [
+    [
+     "NEW TO MEDI-CAL LTC NURSING FACILITY SYSTEM",
+     "",
+     ""
+    ],
+    [
+     "New admission - never resided in any LTC Nursing Facility",
+     "*",
+     ""
+    ],
+    [
+     "Newly eligible for Medicare/Medi-Cal",
+     "*",
+     ""
+    ],
+    [
+     "Does not qualify as a readmission - out of LTC Nursing Facility system more than ninety (90) calendar days",
+     "*",
+     ""
+    ],
+    [
+     "30-Day Exemptions",
+     "",
+     ""
+    ],
+    [
+     "Exempted hospital discharge admitted from a hospital after receiving acute inpatient care at the hospital, needs NF services for the condition for which he or she received care in the hospital, and attending physician has certified before admission that he or she is likely to require less than thirty (30) calendar days LTC Nursing Facility care.",
+     "",
+     "*"
+    ],
+    [
+     "MI or ID or DD admitted for less than thirty (30) calendar days.",
+     "",
+     "*"
+    ],
+    [
+     "Member admitted for respite, stabilization, rehabilitation, medication control, etc. and is expected to stay less than thirty (30) calendar days.",
+     "",
+     "*"
+    ],
+    [
+     "If any thirty (30) calendar day exemption is found to require more than thirty (30) calendar days of LTC Nursing Facility care.",
+     "* Within 40 calendar days of admission",
+     ""
+    ],
+    [
+     "LONG TERM RESIDENT OF MEDI-CAL NF SYSTEM",
+     "",
+     ""
+    ],
+    [
+     "Readmission to the same LTC Nursing Facility after temporary hospitalization when length of hospital stay was ninety (90) calendar days or less. (If hospitalization is more than ninety (90) calendar days, see “Does not qualify as readmission,” above).",
+     "",
+     "*"
+    ]
+   ],
+   "pieces": [
+    {
+     "id": "GG.1806:II.¶2(table)#1",
+     "rows": [
+      0,
+      1
+     ],
+     "sha": "1500a11cd30c"
+    },
+    {
+     "id": "GG.1806:II.¶2(table)#2",
+     "rows": [
+      2,
+      3
+     ],
+     "sha": "09e6c1469ca4"
+    },
+    {
+     "id": "GG.1806:II.¶2(table)#3",
+     "rows": [
+      4,
+      5
+     ],
+     "sha": "7ba742b11556"
+    },
+    {
+     "id": "GG.1806:II.¶2(table)#4",
+     "rows": [
+      6
+     ],
+     "sha": "873e07862df1"
+    },
+    {
+     "id": "GG.1806:II.¶2(table)#5",
+     "rows": [
+      7
+     ],
+     "sha": "e5376138be43"
+    },
+    {
+     "id": "GG.1806:II.¶2(table)#6",
+     "rows": [
+      8
+     ],
+     "sha": "be20035b0623"
+    },
+    {
+     "id": "GG.1806:II.¶2(table)#7",
+     "rows": [
+      9,
+      10
+     ],
+     "sha": "9592aa711ffd"
+    }
+   ]
+  },
+  {
+   "label": "II.¶3(table)",
+   "page": 5,
+   "header": [
+    "CATEGORY OF RESIDENT",
+    "REQUIRES LEVEL I",
+    "EXEMPT"
+   ],
+   "rows": [
+    [
+     "Significant change in a previously screened resident who was not determined to be MI, ID, or DD, but is now experiencing symptoms of MI, ID, or DD.",
+     "* Refer immediately",
+     ""
+    ],
+    [
+     "Interfacility transfer from one LTC Nursing Facility to another Nursing facility with or without an intervening hospital stay of ninety (90) calendar days or less. PASRR report must accompany resident to new facility.",
+     "*",
+     ""
+    ],
+    [
+     "Significant change in MI, ID, or DD condition for any LTC Nursing Facility Resident.",
+     "* Refer immediately",
+     ""
+    ],
+    [
+     "EXEMPTIONS",
+     "",
+     ""
+    ],
+    [
+     "ICF/DD, ICF/DD-H, or ICF/DD-N",
+     "",
+     "*"
+    ]
+   ],
+   "pieces": [
+    {
+     "id": "GG.1806:II.¶3(table)#1",
+     "rows": [
+      0
+     ],
+     "sha": "bb7baa077a33"
+    },
+    {
+     "id": "GG.1806:II.¶3(table)#2",
+     "rows": [
+      1
+     ],
+     "sha": "93e367873934"
+    },
+    {
+     "id": "GG.1806:II.¶3(table)#3",
+     "rows": [
+      2
+     ],
+     "sha": "5fb5b6b3c361"
+    },
+    {
+     "id": "GG.1806:II.¶3(table)#4",
+     "rows": [
+      3,
+      4
+     ],
+     "sha": "4883c263d119"
+    }
+   ]
+  }
+ ],
+ "HH.1105": [
+  {
+   "label": "III.A.¶1(table)",
+   "page": 2,
+   "header": [
+    "MEMBER FRAUD OR PROGRAM ABUSE",
+    "",
+    "DETECTION CRITERIA Including but not limited to:"
+   ],
+   "rows": [
+    [
+     "M01",
+     "Using (selling, loaning, or giving) another individual’s identity or documentation of Medi-Cal eligibility to obtain Covered Services",
+     "Members with services or prescriptions obtained from multiple areas of service; Members who attempt more than one PCP"
+    ],
+    [
+     "M03",
+     "Making an unsubstantiated declaration of eligibility",
+     "Members with multiple areas of service; Members who attempt more than one PCP; reports of Members who are hiding assets or income"
+    ],
+    [
+     "M04",
+     "Using a Covered Service for purposes other than the purpose for which it was prescribed, or using a Covered Service inappropriately",
+     "Selling a covered wheelchair; selling medications; abusing prescription medications"
+    ],
+    [
+     "M05",
+     "Failing to report other health coverage.",
+     "Payments by OHI"
+    ],
+    [
+     "M06",
+     "Soliciting or receiving a kickback, bribe, or rebate as an inducement to receive or not receive Covered Services.",
+     "Hotline reports; internal reports; reports by Health Networks"
+    ],
+    [
+     "M07",
+     "Other",
+     "Any source"
+    ],
+    [
+     "M08",
+     "Member Pharmacy Utilization",
+     "PBM or prescription reports; data analytics; claims data; Encounter data; FWA software"
+    ],
+    [
+     "M09",
+     "Doctor Shopping",
+     "PBM or prescription reports; data analytics; claims data; Encounter data; FWA software"
+    ],
+    [
+     "M10",
+     "Altered Prescription",
+     "Provider report; DEA report; Pharmacy report; PBM reports; data analytics; claims data; Encounter data; FWA software"
+    ]
+   ],
+   "pieces": [
+    {
+     "id": "HH.1105:III.A.¶1(table)#1",
+     "rows": [
+      0
+     ],
+     "sha": "bab8bb53c14d"
+    },
+    {
+     "id": "HH.1105:III.A.¶1(table)#2",
+     "rows": [
+      1
+     ],
+     "sha": "2692347e190c"
+    },
+    {
+     "id": "HH.1105:III.A.¶1(table)#3",
+     "rows": [
+      2
+     ],
+     "sha": "69748491e049"
+    },
+    {
+     "id": "HH.1105:III.A.¶1(table)#4",
+     "rows": [
+      3
+     ],
+     "sha": "db1a4c73c4c2"
+    },
+    {
+     "id": "HH.1105:III.A.¶1(table)#5",
+     "rows": [
+      4
+     ],
+     "sha": "b0eb50db2e62"
+    },
+    {
+     "id": "HH.1105:III.A.¶1(table)#6",
+     "rows": [
+      5
+     ],
+     "sha": "cc041fd9ecd5"
+    },
+    {
+     "id": "HH.1105:III.A.¶1(table)#7",
+     "rows": [
+      6
+     ],
+     "sha": "6df50222e454"
+    },
+    {
+     "id": "HH.1105:III.A.¶1(table)#8",
+     "rows": [
+      7
+     ],
+     "sha": "07e99c5565d2"
+    },
+    {
+     "id": "HH.1105:III.A.¶1(table)#9",
+     "rows": [
+      8
+     ],
+     "sha": "65b2cf5abf3c"
+    }
+   ]
+  },
+  {
+   "label": "III.B.¶1(table)",
+   "page": 2,
+   "header": [
+    "FDR FRAUD OR PROGRAM ABUSE",
+    "",
+    "DETECTION CRITERIA Including but not limited to:"
+   ],
+   "rows": [
+    [
+     "P01",
+     "Unsubstantiated declaration of eligibility to participate in the CalOptima Health program",
+     "Provider information not able to be verified during credentialing or contracting process; Providers on the excluded Provider list"
+    ]
+   ],
+   "pieces": [
+    {
+     "id": "HH.1105:III.B.¶1(table)",
+     "rows": [
+      0
+     ],
+     "sha": "b0b72d15f2a0"
+    }
+   ]
+  },
+  {
+   "label": "III.B.¶2(table)",
+   "page": 3,
+   "header": [
+    "FDR FRAUD OR PROGRAM ABUSE",
+    "",
+    "DETECTION CRITERIA Including but not limited to:"
+   ],
+   "rows": [
+    [
+     "P02",
+     "Submission of claims for Covered Services that are substantially and demonstrably in excess of any individual’s usual charges for such Covered Services",
+     "PBM reports; data analytics; claims data; Encounter data; FWA software; coding edits"
+    ],
+    [
+     "P03",
+     "Submission of claims for Covered Services that are not actually provided to the Member for which the claim is submitted",
+     "PBM or prescription reports; data analytics; claims data; Encounter data; FWA software; verification surveys; Hotline report; Member interviews"
+    ],
+    [
+     "P04",
+     "Submission of claims for Covered Services that are in excess of the quantity that is Medically Necessary",
+     "PBM or prescription reports; data analytics; claims data; Encounter data; FWA software; Medical Record review"
+    ],
+    [
+     "P05",
+     "Submission of claims for Covered Services that are that are billed using a code that would result in greater payment than the code that reflects the Covered Services",
+     "PBM or prescription reports; data analytics; claims data; Encounter data; FWA software; Medical Record review"
+    ],
+    [
+     "P06",
+     "Submission of claims for Covered Services that is already included in the capitation rate",
+     "PBM or prescription reports; data analytics; claims data; Encounter data; FWA software"
+    ],
+    [
+     "P07",
+     "Submission of claims for Covered Services that are submitted for payment to both CalOptima Health and another third-party payer without full disclosure",
+     "PBM or prescription reports; data analytics; claims data; Encounter data; FWA software; payment by OHI"
+    ],
+    [
+     "P08",
+     "Charging a Member in excess of allowable co-payments and deductibles for Covered Services",
+     "Member report; Hotline report; oversight audits; Member interviews"
+    ],
+    [
+     "P09",
+     "Billing a Member for Covered Services without obtaining written consent to bill for such service",
+     "Member report; Hotline report; oversight audits; Member interviews"
+    ],
+    [
+     "P10",
+     "Failure to disclose conflict of interest",
+     "Hotline; credentialing or contracting process"
+    ],
+    [
+     "P11",
+     "Receiving, soliciting, or offering a kickback, bribe or rebate to refer or fail to refer a Member",
+     "Hotline report; oversight report"
+    ],
+    [
+     "P12",
+     "Failure to register billing intermediary with the Department of Health Care Services",
+     "Oversight audit; report by regulatory body; Hotline report"
+    ],
+    [
+     "P13",
+     "False certification of Medical Necessity",
+     "Medical Record review; claims data; Encounter data; FWA software"
+    ],
+    [
+     "P14",
+     "Attributing a diagnosis code to a Member that does not reflect the Member’s medical condition for the purpose of obtaining higher reimbursement",
+     "Medical Record review; claims data; Encounter data; FWA software"
+    ],
+    [
+     "P15",
+     "False or inaccurate Minimum Standards or credentialing information",
+     "Hotline report; credentialing or contracting process"
+    ],
+    [
+     "P16",
+     "Submitting reports that contain unsubstantiated data, data that is inconsistent with clinical, Encounter or payment records, or has been altered in a manner that is inconsistent with policies, contracts, statutes, or regulations",
+     "Medical Record review; claims data; Encounter data; FWA software; Member interviews"
+    ]
+   ],
+   "pieces": [
+    {
+     "id": "HH.1105:III.B.¶2(table)#1",
+     "rows": [
+      0
+     ],
+     "sha": "73a15d2500a1"
+    },
+    {
+     "id": "HH.1105:III.B.¶2(table)#2",
+     "rows": [
+      1
+     ],
+     "sha": "2c0ef7a5049d"
+    },
+    {
+     "id": "HH.1105:III.B.¶2(table)#3",
+     "rows": [
+      2
+     ],
+     "sha": "9fe84a7f8a75"
+    },
+    {
+     "id": "HH.1105:III.B.¶2(table)#4",
+     "rows": [
+      3
+     ],
+     "sha": "447bb6850a93"
+    },
+    {
+     "id": "HH.1105:III.B.¶2(table)#5",
+     "rows": [
+      4
+     ],
+     "sha": "22c0904e2804"
+    },
+    {
+     "id": "HH.1105:III.B.¶2(table)#6",
+     "rows": [
+      5
+     ],
+     "sha": "d5e52a162765"
+    },
+    {
+     "id": "HH.1105:III.B.¶2(table)#7",
+     "rows": [
+      6
+     ],
+     "sha": "b4290a09dc90"
+    },
+    {
+     "id": "HH.1105:III.B.¶2(table)#8",
+     "rows": [
+      7
+     ],
+     "sha": "433aedf4230d"
+    },
+    {
+     "id": "HH.1105:III.B.¶2(table)#9",
+     "rows": [
+      8
+     ],
+     "sha": "fe2ee0b2aaa1"
+    },
+    {
+     "id": "HH.1105:III.B.¶2(table)#10",
+     "rows": [
+      9
+     ],
+     "sha": "5e756f0882b4"
+    },
+    {
+     "id": "HH.1105:III.B.¶2(table)#11",
+     "rows": [
+      10
+     ],
+     "sha": "f97d20876f76"
+    },
+    {
+     "id": "HH.1105:III.B.¶2(table)#12",
+     "rows": [
+      11
+     ],
+     "sha": "b6ccd23130c0"
+    },
+    {
+     "id": "HH.1105:III.B.¶2(table)#13",
+     "rows": [
+      12
+     ],
+     "sha": "2fd1d5f2073b"
+    },
+    {
+     "id": "HH.1105:III.B.¶2(table)#14",
+     "rows": [
+      13
+     ],
+     "sha": "f8aa3cd750d5"
+    },
+    {
+     "id": "HH.1105:III.B.¶2(table)#15",
+     "rows": [
+      14
+     ],
+     "sha": "f59290bf6eb3"
+    }
+   ]
+  },
+  {
+   "label": "III.B.¶3(table)",
+   "page": 4,
+   "header": [
+    "FDR FRAUD OR PROGRAM ABUSE",
+    "",
+    "DETECTION CRITERIA Including but not limited to:"
+   ],
+   "rows": [
+    [
+     "P17",
+     "Other",
+     "Any source"
+    ],
+    [
+     "P18",
+     "Provider Pharmacy Utilization.",
+     "PBM or prescription reports; data analytics; claims data; encounter data; FWA software."
+    ],
+    [
+     "P19",
+     "Billing Medi-Cal member for services.",
+     "Member report; Hotline report; oversight Audits."
+    ],
+    [
+     "P20",
+     "Durable Medical Equipment- covered services that are not actually provided to a member.",
+     "Member report; Hotline report; oversight Audits; verification surveys."
+    ]
+   ],
+   "pieces": [
+    {
+     "id": "HH.1105:III.B.¶3(table)#1",
+     "rows": [
+      0
+     ],
+     "sha": "aa043f5b366c"
+    },
+    {
+     "id": "HH.1105:III.B.¶3(table)#2",
+     "rows": [
+      1
+     ],
+     "sha": "9cf6d29ff3bd"
+    },
+    {
+     "id": "HH.1105:III.B.¶3(table)#3",
+     "rows": [
+      2
+     ],
+     "sha": "816b914b9722"
+    },
+    {
+     "id": "HH.1105:III.B.¶3(table)#4",
+     "rows": [
+      3
+     ],
+     "sha": "e92f81baed40"
+    }
+   ]
+  }
+ ],
+ "HH.2021": [
+  {
+   "label": "III.B.2.¶1(table)",
+   "page": 4,
+   "header": [
+    "Responsible Department",
+    "",
+    "Initial",
+    "",
+    "Monthly"
+   ],
+   "rows": [
+    [
+     "",
+     "",
+     "(Prior to contracting/hire, or payment of",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "a non-contracted Provider)",
+     "",
+     ""
+    ],
+    [
+     "Accounting",
+     "Great Plains vendors ONLY; excluding all vendors whose initial Monitoring is the responsibility of other departments listed in this grid.",
+     "",
+     "",
+     "• FDRs and Vendors listed in Great Plains ONLY • Health Networks in Great Plains ONLY • Letter of Agreement in Great Plains ONLY • Medical Group Practices, Physician Medical Groups in Great Plains ONLY • Non-Medical Providers in Great Plains ONLY"
+    ],
+    [
+     "Contracting",
+     "• Health Networks",
+     "",
+     "",
+     "N/A"
+    ],
+    [
+     "Human Resources",
+     "• Employees • CalOptima Health Committees • CalOptima Health Members of the Governing Body (Board of Directors)",
+     "",
+     "",
+     "• Employees • CalOptima Health Committees • CalOptima Health Members of the Governing Body (Board of Directors)"
+    ],
+    [
+     "PACE",
+     "• PACE Vendors ONLY o This includes vendors that are NOT providing direct member care i.e., entertainment and will be invoiced • PACE Letter of Agreement (LOA) ONLY o This includes non-medical Providers i.e., handyman and medical Providers not contracted",
+     "",
+     "",
+     "• Refer to Accounting and/or Quality-Credentialing monthly Monitoring"
+    ],
+    [
+     "Pharmacy Benefit Manager",
+     "• Pharmacies • Pharmacy Staff • Prescribers",
+     "",
+     "",
+     "• Pharmacies • Pharmacy Staff • Prescribers"
+    ],
+    [
+     "Provider Data Management Services (PDMS)",
+     "• Medical Providers, Practitioners, Organizational Providers (OPs) NON-CONTRACTED ONLY",
+     "",
+     "",
+     "N/A"
+    ]
+   ],
+   "pieces": [
+    {
+     "id": "HH.2021:III.B.2.¶1(table)#1",
+     "rows": [
+      0,
+      1,
+      2
+     ],
+     "sha": "af5d26bfce41"
+    },
+    {
+     "id": "HH.2021:III.B.2.¶1(table)#2",
+     "rows": [
+      3,
+      4
+     ],
+     "sha": "a7fe21abb1f4"
+    },
+    {
+     "id": "HH.2021:III.B.2.¶1(table)#3",
+     "rows": [
+      5
+     ],
+     "sha": "75f04e139e94"
+    },
+    {
+     "id": "HH.2021:III.B.2.¶1(table)#4",
+     "rows": [
+      6
+     ],
+     "sha": "4d7b374d6e0e"
+    },
+    {
+     "id": "HH.2021:III.B.2.¶1(table)#5",
+     "rows": [
+      7
+     ],
+     "sha": "ebe3713cc51d"
+    }
+   ]
+  },
+  {
+   "label": "III.B.2.¶2(table)",
+   "page": 5,
+   "header": [
+    "Responsible Department",
+    "",
+    "Initial",
+    "",
+    "Monthly"
+   ],
+   "rows": [
+    [
+     "",
+     "",
+     "(Prior to contracting/hire, or payment of",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "a non-contracted Provider)",
+     "",
+     ""
+    ],
+    [
+     "Quality- Credentialing",
+     "• Medical Providers, Practitioners, Organizational Providers (OPs) CCN CONTRACTED ONLY • Medical Group Practices • MSSP Non-Medical Providers • Physician Medical Groups • Letter of Agreement (LOA)",
+     "",
+     "",
+     "• Medical Providers • Practitioners • Organizational Providers (OPs) • Medical Group Practices • Physician Medical Groups • Letter of Agreement (LOA)"
+    ],
+    [
+     "Utilization Management",
+     "• Letter of Agreement (LOA)",
+     "",
+     "",
+     "N/A"
+    ],
+    [
+     "Vendor Management",
+     "• FDRs and Vendors excluding Medical Providers and Health Networks",
+     "",
+     "",
+     "N/A"
+    ]
+   ],
+   "pieces": [
+    {
+     "id": "HH.2021:III.B.2.¶2(table)#1",
+     "rows": [
+      0,
+      1,
+      2
+     ],
+     "sha": "fd9ce7a02213"
+    },
+    {
+     "id": "HH.2021:III.B.2.¶2(table)#2",
+     "rows": [
+      3,
+      4
+     ],
+     "sha": "501e037845cd"
+    }
+   ]
+  }
+ ]
+}

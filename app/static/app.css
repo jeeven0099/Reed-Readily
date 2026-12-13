@@ -230,6 +230,14 @@ details.clauses .sum-hint { margin-left: auto; }
 .clause { border-left: 3px solid var(--line); padding: 4px 10px; margin: 8px 0; font-size: 13px; white-space: pre-wrap; }
 .clause .pg { display: block; color: var(--muted); font-size: 12px; white-space: normal; }
 .clause.hit { border-left-color: var(--amber); background: var(--amber-bg); border-radius: 0 8px 8px 0; }
+.clause.tbl { white-space: normal; }
+.tbl-wrap { overflow-x: auto; margin-top: 4px; }
+table.grid { font-size: 12.5px; background: var(--card); }
+table.grid th, table.grid td { border: 1px solid var(--line); padding: 4px 7px; }
+table.grid th { background: var(--soft); color: var(--ink); text-transform: none; letter-spacing: 0; font-size: 12px; }
+table.grid tbody + tbody { border-top: 2px solid var(--accent-2); }
+table.grid tbody.hit td { background: var(--amber-bg); }
+table.grid tbody.hit td:first-child { box-shadow: inset 3px 0 var(--amber); }
 .return-bar { position: sticky; top: 76px; z-index: 4; display: flex; align-items: center; gap: 12px; flex-wrap: wrap;
   background: var(--amber-bg); border: 1px solid var(--amber-line); border-radius: 12px; padding: 8px 14px; margin: 0 0 12px; box-shadow: var(--shadow); }
 .return-bar[hidden] { display: none; }
