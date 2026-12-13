@@ -33,6 +33,7 @@ sys.path.insert(0, str(Path(__file__).parent))
 
 from gaps import tier, ORDER  # noqa: E402
 import guide_parts  # noqa: E402
+import word_doc  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = Path(os.environ.get("READILY_DATA", ROOT / "data" / "app"))
@@ -348,7 +349,53 @@ def rules_view(gid: str) -> dict:
     return {"guide": m, "parts": out}
 
 
-RULE_FIELDS = ("question", "obligation", "elements", "aliases", "strength", "scope")
+def _page_span(pages: list) -> str:
+    if not pages:
+        return ""
+    return f"page {pages[0]}" if pages[0] == pages[-1] else f"pages {pages[0]}-{pages[-1]}"
+
+
+def _nn(n: int, word: str) -> str:
+    return f"{n} {word}" + ("" if n == 1 else "s")
+
+
+def rules_docx(gid: str) -> bytes:
+    """Every rule of the selected parts as a Word document: the rule, the Guide's own words and
+    their page. Reed's checks are left out on purpose, so Alex can check the P&Ps by hand."""
+    v = rules_view(gid)
+    n = sum(len(p["rules"]) for p in v["parts"])
+    tiers = Counter(r["tier"] for p in v["parts"] for r in p["rules"])
+    doc = [("title", f"{v['guide']['title']}: requirements"),
+           ("subtitle", f"{_nn(n, 'rule')} from {_nn(len(v['parts']), 'part')} of the Guide "
+                        f"({', '.join(f'{tiers[t]} {TIER_NAMES[t].lower()}' for t in TIER_NAMES if tiers[t])}). "
+                        f"Exported {time.strftime('%d %B %Y')}."),
+           ("note", "Each rule is written as a question the P&P should answer, followed by the Guide "
+                    "sentences it comes from and their page. These are the requirements only: they have "
+                    "not been checked against the P&Ps.")]
+    for p in v["parts"]:
+        doc.append(("h1", p["title"]))
+        doc.append(("note", " · ".join(x for x in (_page_span(p["pages"]), p.get("marker") or "",
+                                                     _nn(len(p["rules"]), "rule")) if x)))
+        for r in p["rules"]:
+            tags = [TIER_NAMES[r["tier"]], r.get("strength") or ""]
+            if r.get("origin") == "added by Alex":
+                tags.append("added by Alex")
+            elif r.get("edited"):
+                tags.append(f"edited {r['edited']}")
+            doc.append(("h2", f"{r['id']} · {' · '.join(t for t in tags if t)}"))
+            doc.append(("p", [("Rule: ", "b"), (r["question"], "")]))
+            if r.get("review_flags"):
+                doc.append(("note", "Check this rule: " + "; ".join(r["review_flags"])
+                            + " (not found in its Guide sentences)"))
+            for s in r["source_text"]:
+                where = f"p. {s['page']}" if s.get("page") else "page unknown"
+                doc.append(("quote", [(f"{where}  ", "b"), (f"“{s['text']}”", "")]))
+            if not r["source_text"]:
+                doc.append(("note", "No Guide sentence is linked to this rule."))
+    return word_doc.docx_bytes(doc)
+
+
+RULE_FIELDS =("question", "obligation", "elements", "aliases", "strength", "scope")
 
 
 def edit_rule(gid: str, rule_id: str, fields: dict) -> dict:

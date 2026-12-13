@@ -209,6 +209,14 @@ def rules(gid: str):
     return gu.rules_view(gid)
 
 
+@app.get("/api/guides/{gid}/rules.docx")
+def rules_docx(gid: str):
+    _guide(gid)
+    return Response(gu.rules_docx(gid),
+                    media_type="application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    headers={"Content-Disposition": f'attachment; filename="{gid}-rules.docx"'})
+
+
 class RuleFields(BaseModel):
     question: str | None = None
     obligation: str | None = None

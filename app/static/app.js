@@ -248,6 +248,8 @@ async function loadRules() {
       <div class="chips">${["all", "gap", "recommended", "context"].map((t) => `<button class="chip ${f.tier === t ? "on" : ""}" data-tier="${t}">${t === "all" ? `All ${all.length}` : `${TNAME[t]} ${tc(t)}`}</button>`).join("")}</div>
       <input type="search" id="rule-q" placeholder="Search rules" value="${h(f.q)}">
       <label style="margin:0"><input type="checkbox" id="rule-flagged" ${f.flagged ? "checked" : ""}> Only rules flagged by the number check (${all.filter((r) => r.review_flags?.length).length})</label>
+      <span style="margin-left:auto"></span>
+      <a href="/api/guides/${S.gid}/rules.docx" title="Every rule with the Guide's own words and page, without Reed's checks"><button class="ghost" type="button">Export rules (Word)</button></a>
     </div>
     <div id="rule-parts"></div>`;
   $$(".chip", el).forEach((b) => b.onclick = () => { f.tier = b.dataset.tier; loadRules(); });
