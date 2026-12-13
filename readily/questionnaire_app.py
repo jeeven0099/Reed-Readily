@@ -284,6 +284,8 @@ def add_questionnaire(pdf: bytes, title: str, apl_pdf: bytes | None, progress=la
             passages, apl_note = check_apl(a, qs, aplmod.match_all)
             m["apl"] = a["id"]
             m["source_fmt"] = f"{title} Q{{n}} ({a['id']})"
+        else:
+            apl_note = missing_apl_note(qs)
         _write(d / "passages.json", passages)
         _write(d / "parts.json", {})
         _write(d / "answers.json", [])
@@ -331,6 +333,21 @@ def check_apl(a: dict, qs: list[dict], match_all) -> tuple[dict, str | None]:
                 "The others are answered without the APL passage. Check that this is the right version "
                 "of the APL.")
     return passages, note
+
+
+def missing_apl_note(qs: list[dict]) -> str | None:
+    """Questions that cite an APL, uploaded without it. Reed then reads only the question's own
+    words, so a question that points to something spelled out in the APL (such as "one of the two
+    listed circumstances") cannot be checked fully, and its answer can differ from a run with it."""
+    cited = sorted({f"APL {n}" for q in qs for n in APL_NO.findall(q.get("reference") or "")})
+    if not cited:
+        return None
+    which = " and ".join(cited)
+    return (f"These questions cite {which}, but no APL was added when this questionnaire was uploaded. "
+            "Reed answers from the question's own words, so a question that points to something spelled out "
+            "in the APL (such as \u201cone of the two listed circumstances\u201d) cannot be checked fully, and "
+            "its answer may differ from one made with the APL. For the most exact answers, upload the "
+            f"questionnaire again together with the {which} PDF.")
 
 
 def add_question(text: str, reference: str = "") -> dict:
@@ -476,6 +493,8 @@ def view(qid: str) -> dict:
                 "home": gu.suggested_home(a), "stale": bool(r) and r.get("model_verdict") != a["verdict"],
                 "policy_changed": gu.policy_changed(a, a.get("answered_at"), log)})
         rows.append(row)
+    if qid != MINE_ID and not m.get("apl") and not m.get("apl_note"):
+        m = {**m, "apl_note": missing_apl_note(qs)}      # uploaded before this warning was saved
     fmap = _read(d / "form_map.json", {})
     answered = [x for x in rows if x["answered"]]
     return {"meta": m, "rows": rows,

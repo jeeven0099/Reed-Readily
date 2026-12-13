@@ -115,8 +115,8 @@
     <p class="muted">A DHCS questionnaire PDF with numbered questions ("1. Does the P&amp;P state …?"). Reading it is free: the questions are read, and the Yes / No boxes and Citation lines of a fillable form are found so it can be filled in when you have approved every answer. Answering costs money and asks first.</p>
     <label>Title <input id="qu-title" required placeholder="DHCS Regulatory Questionnaire: Hospice (APL 25-008)"></label>
     <label>Questionnaire PDF <input type="file" id="qu-file" accept="application/pdf" required></label>
-    <label>The APL it refers to (PDF, optional) <input type="file" id="qu-apl" accept="application/pdf"></label>
-    <p class="muted small">With the APL, each question is matched to the APL text it was written from, so Reed reads exactly what DHCS asks for. It must be the APL the questions cite. Both PDFs need selectable text (not a scan). If a file cannot be read, Reed says why and nothing is added.</p>
+    <label>The APL it refers to (PDF; optional, but answers are more exact with it) <input type="file" id="qu-apl" accept="application/pdf"></label>
+    <p class="muted small">With the APL, each question is matched to the APL text it was written from, so Reed reads exactly what DHCS asks for. Without it, a question that points to something listed in the APL cannot be checked fully. It must be the APL the questions cite. Both PDFs need selectable text (not a scan). If a file cannot be read, Reed says why and nothing is added.</p>
     <div class="row end"><button value="cancel" formnovalidate class="ghost">Cancel</button><button value="ok">Upload and read</button></div>
   </form>
 </dialog>

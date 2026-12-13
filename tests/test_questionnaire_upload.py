@@ -105,3 +105,20 @@ def test_the_right_apl_with_little_matching_text_is_added_with_a_warning(scratch
     m = qa.meta(qid)
     assert m["status"] == "ready" and m["apl"] == "APL 25-008"
     assert m["apl_note"] and "were matched to its text" in m["apl_note"]
+
+
+def test_questions_that_cite_an_apl_uploaded_without_it_get_a_warning(scratch):
+    qid = qa.add_questionnaire(pdf(GOOD), "Test upload", None)
+    note = qa.meta(qid)["apl_note"]
+    assert "cite APL 25-008, but no APL was added" in note and "upload the questionnaire again" in note
+
+
+def test_a_questionnaire_uploaded_before_the_warning_still_shows_it(scratch):
+    qid = qa.add_questionnaire(pdf(GOOD), "Test upload", None)
+    f = qa.qdir(qid) / "meta.json"
+    qa._write(f, {**qa.meta(qid), "apl_note": None})        # as Test_dummy was saved
+    assert "no APL was added" in qa.view(qid)["meta"]["apl_note"]
+
+
+def test_questions_citing_no_apl_get_no_warning():
+    assert qa.missing_apl_note([{"n": 1, "text": "Is hospice covered?", "reference": "Contract, page 3"}]) is None
