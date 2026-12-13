@@ -9,6 +9,19 @@ Reed Readily is a compliance assistant for **Alex**, a compliance analyst at Cal
 
 Reed runs on Anthropic's API in two tiers: Sonnet 5.5 gives the verdicts and Haiku 5.5 splits each question into its parts. Everything else runs locally and is free: reading the PDFs, splitting them, building the search indexes, searching, and checking quotes.
 
+**Live app:** https://gven99-reed-readily.hf.space
+
+### Documentation
+
+| Document | What it covers |
+|---|---|
+| [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) | How the whole system is built and what each part does: ingest, search, verdicts, the Guide-updates job, the app's four tabs, cost control, deployment and security |
+| [docs/EXPERIMENTS.md](docs/EXPERIMENTS.md) | Every variation tried, on every test set, with its numbers and the decision taken |
+| [docs/FUTURE_WORK.md](docs/FUTURE_WORK.md) | What comes next, and the evidence behind each item |
+| [docs/WORK_JOURNAL.md](docs/WORK_JOURNAL.md) | The build timeline, Thursday morning to Saturday evening |
+| [docs/design.md](docs/design.md) | Platform design notes: data model and continuous use |
+| This README | The step-by-step reference: commands, settings, file map |
+
 ---
 
 ## 1. The pipeline at a glance
