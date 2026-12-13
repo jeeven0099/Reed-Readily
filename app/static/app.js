@@ -968,7 +968,7 @@ function previewHtml(r) {
     r.older && `This PDF is <b>older</b> (revised ${h(r.revised)}) than the version in the library (revised ${h(cur.revised)}). Check you picked the right file.`,
     !r.identical && cur && cur.revised && r.revised === cur.revised && `The wording changed but the revised date (${h(r.revised)}) is the same as the version in the library. Usually a new version has a new date; check you picked the right file.`,
     r.identical && `Every clause reads the same as the version in the library. Saving it only updates the dates and file name; nothing is marked.`,
-    r.warnings.length && `When it was split: ${r.warnings.map(h).join("; ")}.`,
+    r.warnings.length && `When it was split: ${r.warnings.map((w) => h(w.replace(/\.$/, ""))).join("; ")}.`,
   ].filter(Boolean).map((w) => `<div class="note warn small">${w}</div>`).join("");
   let body = "";
   if (d && !r.identical) {

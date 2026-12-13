@@ -14,6 +14,8 @@ Layout facts this relies on (checked across the Medi-Cal set):
   * clause depth is set by indentation (A. at x~90, 1. at ~109, a. at ~127, i. at ~145)
   * the footer "Page N of M ..." sits at the bottom; page 1 has a header block on the right
   * glossary, revision history and approvals are ruled tables
+  * the text is all there is: no P&P carries a picture or diagram (only the page-1 logo and
+    "DRAFT" watermarks), so one in an uploaded P&P is named in a warning for Alex to check
 
 Usage:
   python -I readily/split_policies.py --src "../Public Policies" --out data/policies
@@ -150,16 +152,59 @@ class Table:
     rows: list[list[str]]
 
 
+FIG_MIN = 20.0      # points: a drawn shape at least this wide and tall is a diagram box, not a rule or a tick box
+IMG_MIN = 36.0      # points shown on the page, and 16 pixels, for an image to be a picture
+LOGO_Y = 130.0      # page 1's logo sits above this
+
+
+def _opaque(o) -> bool:
+    return o is None or o >= 0.9   # "DRAFT" watermarks are drawn half see-through
+
+
+def figures_on(pg, drawings: list[dict], ruled: list) -> list[str]:
+    """What on this page the text cannot carry: "picture" (an image of real size) and/or "diagram"
+    (solid shapes a box or more in size, outside every ruled table). Across the 373 CalOptima PDFs
+    this finds nothing: their only images are the page-1 logo and 1-pixel-tall invisible stamps,
+    and their only large shapes outside tables are half see-through "DRAFT" watermarks."""
+    kinds = []
+    for im in pg.get_image_info():
+        r = pymupdf.Rect(im["bbox"])
+        if pg.number == 0 and r.y1 < LOGO_Y:
+            continue
+        if r.width >= IMG_MIN and r.height >= IMG_MIN and im.get("width", 0) >= 16 and im.get("height", 0) >= 16:
+            kinds.append("picture")
+            break
+    near = [pymupdf.Rect(b.x0 - 3, b.y0 - 3, b.x1 + 3, b.y1 + 3) for b in ruled]
+    for d in drawings:
+        r = d["rect"]
+        if r.width < FIG_MIN or r.height < FIG_MIN:
+            continue
+        if any(b.intersects(r) for b in near):   # a table's cells and shading (its found edge can sit inside the ruling)
+            continue
+        fill, stroke = d.get("fill"), d.get("color")
+        seen_fill = fill is not None and _opaque(d.get("fill_opacity")) and min(fill) < 0.95   # white hides, it doesn't draw
+        seen_line = stroke is not None and _opaque(d.get("stroke_opacity"))
+        if seen_fill or seen_line:
+            kinds.append("diagram")
+            break
+    return kinds
+
+
 def read_pdf(path: Path):
-    """Body lines in reading order (rows merged, footer dropped, table cells removed) + tables."""
+    """Body lines in reading order (rows merged, footer dropped, table cells removed), tables, and
+    the pages holding a picture or diagram ({page: ["picture", "diagram"]})."""
     doc = pymupdf.open(path)
-    lines, tables = [], []
+    lines, tables, figures = [], [], {}
     for pg in doc:
         pno = pg.number + 1
         boxes = []
         # find_tables costs ~1-2s a page; CalOptima tables are ruled, so pages with
         # (almost) no drawn lines cannot hold one.
-        found = pg.find_tables().tables if len(pg.get_drawings()) >= 4 else []
+        drawings = pg.get_drawings()
+        found = pg.find_tables().tables if len(drawings) >= 4 else []
+        kinds = figures_on(pg, drawings, [pymupdf.Rect(t.bbox) for t in found])
+        if kinds:
+            figures[pno] = kinds
         for t in found:
             rows = [[re.sub(r"\s+", " ", c or "").strip() for c in r] for r in t.extract()]
             if pno == 1 and any(c.startswith(("Policy:", "Applicable to")) for r in rows for c in r):
@@ -183,7 +228,22 @@ def read_pdf(path: Path):
             if y > 745 or FOOTER.match(text):
                 continue
             lines.append(Line(pno, parts[0][0], y, text, parts[0][2]))
-    return doc.page_count, lines, tables
+    return doc.page_count, lines, tables, figures
+
+
+def figure_warning(figures: dict[int, list[str]]) -> str | None:
+    """One plain sentence for Alex: which pages hold something Reed can't read."""
+    if not figures:
+        return None
+    def pages(kind: str) -> list[int]:
+        return [p for p, k in sorted(figures.items()) if kind in k]
+    def say(ps: list[int]) -> str:
+        return ("page " if len(ps) == 1 else "pages ") + (", ".join(map(str, ps[:-1])) + " and " if len(ps) > 1 else "") + str(ps[-1])
+    what = [f"a picture on {say(pages('picture'))}" if pages("picture") else "",
+            f"a diagram on {say(pages('diagram'))}" if pages("diagram") else ""]
+    return (f"This P&P has {' and '.join(w for w in what if w)}. Reed reads only the text, so anything shown "
+            "only in a picture or diagram (such as a flowchart's steps) is not searched or checked: open the PDF "
+            "and check those pages yourself.")
 
 
 def iso(d: str) -> str | None:
@@ -524,7 +584,9 @@ def definition_piece(policy: dict, term: str, d: str, pages: tuple[int, int]) ->
 
 def split_policy(path: Path) -> tuple[dict, list[dict], dict]:
     diag = {"rejected_markers": [], "misaligned_markers": [], "duplicate_labels": [], "long_clauses": 0, "warnings": []}
-    n_pages, lines, tables = read_pdf(path)
+    n_pages, lines, tables, figures = read_pdf(path)
+    if note := figure_warning(figures):
+        diag["warnings"].append(note)
 
     heads = []
     for i, ln in enumerate(lines):
