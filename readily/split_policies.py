@@ -572,6 +572,13 @@ def definitions_from_lines(lines: list[Line]) -> list[tuple[str, str, tuple[int,
     return [(t, join_text(parts), (p0, p1)) for t, parts, p0, p1 in out]
 
 
+def glossary_header(row: list[str]) -> bool:
+    """A glossary table's header row: "Term | Definition", or "Term | Definitions" (GG.1510,
+    HH.1109), possibly with empty cells where a page's table has extra columns."""
+    cells = [c.strip().lower() for c in row if c and c.strip()]
+    return len(cells) == 2 and cells[0] in ("term", "terms") and cells[1] in ("definition", "definitions")
+
+
 def definition_piece(policy: dict, term: str, d: str, pages: tuple[int, int]) -> dict:
     text = f"{term}: {d}"
     return {"id": f"{policy['policy']}:GLOSSARY:{term}", "policy": policy["policy"],
@@ -674,7 +681,9 @@ def split_policy(path: Path) -> tuple[dict, list[dict], dict]:
             defs = []                                  # [term, definition, first page, last page]
             for t in tabs:
                 for r in t.rows:
-                    if len(r) < 2 or (r[0].lower() == "term" and r[1].lower() == "definition"):
+                    # the header row, repeated on every page the table runs onto; a row continued
+                    # from the previous page comes after it and belongs to the last term before it
+                    if len(r) < 2 or glossary_header(r):
                         continue
                     term, d = r[0], " ".join(c for c in r[1:] if c)
                     if not term and defs:              # row continued from the previous page
@@ -740,15 +749,44 @@ def merge_definitions(chunks: list[dict]) -> tuple[list[dict], list[dict]]:
         g["used_by"].append({"policy": c["policy"], "page_start": c["page_start"], "page_end": c["page_end"]})
         g["apls_cited"].update(c["apls_cited"])
     variants = collections.Counter(k[0] for k in groups)
+    # ids are numbered per slug, not per term: terms that differ only in punctuation or spacing
+    # ("Board Certification/ Certified", "Board Certification/Certified") share a slug, and a
+    # shared id would hand one policy another policy's wording
+    slug = {k: re.sub(r"[^a-z0-9]+", "-", k[0]).strip("-") for k in groups}
+    per_slug = collections.Counter(slug.values())
     seen = collections.Counter()
     defs = []
-    for (t, _), g in sorted(groups.items(), key=lambda kv: (kv[0][0], -len(kv[1]["used_by"]))):
-        seen[t] += 1
-        slug = re.sub(r"[^a-z0-9]+", "-", t).strip("-")
-        defs.append({"id": f"DEF:{slug}" + (f"#{seen[t]}" if variants[t] > 1 else ""),
+    # wordings of a term used equally often are ordered by their text, so ids do not depend on
+    # the order the pieces came in
+    for k, g in sorted(groups.items(), key=lambda kv: (kv[0][0], -len(kv[1]["used_by"]), kv[0][1])):
+        s = slug[k]
+        seen[s] += 1
+        defs.append({"id": f"DEF:{s}" + (f"#{seen[s]}" if per_slug[s] > 1 else ""),
                      "kind": "definition", **g, "apls_cited": sorted(g["apls_cited"]),
-                     "n_policies": len(g["used_by"]), "wordings_of_term": variants[t]})
+                     "n_policies": len(g["used_by"]), "wordings_of_term": variants[k[0]]})
     return evidence, defs
+
+
+def expand_definitions(defs: list[dict], drop: str | None = None) -> list[dict]:
+    """Merged glossary entries back into per-policy pieces (minus one policy), for merge_definitions."""
+    out = []
+    for d in defs:
+        for u in d["used_by"]:
+            if u["policy"] == drop:
+                continue
+            out.append({"kind": "definition", "policy": u["policy"], "text": f"{d['term']}: {d['definition']}",
+                        "page_start": u["page_start"], "page_end": u["page_end"],
+                        "apls_cited": d.get("apls_cited") or []})
+    return out
+
+
+def defines_of(defs: list[dict]) -> dict[str, list[str]]:
+    """policy -> the ids of the glossary entries it defines, for each policy row's "defines"."""
+    out = collections.defaultdict(list)
+    for d in defs:
+        for u in d["used_by"]:
+            out[u["policy"]].append(d["id"])
+    return dict(out)
 
 
 def applies_medi_cal(path: Path) -> bool | None:
@@ -796,10 +834,7 @@ def main() -> int:
         if len(policies) % 25 == 0:
             print(f"  ... {len(policies)} policies split", file=sys.stderr, flush=True)
     all_chunks, defs = merge_definitions(all_chunks)
-    defines = collections.defaultdict(list)
-    for d in defs:
-        for u in d["used_by"]:
-            defines[u["policy"]].append(d["id"])
+    defines = defines_of(defs)
     for pol in policies:
         pol["defines"] = defines.get(pol["policy"], [])
     write_jsonl(out / "policies.jsonl", policies)
