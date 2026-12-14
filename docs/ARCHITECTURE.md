@@ -299,7 +299,7 @@ Typical costs:
 |---|---|---|
 | Search, then Reed reads the top clauses | Reed reads every P&P in full against every rule | About 14 million tokens per guide run, too costly. The search test shows the right clause is read for 45 of 47 labelled questions. |
 | Local embeddings (bge-large) + BM25 | A paid embedding API | No second key and no per-query cost. Keyword search catches exact terms ("72 hours", APL numbers). |
-| Exact cosine over all vectors | An approximate index (HNSW) | 7,755 vectors take milliseconds, and an approximate index can miss a clause. |
+| Exact cosine over all vectors | An approximate index (HNSW) | 7,755 vectors take milliseconds, and an approximate index can miss a clause. Section 13 revisits this for the target architecture. |
 | Clause links taken from the text | GraphRAG | GraphRAG would send the whole library through a model before the first question. The splitter already extracts the links that matter (parent/child, cites policy, cites APL) for free, and each one traces to the PDF. |
 | No reranker | bge-reranker-large or v2-m3 | Not more accurate once neighbours, whole items and the link were in, and 17–27 seconds slower per question. |
 | Quotes and verdict decided in code | Trusting the model's verdict | A made-up quote or a lenient overall verdict can never reach Alex. |
@@ -307,3 +307,71 @@ Typical costs:
 | Strict verdict mode | Lenient (several quotes combined) | Lenient cost more and was no more accurate. |
 | Medi-Cal policies only | All 373 | The questionnaire and guide are Medi-Cal. OneCare- or PACE-only clauses cannot meet a Medi-Cal rule. |
 | "Updated January 2026" parts first | The whole 145-page guide | The ECM policies were last revised in Aug–Sep 2024, so the updated parts are where the new gaps are. A full sweep stays available as an option. |
+
+---
+
+## 13. Target architecture (planned, not built)
+
+The present build keeps everything in files and in one server process (sections 2 and 10). That suits one analyst. For Alex and her colleagues using it every day, storage moves to Postgres, and search moves to a second Postgres database that serves only as an index:
+
+```
+  client  ─────────────►  app server  ─┬──► search database   Postgres + pgvector: index, not source of truth
+  (Alex's browser)        (FastAPI +   │
+                           readily/ +  ├──► Postgres          source of truth
+                           embedding   │
+                           model)      └──► Reed              Anthropic API (billed)
+```
+
+| Box | What it does | What it holds |
+|---|---|---|
+| **client** | Alex's browser, with the present app's screens. | Nothing. |
+| **app server** | `app/server.py` and `readily/`: the question rewrite and tokens, the additions of section 5 (neighbours, whole items, the Policy ↔ Procedure link), the verdict and its quote checks, and the jobs. | Nothing of its own, so it can be restarted or run on two machines. |
+| **embedding model** | bge-large-en-v1.5, loaded inside the app server on first use (`embedder.py`). The same model and query prefix are used for the index and for questions. | Nothing of its own: every vector it makes is kept in Postgres, so a question asked again, or asked after a restart, is not embedded again. |
+| **search database** | A second Postgres database with pgvector. It runs the whole search as one SQL query and returns piece ids in order. | For each clause piece and each policy summary: its id, its vector, filter fields (policy, program, line of business, document version) and its term counts. Plus the corpus statistics BM25 needs: the number of pieces, their average length, and how many pieces use each term. Nothing that cannot be rebuilt from Postgres. |
+| **Postgres** | Documents and their versions, clause text with pages, definitions, guide rules, questionnaire items, verdicts with their evidence, Alex's reviews and journal, jobs and the spend ledger: the data model in [design.md](design.md) section 5. | The source of truth. |
+| **Reed** | Sonnet 5.5 for verdicts and rule extraction, Haiku 5.5 for question splits. Called only by the app server. | Nothing. Every call and its cost is recorded in Postgres. |
+
+### One search
+
+| Step | Where | What happens |
+|---|---|---|
+| 1 | app server, embedding model | The question is rewritten ("the MCP" becomes "CalOptima Health"), turned into a vector, and cut into tokens by Readily's tokeniser (section 5). |
+| 2 | search database | One SQL query runs the three parts below and returns the top piece ids in order. |
+| 3 | app server, Postgres | Neighbours, whole items and the Policy ↔ Procedure link are added, using the piece order and section links stored in Postgres. |
+| 4 | Postgres, Reed | Postgres returns the text, page, policy and definitions for the chosen ids, and the app server sends them to Reed. |
+
+Inside the query in step 2:
+
+| Search | How it runs |
+|---|---|
+| Meaning | pgvector compares the question's vector with the pieces' vectors (the 200 nearest) and with the policy summaries' vectors. |
+| Keywords | SQL computes BM25 from the stored term counts and corpus statistics (the 200 best pieces, and the best policies). The formula and settings are bm25s's (Lucene variant, k1 = 1.5, b = 0.75). |
+| Combined ranking | SQL merges the rankings by RRF with today's weights (section 5): meaning 1, keywords 0.5, policy match 0.5, K = 60, down to rank 200. |
+
+BM25 is computed from stored counts, not by Postgres's own full-text ranking (`ts_rank`), for two reasons. `ts_rank` is a different formula. And full-text search uses Postgres's English stemmer, while Readily's tokeniser keeps ids such as GG.1503 and APL 25-008 whole and turns "twelve (12)" into 12. With the counts made by Readily's tokeniser, the keyword ranking stays the one measured today.
+
+### Keeping the index in step with Postgres
+
+| Rule | Why |
+|---|---|
+| Postgres stores each piece's vector, with the model name, next to its text. | The search database can be rebuilt from Postgres at any time without embedding again. Changing the embedding model is a deliberate full re-embed. |
+| Every change is written to Postgres first, together with a row in an outbox table ("add these pieces", "remove these"). A worker applies the outbox to the search database. | If the second write fails, the change waits in the outbox. The index never points at a clause that Postgres does not have. |
+| When a policy is added or removed, its pieces, their term counts and the corpus statistics change in one transaction. | BM25 never mixes old and new statistics. |
+| Every indexed piece carries its document version. When the text is fetched in step 4, ids that are not part of a current version are dropped. | A revised policy never shows its old text, even before the index has caught up. |
+| At start and once a day, a check compares the piece ids of each document version in both databases. | A stale or partial index is found and rebuilt, not trusted. |
+
+### What changes from today
+
+| Today | Target | Why |
+|---|---|---|
+| JSON files, copied to a private dataset every 2 minutes (section 10) | Postgres | Several analysts, safe concurrent edits, and history queries ("which verdicts relied on GG.1354?"). |
+| Vectors and the BM25 index in the web server's memory, fused in Python | A search database that runs meaning, keywords and RRF in one SQL query | Adding or removing one policy at a time, filtering by policy or program inside the search, and keeping the index apart from the record, so search load never slows Alex's saves. One technology (Postgres) for the team to run. |
+| The embedding model inside the web server | The same, with its vectors kept in Postgres | One Space to run. The model needs 1.7 GB of memory and 0.3 s per question on the CPU (EXPERIMENTS.md 3.18), which one app server carries. A separate embedding service was built and tested: its vectors matched the local model's and search results were identical. It was set aside because, with one app server, it adds a second Space, a shared key and a network call without making anything better. |
+
+### Still to decide
+
+| Question | Options | Decided by |
+|---|---|---|
+| Vector index | Exact search (no index), HNSW, or IVFFlat, and their search settings. At today's 7,755 pieces exact search is fast; an approximate index can miss a clause. | The search test on LegalBench-RAG, which runs all three (EXPERIMENTS.md). |
+| Filtered search | With an approximate index, a filter (one program's policies) can leave fewer than 200 results. pgvector 0.8 adds iterative index scans for this. | Needed only if search is filtered inside the query. |
+| Embedding model in its own service | Keep it in the app server, or move it to a service of its own that every part calls. | Worth moving when something outside the app server needs vectors (a worker on another machine, rebuilding the index from a laptop, or two app servers each loading 1.7 GB), or when embedding a large upload slows the searches Alex is waiting on. `embedder.py` is the only place that would change. |

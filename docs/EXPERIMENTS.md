@@ -1,6 +1,6 @@
 # Experiments and results
 
-This document lists every variation tried while building Reed Readily, on every test set, with its numbers and the decision taken. Experiments are grouped by pipeline stage and listed in the order they were run within each stage. Times are CST, December 10–12, 2026.
+This document lists every variation tried while building Reed Readily, on every test set, with its numbers and the decision taken. Experiments are grouped by pipeline stage and listed in the order they were run within each stage. Times are CST, December 10–13, 2026.
 
 The test sets are small, a few dozen items each, and most were labelled during the build. A difference of one item is often noise. Where that matters, the text says so.
 
@@ -19,6 +19,7 @@ The test sets are small, a few dozen items each, and most were labelled during t
 | **Planted number errors** | 3 rules with a changed number or unit | Written by hand | The number check on extracted rules |
 | **Upload fixtures** (`tests/test_questionnaire_upload.py`) | Small PDFs generated in the test | Good file, non-questionnaire, no text, damaged, missing or merged question, wrong APL | Upload checks |
 | **Test_dummy** | The same 64-question hospice PDF uploaded again on the live site | A real upload through the app | Run-to-run consistency |
+| **LegalBench-RAG** (`readily/legalbench_rag.py`) | 585 questions over 51 contracts: all of privacy_qa and contractnli, the contracts of a third of maud and two thirds of cuad, from the benchmark's 194-question "mini" sets | Outside benchmark (Pipitone & Alami, 2024): the exact characters that answer each question are marked. Contracts are cut into 500-character pieces, as in the paper. | Search only: recall@k, the share of the answer's characters in the top k pieces, the four datasets weighted equally |
 
 **Metrics used below:**
 - **Top k:** the right clause is among the first k results.
@@ -172,7 +173,7 @@ Unless stated otherwise, every number here is free: the search runs locally.
 
 ### 3.1 Embedding model choice (Thu 20:01)
 
-bge-large-en-v1.5 (1,024 dimensions) was chosen over bge-base, bge-small, nomic-embed and a paid API, as the most accurate free model whose 512-token limit fits our pieces. bge-reranker-v2-m3 was compared later (3.9).
+bge-large-en-v1.5 (1,024 dimensions) was chosen over bge-base, bge-small, nomic-embed and a paid API, as the most accurate free model whose 512-token limit fits our pieces. bge-reranker-v2-m3 was compared later (3.9). bge-small and bge-base were tested against it later (3.18).
 
 ### 3.2 First search test: which signals help? (Thu 22:15)
 
@@ -376,6 +377,74 @@ Similarity scores of definitions sit between 0.65 and 0.85:
 ### 3.15 Second look (Thu 23:16)
 
 When Reed answers "not covered" but says a shown clause points to another policy, that policy is searched and its best 3 clauses are shown in a second request (at most 2 policies). It is kept. A bug where the second request dropped the first clauses was found and fixed before any billed run used it (Fri 14:29).
+
+### 3.17 Reranker with neighbours, on LegalBench-RAG (Sun, free)
+
+Section 3.9 tested the reranker without neighbours, while the app always adds neighbours. This run puts the two together, as `search.py` would: the reranker re-orders the top 20 or 40, and neighbours are then added from the re-ordered list. Every row with neighbours adds at most 4 pieces, so those rows read the same amount of text. Cross-encoder: bge-reranker-large, blended with the current rank unless marked "alone".
+
+Recall@k, %:
+
+| | k=1 | k=2 | k=4 | k=8 | k=16 | k=32 |
+|---|---|---|---|---|---|---|
+| Hybrid + policy match | 4.3 | 7.3 | 13.5 | 22.5 | 31.8 | 40.9 |
+| + reranker top 40, no neighbours | 4.3 | 8.1 | 15.7 | 25.3 | 35.4 | 42.8 |
+| **+ neighbours (current)** | **8.4** | 13.7 | 21.7 | 29.5 | 37.7 | 44.2 |
+| + reranker top 20 + neighbours | 7.9 | **15.1** | **23.4** | 31.8 | 38.7 | 44.2 |
+| + reranker top 40 + neighbours | 7.4 | 14.0 | 22.6 | **32.1** | **40.1** | **45.5** |
+| + reranker top 40 alone + neighbours | 7.7 | 13.0 | 20.9 | 28.9 | 39.2 | 45.5 |
+
+Difference from the current setting, in points, with a 95% interval from 5,000 paired bootstrap resamples of the questions (within each dataset):
+
+| | k=4 | k=8 | k=16 |
+|---|---|---|---|
+| Reranker top 20 | +1.7 [−0.1, +3.5] | +2.3 [+0.8, +3.8] | +1.0 [+0.1, +1.9] |
+| Reranker top 40 | +0.9 [−1.0, +2.7] | +2.7 [+1.0, +4.3]; 82 questions better, 42 worse | +2.3 [+1.1, +3.7] |
+
+- **Where it helps (k=8):** cuad 27.5 → 32.5 and privacy_qa 40.5 → 44.8. contractnli is unchanged (46.7 → 46.6). maud gains a little (3.2 → 4.7).
+- **Rank 1:** neighbours alone are better (8.4 vs 7.4).
+- **Reranker order alone:** worse than blending it with the current rank.
+- **Speed:** scoring the top 40 took about 31 seconds per question on CPU, in line with 3.9.
+
+**Decision:** unchanged for now. On this outside benchmark, the reranker adds a small but real 2–3 points of recall at the depth Reed reads. It costs about 20–30 seconds per question, and on our own sets (3.9) it did not change what Reed reads. A possible use is full questionnaire runs, which run in the background; questions Alex waits on would stay without it.
+
+### 3.18 Embedding model size: bge-small vs bge-base vs bge-large (Sun, free)
+
+Section 3.1 chose bge-large by reputation; this run tests that choice. All three models were run on LegalBench-RAG with the same pieces, definitions and ranking; only the vectors differ. Keyword search does not use the model, so its row is the same for all three.
+
+Recall@k, all 585 questions, %:
+
+| Variant | Model | k=1 | k=2 | k=4 | k=8 | k=16 | k=32 | k=64 |
+|---|---|---|---|---|---|---|---|---|
+| Meaning only | small | 3.1 | 6.6 | 11.7 | 17.8 | 26.1 | 34.5 | 43.5 |
+| | base | 4.4 | 8.1 | 14.2 | 21.1 | 30.8 | **40.6** | **49.1** |
+| | large | 4.3 | **8.5** | **15.9** | **24.8** | **31.4** | 39.5 | 48.6 |
+| Hybrid + policy match | small | 4.1 | 6.5 | 11.5 | 18.7 | 28.1 | 37.2 | 47.0 |
+| | base | 4.2 | 7.3 | 12.4 | 20.4 | 31.3 | **41.1** | 51.2 |
+| | large | 4.3 | 7.3 | **13.5** | **22.5** | **31.8** | 40.9 | **52.3** |
+| **+ neighbours (the app)** | small | 7.1 | 12.1 | 19.0 | 26.3 | 33.3 | 40.3 | 47.0 |
+| | base | **8.7** | **14.2** | 20.1 | 28.1 | 36.9 | 43.9 | 51.2 |
+| | large | 8.4 | 13.7 | **21.7** | **29.5** | **37.7** | **44.2** | **52.3** |
+
+Size and speed on this laptop's CPU (16 cores, PyTorch using 12 threads), on Readily's own texts. Queries: 100 hospice questions and ECM rule questions, 51 words on average, one at a time, as the app sends them. Passages: 512 policy clauses spread over the library, in batches of 16. One model per process.
+
+| | small | base | large |
+|---|---|---|---|
+| Dimensions | 384 | 768 | 1,024 |
+| Parameters | 33 M | 110 M | 335 M |
+| On disk | 128 MB | 419 MB | 1,280 MB |
+| Memory once loaded (with PyTorch) | 0.6 GB | 0.9 GB | 1.7 GB |
+| Load time (files already cached by the OS) | 0.5 s | 0.9 s | 2.6 s |
+| One question, median | 25 ms | 83 ms | 280 ms |
+| One question, 95th percentile | 42 ms | 170 ms | 583 ms |
+| Policy clauses per second | 29 | 8.5 | 2.4 |
+| Whole library (7,755 clauses), estimated | 4 min | 15 min | 54 min |
+| One stored vector (`vector(n)`, 4 bytes a dimension) | 1.5 KB | 3 KB | 4 KB |
+
+- **Small:** worse at every depth, by 3 points at k=8 with neighbours.
+- **Base vs large:** large leads at k=4–16, which includes k=8, the depth Reed reads (29.5 vs 28.1 with neighbours; 24.8 vs 21.1 on meaning alone). Base is level or slightly ahead only at k=1–2 and at k=32 and deeper, which the app does not use. No bootstrap was run on base vs large, so the 1.4-point gap at k=8 is not confirmed.
+- **Cost of large:** about 3.4× slower per question than base, and 0.3 s per question is small next to Reed's answer, which takes tens of seconds. It is about 3.5× slower when embedding the library, which happens once per new clause, and the stored vectors keep it from being repeated. Large's vectors are already built for the whole library on Supabase; changing model would mean embedding everything again.
+
+**Decision:** keep bge-large: bge-large-en-v1.5, 1,024 dimensions, loaded inside the app server (ARCHITECTURE.md section 13).
 
 ---
 
