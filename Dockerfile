@@ -9,6 +9,10 @@
 #   SEARCH_DATABASE_URL the vector database, if not in the same database as the main one
 #   HF_TOKEN, READILY_SYNC_REPO   the private dataset that keeps uploaded PDFs across restarts
 # Without the first two the app still opens read-only. Without DATABASE_URL it runs on the files.
+#
+# TZ is the zone the app shows and writes times in (the journal, answers, jobs, the spend record).
+# Times in the database are stored with their zone, so changing it changes only how they are shown.
+# A Space variable TZ overrides it (for example America/Los_Angeles).
 
 FROM python:3.14-slim
 
@@ -16,7 +20,12 @@ ENV PYTHONDONTWRITEBYTECODE=1 \
     PYTHONUNBUFFERED=1 \
     PIP_NO_CACHE_DIR=1 \
     PIP_DISABLE_PIP_VERSION_CHECK=1 \
-    HF_HUB_DISABLE_TELEMETRY=1
+    HF_HUB_DISABLE_TELEMETRY=1 \
+    TZ=America/Chicago
+
+# The zone database, so TZ takes effect; the build stops if it does not.
+RUN apt-get update && apt-get install -y --no-install-recommends tzdata && rm -rf /var/lib/apt/lists/* \
+ && python -c "import time; assert time.tzname == ('CST', 'CDT'), time.tzname"
 
 # Hugging Face Spaces run the container as user 1000.
 RUN useradd -m -u 1000 user && mkdir /app && chown user:user /app
