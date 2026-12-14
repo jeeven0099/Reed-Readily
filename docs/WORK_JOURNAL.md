@@ -1,6 +1,6 @@
 # Work journal
 
-This timeline runs from the first look at the data to the finished, deployed app: Thursday, Dec 10, 09:27 to Saturday, Dec 12, 19:17 (CST). The assignment arrived on Wednesday evening around 22:00. I built the system with an AI coding assistant. Each entry gives what I asked or decided, and what came of it. Numbers come from the runs themselves; [EXPERIMENTS.md](EXPERIMENTS.md) has the full tables.
+This timeline runs from the first look at the data to the finished, deployed app: Thursday, Dec 10, 09:27 to Monday, Dec 14, 02:13 (CST). The app was first deployed on Saturday; on Sunday its search was tested on an outside benchmark, and the app moved onto Postgres (a main database and a vector database on Supabase). The assignment arrived on Wednesday evening around 22:00. I built the system with an AI coding assistant. Each entry gives what I asked or decided, and what came of it. Numbers come from the runs themselves; [EXPERIMENTS.md](EXPERIMENTS.md) has the full tables.
 
 Three principles, set early, shaped the work:
 - **"Do not use cheap options. It needs to be the best option."** (Thu 10:46) Accuracy comes first.
@@ -184,13 +184,94 @@ Three principles, set early, shaped the work:
 | 18:51 | Pushed both. | A picture/diagram warning for P&P pages. 132 tests. |
 | 19:17 | Write the documentation. | This journal, [ARCHITECTURE.md](ARCHITECTURE.md), [FUTURE_WORK.md](FUTURE_WORK.md) and [EXPERIMENTS.md](EXPERIMENTS.md). |
 
+### Evening: an export for Alex
+
+| Time | What I asked or decided | Outcome |
+|---|---|---|
+| 20:07–20:11 | The Review rules step needs an export, so Alex can check the rules herself if she does not trust Reed's gap check. | A Word export of every rule: the Guide's own wording, its page, and its part of the Guide; Reed's checks are left out. 32 pages for the 132 ECM rules. 136 tests. |
+| 20:19 | If we did not use HNSW, what did we use? | Exact search: the question is compared with every clause. |
+
+---
+
+## Sunday, December 13: testing search on an outside benchmark, and moving to Postgres
+
+### Morning: a database for search, and an outside test set
+
+| Time | What I asked or decided | Outcome |
+|---|---|---|
+| 10:18–10:28 | What about IVF? | Not used, for the same reason as HNSW: exact search over 7,755 clauses takes milliseconds, and an approximate index can miss a clause. |
+| 10:35–10:56 | Redesign the back end around PostgreSQL with pgvector, with search run as queries. Wrote down the flow: prepare the policies once, embed the question, search inside PostgreSQL. | Plan: meaning search (pgvector), keyword search and policy matching all inside the database. |
+| 10:59–11:03 | Definitions should be part of search, as a third layer. | Built two options, both off by default: glossary expansion of the question, and a definition layer as an extra signal. |
+| 11:08 | Find an outside dataset to test the search. LegalBench-RAG, because it needs no model calls and so is free. | Lawyers marked the exact text that answers each question. Contracts cut into 500-character pieces, as in the paper. |
+| 11:39 | The definitions test on our own sets finished. | Worse on our own sets (ECM MRR 0.49 → 0.33 with the layer). Off. |
+| 11:40 | **"We need to try all methods on the LegalBench-RAG dataset."** Other datasets were not reliable enough. | Every search setting was run on LegalBench-RAG. |
+| 11:48–12:08 | Split the LegalBench questions into parts with Reed, and grow the sample to 585 questions with some longer ones. | 585 questions over 51 contracts. The split cost $0.05 in total. Embedding finished at 12:53. |
+| 13:14 | Also compare how the search runs: exact search in Python, pgvector exact, pgvector HNSW, pgvector IVFFlat, and Postgres's own text search against BM25. | Finished at 14:27. pgvector exact matched Python exactly (recall@8 29.5). HNSW had the same recall, with 98.6–99.8% of the top 200 the same. IVFFlat lost clauses (26.0–29.7). BM25 computed in SQL gave the same top 200 on 585 of 585 questions. `ts_rank` scored lower (27.9) and was 6× slower. |
+
+### Afternoon: the target design, and the main database
+
+| Time | What I asked or decided | Outcome |
+|---|---|---|
+| 13:53–14:00 | The final architecture: a separate vector database with pgvector; BM25 computed in SQL from stored word counts; the rankings merged by RRF in SQL. | Written into [ARCHITECTURE.md](ARCHITECTURE.md). |
+| 14:13–14:19 | Build the full system. **"Supabase, same project for both, start phase 1 locally."** | The main database and the vector database as two schemas in one Supabase project, built and tested on a local Postgres first. |
+| 14:36 | **"We need to think of this as a whole system, not just a demo."** | A standing rule for the design. |
+| 14:41–14:56 | Brute force or HNSW? If search is good, why a reranker? | Exact search wins on quality and upkeep, HNSW only on speed in a much larger library. A reranker helps only if it brings in clauses ranked too low to be read; measured in the evening. |
+| 15:01–15:04 | Reviewed the LegalBench-RAG results for every method. | Recall@8: meaning 24.8, keywords 12.4, both 21.4, Readily's ranking 22.5, with neighbouring clauses 29.5. Definitions used for search: within ±1 point. Searching by question parts: no gain. |
+| 15:06 | Test the keyword weight on Readily's own labelled questions. | 0.5 stays: Reed reads the right clause for 45 of 47 (42 with keywords off). Keywords lowered recall on the contracts, but our own policies need them: without them ECM rule A36 drops from rank 5 to 27. |
+| 15:46 | What does the $19 mean? | The API spend in the ledger since Thursday afternoon, about $19.50, all on approved runs. |
+| 15:51–16:08 | How are documents added when Alex uploads them? Separate tables per document type; keep versions; the glossary in its own table, pointing to the policy and page; one row per policy version. | `policies` (one row per version: current, superseded or retired), `policy_clauses`, and `policy_glossary`. Import: 251 policies with their PDF hashes, 7,755 clauses, 4,571 glossary rows. Every vector identical to the files. |
+| 16:19–16:21 | Can the database give back the exact PDF from its hash? | No; the hash proves which file was used. Linking to the Drive copy is left for later. |
+| 16:37 | Fix the "Term" header bug in the splitter. | Glossary tables headed Term / Definitions are now read, and definition ids are unique. All policies re-split and compared with the stored output. |
+| 16:51–17:36 | Set up Supabase. I created the project and ran the migrations from my own command window. | The policy and glossary tables applied and filled. |
+| 17:39–17:50 | Build the questionnaire, Guide and APL tables, confirming each design first. Answers must keep the policies used, Alex's notes and Reed's answer; Guide rules must keep their status. | Tables for questionnaires and their questions, Guides and their rules, and APL passages. |
+| 18:18–18:24 | Imported the rest into Supabase. | APL 25-008: 133 passages. 64 questions, each linked to its APL passages, with answers. 132 Guide rules, 121 checked by Reed. 1,532 spend entries. |
+| 18:26–19:21 | Recheck, then build the vector database. | Tests passed. 2,595 new texts embedded in 19 minutes. On all 64 questions, the SQL search gave the same top 1, 8 and 20 clauses as the Python search. Definitions differed on 21 of 64, because a wording shared by several policies was counted once per policy. Both fixes made, and the vector database rebuilt. |
+
+### Evening: model size, the reranker, the embedding service
+
+| Time | What I asked or decided | Outcome |
+|---|---|---|
+| 19:37–20:01 | Built the vector database on Supabase. | The vector extension had to be installed first (`db.py migrate search`). |
+| 19:40–20:23 | Have we tested other embedding sizes? Test small and base on LegalBench-RAG, with speed and size. | Recall@8 with neighbours: small 26.3, base 28.1, large 29.5. Per question: 25, 83 and 280 ms. Memory: 0.6, 0.9 and 1.7 GB. Kept bge-large ([EXPERIMENTS.md](EXPERIMENTS.md) 3.18). |
+| 19:51–19:59 | Run the reranker with neighbours on LegalBench-RAG. | Reranking the top 40: recall@8 32.1 against 29.5, but about 30 seconds per question, and no change in what Reed reads on our own sets. Left off ([EXPERIMENTS.md](EXPERIMENTS.md) 3.17). |
+| 20:06–20:17 | Walk through a questionnaire upload to Reed's answers. | The whole question is searched; its parts go to Reed so he judges each one. **"I think we did enough tests and I don't want to spend more."** |
+| 20:02–22:04 | Plan and build an embedding service in its own private Space. | It worked: the same vectors as the local model and the same search results. Set aside for **one Space**: with one app server, a second Space adds a key and a network call and improves nothing. |
+| 22:12 | Commit. | Seven commits: the splitter fix, the databases and the import, embedding, uploads, the vector database, the docs, and the spend. |
+
+### Night: the app on Postgres
+
+| Time | What I asked or decided | Outcome |
+|---|---|---|
+| 22:16–22:26 | Step 5: Reed on Postgres, with the design as written. | — |
+| 23:01–23:09 | Why is the search different from yesterday's? | The database query ranked only the top 200, so ECM rules and "look again in policy X" differed. I first chose to keep the in-memory search, reading from the database. |
+| 23:41–23:47 | **"We need the vector database. It is what we have been building the whole day."** | Switched: the app now searches the vector database, ranking deeply enough for ECM rules and "look again". |
+
+---
+
+## Monday, December 14: exact search, the live database, the docs
+
+### Night (just after midnight)
+
+| Time | What I asked or decided | Outcome |
+|---|---|---|
+| 00:07 | Remove the HNSW index and run the comparison again. | HNSW had missed a top-200 clause in 120 of the app's 223 searches and changed what Reed reads in 8. Exact search takes about 150 ms against 130 ms. The index was dropped (search migration 0002), and all 223 searches now match the old search. |
+| 00:08 | Add the reranker? | Not yet: no change on our own sets, and 20–30 seconds per question. |
+| 00:10 | **"Let's just finish steps 5–8."** | — |
+| 00:23–00:31 | Step 6: answers in table columns, with everything we had before: the explanation, the policies Reed saw, the parts met and not met. | Columns added to the existing questionnaire and Guide tables. Both tabs now read and save there, and the database journals Alex's edits. |
+| 01:07 | Step 7. | A background worker keeps the vector database in step with the main one, retrying every 60 seconds and backing off to 30 minutes. The Policies tab shows how many changes are waiting. |
+| 01:15–01:29 | Step 8: move the live site's saved work into Supabase. | One transaction: 21 records, Test_dummy, Alex's 4 live decisions and 137 live spend entries ($2.10). The check passed. The 1,532 older spend entries were moved to Chicago time. |
+| 01:30–01:44 | Update the docs, commit, deploy; add `DATABASE_URL` to the Space. | CI passed. The live site runs on Postgres, with no changes waiting for the vector database. |
+| 01:49–01:58 | Clean the repo; show times in Chicago time. | CI passed (tests, build, smoke test, deploy), and the live site shows Central time. |
+| 02:06–02:13 | Shorten the README to the system, each job, and the tests behind each setting. | 535 → 323 lines. |
+| 02:12 | Update this journal. | — |
+
 ---
 
 ## Summary
 
 | | |
 |---|---|
-| Elapsed | Thu 09:27 → Sat 19:17, about 58 hours including two nights |
-| API spend | About $24.40 in total, all on approved runs |
-| Final accuracy | Verdict test 30/33, with no false "covered". Questionnaire 15 of 17 labelled questions right. Search: the right clause is read for 45 of 47 labelled questions. |
-| Delivered | A deployed app with four tabs, CI/CD, 132 unit tests, and the documentation |
+| Elapsed | Thu 09:27 → Mon 02:13, about 89 hours including three nights |
+| API spend | About $24.45 in total, all on approved runs; Sunday's only billed run was the LegalBench question split ($0.05). Runs on the live site, such as Test_dummy, cost another $2.10. Every search test on LegalBench-RAG was free. |
+| Final accuracy | Verdict test 30/33, with no false "covered". Questionnaire 15 of 17 labelled questions right. Search: the right clause is read for 45 of 47 labelled questions, and on LegalBench-RAG (585 questions) the app's search reaches recall@8 of 29.5%. |
+| Delivered | A deployed app with four tabs, running on Postgres (a main database and a vector database on Supabase), CI/CD, 236 unit tests, and the documentation |
