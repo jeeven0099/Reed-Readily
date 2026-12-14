@@ -20,6 +20,20 @@ jobs:
     name: Unit tests and lint (Python)
     runs-on: ubuntu-latest
     timeout-minutes: 15
+    services:
+      # A throwaway Postgres with pgvector for the database tests (tests/test_db_*.py).
+      postgres:
+        image: pgvector/pgvector:pg16
+        env:
+          POSTGRES_USER: test
+          POSTGRES_PASSWORD: test
+          POSTGRES_DB: readily_test
+        ports: ["5432:5432"]
+        options: >-
+          --health-cmd "pg_isready -U test -d readily_test"
+          --health-interval 5s --health-timeout 5s --health-retries 10
+    env:
+      READILY_TEST_DSN: "host=localhost port=5432 user=test password=test dbname=readily_test"
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-python@v6
