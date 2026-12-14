@@ -1,4 +1,4 @@
-"""The search database (db/search, schema "search"): filled from the main database, never edited by hand.
+"""The vector database (db/search, schema "search"): filled from the main database, never edited by hand.
 
     rebuild    empty it and index every current policy version in main: its summary, clauses and
                glossary
@@ -11,7 +11,7 @@
                rebuild and sync
 
 Indexing a version reads its rows and their vectors from main (main's embeddings table) and writes,
-in one transaction of the search database: its row in indexed, its vector rows, and their keyword
+in one transaction of the vector database: its row in indexed, its vector rows, and their keyword
 counts (tokens made here by textnorm.tokens, as search.py makes them). Definitions are counted once
 per wording: a wording already indexed for another policy is not counted again. Indexing first removes
 whatever was indexed for that code, so it is the same whether it runs once or twice: an outbox entry
@@ -112,7 +112,7 @@ def open_search(conn, schema: str = "search") -> None:
 def check_model(search, model: str = MODEL) -> None:
     got = dict(search.execute("SELECT key, value FROM meta").fetchall())
     if got.get("model") != model:
-        raise IndexProblem(f"the search database holds {got.get('model')} vectors, not {model}")
+        raise IndexProblem(f"the vector database holds {got.get('model')} vectors, not {model}")
 
 
 def current_versions(main, codes: list[str] | None = None) -> list[tuple[int, str, int]]:
@@ -176,7 +176,7 @@ def _count_keywords(cur, scope: str, units: list[tuple[int, str]]) -> None:
 
 
 def _write(search, versions: list[tuple[int, str, int]], rows: dict[str, list[tuple]]) -> dict:
-    """Insert versions and their rows (already read from main) into the search database."""
+    """Insert versions and their rows (already read from main) into the vector database."""
     with search.cursor() as cur:
         with cur.copy("COPY indexed (policy_id, code, version) FROM STDIN") as cp:
             for vid, code, version in versions:
@@ -206,7 +206,7 @@ def _lock(search) -> None:
 
 
 def refresh(main, search, codes: list[str], model: str = MODEL) -> dict:
-    """Make the search database agree with main for these policy codes: their current version indexed
+    """Make the vector database agree with main for these policy codes: their current version indexed
     (replacing whatever was), or nothing when none is current. Returns the rows written per table."""
     versions = current_versions(main, codes)
     rows = _read(main, [v[0] for v in versions], model)
@@ -218,7 +218,7 @@ def refresh(main, search, codes: list[str], model: str = MODEL) -> dict:
 
 
 def rebuild(main, search, model: str = MODEL, embed: Embed | None = None, log=print) -> dict:
-    """Empty the search database and index every current version in main, in one transaction."""
+    """Empty the vector database and index every current version in main, in one transaction."""
     check_model(search, model)
     embed_missing(main, embed, model, log)
     versions = current_versions(main)
@@ -275,11 +275,11 @@ def sync(main, search, model: str = MODEL, embed: Embed | None = None, log=print
 
 # ---------------------------------------------------------------- comparing the two
 def check(main, search, model: str = MODEL) -> list[str]:
-    """What differs between main and the search database (empty: they agree)."""
+    """What differs between main and the vector database (empty: they agree)."""
     problems = []
     got = dict(search.execute("SELECT key, value FROM meta").fetchall())
     if got.get("model") != model:
-        return [f"the search database holds {got.get('model')} vectors, not {model}"]
+        return [f"the vector database holds {got.get('model')} vectors, not {model}"]
     want = {tuple(v) for v in current_versions(main)}
     have = {tuple(v) for v in search.execute("SELECT policy_id, code, version FROM indexed").fetchall()}
     for v in sorted(want - have):
@@ -352,7 +352,7 @@ def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("action", choices=["rebuild", "sync", "check", "embed"])
     ap.add_argument("--main-dsn", help="the main database (default: $DATABASE_URL)")
-    ap.add_argument("--search-dsn", help="the search database (default: $SEARCH_DATABASE_URL, else the main one)")
+    ap.add_argument("--search-dsn", help="the vector database (default: $SEARCH_DATABASE_URL, else the main one)")
     a = ap.parse_args(argv)
     main_store, search_store = db.STORES["main"], db.STORES["search"]
     main_dsn = db.dsn_of(main_store, a.main_dsn)

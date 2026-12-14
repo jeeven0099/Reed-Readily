@@ -139,6 +139,8 @@ def main():
     ap.add_argument("--only", help="comma-separated part ids")
     ap.add_argument("--combine-only", action="store_true",
                     help="no calls: rebuild the combined file from what is already saved")
+    ap.add_argument("--dsn", help="keep Reed's answers and spend in this main database, not the files")
+    ap.add_argument("--no-spend", action="store_true", help="only saved answers: never call the API")
     a = ap.parse_args()
     sys.stdout.reconfigure(encoding="utf-8")
 
@@ -160,6 +162,8 @@ def main():
         return
 
     from llm import Reed
+    import search_pg
+    search_pg.use_reed_store(a)
     reed = Reed(a.model, a.effort)
     OUT_DIR.mkdir(parents=True, exist_ok=True)
     for u in units:

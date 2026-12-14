@@ -12,7 +12,7 @@ import argparse, json, sys, time
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
-from search import Searcher  # noqa: E402
+import search_pg  # noqa: E402
 from split_query import load as load_parts  # noqa: E402
 
 # column -> search settings. "pref" columns only for sets that name policies.
@@ -80,12 +80,13 @@ def main():
     ap.add_argument("--modes", help="comma-separated subset of MODES to run")
     ap.add_argument("--index", default="data/index")
     ap.add_argument("--data", default="data/policies")
+    search_pg.add_args(ap)
     a = ap.parse_args()
     sys.stdout.reconfigure(encoding="utf-8")
     global ONLY
     ONLY = set(a.modes.split(",")) if a.modes else None
-    s = Searcher(a.index, a.data)
-    print(f"index: {a.index}")
+    s = search_pg.open_searcher(a, a.index, a.data)
+    print(f"index: {'the vector database' if a.dsn else a.index}")
     if a.reranker:
         s.reranker_name = a.reranker
     print(f"reranker: {s.reranker_name}")

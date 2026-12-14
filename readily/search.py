@@ -168,16 +168,7 @@ class Searcher:
         self.pol_emb = np.load(idx / "policy_emb.npy")
         self.chunk_bm25 = bm25s.BM25.load(str(idx / "chunk_bm25"))
         self.pol_bm25 = bm25s.BM25.load(str(idx / "policy_bm25"))
-        pol_row = {p: i for i, p in enumerate(self.pol_ids)}
-        self.chunk_pol = np.array([pol_row[c["policy"]] for c in self.chunks])
-        self.pol_rows = {p: np.flatnonzero(self.chunk_pol == r) for p, r in pol_row.items()}
-        # clauses are stored in document order: neighbours are the adjacent
-        # clauses of the same policy section (-1 = none)
-        same = lambda a, b: (self.chunks[a]["policy"], self.chunks[a]["section"]) == \
-                            (self.chunks[b]["policy"], self.chunks[b]["section"])
-        n = len(self.chunks)
-        self.prev = np.array([i - 1 if i > 0 and same(i, i - 1) else -1 for i in range(n)])
-        self.next = np.array([i + 1 if i < n - 1 and same(i, i + 1) else -1 for i in range(n)])
+        self._shape()
         self.embedder = embedder or E.from_env(st_model=model)
         for key, want in (("model", self.embedder.model), ("dims", self.embedder.dim),
                           ("query_prefix", self.embedder.query_prefix)):
@@ -187,6 +178,27 @@ class Searcher:
         self.embedder.check()   # loads the model and checks its dimensions
         self.reranker, self._rr_cache, self.reranker_name = None, {}, RERANKER
         self.index_dir, self.data_dir, self._defs, self._uses = idx, data, None, None
+
+    def _shape(self):
+        """What the steps after ranking need from self.chunks (in document order) and
+        self.pol_ids: each clause's policy row, each policy's clauses, and each clause's
+        neighbours: the adjacent clauses of the same policy section (-1 = none)."""
+        pol_row = {p: i for i, p in enumerate(self.pol_ids)}
+        self.chunk_pol = np.array([pol_row[c["policy"]] for c in self.chunks], dtype=int)
+        self.pol_rows = {p: np.flatnonzero(self.chunk_pol == r) for p, r in pol_row.items()}
+        same = lambda a, b: (self.chunks[a]["policy"], self.chunks[a]["section"]) == \
+                            (self.chunks[b]["policy"], self.chunks[b]["section"])
+        n = len(self.chunks)
+        self.prev = np.array([i - 1 if i > 0 and same(i, i - 1) else -1 for i in range(n)], dtype=int)
+        self.next = np.array([i + 1 if i < n - 1 and same(i, i + 1) else -1 for i in range(n)], dtype=int)
+        self._idx_of, self._unit_cache = None, {}
+
+    def _hit_ranks(self, dense, kw):
+        """Each clause's meaning rank and keyword rank (None: no keyword in common), from the
+        meaning and keyword scores _order returned."""
+        d = np.argsort(np.argsort(-dense)) + 1
+        k = np.argsort(np.argsort(-kw)) + 1
+        return (lambda i: int(d[i])), (lambda i: int(k[i]) if kw[i] > 0 else None)
 
     def _def_index(self):
         """The searchable-definitions index (build_index.py --definitions-only), loaded on first use."""
@@ -297,8 +309,7 @@ class Searcher:
             pref = self.chunk_pol_ids_in(prefer)
             order = interleave([i for i in order if pref[i]], [i for i in order if not pref[i]])
 
-        dense_rank = np.argsort(np.argsort(-dense)) + 1
-        kw_rank = np.argsort(np.argsort(-kw)) + 1
+        meaning_rank, keyword_rank = self._hit_ranks(dense, kw)
 
         def hit(i, via=None, how=None):
             c = self.chunks[i]
@@ -307,8 +318,8 @@ class Searcher:
                 "title": self.policies[c["policy"]].get("title"),
                 "pages": [c["page_start"], c["page_end"]], "text": c["text"],
                 "score": round(float(score[i]), 5),
-                "meaning_rank": int(dense_rank[i]),
-                "keyword_rank": int(kw_rank[i]) if kw[i] > 0 else None,
+                "meaning_rank": meaning_rank(i),
+                "keyword_rank": keyword_rank(i),
                 "via": via, "how": how,
                 "rerank_score": rr.get(i),
                 "members": c.get("members"),   # windows index: the clauses a unit is made of
@@ -565,9 +576,7 @@ class Searcher:
         inside another shown part is dropped. Order follows the best-ranked find.
         Each part keeps its member clauses (id, pages, text) so a quote can be
         traced to the exact sub-item and page."""
-        if not hasattr(self, "_unit_cache"):
-            self._unit_cache = {}
-        idx = getattr(self, "_idx_of", None)
+        idx = self._idx_of
         if idx is None:
             idx = self._idx_of = {c["id"]: n for n, c in enumerate(self.chunks)}
         chosen = []   # [policy, unit, member idx list, [hits]]

@@ -95,10 +95,16 @@ class _Entry:
 
 
 class DefinedTerms:
-    def __init__(self, data_dir="data/policies"):
-        data = Path(data_dir)
-        self.by_id = {d["id"]: d for d in _read_jsonl(data / "definitions.jsonl")}
-        self.policies = {p["policy"]: p for p in _read_jsonl(data / "policies.jsonl")}
+    def __init__(self, data_dir="data/policies", definitions=None, policies=None):
+        """From the library's files (data_dir), or from rows already loaded: definitions (the
+        merged glossary, as definitions.jsonl holds it) and policies (as policies.jsonl), which
+        is how the main database's library (library_db.load) is read."""
+        if definitions is None or policies is None:
+            data = Path(data_dir)
+            definitions = _read_jsonl(data / "definitions.jsonl")
+            policies = _read_jsonl(data / "policies.jsonl")
+        self.by_id = {d["id"]: d for d in definitions}
+        self.policies = {p["policy"]: p for p in policies}
         self._own: dict[str, list[_Entry]] = {}
         self.glossary = self._entries(GLOSSARY)
 

@@ -1,6 +1,6 @@
 """Search in Postgres, measured on LegalBench-RAG: pgvector and BM25 in SQL against Readily today.
 
-The target design (docs/ARCHITECTURE.md section 13) keeps a search database: Postgres with pgvector,
+The target design (docs/ARCHITECTURE.md section 13) keeps a vector database: Postgres with pgvector,
 an index that can be rebuilt from the source-of-truth database. It runs the whole search as one query:
 
   meaning    pgvector compares embeddings

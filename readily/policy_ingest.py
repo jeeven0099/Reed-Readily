@@ -7,7 +7,7 @@
     apply(conn, split, ...)    embed only the texts the database has no vector for (clauses, summary,
                                glossary definitions), then in one transaction: the new policy
                                row (the old one superseded), its clauses and glossary, a journal
-                               entry, and an outbox entry telling the search database to index it. The very file already current is
+                               entry, and an outbox entry telling the vector database to index it. The very file already current is
                                refused: it would only add a copy.
     retire(conn, code, ...)    the policy leaves the library; its rows stay for old verdicts
 

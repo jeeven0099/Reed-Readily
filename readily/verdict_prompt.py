@@ -100,9 +100,16 @@ MODES = {"strict": (SYSTEM, SCHEMA), "lenient": (SYSTEM_LENIENT, SCHEMA_LENIENT)
 
 
 class Definitions:
-    def __init__(self, data_dir="data/policies"):
+    def __init__(self, data_dir="data/policies", terms=None):
+        """terms: where the defined terms come from: a function that returns the library's
+        current DefinedTerms (the library in the database: search_pg.PgSearcher.defined_terms,
+        so a policy added since is seen), or a DefinedTerms; else the library's files in data_dir."""
         from defined_terms import DefinedTerms
-        self.terms = DefinedTerms(data_dir)
+        self._terms = terms or DefinedTerms(data_dir)
+
+    @property
+    def terms(self):
+        return self._terms() if callable(self._terms) else self._terms
 
     def for_hits(self, hits, policies, requirement: str = "", found=()) -> list[dict]:
         """Every defined term the shown clauses use, and every one the requirement
@@ -112,14 +119,15 @@ class Definitions:
         never drops them. The same wording found through two P&Ps is shown once.
         Each gets a clause-like id (GG.1503:def:Hospice Care) so Reed can quote it."""
         out, seen = [], set()
+        terms = self.terms   # one library for the whole answer
         for pol in dict.fromkeys(h["policy"] for h in hits):
             text = "\n".join(h["text"] for h in hits if h["policy"] == pol)
-            for d in self.terms.find(pol, text, also=requirement):
+            for d in terms.find(pol, text, also=requirement):
                 key = (d["term"].lower(), " ".join(d["definition"].split()))
                 if key in seen:
                     continue
                 seen.add(key)
-                src = policies.get(d["policy"]) or self.terms.policies.get(d["policy"]) or {}
+                src = policies.get(d["policy"]) or terms.policies.get(d["policy"]) or {}
                 out.append({"id": f"{d['policy']}:def:{d['term']}", "term": d["term"], "policy": d["policy"],
                             "title": src.get("title", ""), "pages": d["pages"], "definition": d["definition"],
                             "source": d["source"], "in_requirement": d["in_also"]})
@@ -138,7 +146,7 @@ class Definitions:
             pol = next((p for p in shown_pols if p in uses), None) or \
                 ("AA.1000" if "AA.1000" in uses else r["used_by"][0]["policy"])
             u = uses[pol]
-            src = policies.get(pol) or self.terms.policies.get(pol) or {}
+            src = policies.get(pol) or terms.policies.get(pol) or {}
             extra.append({"id": f"{pol}:def:{r['term']}", "term": r["term"], "policy": pol,
                           "title": src.get("title", ""), "pages": [u["page_start"], u["page_end"]],
                           "definition": r["definition"], "source": "search", "in_requirement": False,

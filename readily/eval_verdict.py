@@ -12,7 +12,7 @@ import argparse, json, sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
-from search import Searcher          # noqa: E402
+import search_pg                     # noqa: E402
 from verdict import Judge            # noqa: E402
 from llm import PRICES               # noqa: E402
 from split_query import load_parts   # noqa: E402
@@ -57,6 +57,8 @@ def main():
     ap.add_argument("--no-apl", action="store_true", help="leave out the APL passage")
     ap.add_argument("--model-splits", action="store_true",
                     help="old behaviour: let Reed split every requirement itself")
+    ap.add_argument("--out", help="write the per-item results here (default data/eval/verdict_results.<model>.json)")
+    search_pg.add_args(ap, reed=True)
     a = ap.parse_args()
     sys.stdout.reconfigure(encoding="utf-8")
 
@@ -65,7 +67,9 @@ def main():
     if not a.dry_run:
         from llm import Reed
         reed = Reed(a.model, a.effort)
-    judge = Judge(Searcher(), reed, mode=a.mode)
+    s = search_pg.open_searcher(a)
+    search_pg.use_reed_store(a, s)
+    judge = Judge(s, reed, mode=a.mode)
     stored = {} if a.model_splits else {**load_parts(), **stored_elements()}
 
     rows, in_tok = [], 0
@@ -130,7 +134,7 @@ def main():
               f"split problems reported: {[r['id'] for r in rows if r.get('split_problem')] or 'none'}")
     if not a.only:
         tag = "" if a.mode == "strict" else f".{a.mode}"
-        json.dump(rows, open(EVAL / f"verdict_results.{a.model}{tag}.json", "w", encoding="utf-8"),
+        json.dump(rows, open(a.out or EVAL / f"verdict_results.{a.model}{tag}.json", "w", encoding="utf-8"),
                   indent=1, ensure_ascii=False)
 
 

@@ -75,6 +75,54 @@ def connect(dsn: str, **kw):
     return psycopg.connect(dsn, **{**connect_options(dsn), **kw})
 
 
+def search_path(conn, store: Store) -> None:
+    """Point a connection at a store's schema (the search store also needs pgvector's schema)."""
+    if store.name == "search":
+        from search_db import open_search
+        open_search(conn, store.schema)
+    else:
+        conn.execute(f"SET search_path TO {_ident(store.schema)}, public")
+
+
+class Shared:
+    """One autocommit connection to a store, shared by the app's threads, opened when first used
+    and opened again when the server dropped it (an idle connection to a hosted database can be
+    closed at any time). The statement that found it dropped fails; the next one reconnects.
+    psycopg runs one statement at a time on a connection; a caller that needs several statements
+    in one transaction holds its own lock around conn.transaction()."""
+
+    def __init__(self, store: Store | str, dsn: str | None = None):
+        self.store = STORES[store] if isinstance(store, str) else store
+        self.dsn = dsn_of(self.store, dsn)
+        self._conn = None
+        import threading
+        self._lock = threading.Lock()
+
+    @property
+    def conn(self):
+        with self._lock:
+            if self._conn is None or self._conn.closed:
+                c = connect(self.dsn, autocommit=True)
+                search_path(c, self.store)
+                self._conn = c
+            return self._conn
+
+    def execute(self, *a, **kw):
+        return self.conn.execute(*a, **kw)
+
+    def cursor(self, *a, **kw):
+        return self.conn.cursor(*a, **kw)
+
+    def transaction(self, *a, **kw):
+        return self.conn.transaction(*a, **kw)
+
+    def close(self) -> None:
+        with self._lock:
+            if self._conn is not None:
+                self._conn.close()
+                self._conn = None
+
+
 def migration_files(folder: Path) -> list[tuple[int, str, str, str]]:
     """(version, file name, SHA-256, SQL) for each migration, in order. Gaps and stray files are refused."""
     out = []

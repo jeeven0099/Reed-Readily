@@ -21,6 +21,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
 from llm import PRICES                                  # noqa: E402
 from gaps import gap_list, tier                         # noqa: E402
+import search_pg                                        # noqa: E402
 
 RULES = Path("data/ecm/requirements_jan2026.json")
 UNITS = Path("data/ecm/updated_units.json")
@@ -43,6 +44,7 @@ def main():
                     help="which rule tiers to check (gap, recommended, context); context rules "
                          "are background, not duties, so they are skipped unless asked for")
     ap.add_argument("--dry-run", action="store_true")
+    search_pg.add_args(ap, reed=True)
     a = ap.parse_args()
     sys.stdout.reconfigure(encoding="utf-8")
 
@@ -63,10 +65,11 @@ def main():
         return
 
     from llm import Reed
-    from search import Searcher
     from verdict import Judge
 
-    judge = Judge(Searcher(), Reed(a.model, a.effort))
+    searcher = search_pg.open_searcher(a)
+    search_pg.use_reed_store(a, searcher)
+    judge = Judge(searcher, Reed(a.model, a.effort))
     out_path = Path(f"data/ecm/checks.{a.model}.json")
     saved = {r["id"]: r for r in json.loads(out_path.read_text(encoding="utf-8"))} if out_path.exists() else {}
     order = {r["id"]: k for k, r in enumerate(json.loads(RULES.read_text(encoding="utf-8")))}

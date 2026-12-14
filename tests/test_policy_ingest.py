@@ -87,7 +87,7 @@ def test_a_new_policy_comes_back_as_the_splitter_read_it(conn, gg1503):
     texts = [c["context_text"] for c in s.evidence]
     assert np.allclose(L.get_vectors(conn, MODEL, lib.chunk_shas), np.vstack([vec(t) for t in texts]))
     assert np.allclose(L.get_vectors(conn, MODEL, lib.summary_shas), vec(policy_summary(s.policy))[None])
-    # ... and the glossary's "term: definition", what the search database searches definitions by
+    # ... and the glossary's "term: definition", what the vector database searches definitions by
     terms = [f"{t}: {d}" for t, d in map(L.glossary_entry, s.definitions)]
     assert terms and conn.execute(
         "SELECT count(*) FROM policy_glossary g WHERE NOT EXISTS "

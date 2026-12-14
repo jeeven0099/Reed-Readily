@@ -22,6 +22,7 @@ sys.path.insert(0, str(Path(__file__).parent))
 from llm import PRICES                                               # noqa: E402
 from split_query import load_parts, split_roles, roles_input, SYSTEM_ROLES   # noqa: E402
 from apl import load as load_apl                                     # noqa: E402
+import search_pg                                                     # noqa: E402
 
 QUESTIONS = Path("data/questionnaire/questions.json")
 LABELS = Path("data/eval/verdict_labels.json")
@@ -46,6 +47,7 @@ def main():
     ap.add_argument("--search-defs", action="store_true",
                     help="also search the definitions themselves and show the ones found (search.definitions)")
     ap.add_argument("--tag", help="answers go to answers.<model>.<tag>.json")
+    search_pg.add_args(ap, reed=True)
     a = ap.parse_args()
     sys.stdout.reconfigure(encoding="utf-8")
 
@@ -67,9 +69,10 @@ def main():
         return
 
     from llm import Reed
-    from search import Searcher
     from verdict import Judge, READ_WHOLE_WORDS
 
+    searcher = search_pg.open_searcher(a, a.index, a.data)
+    search_pg.use_reed_store(a, searcher)
     splitter = Reed(a.split_model, "low")
     for k, q in enumerate(to_split, 1):
         p, cost = split_roles(splitter, q["text"], passage[q["n"]], parts)
@@ -77,9 +80,9 @@ def main():
 
     labels = {x["id"]: x for x in json.loads(LABELS.read_text(encoding="utf-8"))["labels"]}
     whole = READ_WHOLE_WORDS if a.whole is None else (a.whole or None)
-    judge = Judge(Searcher(a.index, a.data), Reed(a.model, a.effort), whole_words=whole, link=a.link,
+    judge = Judge(searcher, Reed(a.model, a.effort), whole_words=whole, link=a.link,
                   search_defs=a.search_defs)
-    print(f"setup: index {a.index}, whole parts {whole or 'off'}, link {'on' if a.link else 'off'}")
+    print(f"setup: index {'the vector database' if a.dsn else a.index}, whole parts {whole or 'off'}, link {'on' if a.link else 'off'}")
     out_path = Path(f"data/questionnaire/answers.{a.model}{'.' + a.tag if a.tag else ''}.json")
     saved = {r["n"]: r for r in json.loads(out_path.read_text(encoding="utf-8"))} if out_path.exists() else {}
 

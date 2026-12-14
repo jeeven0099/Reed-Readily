@@ -252,7 +252,9 @@ class Judge:
         search_defs: also search the definitions themselves (search.definitions) with the
         requirement and each of its parts, and show the ones found."""
         self.s, self.reed = searcher, reed
-        self.defs = defs or Definitions()
+        # a searcher over the database brings its own library's definitions (search_pg.PgSearcher)
+        self.defs = defs or (Definitions(terms=searcher.defined_terms) if hasattr(searcher, "defined_terms")
+                             else Definitions())
         self.whole = whole_words
         self.link = link
         self.search_defs = search_defs
@@ -338,7 +340,8 @@ class Judge:
 
 
 def main():
-    from search import Searcher, PROGRAMS
+    from search import PROGRAMS
+    import search_pg
     ap = argparse.ArgumentParser()
     ap.add_argument("requirement")
     ap.add_argument("--source", default="")
@@ -350,13 +353,16 @@ def main():
     ap.add_argument("--dry-run", action="store_true", help="build the requests, send nothing")
     ap.add_argument("--fake-look-in", action="append",
                     help="dry run: pretend the first answer asked to look in this policy")
+    search_pg.add_args(ap, reed=True)
     a = ap.parse_args()
     sys.stdout.reconfigure(encoding="utf-8")
     reed = None
     if not a.dry_run:
         from llm import Reed
         reed = Reed(a.model, a.effort)
-    out = Judge(Searcher(), reed).run(a.requirement, a.source, a.alias, a.program,
+    s = search_pg.open_searcher(a)
+    search_pg.use_reed_store(a, s)
+    out = Judge(s, reed).run(a.requirement, a.source, a.alias, a.program,
                                         fake_look_in=a.fake_look_in, elements=a.element)
     if a.dry_run:
         for i, u in enumerate(out.pop("requests"), 1):

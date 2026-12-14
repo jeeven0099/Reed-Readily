@@ -1,4 +1,4 @@
-"""The search database (db/search) and its indexer (readily/search_db.py): a rebuild indexes exactly the
+"""The vector database (db/search) and its indexer (readily/search_db.py): a rebuild indexes exactly the
 current policy versions in main; the outbox keeps it in step, and applying it twice changes nothing;
 check finds what differs; BM25 in SQL gives bm25s's scores; the SQL ranking is search.py's fusion; a
 definition worded the same in several policies is one definition.

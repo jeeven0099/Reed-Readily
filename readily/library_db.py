@@ -50,6 +50,8 @@ class Library:
     summary_shas: list[str | None] = field(default_factory=list)   # summary_sha of each policy
     reports: dict[str, dict] = field(default_factory=dict)  # split_report.json: by policy code
     tables: dict[str, list] = field(default_factory=dict)   # tables.json: grids by policy code, where it has any
+    policy_ids: list[int] = field(default_factory=list)     # each policy's row id (policies.id)
+    clause_ids: list[int] = field(default_factory=list)     # each chunk's row id (policy_clauses.id)
 
 
 def _date(v) -> date | None:
@@ -191,11 +193,11 @@ def load(conn) -> Library:
     cols = list(POLICY_COLUMNS.values())
     for r in conn.execute(
             f"""SELECT {', '.join('p."references"' if c == 'references' else 'p.' + c for c in cols)},
-                       p.summary_sha, p.extra, p.split_report, p.tables,
+                       p.id, p.summary_sha, p.extra, p.split_report, p.tables,
                        (SELECT count(*) FROM policy_clauses c WHERE c.policy_id = p.id)
                        + (SELECT count(*) FROM policy_glossary g WHERE g.policy_id = p.id)
                 FROM policies p WHERE p.status = 'current' ORDER BY p.code COLLATE "C" """).fetchall():
-        *vals, sha, extra, report, tables, n = r
+        *vals, pid, sha, extra, report, tables, n = r
         row = {}
         for k, v in zip(POLICY_COLUMNS, vals):
             row[k] = v.isoformat() if k in DATES and v is not None else v
@@ -203,12 +205,13 @@ def load(conn) -> Library:
         row["n_chunks"] = extra.get("n_chunks", n)
         row["defines"] = defines.get(row["policy"], [])
         lib.policies.append(row)
+        lib.policy_ids.append(pid)
         lib.summary_shas.append(sha)
         lib.reports[row["policy"]] = report
         if tables:
             lib.tables[row["policy"]] = tables
-    for (piece, code, label, section, kind, text, ctx, p0, p1, pmap, words, pc, ac, extra, sha) in conn.execute(
-            """SELECT c.piece_id, p.code, c.label, c.section, c.kind, c.text, c.context_text, c.page_start,
+    for (cid, piece, code, label, section, kind, text, ctx, p0, p1, pmap, words, pc, ac, extra, sha) in conn.execute(
+            """SELECT c.id, c.piece_id, p.code, c.label, c.section, c.kind, c.text, c.context_text, c.page_start,
                       c.page_end, c.page_map, c.words, c.policies_cited, c.apls_cited, c.extra, c.embed_sha
                FROM policy_clauses c JOIN policies p ON p.id = c.policy_id
                WHERE p.status = 'current'
@@ -217,7 +220,18 @@ def load(conn) -> Library:
                            "text": text, "context_text": ctx, "page_start": p0, "page_end": p1, "page_map": pmap,
                            "words": words, "policies_cited": pc, "apls_cited": ac, **extra})
         lib.chunk_shas.append(sha)
+        lib.clause_ids.append(cid)
     return lib
+
+
+# A change to which versions are current changes this: a version added (a new, higher id), one
+# retired or superseded (fewer rows, a smaller sum), or an older one made current again (the sum).
+LIBRARY_STAMP = "SELECT count(*), coalesce(max(id), 0), coalesce(sum(id), 0) FROM policies WHERE status = 'current'"
+
+
+def stamp(conn) -> tuple[int, int, int]:
+    """What the current library is, cheaply: equal stamps, the same current policy versions."""
+    return tuple(conn.execute(LIBRARY_STAMP).fetchone())
 
 
 def current_clause_ids(conn) -> dict[str, int]:
