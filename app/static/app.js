@@ -57,15 +57,59 @@ const TIPS = {
     "When a P&amp;P changes, I mark the answers and checks that read the old version, so you can re-run just those."],
   profile: ["Every approval, change and note is kept here with the time, as your audit trail."],
 };
+// Reed says something for a while, then goes back to the tab's usual line. A running job keeps the rail.
+function reedHold(html, mood = "idle", ms = 9000) {
+  if (REED.busy) return;
+  REED.until = Date.now() + ms;
+  reedSay(html, mood);
+  setTimeout(reedBack, ms + 100);
+}
 function reedTip() {
   window.ReedFigure?.wave();
-  if (REED.busy) return;
   const tips = TIPS[REED.tab] || [];
-  if (!tips.length) return;
-  REED.until = Date.now() + 9000;
-  reedSay(tips[REED.tip++ % tips.length], "happy");
-  setTimeout(reedBack, 9100);
+  if (tips.length) reedHold(tips[REED.tip++ % tips.length], "happy");
 }
+
+// What each filter shows, in Reed's words, said when Alex picks it.
+const YES_NO = "A question is <b>Yes</b> only when it is Covered; Partly covered, Not covered and Conflict are all <b>No</b>.";
+const FILTER_SAYS = {
+  q: {
+    all: "<b>All</b> shows every question in this questionnaire, answered or not, in order.",
+    todo: "<b>To approve</b> shows the questions I've answered that you haven't decided on yet. Approve my answer or change the verdict, and the question moves to Approved.",
+    done: "<b>Approved</b> shows the questions you've decided on: you approved my answer or changed the verdict. The filled form uses these decisions and the citations you ticked.",
+    no: `<b>Answer No</b> shows the questions where the P&amp;Ps don't fully cover the requirement, by your verdict where you changed mine. ${YES_NO}`,
+    yes: `<b>Answer Yes</b> shows the questions where the P&amp;Ps cover every part of the requirement, each part with a quoted clause. ${YES_NO}`,
+    pchanged: "<b>P&amp;P changed</b> shows answers that read a P&amp;P that was replaced or retired after I answered. Answer them again to judge them on the current version.",
+    covered: "<b>Covered</b> (Yes) shows the questions where every part of the requirement is met by a quoted P&amp;P clause.",
+    partial: "<b>Partly covered</b> (No) shows the questions where some parts are met by a quoted clause, but at least one part is not found in the P&amp;Ps.",
+    not_covered: "<b>Not covered</b> (No) shows the questions where no P&amp;P clause meets any part of the requirement.",
+    conflict: "<b>Conflict</b> (No) shows the questions where a P&amp;P sets a different standard from the requirement, for example a longer deadline. These need a policy change, not just a mention.",
+  },
+  tier: {
+    all: "<b>All</b> shows every rule I pulled from the parts you chose.",
+    gap: "<b>Mandatory</b> shows the rules the plan must follow: <i>must</i>, <i>must not</i>, <i>expected</i>, and members' rights. A P&amp;P that misses one has a compliance gap.",
+    recommended: "<b>Recommended</b> shows the <i>should</i> and <i>may</i> rules. A P&amp;P that leaves one out has not adopted a recommendation; it isn't out of compliance.",
+    context: "<b>Context</b> shows the scope and exemption rules: limits or relief on the other rules. They are background for judging the rest.",
+  },
+  flagged: "Now showing only the rules where a number, unit or month in the rule isn't in its Guide sentences. Check those against the Guide text before I check them against the P&amp;Ps.",
+  group: {
+    gaps: "<b>Mandatory gaps</b> shows the mandatory rules the P&amp;Ps don't fully cover: Partly covered, Not covered or Conflict, by your verdict where you changed mine. These are the compliance gaps, conflicts first.",
+    recommended_not_adopted: "<b>Recommendations not adopted</b> shows the <i>should</i> and <i>may</i> rules the P&amp;Ps don't fully cover. Leaving one out isn't a gap, but you may want to adopt it.",
+    context_not_reflected: "<b>Context not reflected</b> shows the scope and exemption rules the P&amp;Ps don't reflect. They are background, not gaps.",
+    covered: "<b>Covered</b> shows the rules, of any tier, where every part is met by a quoted P&amp;P clause.",
+    all: "<b>All</b> shows every rule I've checked, in every group.",
+  },
+  review: {
+    all: "<b>Reviewed or not</b> shows every check, whether or not you've decided on it.",
+    todo: "<b>Still to review</b> shows the checks you haven't accepted or changed yet.",
+    done: "<b>Reviewed</b> shows the checks you've accepted or changed, with your notes.",
+  },
+  policy: (p) => p
+    ? `Now showing only the checks whose suggested home is <b>${h(p)}</b>: the P&amp;P where I'd put the change, from my explanation or the policy I cited most.`
+    : "<b>Every policy</b> shows the checks for every suggested home.",
+  gpchanged: "These checks read a P&amp;P that was replaced or retired after they were checked. Check them again in step 3 to judge them on the current version.",
+};
+const reedFilter = (html) => html && reedHold(html, "idle", 15000);
 
 // ------------------------------------------------------------ API and passcode
 function passcode() { return sessionStorage.getItem("readily-pass") || ""; }
@@ -252,9 +296,9 @@ async function loadRules() {
       <a href="/api/guides/${S.gid}/rules.docx" title="Every rule with the Guide's own words and page, without Reed's checks"><button class="ghost" type="button">Export rules (Word)</button></a>
     </div>
     <div id="rule-parts"></div>`;
-  $$(".chip", el).forEach((b) => b.onclick = () => { f.tier = b.dataset.tier; loadRules(); });
+  $$(".chip", el).forEach((b) => b.onclick = () => { f.tier = b.dataset.tier; loadRules(); reedFilter(FILTER_SAYS.tier[f.tier]); });
   $("#rule-q").oninput = (e) => { f.q = e.target.value; renderRuleParts(); };
-  $("#rule-flagged").onchange = (e) => { f.flagged = e.target.checked; renderRuleParts(); };
+  $("#rule-flagged").onchange = (e) => { f.flagged = e.target.checked; renderRuleParts(); if (f.flagged) reedFilter(FILTER_SAYS.flagged); };
   renderRuleParts();
 }
 function ruleMatches(r) {
@@ -378,13 +422,13 @@ async function loadGaps() {
       <button class="ghost" id="btn-mail">Draft email</button>
     </div>
     <div id="gap-cards"></div>`;
-  $$(".chip", el).forEach((b) => b.onclick = () => { f.group = b.dataset.group; f.pchanged = false; loadGaps(); });
-  $("#gap-policy").onchange = (e) => { f.policy = e.target.value; renderCards(); };
-  $("#gap-review").onchange = (e) => { f.review = e.target.value; renderCards(); };
+  $$(".chip", el).forEach((b) => b.onclick = () => { f.group = b.dataset.group; f.pchanged = false; loadGaps(); reedFilter(FILTER_SAYS.group[f.group]); });
+  $("#gap-policy").onchange = (e) => { f.policy = e.target.value; renderCards(); reedFilter(FILTER_SAYS.policy(f.policy)); };
+  $("#gap-review").onchange = (e) => { f.review = e.target.value; renderCards(); reedFilter(FILTER_SAYS.review[f.review]); };
   $("#gap-q").oninput = (e) => { f.q = e.target.value; renderCards(); };
   $("#btn-mail").onclick = openMail;
   $("#btn-gpcheck")?.addEventListener("click", () => showStep("check"));
-  $("#btn-gpshow")?.addEventListener("click", () => { f.pchanged = !f.pchanged; if (f.pchanged) f.group = "all"; loadGaps(); });
+  $("#btn-gpshow")?.addEventListener("click", () => { f.pchanged = !f.pchanged; if (f.pchanged) f.group = "all"; loadGaps(); reedFilter(f.pchanged ? FILTER_SAYS.gpchanged : FILTER_SAYS.group.all); });
   $("#go-check")?.addEventListener("click", () => { S.checkTiers = new Set(["gap", "recommended"]); showStep("check"); });
   renderCards();
 }
@@ -513,11 +557,11 @@ function renderQHead() {
         ${Object.keys(VNAME).map((k) => `<button class="chip ${f.show === k ? "on" : ""}" data-show="${k}"><span class="dot v-${k}"></span>${VNAME[k]} ${cnt(k)}</button>`).join("")}</div>
       <input type="search" id="q-q" placeholder="Search questions, findings, policies" value="${h(f.q)}">
     </div>`;
-  $$("#q-toolbar .chip").forEach((b) => b.onclick = () => { f.show = b.dataset.show; renderQ(); });
+  $$("#q-toolbar .chip").forEach((b) => b.onclick = () => { f.show = b.dataset.show; renderQ(); reedFilter(FILTER_SAYS.q[f.show]); });
   $("#q-q").oninput = (e) => { f.q = e.target.value; renderQCards(); };
   $("#btn-qanswer")?.addEventListener("click", () => qAnswer(null));
   $("#btn-qreanswer")?.addEventListener("click", () => qAnswer(v.rows.filter((r) => r.policy_changed?.length).map((r) => r.n)));
-  $("#btn-qpshow")?.addEventListener("click", () => { f.show = "pchanged"; renderQ(); });
+  $("#btn-qpshow")?.addEventListener("click", () => { f.show = "pchanged"; renderQ(); reedFilter(FILTER_SAYS.q.pchanged); });
   $("#btn-qmail").onclick = () => openMail("questionnaire");
   $("#btn-header")?.addEventListener("click", () => { $("#hd-plan").value = m.plan_name || ""; $("#hd-county").value = m.county || ""; $("#dlg-header").showModal(); });
 }
