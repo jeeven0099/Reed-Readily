@@ -11,6 +11,8 @@ Reed runs on Anthropic's API in two tiers: Sonnet 5.5 gives the verdicts and Hai
 
 **Live app:** https://gven99-reed-readily.hf.space
 
+**Demo video:** https://drive.google.com/file/d/1tsZyg2jBzFe04LuNnkOOtm0Jc3GvboRI/view?usp=drive_link
+
 | Document | What it covers |
 |---|---|
 | [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) | How the whole system is built: each part, the databases, deployment and setup commands, security, key design decisions |
