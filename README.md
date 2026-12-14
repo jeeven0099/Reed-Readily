@@ -15,7 +15,7 @@ Reed runs on Anthropic's API in two tiers: Sonnet 5.5 gives the verdicts and Hai
 |---|---|
 | [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) | How the whole system is built: each part, the databases, deployment and setup commands, security, key design decisions |
 | [docs/EXPERIMENTS.md](docs/EXPERIMENTS.md) | Every variation tried, on every test set, with its numbers and the decision taken |
-| [docs/FUTURE_WORK.md](docs/FUTURE_WORK.md) | What comes next, and the evidence behind each item |
+| [docs/FUTURE_WORK.md](docs/FUTURE_WORK.md) | What comes next, and the evidence behind each item. It opens with [what was deliberately not built](docs/FUTURE_WORK.md#deliberately-not-built) and why. |
 | [docs/WORK_JOURNAL.md](docs/WORK_JOURNAL.md) | The build timeline |
 | [docs/design.md](docs/design.md) | Platform design notes: data model and continuous use |
 

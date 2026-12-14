@@ -1,6 +1,38 @@
 # Future work
 
-The present system is a working single-analyst version: one library, one user, one live site. This document lists what comes next, grouped by theme and ordered within each group by value to Alex. Each item says why it matters and what evidence points to it. The evidence is in [EXPERIMENTS.md](EXPERIMENTS.md).
+The present system is a working single-analyst version: one library, one user, one live site. This document lists what comes next, grouped by theme and ordered within each group by value to Alex. Each item says why it matters and what evidence points to it. The evidence is in [EXPERIMENTS.md](EXPERIMENTS.md). It starts with what was deliberately left out, so those are not mistaken for gaps.
+
+---
+
+## Deliberately not built
+
+These were chosen against, not forgotten. Each says why, and the measured ones point to their evidence. Things not built *yet* are in sections 1–6 below.
+
+### Features Alex does not have, by choice
+
+| Not built | Why |
+|---|---|
+| **Undo for policy changes** (restore an old version, bring back a retired policy) | Every add, replace or retire is previewed before Alex applies it. Old versions stay in the main database as the record of what Reed read. To go back, Alex uploads the old PDF again: it goes through the same preview, indexing and flagging of affected answers as any other change, so nothing is restored without being checked. Undo in the Guide-updates tab removes only Alex's decision on a rule; it never changes a policy. |
+| **Sending email** | Reed drafts the manager email; Alex sends it. A compliance finding goes out under her name, after she has read it. |
+| **Re-checking answers automatically when a policy changes** | Affected answers are flagged at once (60 in the GG.1503 test). A re-check is billed, so it waits for Alex, with an estimate first. |
+| **Running the full guide sweep** | Offered in the app (about $2) but not run. The ECM policies were last revised in Aug–Sep 2024, so the "Updated January 2026" parts are where new gaps are. |
+| **All 373 policies** | Only Medi-Cal policies are loaded. A OneCare- or PACE-only clause cannot meet a Medi-Cal rule. |
+| **Reed reading every P&P in full for every rule** | About 14 million tokens per guide run. Search puts the right clause in front of Reed for 45 of 47 labelled questions. |
+
+### Tried, measured, and left off
+
+| Not built | Evidence | Where |
+|---|---|---|
+| **Reranker** | 17–27 seconds slower per question and no change in what Reed reads on our sets. On LegalBench-RAG it added 2–3 points of recall. | EXPERIMENTS 3.9, 3.17 |
+| **Approximate vector index (HNSW or IVFFlat)** | HNSW changed what Reed reads in 8 of 223 searches; IVFFlat lost clauses. Exact search takes about 150 ms. | EXPERIMENTS 3.10; ARCHITECTURE 12 |
+| **Following every policy reference** | No clause gained, and it added near-answers. Replaced by the second look, which follows a reference only when Reed asks. | EXPERIMENTS 3.6, 3.15 |
+| **Definitions in search** | Added to the search text, right clauses read fell from 45 to 43 of 47 (hospice 15 → 13). As their own search items they added nothing the clauses did not already bring. Definitions are given to Reed for reading instead. | EXPERIMENTS 3.13, 3.14 |
+| **A cap on clauses per policy, or a score cut-off** | Every cap lowered hospice recall (15 → 13–14). Top scores sit in a narrow band (0.028–0.033), so no cut-off separates good from bad. | EXPERIMENTS 3.11 |
+| **Lenient verdict mode** | Strict: 30 of 33 for $1.03. Lenient: 29 of 33 for $1.30. Kept as an experiment only. | EXPERIMENTS 4.5 |
+| **Opus 5.5 for verdicts** | As accurate or less on the 33-item test, at a higher price. | EXPERIMENTS 4.1 |
+| **GraphRAG** | It would send the whole library through a model before the first question. The splitter already extracts the links that matter, free, and each traces to the PDF. | ARCHITECTURE 12 |
+| **A paid embedding API** | A second key and a cost on every search. The local model is free. | EXPERIMENTS 3.1 |
+| **A separate embedding service** | Built and tested: same vectors, same search results. Set aside because, with one app server, it adds a second Space, a shared key and a network call for no gain. | ARCHITECTURE 13 |
 
 ---
 
