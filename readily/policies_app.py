@@ -23,14 +23,14 @@ from pathlib import Path
 
 import guide_update as gu
 from build_index import build, read_jsonl
-from split_policies import applies_medi_cal, merge_definitions, split_policy, text_sha, write_jsonl
+from policy_ingest import diff_clauses, split_upload
+from split_policies import defines_of, expand_definitions, merge_definitions, text_sha, write_jsonl
 
 LIB = gu.DATA / "library"
 LIB_POL, LIB_IDX, LIB_PDF, STAGE = LIB / "policies", LIB / "index", LIB / "pdfs", LIB / "staging"
 CHANGES = LIB / "changes.jsonl"
 BASE_POL, BASE_IDX = gu.ROOT / "data" / "policies", gu.ROOT / "data" / "index"
 POL_FILES = ("chunks.jsonl", "policies.jsonl", "definitions.jsonl", "split_report.json", "tables.json")
-PID = re.compile(r"^[A-Z]{2,3}\.\d{4}[a-z]?$")
 
 
 # ---------------------------------------------------------------- library
@@ -56,7 +56,7 @@ _CACHE: dict = {}
 
 
 def searcher():
-    """The one search object the app uses (loads the embedding model the first time)."""
+    """The one search object the app uses (the first time: loads the embedding model)."""
     global _SEARCHER
     if _SEARCHER is None:
         ensure_library()
@@ -213,21 +213,6 @@ def _safe_name(name: str) -> str:
     return stem[:100] + ".pdf"
 
 
-def _diff(old: list[dict], new: list[dict]) -> dict:
-    """Clause-by-clause comparison by label (II.F.3 ...)."""
-    o = {c["label"]: c for c in old}
-    n = {c["label"]: c for c in new}
-    norm = lambda t: re.sub(r"\s+", " ", t).strip()
-    added = [{"label": k, "text": n[k]["text"], "pages": [n[k]["page_start"], n[k]["page_end"]]}
-             for k in n if k not in o]
-    removed = [{"label": k, "text": o[k]["text"], "pages": [o[k]["page_start"], o[k]["page_end"]]}
-               for k in o if k not in n]
-    changed = [{"label": k, "old": o[k]["text"], "text": n[k]["text"], "pages": [n[k]["page_start"], n[k]["page_end"]]}
-               for k in n if k in o and norm(o[k]["text"]) != norm(n[k]["text"])]
-    return {"added": added, "removed": removed, "changed": changed,
-            "same": sum(1 for k in n if k in o and norm(o[k]["text"]) == norm(n[k]["text"]))}
-
-
 def preview(pdf: bytes, filename: str) -> dict:
     """Split an uploaded P&P and compare it with the version in the library. Changes nothing."""
     ensure_library()
@@ -236,30 +221,17 @@ def preview(pdf: bytes, filename: str) -> dict:
     d.mkdir(parents=True)
     path = d / _safe_name(filename)
     path.write_bytes(pdf)
-    try:
-        medi = applies_medi_cal(path)
-        pol, chunks, diag = split_policy(path)
-    except Exception as e:
+    try:   # the same reading and checks as an upload into the database
+        up = split_upload(path)
+    except ValueError:
         shutil.rmtree(d, ignore_errors=True)
-        raise ValueError(f"Could not read this PDF as a CalOptima Health P&P ({type(e).__name__}).") from e
-    problem = None
-    if not PID.match(pol.get("policy") or ""):
-        problem = "No policy number (like GG.1503) was found on page 1 or in the file name."
-    elif medi is False or not pol.get("in_scope"):
-        problem = (f"{pol['policy']} is not marked as applying to Medi-Cal (it applies to "
-                   f"{', '.join(pol.get('applies') or []) or 'nothing ticked'}). The library holds Medi-Cal P&Ps only.")
-    evidence = [c for c in chunks if c["kind"] != "definition"]
-    if not problem and not evidence:
-        problem = "No Policy or Procedure section was found, so there is nothing to search."
-    if problem:
-        shutil.rmtree(d, ignore_errors=True)
-        raise ValueError(problem)
+        raise
+    pol, chunks, diag = up.policy, up.chunks, up.diag
+    evidence = up.evidence
     pid = pol["policy"]
-    pol["folder"] = re.match(r"[A-Z]{2,3}", pid).group(0)
-    pol["file"] = path.name
     cur = policies().get(pid)
     old = chunks_by_policy().get(pid, [])
-    diff = _diff(old, evidence) if cur else None
+    diff = diff_clauses(old, evidence) if cur else None
     gu._write(d / "split.json", {"policy": pol, "chunks": chunks, "diag": diag, "pdf": path.name,
                                  "made": time.strftime("%Y-%m-%d %H:%M:%S")})
     older = bool(cur and cur.get("revised") and pol.get("revised") and pol["revised"] < cur["revised"])
@@ -276,19 +248,6 @@ def preview(pdf: bytes, filename: str) -> dict:
 
 
 # ---------------------------------------------------------------- add, replace, retire
-def _expand_definitions(defs: list[dict], drop: str | None) -> list[dict]:
-    """Merged glossary entries back into per-policy pieces (minus one policy), for merge_definitions."""
-    out = []
-    for d in defs:
-        for u in d["used_by"]:
-            if u["policy"] == drop:
-                continue
-            out.append({"kind": "definition", "policy": u["policy"], "text": f"{d['term']}: {d['definition']}",
-                        "page_start": u["page_start"], "page_end": u["page_end"],
-                        "apls_cited": d.get("apls_cited") or []})
-    return out
-
-
 def _rebuild(pid: str, new_policy: dict | None, new_chunks: list[dict], diag: dict | None, progress) -> dict:
     """Write the library with `pid` replaced by new_policy/new_chunks (or removed), rebuild
     the index next to it, then swap it in. Returns the build meta."""
@@ -313,12 +272,9 @@ def _rebuild(pid: str, new_policy: dict | None, new_chunks: list[dict], diag: di
     if new_policy:
         i = next((k for k, p in enumerate(pols) if p["policy"] > pid), len(pols))
         pols.insert(i, new_policy)
-    pieces = _expand_definitions(defs, pid) + [c for c in new_chunks if c["kind"] == "definition"]
+    pieces = expand_definitions(defs, pid) + [c for c in new_chunks if c["kind"] == "definition"]
     _, defs = merge_definitions(pieces)
-    defines = collections.defaultdict(list)
-    for dd in defs:
-        for u in dd["used_by"]:
-            defines[u["policy"]].append(dd["id"])
+    defines = defines_of(defs)
     for p in pols:
         p["defines"] = defines.get(p["policy"], [])
     report.pop(pid, None)
@@ -339,7 +295,8 @@ def _rebuild(pid: str, new_policy: dict | None, new_chunks: list[dict], diag: di
     progress(message="Updating the search index (only new or changed clauses are embedded)")
     shutil.copytree(LIB_IDX, work / "index", ignore=shutil.ignore_patterns("parts"))
     old = _SEARCHER
-    model = old.model if old is not None else None
+    from embedder import local_model
+    model = local_model(old.embedder) if old is not None else None   # reuse a model already loaded here
     def plain(m: str) -> None:
         if m.startswith("loading "):
             m = "Loading the search model (about a minute the first time)"
@@ -361,9 +318,9 @@ def _rebuild(pid: str, new_policy: dict | None, new_chunks: list[dict], diag: di
         _SEARCHER = None
     shutil.rmtree(retired, ignore_errors=True)
     shutil.rmtree(work, ignore_errors=True)
-    if model is not None:   # load the new search now, reusing the model, so the next question is quick
+    if old is not None:   # load the new search now, reusing the embedder, so the next question is quick
         from search import Searcher
-        _SEARCHER = Searcher(LIB_IDX, LIB_POL, model=model)
+        _SEARCHER = Searcher(LIB_IDX, LIB_POL, embedder=old.embedder)
     return meta
 
 
@@ -384,7 +341,7 @@ def apply(token: str, note: str, progress) -> dict:
     cur = policies().get(pid)
     old = chunks_by_policy().get(pid, [])
     evidence = [c for c in chunks if c["kind"] != "definition"]
-    diff = _diff(old, evidence) if cur else None
+    diff = diff_clauses(old, evidence) if cur else None
     affected = uses(pid)["count"] if cur else 0
     progress(total=0, message=f"Adding {pid} to the library")
     meta = _rebuild(pid, pol, chunks, s["diag"], progress)
