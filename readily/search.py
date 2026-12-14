@@ -43,7 +43,8 @@ import numpy as np
 
 sys.path.insert(0, str(Path(__file__).parent))
 from textnorm import tokens  # noqa: E402
-from build_index import read_jsonl, sha, load_model  # noqa: E402
+from build_index import read_jsonl, sha  # noqa: E402
+import embedder as E  # noqa: E402
 
 RRF_K = 60          # standard RRF constant: damps the difference between rank 1 and rank 2
 DEPTH = 200         # ranks below this contribute nothing
@@ -73,6 +74,14 @@ LINK_DEPTH = 100       # with `link`: a best-match clause from the other section
 LINK_MAX = 4           # with `link`: at most this many clauses added
 DEF_K = 3              # searchable definitions: at most this many found per question
 DEF_MIN_MEANING = 0.0  # ... and only those at least this similar in meaning (set from the data)
+# glossary (experiment, off by default): the question's closest definitions steer the search.
+#   "expand": their terms are added to the keyword query (at half weight);
+#   "layer":  clauses that use one of their terms get a fourth RRF ranking;
+#   "both":   the two together. Measured in EXPERIMENTS.md 3.16.
+GLOSSARY_N = 3            # definitions taken per question
+GLOSSARY_MAX_SHARE = 0.02  # ... only terms used by at most this share of all clauses
+GLOSSARY_WEIGHT = 0.5      # weight of the definition layer in RRF
+GLOSSARY_EXPAND_WEIGHT = 0.5  # weight of the added term tokens inside the keyword score
 # "Section III.F", "Section III. C-E", "Section II.B.2": a reference to a lettered item.
 SECTION_REF = re.compile(r"Sections?\s+(III|II)\.\s?([A-Z])(?:\s?[-\u2013]\s?([A-Z]))?((?:\.\d+)*)")
 # ... unless another policy is named right after it ("of CalOptima Health Policy GG.1500")
@@ -141,7 +150,9 @@ def round_robin(lists, fill, depth=200):
 
 
 class Searcher:
-    def __init__(self, index_dir="data/index", data_dir="data/policies", model=None):
+    def __init__(self, index_dir="data/index", data_dir="data/policies", model=None, embedder=None):
+        """embedder: how queries become vectors (embedder.from_env() by default: the model in
+        this process). model: an already loaded SentenceTransformer for it to use."""
         import bm25s
         idx, data = Path(index_dir), Path(data_dir)
         self.meta = json.loads((idx / "meta.json").read_text())
@@ -167,9 +178,15 @@ class Searcher:
         n = len(self.chunks)
         self.prev = np.array([i - 1 if i > 0 and same(i, i - 1) else -1 for i in range(n)])
         self.next = np.array([i + 1 if i < n - 1 and same(i, i + 1) else -1 for i in range(n)])
-        self.model = model or load_model()
+        self.embedder = embedder or E.from_env(st_model=model)
+        for key, want in (("model", self.embedder.model), ("dims", self.embedder.dim),
+                          ("query_prefix", self.embedder.query_prefix)):
+            if self.meta.get(key) != want:
+                raise E.EmbedMismatch(f"the index was built with {key} {self.meta.get(key)!r}, "
+                                      f"but queries would be embedded with {want!r}")
+        self.embedder.check()   # loads the model and checks its dimensions
         self.reranker, self._rr_cache, self.reranker_name = None, {}, RERANKER
-        self.index_dir, self.data_dir, self._defs = idx, data, None
+        self.index_dir, self.data_dir, self._defs, self._uses = idx, data, None, None
 
     def _def_index(self):
         """The searchable-definitions index (build_index.py --definitions-only), loaded on first use."""
@@ -188,6 +205,31 @@ class Searcher:
                           "bm25": bm25s.BM25.load(str(d / "def_bm25"))}
         return self._defs
 
+    def _glossary_uses(self) -> list[np.ndarray]:
+        """For each row of the definitions index: the clauses that use its term (as
+        defined_terms.py links them: own P&P first, then the glossary). Empty when
+        the term is used by more than GLOSSARY_MAX_SHARE of all clauses."""
+        if self._uses is None:
+            from defined_terms import DefinedTerms
+            D, dt = self._def_index(), DefinedTerms(self.data_dir)
+            row = {r["id"]: j for j, r in enumerate(D["rows"])}
+            hits = [[] for _ in D["rows"]]
+            for i, c in enumerate(self.chunks):
+                for d in dt.find(c["policy"], c["text"]):
+                    if d["def_id"] in row:
+                        hits[row[d["def_id"]]].append(i)
+            cap = max(1, GLOSSARY_MAX_SHARE * len(self.chunks))
+            self._uses = [np.array(h if len(h) <= cap else [], dtype=int) for h in hits]
+        return self._uses
+
+    def _glossary(self, q, toks):
+        """The question's closest definitions (meaning + keyword over the definitions
+        index), keeping only those whose term is rare enough: (rows, scores)."""
+        D, uses = self._def_index(), self._glossary_uses()
+        fscore = rrf(D["emb"] @ q) + KEYWORD_WEIGHT * rrf(self._bm25(D["bm25"], toks))
+        top = [j for j in np.argsort(-fscore, kind="stable")[:GLOSSARY_N] if fscore[j] > 0 and len(uses[j])]
+        return top, fscore
+
     def definitions(self, query: str, k: int = DEF_K, min_meaning: float = DEF_MIN_MEANING,
                     aliases=(), rewrite=True) -> list[dict]:
         """Definitions whose text answers the query, found by what they say rather than
@@ -198,7 +240,7 @@ class Searcher:
         D = self._def_index()
         if rewrite:
             query = plan_terms(query)
-        q = self.model.encode(self.meta["query_prefix"] + query, normalize_embeddings=True)
+        q = self.embedder.query(query)
         dense = D["emb"] @ q
         kw = self._bm25(D["bm25"], tokens(" ".join([query, *aliases])))
         score = rrf(dense) + KEYWORD_WEIGHT * rrf(kw)
@@ -228,7 +270,7 @@ class Searcher:
                program=None, mode="hybrid", rewrite=True, kw_weight=None,
                neighbours=True, follow=False, link=False, rerank=False, rerank_depth=None,
                rerank_blend=None, parts=None, parts_with_full=True,
-               max_per_policy=MAX_PER_POLICY) -> list[dict]:
+               max_per_policy=MAX_PER_POLICY, glossary=None) -> list[dict]:
         """mode: hybrid (default), or meaning / keyword / no-policy to measure the parts.
         policies: search only these. prefer: favour these; program: favour the
         program's policies (see module docstring).
@@ -236,7 +278,8 @@ class Searcher:
         neighbours / follow: after the top k, add nearby clauses and clauses
         reached through references (see module docstring).
         max_per_policy: no policy fills more than this many of the clauses read
-        (top k plus neighbours); freed places go to other policies' best clauses."""
+        (top k plus neighbours); freed places go to other policies' best clauses.
+        glossary: None (default), "expand", "layer" or "both" (see GLOSSARY_N)."""
         if program and not prefer:
             prefer = self.program_policies(program)
         if rewrite:
@@ -244,9 +287,11 @@ class Searcher:
             parts = [plan_terms(p) for p in parts or []]
         rr_opts = ((rerank_depth or RERANK_DEPTH, RERANK_BLEND if rerank_blend is None else rerank_blend)
                    if rerank else None)
-        order, score, dense, kw, rr = self._order(query, aliases, policies, mode, kw_weight, rr_opts)
+        order, score, dense, kw, rr = self._order(query, aliases, policies, mode, kw_weight, rr_opts,
+                                                  glossary)
         if parts:  # one ranking per part; take turns so every part gets slots
-            lists = [self._order(p, aliases, policies, mode, kw_weight, rr_opts)[0] for p in parts]
+            lists = [self._order(p, aliases, policies, mode, kw_weight, rr_opts, glossary)[0]
+                     for p in parts]
             order = round_robin(([order] if parts_with_full else []) + lists, fill=order)
         if prefer:
             pref = self.chunk_pol_ids_in(prefer)
@@ -283,18 +328,34 @@ class Searcher:
             added += self._link(top + [j for j, _, _ in added], pos, seen)
         return [hit(i) for i in top] + [hit(i, via, how) for i, via, how in added]
 
-    def _order(self, query, aliases, policies, mode, kw_weight, rr_opts):
+    def _order(self, query, aliases, policies, mode, kw_weight, rr_opts, glossary=None):
         """Rank every clause for one query: (order, score, dense, kw, rerank scores)."""
-        q = self.model.encode(self.meta["query_prefix"] + query, normalize_embeddings=True)
+        q = self.embedder.query(query)
         toks = tokens(" ".join([query, *aliases]))
 
         pol_rank = rrf(self.pol_emb @ q) + rrf(self._bm25(self.pol_bm25, toks))
         dense = self.chunk_emb @ q
         kw = self._bm25(self.chunk_bm25, toks)
         w = KEYWORD_WEIGHT if kw_weight is None else kw_weight
+        layer = None
+        if glossary:
+            if glossary not in ("expand", "layer", "both"):
+                raise ValueError(f"unknown glossary option: {glossary}")
+            top_defs, fscore = self._glossary(q, toks)
+            if glossary in ("expand", "both"):
+                rows = self._def_index()["rows"]
+                extra = [t for j in top_defs for t in tokens(rows[j]["term"])]
+                kw = kw + GLOSSARY_EXPAND_WEIGHT * self._bm25(self.chunk_bm25, extra)
+            if glossary in ("layer", "both"):
+                layer = np.zeros(len(self.chunks))
+                uses = self._glossary_uses()
+                for j in top_defs:
+                    layer[uses[j]] += fscore[j]
         score = {"meaning": dense, "keyword": kw,
                  "no-policy": rrf(dense) + w * rrf(kw),
                  "hybrid": rrf(dense) + w * rrf(kw) + POLICY_WEIGHT * rrf(pol_rank)[self.chunk_pol]}[mode]
+        if layer is not None:
+            score = score + GLOSSARY_WEIGHT * rrf(layer)
 
         if policies:  # restrict to a set of policy ids
             score = np.where(self.chunk_pol_ids_in(policies), score, 0)

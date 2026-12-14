@@ -44,7 +44,16 @@ MODES = {
     "+pref+split": dict(prefer=True, split=True, neighbours=True),
     "+pref+spl+rB": dict(prefer=True, split=True, rerank=True, rerank_blend=1.0, rerank_depth=20,
                          neighbours=True),
+    # glossary (EXPERIMENTS.md 3.16): the question's closest definitions add their terms to
+    # the keyword query (exp), give clauses using those terms a fourth ranking (lay), or both
+    "+n+gExp": dict(neighbours=True, glossary="expand"),
+    "+n+gLay": dict(neighbours=True, glossary="layer"),
+    "+n+gBoth": dict(neighbours=True, glossary="both"),
 }
+# keyword weight sweep (search.KEYWORD_WEIGHT is 0.5): kwW alone, kwW+n with neighbours
+for _w in (0, 0.25, 0.5, 0.75, 1.0):
+    MODES[f"kw{_w:g}"] = dict(neighbours=False, kw_weight=_w)
+    MODES[f"kw{_w:g}+n"] = dict(neighbours=True, kw_weight=_w)
 DEPTH = 50
 READ = 8      # clauses Reed reads per question (before any added by references)
 

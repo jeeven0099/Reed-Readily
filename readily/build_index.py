@@ -60,7 +60,7 @@ def policy_summary(p: dict) -> str:
     return "\n".join(parts)
 
 
-def load_model():
+def load_model(name: str = MODEL):
     try:  # this network intercepts TLS; verify against the Windows store, not certifi
         import truststore
         truststore.inject_into_ssl()
@@ -68,9 +68,9 @@ def load_model():
         pass
     from sentence_transformers import SentenceTransformer
     try:  # the copy already on disk (baked into the Docker image): no network call at start
-        return SentenceTransformer(MODEL, device="cpu", local_files_only=True)
-    except Exception:  # first run on a new machine: download it once (~1.3 GB)
-        return SentenceTransformer(MODEL, device="cpu")
+        return SentenceTransformer(name, device="cpu", local_files_only=True)
+    except Exception:  # first run on a new machine: download it once (~1.3 GB for bge-large)
+        return SentenceTransformer(name, device="cpu")
 
 
 def embed(model, texts: list[str], parts: Path, tag: str) -> np.ndarray:
