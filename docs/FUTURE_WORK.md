@@ -6,7 +6,7 @@ The present system is a working single-analyst version: one library, one user, o
 
 ## Deliberately not built
 
-These were chosen against, not forgotten. Each says why, and the measured ones point to their evidence. Things not built *yet* are in sections 1–6 below.
+These were chosen against, not forgotten. Each says why, and the measured ones point to their evidence. Things not built *yet* are in sections 1–7 below.
 
 ### Features Alex does not have, by choice
 
@@ -102,7 +102,36 @@ Storage is now in Postgres: a main database and a vector database (ARCHITECTURE.
 
 ---
 
-## 6. Engineering
+## 6. HIPAA compliance
+
+Today Readily works on policies, guides, APLs and questionnaires. None of these hold members' health information (PHI), so HIPAA's rules for PHI do not apply to what it stores now. That changes as soon as PHI gets in, for example through a policy attachment with a sample member letter, a note Alex types about a member's case, or a future job that checks real cases against the policies. Before Readily runs at CalOptima, it needs to be ready for that. CalOptima's own privacy P&Ps are already in the library and would set many of the rules: HH.3015 covers member authorizations for using and disclosing PHI, and HH.3020 covers reporting security incidents and breaches.
+
+### Already in place
+
+| Safeguard | How Readily meets it today |
+|---|---|
+| **Audit trail** | The journal and the spend record cannot be edited or deleted. A database trigger journals every change to Reed's answer or Alex's review, so no code path can skip it. |
+| **Integrity** | Every quote is checked against the clause text in code. Old policy versions are kept, so each answer names the exact text Reed read. |
+| **Encryption in transit** | The site is served over HTTPS. A remote database is reached over TLS only. |
+| **Least data to the model** | Reed is sent only the question and about 12 clauses (0.3% of the library). Embeddings are made on the app server, so no text goes to an embedding service. |
+| **Secrets** | The API key and database addresses are kept out of the repository and the image, and no command prints them. |
+
+### Still to do
+
+| Item | Why |
+|---|---|
+| **Business associate agreements** | Every outside service that would store or see PHI needs a signed BAA with CalOptima: the model provider (Anthropic), the database host (Supabase), and the app host and file storage (Hugging Face today). A service that will not sign one is replaced, or that part moves into CalOptima's own cloud. For the model provider, zero data retention as well. |
+| **Sign-in for each person, and automatic log-off** | HIPAA requires each user to be identified. A shared passcode does not do that, and today anyone with the link can read the site. This extends "Accounts and roles" (section 5): single sign-on through CalOptima's identity provider, multi-factor sign-in, and sessions that time out. |
+| **Record who viewed what** | The journal records changes, not reads. Audit controls for PHI cover who opened it too. |
+| **Keep PHI out of places it cannot be erased from** | Saved model responses (`data/llm/responses`) and policy text are committed to the Git repository. That is fine for policies, but PHI in Git history cannot be cleanly removed. Keep the response cache in the main database only, and stop committing saved data. |
+| **Check uploads for PHI** | Before a PDF enters the library, flag member names, ids and dates of birth, and let Alex redact or remove them. This works like the existing warning for pages that are pictures. |
+| **Encryption at rest** | Confirm and document encryption for the database, the file storage and the backups, and limit who can reach the database directly. |
+| **Retention, backup and disposal** | A written schedule for how long answers, journals and uploads are kept, how backups are restored and tested, and how data is destroyed at the end. The journal, which cannot be deleted, has to fit that schedule. |
+| **Risk analysis and breach response** | A documented risk analysis before go-live, reviewed after each significant change, and a tested path from an incident in the app to CalOptima's breach process (HH.3020). |
+
+---
+
+## 7. Engineering
 
 | Item | Why |
 |---|---|

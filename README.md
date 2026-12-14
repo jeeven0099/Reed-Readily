@@ -15,7 +15,7 @@ Reed runs on Anthropic's API in two tiers: Sonnet 5.5 gives the verdicts and Hai
 |---|---|
 | [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) | How the whole system is built: each part, the databases, deployment and setup commands, security, key design decisions |
 | [docs/EXPERIMENTS.md](docs/EXPERIMENTS.md) | Every variation tried, on every test set, with its numbers and the decision taken |
-| [docs/FUTURE_WORK.md](docs/FUTURE_WORK.md) | What comes next, and the evidence behind each item. It opens with [what was deliberately not built](docs/FUTURE_WORK.md#deliberately-not-built) and why. |
+| [docs/FUTURE_WORK.md](docs/FUTURE_WORK.md) | What comes next, and the evidence behind each item. It opens with [what was deliberately not built](docs/FUTURE_WORK.md#deliberately-not-built) and why, and covers [HIPAA compliance](docs/FUTURE_WORK.md#6-hipaa-compliance). |
 | [docs/WORK_JOURNAL.md](docs/WORK_JOURNAL.md) | The build timeline |
 | [docs/design.md](docs/design.md) | Platform design notes: data model and continuous use |
 
@@ -362,7 +362,7 @@ readily-module-2/
 | | `guide_update.py` | The Guide-updates tab: read a guide, choose parts, extract rules, check them, Alex's decisions, CSV and Word export. |
 | | `policies_app.py` | The Policies tab: browse the library; add, replace or retire a policy. |
 | | `answers_db.py` | The two jobs' records (questionnaires, guides, answers, reviews) in the main database. |
-| | `persist.py` | Copies `data/app` and `data/llm` (uploaded PDFs, saved responses) to the private dataset every 2 minutes, and back on start, so they survive Space restarts. |
+| | `persist.py` | Keeps uploaded PDFs in the private dataset (all of `data/app` and `data/llm` when running on files): restored at start, changes uploaded every 2 minutes, so they survive Space restarts. |
 | **Reading documents** | `split_policies.py` | Splits each P&P PDF into clauses by its layout, not with a model (section 3). |
 | | `defined_terms.py` | Finds the defined terms a clause uses, and their definitions: the clause's own policy first, else the glossary. |
 | | `parse_questionnaire.py` | Reads a questionnaire PDF into numbered questions with the APL pages each cites. |
