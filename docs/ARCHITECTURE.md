@@ -1,6 +1,6 @@
 # Architecture and functionality
 
-This document describes how Reed Readily is built and what each part does. The [README](../README.md) is the step-by-step reference: commands, settings and file map. [EXPERIMENTS.md](EXPERIMENTS.md) shows the measurements behind each design choice.
+This document describes how Reed Readily is built and what each part does. The [README](../README.md) is the overview: the system, how each job runs, and the tests behind each search setting. [EXPERIMENTS.md](EXPERIMENTS.md) shows the measurements behind each design choice.
 
 ---
 

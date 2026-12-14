@@ -131,7 +131,7 @@ A new setting can be tried on those for a few cents before anything is re-checke
 | Verdict | Reed on Sonnet 5.5 reads whole policy items (up to 400 words) and the matching Policy ↔ Procedure item: per-element met / conflict / not met with exact quotes, overall verdict; general clauses count but are flagged (`readily/verdict.py`). Judges the requirement's stored elements; an element left unanswered counts as not met | About $0.033 per requirement |
 | Second look | If the policy points to another P&P for the detail ("in accordance with GG.1508"), search inside that policy and ask once more | Only when needed |
 
-Measured on the 33 labelled verdict items, Sonnet 5.5 got 30 right (29 exact), gave no false "covered" verdicts and caught the labelled conflict, for $1.03. A lenient mode (up to three related quotes per element, code-checked relatedness) was tested on the same items: 29 right, no false "covered", $1.30. It is kept as an experiment and not used (README section 11). Its "stricter is judged by effect" rule was later moved into strict mode, after Q54 (a condition on providers that is stricter than the APL's) flipped from conflict to covered between two runs.
+Measured on the 33 labelled verdict items, Sonnet 5.5 got 30 right (29 exact), gave no false "covered" verdicts and caught the labelled conflict, for $1.03. A lenient mode (up to three related quotes per element, code-checked relatedness) was tested on the same items: 29 right, no false "covered", $1.30. It is kept as an experiment and not used (EXPERIMENTS.md section 4.5). Its "stricter is judged by effect" rule was later moved into strict mode, after Q54 (a condition on providers that is stricter than the APL's) flipped from conflict to covered between two runs.
 
 ## 8. Cost model
 
