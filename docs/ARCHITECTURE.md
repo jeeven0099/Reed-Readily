@@ -52,6 +52,13 @@ Everything else runs locally and costs nothing: reading the PDFs, splitting them
                     Alex reviews ─► form PDF / CSV, gap list CSV, manager email draft, decision journal
 ```
 
+The diagram shows the work, not where it is kept. The app runs on either of two stores, and the work is the same on both:
+
+| Store | When | What holds the data |
+|---|---|---|
+| **Postgres** | `DATABASE_URL` is set: the live site | The main database (policies, questionnaires, guides, Reed's answers, Alex's reviews, the journal, spend) and the vector database (what search ranks). Section 13. |
+| **Files** | `DATABASE_URL` is not set: a laptop, the offline scripts | JSON files under `data/`, and the indexes built by `build_index.py`. |
+
 ---
 
 ## 3. Components
@@ -62,12 +69,16 @@ Everything else runs locally and costs nothing: reading the PDFs, splitting them
 | Index | `build_index.py`, `textnorm.py` | locally; only new clause texts are embedded | free |
 | Questionnaire prep | `parse_questionnaire.py`, `apl.py`, `split_query.py` | once per questionnaire | Haiku: about $0.02 for 64 questions |
 | Guide prep | `guide_structure.py`, `guide_parts.py`, `guide_register.py`, `extract_rules.py`, `rule_checks.py` | once per guide | Sonnet: about $0.05 per guide part |
-| Search | `search.py` | every question or rule | free |
+| Search | `search.py`; on Postgres `search_pg.py` ranks in the vector database | every question or rule | free |
 | Verdict | `verdict_prompt.py`, `prompts/verdict_system.md`, `verdict.py` | every question or rule | Sonnet: about $0.033 per question, $0.035 per rule |
 | Model access | `llm.py` | every billed call | caches, ledger, estimates |
 | App | `app/server.py`, `app/static/*.js`, `questionnaire_app.py`, `guide_update.py`, `gaps.py`, `policies_app.py` | the web server | free, except the billed actions it starts |
-| Persistence | `persist.py` | live site only | free (private Hugging Face dataset) |
-| Tests | `tests/`, `eval_search.py`, `eval_verdict.py` | CI and on demand | unit tests free; verdict test about $1.00 |
+| Databases | `db.py`, `db/main/*.sql`, `db/search/*.sql` | migrations, at deploy time | free |
+| Main database | `library_db.py`, `policy_ingest.py`, `answers_db.py` | the app on Postgres | free |
+| Vector database | `search_db.py`, `embedder.py`, and the worker in `policies_app.py` | the app on Postgres; by hand to rebuild or check | free (embedding is local) |
+| Import | `db_import.py` | once, moving the files into an empty database | free |
+| Persistence | `persist.py` | live site only: uploaded PDFs on Postgres, everything on files | free (private Hugging Face dataset) |
+| Tests | `tests/`, `eval_search.py`, `eval_verdict.py`, `search_parity.py` | CI and on demand | unit tests free; verdict test about $1.00 |
 
 ---
 
@@ -231,7 +242,7 @@ FastAPI serves a single page of plain JavaScript. There is no build step. TypeSc
 |---|---|
 | **Questionnaire** | Open a questionnaire, or upload a new one with its APL, or type her own questions. Each card shows Yes/No, the verdict, Reed's explanation, a thought-process line per part, the citations (pre-selected, editable) and every other clause Reed saw. "Open in full P&P" jumps to the clause, marked in yellow within the policy, with a bar to return to the same question. Accept or change each answer. When all are approved: the filled form as PDF and CSV, plus a drafted email to her manager listing what is not covered. |
 | **Guide updates** | Upload a guide, choose the parts, review and edit the extracted rules, run the check after a cost estimate, then work through the gap list. |
-| **Policies** | Browse the library with tables shown as grids. Add, replace or retire a P&P: the new PDF is split and previewed first, and only new clause texts are embedded. The library is swapped in one step, and every change is logged in `library/changes.jsonl`. |
+| **Policies** | Browse the library with tables shown as grids. Add, replace or retire a P&P: the new PDF is split and previewed first, and only new clause texts are embedded. The library changes in one step, and every change is logged: on Postgres in the journal, with an entry in the outbox for the vector database (section 13); on files in `library/changes.jsonl`. On Postgres the tab also shows any change the vector database has not applied yet. |
 | **Profile** | Alex's journal: every decision she made, on either job, with the time, the item, Reed's verdict, her verdict, any citations she changed and her note. |
 
 **Reed's figure.** A small three.js figure shows Reed's state with four moods: idle, thinking (while a job runs), happy (when it finishes) and concern (when something needs Alex's attention).
@@ -253,8 +264,8 @@ FastAPI serves a single page of plain JavaScript. There is no build step. TypeSc
 |---|---|
 | Structured output | Every call uses a JSON schema, so answers always parse. |
 | Prompt caching | The long instructions are cached, so later calls read them at a tenth of the input price. |
-| Response cache | Every response is saved under a hash of its request. Repeating a request costs nothing. |
-| Ledger | Every billed call is logged with tokens and dollars in `data/llm/ledger.jsonl`. |
+| Response cache | Every response is saved under a hash of its request (on Postgres: `llm_responses`). Repeating a request costs nothing. |
+| Ledger | Every billed call is logged with tokens and dollars: on Postgres in `llm_calls`, which refuses updates and deletes, so the spend record cannot be rewritten; on files in `data/llm/ledger.jsonl`. |
 | Estimates first | Billed scripts have `--dry-run`. The app shows an estimate and needs the passcode before any billed action. |
 | Model per task | Haiku for the cheap split, Sonnet for judgement. Opus was tested and was not more accurate (see [EXPERIMENTS.md](EXPERIMENTS.md)). |
 
@@ -275,8 +286,9 @@ Typical costs:
 |---|---|
 | Code | GitHub: `jeeven0099/Reed-Readily` |
 | Live app | Hugging Face Docker Space `gven99/reed-readily` (CPU, 16 GB). The image bakes in the search model and the built index, so a cold start downloads nothing. |
-| Saved work | `persist.py` restores `data/app` and `data/llm` from a **private** Hugging Face dataset at start, uploads changes every 2 minutes, and uploads once more at shutdown. It refuses a public dataset. If the restore fails, saving stays off for that run. |
-| CI | `.github/workflows/ci.yml`: ruff, pytest (132 tests), and the TypeScript check on every push. On `main` it then builds the Docker image, runs the smoke test (page, API, health, passcode lock, and a real search with the network blocked), and uploads to the Space. |
+| Database | Postgres on Supabase: one project holds both schemas, `readily` (the main database) and `search` (the vector database). The Space reaches it through the **Session pooler**, which keeps one connection per session; the vector database's worker takes a session-level lock, which the transaction pooler (port 6543) would not hold. Connections to a database on another machine use TLS only. |
+| Saved work | On Postgres, everything Alex and Reed save is in the main database. `persist.py` still keeps the uploaded PDFs (policy PDFs and questionnaire forms) in a **private** Hugging Face dataset: restored at start, changes uploaded every 2 minutes and once more at shutdown. It refuses a public dataset. If the restore fails, saving stays off for that run. Without `DATABASE_URL` it keeps all of `data/app` and `data/llm` the same way. |
+| CI | `.github/workflows/ci.yml`: ruff, pytest (236 tests, the database ones against a throwaway Postgres with pgvector) and the TypeScript check on every push. On `main` it then builds the Docker image, runs the smoke test (page, API, health, passcode lock, and a real search with the network blocked), and uploads to the Space. |
 | Keep-awake | `.github/workflows/keep_awake.yml` visits `/api/health` every 6 hours when the `KEEP_AWAKE` variable is `true`. It doubles as an uptime check. |
 
 ---
@@ -287,7 +299,9 @@ Typical costs:
 |---|---|
 | API key | Read from `.env` locally or the Space's secrets. Never in the repository or the image. |
 | Billed or saving actions | Need the passcode (`APP_PASSCODE`). Without it the site is read-only. |
-| Saved work | Kept in a private dataset. The health check shows whether saving is on, never the dataset name or error text. |
+| Database address | `DATABASE_URL` and `SEARCH_DATABASE_URL` are Space secrets. No command prints them; a remote database is reached over TLS only. |
+| Saved work | In the main database; uploaded PDFs in a private dataset. The health check shows whether saving is on, never the dataset name or error text. |
+| History | The journal and the spend record (`llm_calls`) refuse updates and deletes. A change to Reed's answer or Alex's review is written to the journal by a database trigger, so no code path can skip it. |
 | Uploaded PDFs | Read in a staging folder and checked before anything is added to the library. |
 | Model output | Never trusted for citations: every quote is checked against the clause text in code. |
 
@@ -299,7 +313,9 @@ Typical costs:
 |---|---|---|
 | Search, then Reed reads the top clauses | Reed reads every P&P in full against every rule | About 14 million tokens per guide run, too costly. The search test shows the right clause is read for 45 of 47 labelled questions. |
 | Local embeddings (bge-large) + BM25 | A paid embedding API | No second key and no per-query cost. Keyword search catches exact terms ("72 hours", APL numbers). |
-| Exact cosine over all vectors | An approximate index (HNSW) | 7,755 vectors take milliseconds, and an approximate index can miss a clause. Section 13 revisits this for the target architecture. |
+| Exact cosine over all vectors | An approximate index (HNSW) | 7,755 vectors take milliseconds, and an approximate index can miss a clause. In the vector database it did: HNSW left a clause out of the meaning top 200 in 120 of 223 searches and changed what Reed reads in 8. It was removed (`db/search/0002`); exact search takes about 150 ms instead of 130 ms. |
+| Postgres for both stores, one Supabase project | A separate search engine, or two database products | One technology for the team to run. Each store has its own schema, so the vector database can move to its own server by setting `SEARCH_DATABASE_URL`, with no code change. |
+| BM25 from stored counts | Postgres full-text ranking (`ts_rank`) | `ts_rank` is a different formula, and its stemmer splits ids such as GG.1503. Counts made by Readily's own tokeniser keep the keyword ranking the one measured. |
 | Clause links taken from the text | GraphRAG | GraphRAG would send the whole library through a model before the first question. The splitter already extracts the links that matter (parent/child, cites policy, cites APL) for free, and each one traces to the PDF. |
 | No reranker | bge-reranker-large or v2-m3 | Not more accurate once neighbours, whole items and the link were in, and 17–27 seconds slower per question. |
 | Quotes and verdict decided in code | Trusting the model's verdict | A made-up quote or a lenient overall verdict can never reach Alex. |
@@ -310,68 +326,95 @@ Typical costs:
 
 ---
 
-## 13. Target architecture (planned, not built)
+## 13. Postgres and the vector database
 
-The present build keeps everything in files and in one server process (sections 2 and 10). That suits one analyst. For Alex and her colleagues using it every day, storage moves to Postgres, and search moves to a second Postgres database that serves only as an index:
+The app was first built on files in one server process. That suits one analyst on one machine. For Alex using it every day, and colleagues later, storage now lives in Postgres: a main database that is the source of truth, and a vector database that serves only as an index. With `DATABASE_URL` set, the app runs this way; without it, it runs on the files as before (section 2).
 
 ```
-  client  ─────────────►  app server  ─┬──► search database   Postgres + pgvector: index, not source of truth
+  client  ─────────────►  app server  ─┬──► vector database   schema "search": Postgres + pgvector; an index, rebuilt from main
   (Alex's browser)        (FastAPI +   │
-                           readily/ +  ├──► Postgres          source of truth
+                           readily/ +  ├──► main database     schema "readily": the source of truth
                            embedding   │
                            model)      └──► Reed              Anthropic API (billed)
 ```
 
 | Box | What it does | What it holds |
 |---|---|---|
-| **client** | Alex's browser, with the present app's screens. | Nothing. |
-| **app server** | `app/server.py` and `readily/`: the question rewrite and tokens, the additions of section 5 (neighbours, whole items, the Policy ↔ Procedure link), the verdict and its quote checks, and the jobs. | Nothing of its own, so it can be restarted or run on two machines. |
-| **embedding model** | bge-large-en-v1.5, loaded inside the app server on first use (`embedder.py`). The same model and query prefix are used for the index and for questions. | Nothing of its own: every vector it makes is kept in Postgres, so a question asked again, or asked after a restart, is not embedded again. |
-| **search database** | A second Postgres database with pgvector. It runs the whole search as one SQL query and returns piece ids in order. | For each clause piece and each policy summary: its id, its vector, filter fields (policy, program, line of business, document version) and its term counts. Plus the corpus statistics BM25 needs: the number of pieces, their average length, and how many pieces use each term. Nothing that cannot be rebuilt from Postgres. |
-| **Postgres** | Documents and their versions, clause text with pages, definitions, guide rules, questionnaire items, verdicts with their evidence, Alex's reviews and journal, jobs and the spend ledger: the data model in [design.md](design.md) section 5. | The source of truth. |
-| **Reed** | Sonnet 5.5 for verdicts and rule extraction, Haiku 5.5 for question splits. Called only by the app server. | Nothing. Every call and its cost is recorded in Postgres. |
+| **client** | Alex's browser, with the app's four tabs. | Nothing. |
+| **app server** | `app/server.py` and `readily/`: the question rewrite and tokens, the additions of section 5 (neighbours, whole items, the Policy ↔ Procedure link), the verdict and its quote checks, the jobs, and the worker that keeps the vector database in step. | Nothing that is not also in the main database. It holds the current library in memory for search and reloads it when a policy version changes. |
+| **embedding model** | bge-large-en-v1.5, loaded inside the app server on first use (`embedder.py`). The same model and query prefix are used for the library and for questions. | Nothing of its own: every vector it makes is kept in the main database's `embeddings` table, by model and text, so nothing is embedded twice, even after a restart. |
+| **vector database** | Ranks the clauses for a question in SQL (`rank_clauses`, `rank_glossary`) and returns their ids and scores. | For each current policy: its summary, clauses and glossary entries, with their vectors and keyword counts, and the corpus statistics BM25 needs. Nothing that cannot be rebuilt from the main database. |
+| **main database** | Everything the app saves, with rules the database itself enforces (below). | Policies and every version of them, clauses, glossaries, vectors; APLs; questionnaires and guides with their questions and rules; Reed's answers and Alex's reviews; the journal; every paid call and its saved answer; the outbox. |
+| **Reed** | Sonnet 5.5 for verdicts and rule extraction, Haiku 5.5 for question splits. Called only by the app server. | Nothing. Every call and its cost is recorded in the main database. |
+
+The two databases are two schemas. On the live site both are in one Supabase project; `SEARCH_DATABASE_URL` moves the vector database to another server with no code change.
+
+### The main database (`db/main`)
+
+| Migration | Tables | Rules the database enforces |
+|---|---|---|
+| `0001_policies` | `policies` (one row per version, at most one current per policy), `policy_clauses`, `policy_glossary`, `embeddings`, `journal`, `outbox` | The journal refuses updates and deletes. |
+| `0002_documents` | `documents` and `document_passages` (APLs), `questionnaires` and `questionnaire_questions`, `guides` and `guide_rules` | A change to Reed's answer or Alex's review writes the row as it was to the journal first (a trigger, so no code path can skip it). Citations must point at real clause and definition rows. |
+| `0003_spend` | `llm_calls` (every paid call: step, model, tokens, dollars), `llm_responses` (the answer it returned) | `llm_calls` refuses updates and deletes, so the spend record cannot be rewritten. |
+| `0004_rechecks` | — | When a policy is replaced, an answer citing an unchanged clause moves its citation to the new version; one citing a changed or removed clause is flagged for a recheck. Checked when the replacing transaction commits. |
+| `0005_answers` | `answer_parts` (each part of a question or rule: met, not met or conflict, the clause, the quote, Reed's note), `answer_reads` (every clause and definition Reed was shown, exactly as he read it), `guide_parts`, `guide_part_sentences`, `guide_rulings`; Reed's and Alex's columns on each question and rule | Each decision Alex makes is one journal entry, holding what she did and the row as it was. |
+
+A question or rule is one row: its text, Reed's verdict, explanation, the policies he looked in, rounds, words read and cost, and Alex's verdict, citations and note. `answers_db.py` reads and writes these rows in the shapes the tabs use, so the tabs' code is the same on files and on Postgres. Old policy versions stay, with their clauses, so an old answer still names the exact text Reed read.
 
 ### One search
 
 | Step | Where | What happens |
 |---|---|---|
-| 1 | app server, embedding model | The question is rewritten ("the MCP" becomes "CalOptima Health"), turned into a vector, and cut into tokens by Readily's tokeniser (section 5). |
-| 2 | search database | One SQL query runs the three parts below and returns the top piece ids in order. |
-| 3 | app server, Postgres | Neighbours, whole items and the Policy ↔ Procedure link are added, using the piece order and section links stored in Postgres. |
-| 4 | Postgres, Reed | Postgres returns the text, page, policy and definitions for the chosen ids, and the app server sends them to Reed. |
+| 1 | app server, embedding model | The question is rewritten ("the MCP" becomes "CalOptima Health"), turned into a vector (or the stored one is used), and cut into tokens by Readily's tokeniser (section 5). |
+| 2 | vector database | `rank_clauses` runs meaning, keywords and the policy match, fuses them by RRF, and returns every clause with a score above zero. |
+| 3 | app server | The order is made from those scores with the same arithmetic as `search.py`. Then the program preference, neighbours, whole items, the Policy ↔ Procedure link and the second look are added, from the current library. |
+| 4 | app server, Reed | The chosen clauses and their definitions go to Reed. |
 
 Inside the query in step 2:
 
 | Search | How it runs |
 |---|---|
-| Meaning | pgvector compares the question's vector with the pieces' vectors (the 200 nearest) and with the policy summaries' vectors. |
-| Keywords | SQL computes BM25 from the stored term counts and corpus statistics (the 200 best pieces, and the best policies). The formula and settings are bm25s's (Lucene variant, k1 = 1.5, b = 0.75). |
-| Combined ranking | SQL merges the rankings by RRF with today's weights (section 5): meaning 1, keywords 0.5, policy match 0.5, K = 60, down to rank 200. |
+| Meaning | pgvector compares the question's vector with every clause vector (exact, no approximate index: section 12) and with the policy summaries. |
+| Keywords | BM25 computed in SQL from the stored counts: bm25s's formula and settings (Lucene variant, k1 = 1.5, b = 0.75). |
+| Combined ranking | RRF with the weights of section 5: meaning 1, keywords 0.5, policy match 0.5, K = 60, down to rank 200. |
 
-BM25 is computed from stored counts, not by Postgres's own full-text ranking (`ts_rank`), for two reasons. `ts_rank` is a different formula. And full-text search uses Postgres's English stemmer, while Readily's tokeniser keeps ids such as GG.1503 and APL 25-008 whole and turns "twelve (12)" into 12. With the counts made by Readily's tokeniser, the keyword ranking stays the one measured today.
+All clauses with a score are returned, not a top 200, because the steps after the ranking reach past it. `search_parity.py` runs every search the app makes (each questionnaire question, each ECM rule, each search-test question: 223 requests) on the files and on the databases. The first search, what Reed reads, and the second look were the same on both in all 223.
 
-### Keeping the index in step with Postgres
+### Keeping the vector database in step
 
 | Rule | Why |
 |---|---|
-| Postgres stores each piece's vector, with the model name, next to its text. | The search database can be rebuilt from Postgres at any time without embedding again. Changing the embedding model is a deliberate full re-embed. |
-| Every change is written to Postgres first, together with a row in an outbox table ("add these pieces", "remove these"). A worker applies the outbox to the search database. | If the second write fails, the change waits in the outbox. The index never points at a clause that Postgres does not have. |
-| When a policy is added or removed, its pieces, their term counts and the corpus statistics change in one transaction. | BM25 never mixes old and new statistics. |
-| Every indexed piece carries its document version. When the text is fetched in step 4, ids that are not part of a current version are dropped. | A revised policy never shows its old text, even before the index has caught up. |
-| At start and once a day, a check compares the piece ids of each document version in both databases. | A stale or partial index is found and rebuilt, not trusted. |
+| The main database keeps each text's vector, with its model, next to the text. | The vector database can be rebuilt at any time without embedding again. Changing the embedding model is a deliberate full re-embed. |
+| A policy added, replaced or retired is written to the main database together with an outbox row, in one transaction (`policy_ingest.py`). The page that saved it then applies the outbox at once. | If that fails, the change waits in the outbox. The vector database never points at a clause the main database does not have. |
+| A background worker looks at the outbox every 60 seconds and applies what waits. After a failure it waits longer each time, up to 30 minutes. The Policies tab shows how many changes are waiting and the last error. | Catches a change whose update failed (the vector database was down), one saved by another process, and one waiting at start-up. A session-level lock makes sure only one process applies the outbox at a time. |
+| Indexing a policy removes what was indexed for it and writes its rows and keyword counts in one transaction. | BM25 never mixes old and new statistics, and applying the same entry twice changes nothing. |
+| Search uses only the current versions, read from the main database. | A replaced or retired policy never shows its old text, even before the vector database has caught up. A new one scores 0 until it is indexed. |
+| `search_db.py check` compares the two: the versions indexed, each row's text and vector, the keyword counts. It changes nothing. `search_db.py rebuild` indexes everything again. | A stale or partial index can be found and rebuilt. The check is run by hand; it is not yet scheduled. |
 
-### What changes from today
+### Moving in, and the commands
 
-| Today | Target | Why |
+| Command | What it does |
+|---|---|
+| `python readily/db.py migrate main` / `migrate search` | Applies the numbered SQL files not yet applied, in order, in one transaction, and records each file's hash. A file that was applied and then edited is refused: a schema change is a new file. |
+| `python readily/db.py status main` | Lists applied and pending migrations. |
+| `python readily/db_import.py ...` | Moves the files into an empty database, once, in one transaction: the policy library, the APLs, the questionnaires and guides with their answers and reviews, the journal, every paid call and saved answer. `--tz` says which zone the files' times were written in. |
+| `python readily/search_db.py rebuild` / `sync` / `check` | Fills the vector database from the main one, applies the outbox, or compares the two. |
+
+Without `--dsn`, each command uses `DATABASE_URL` (and `SEARCH_DATABASE_URL`, else the same database). No command prints a database address.
+
+### What changed from the file version
+
+| On files | On Postgres | Why |
 |---|---|---|
-| JSON files, copied to a private dataset every 2 minutes (section 10) | Postgres | Several analysts, safe concurrent edits, and history queries ("which verdicts relied on GG.1354?"). |
-| Vectors and the BM25 index in the web server's memory, fused in Python | A search database that runs meaning, keywords and RRF in one SQL query | Adding or removing one policy at a time, filtering by policy or program inside the search, and keeping the index apart from the record, so search load never slows Alex's saves. One technology (Postgres) for the team to run. |
-| The embedding model inside the web server | The same, with its vectors kept in Postgres | One Space to run. The model needs 1.7 GB of memory and 0.3 s per question on the CPU (EXPERIMENTS.md 3.18), which one app server carries. A separate embedding service was built and tested: its vectors matched the local model's and search results were identical. It was set aside because, with one app server, it adds a second Space, a shared key and a network call without making anything better. |
+| JSON files, copied to a private dataset every 2 minutes (section 10) | The main database | Several analysts, safe concurrent edits, history queries ("which answers relied on GG.1354?"), and rules the database enforces: the journal and the spend record cannot be rewritten, and a decision cannot skip the journal. |
+| Vectors and the BM25 index in the web server's memory, fused in Python | The vector database ranks in SQL | One policy is added or removed at a time, and the index is kept apart from the record, so search load never slows Alex's saves. |
+| The embedding model inside the web server | The same, with its vectors kept in the main database | One Space to run. The model needs 1.7 GB of memory and 0.3 s per question on the CPU (EXPERIMENTS.md 3.18), which one app server carries. A separate embedding service was built and tested: its vectors matched the local model's and search results were identical. It was set aside because, with one app server, it adds a second Space, a shared key and a network call without making anything better. |
 
-### Still to decide
+### Still open
 
-| Question | Options | Decided by |
-|---|---|---|
-| Vector index | Exact search (no index), HNSW, or IVFFlat, and their search settings. At today's 7,755 pieces exact search is fast; an approximate index can miss a clause. | The search test on LegalBench-RAG, which runs all three (EXPERIMENTS.md). |
-| Filtered search | With an approximate index, a filter (one program's policies) can leave fewer than 200 results. pgvector 0.8 adds iterative index scans for this. | Needed only if search is filtered inside the query. |
-| Embedding model in its own service | Keep it in the app server, or move it to a service of its own that every part calls. | Worth moving when something outside the app server needs vectors (a worker on another machine, rebuilding the index from a laptop, or two app servers each loading 1.7 GB), or when embedding a large upload slows the searches Alex is waiting on. `embedder.py` is the only place that would change. |
+| Question | When it matters |
+|---|---|
+| Scheduling `search_db.py check` (at start and once a day) | Today it runs by hand. Worth scheduling once several people change the library. |
+| An approximate vector index (HNSW or IVFFlat) | Exact search takes about 150 ms at 7,755 clauses and grows with the library. An approximate index would be measured again with `search_parity.py` before use, since the last one changed what Reed reads. |
+| The embedding model in its own service | When something outside the app server needs vectors (a worker on another machine, two app servers each loading 1.7 GB), or when embedding a large upload slows the searches Alex is waiting on. `embedder.py` is the only place that would change. |
+| Uploaded PDFs in object storage | They are still kept in the private dataset by `persist.py`. Supabase Storage or another bucket would remove the last file-based piece. |

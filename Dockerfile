@@ -4,7 +4,11 @@
 # Secrets come from the environment (Space settings), never from the image:
 #   ANTHROPIC_API_KEY   the API key for Reed's paid calls
 #   APP_PASSCODE        unlocks paid and saving actions in the app
-# Without them the app still opens read-only.
+#   DATABASE_URL        the main Postgres database (Supabase: the Session pooler address, which keeps
+#                       one connection per session, as the vector database worker's lock needs)
+#   SEARCH_DATABASE_URL the vector database, if not in the same database as the main one
+#   HF_TOKEN, READILY_SYNC_REPO   the private dataset that keeps uploaded PDFs across restarts
+# Without the first two the app still opens read-only. Without DATABASE_URL it runs on the files.
 
 FROM python:3.14-slim
 

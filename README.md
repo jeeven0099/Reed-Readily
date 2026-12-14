@@ -15,7 +15,7 @@ Reed runs on Anthropic's API in two tiers: Sonnet 5.5 gives the verdicts and Hai
 
 | Document | What it covers |
 |---|---|
-| [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) | How the whole system is built and what each part does: ingest, search, verdicts, the Guide-updates job, the app's four tabs, cost control, deployment and security |
+| [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) | How the whole system is built and what each part does: ingest, search, verdicts, the Guide-updates job, the app's four tabs, cost control, deployment, security, and the main and vector databases |
 | [docs/EXPERIMENTS.md](docs/EXPERIMENTS.md) | Every variation tried, on every test set, with its numbers and the decision taken |
 | [docs/FUTURE_WORK.md](docs/FUTURE_WORK.md) | What comes next, and the evidence behind each item |
 | [docs/WORK_JOURNAL.md](docs/WORK_JOURNAL.md) | The build timeline, Thursday morning to Saturday evening |
@@ -276,6 +276,8 @@ Before glossary definitions were added, the gap tier was 26 / 8 / 2 / 34 (44 gap
 
 Alex can add, replace or retire a P&P. A new PDF is split (section 2) and previewed first. Only new clause texts are embedded, so it is local and free. The new library replaces the old one in one step, and every change is logged in `library/changes.jsonl`.
 
+On Postgres (section 13) the library is the main database (`readily/policy_ingest.py`, `readily/library_db.py`): the new version, its clauses and glossary, a journal entry and an outbox entry for the vector database are written in one transaction, and old versions are kept for the answers that cite them. Answers citing a clause whose wording did not change move to the new version; the others are flagged for a recheck. The page then updates the vector database at once; if that fails, a background worker retries every 60 seconds (longer after repeated failures, up to 30 minutes), and the tab shows how many changes are waiting.
+
 Tables are shown as tables: column headings, then the rows, with a darker line between the groups of rows that are searched as one piece. A link to one of those pieces ("Open in full P&P") marks its rows. A grid is shown only while its pieces' text still matches the library; otherwise the rows are shown as text, one piece each, as before.
 
 ---
@@ -347,6 +349,13 @@ The parts that decide without a model have unit tests in `tests/`:
 | `test_persist.py` | Saving to the private dataset, with a stand-in for Hugging Face (no network): off unless configured, needs a token, refuses a public dataset, keeps saving off if the restore fails, and saves exactly Alex's work and Reed's cache (not staging, temporary folders or `*.tmp` files) |
 | `test_index_inputs.py` | The committed search indexes match the committed policy files on any machine (the input hash ignores Windows/Linux line endings), and the Docker image bakes in the same search model the index was built with |
 | `test_verdict_lenient.py` | The lenient experiment's checks: several quotes all verified, unrelated policies never combined into "met", related ones (same policy, glossary, named by number, same program) allowed |
+| `test_db_schema.py` | The migrations: they apply in order, an edited applied file is refused, the journal and spend record refuse updates and deletes, a changed answer is journaled by the database, rechecks are flagged only for changed clauses |
+| `test_library_db.py`, `test_policy_ingest.py` | The policy library in the main database: loading it gives exactly what the files held; adding, replacing and retiring a policy |
+| `test_search_db.py`, `test_search_pg.py` | The vector database: a rebuild indexes exactly the current library, the outbox is applied once, `check` finds a difference; search over the databases ranks as search over the files |
+| `test_answers_pg.py` | Questionnaires on Postgres: each question a row with Reed's answer in its columns, one row per part and per clause Reed read, Alex's decisions journaled by the database |
+| `test_policies_app_pg.py` | The Policies tab on Postgres: browsing, replacing and retiring a policy updates main and the vector database; a failed update waits in the outbox and the worker applies it later |
+
+The database tests need a throwaway Postgres with pgvector, named by `READILY_TEST_DSN` (never the live database); each test builds its own scratch schemas. Without it they are skipped. CI runs them against a `pgvector/pgvector:pg16` service.
 
 These tests found one bug, since fixed: number words outside a short fixed list were read wrongly, so "seventy-two (72) hours" became "70-72" and "three hundred sixty-five (365)" became "3 100 60-365", and a keyword search for 72 or 365 missed them (272 of 7,755 policy pieces). After the fix the search test gave the same rank for every labelled question on all three sets; of the 64 questionnaire questions, 57 send Reed exactly the same request as before, 4 see the same clauses in a different order, and 3 swap one clause that was not cited.
 
@@ -369,8 +378,8 @@ npm ci && npm run typecheck                 # TypeScript check of app/static/*.j
 |---|---|
 | Structured output | Every call uses a JSON schema, so answers always parse. |
 | Prompt caching | The long system instructions are cached, so later calls read them at a tenth of the price. |
-| Response cache | Every response is saved under a hash of its request (`data/llm/responses`). Repeating the same request costs nothing. |
-| Ledger | Every billed call is logged with tokens and dollars in `data/llm/ledger.jsonl`. |
+| Response cache | Every response is saved under a hash of its request (`data/llm/responses`; on Postgres the `llm_responses` table). Repeating the same request costs nothing. |
+| Ledger | Every billed call is logged with tokens and dollars in `data/llm/ledger.jsonl`; on Postgres in `llm_calls`, which refuses updates and deletes. |
 | Estimates first | Billed scripts have `--dry-run`, and the app shows an estimate before running. |
 
 | Model | Used for | Input / output per million tokens |
@@ -423,11 +432,13 @@ One-time setup (done by the account owner):
 1. On Hugging Face, create a Space with the **Docker** SDK (blank template, CPU basic), for example `<user>/reed-readily`. Creating a Docker Space needs a PRO account; the CPU hardware itself is free.
 2. Create a **private** dataset for saved work, for example `<user>/reed-readily-data` (New → Dataset → Private). It can stay empty.
 3. Create a fine-grained Hugging Face access token with write access to that Space and that dataset.
-4. In the Space's **Settings → Variables and secrets**, add the secrets `ANTHROPIC_API_KEY`, `APP_PASSCODE`, `HF_TOKEN` (the token) and `READILY_SYNC_REPO` (`<user>/reed-readily-data`). Without the first two, the app still opens, read-only. Without the last two, it works but forgets saved work on restart.
+4. In the Space's **Settings → Variables and secrets**, add the secrets `ANTHROPIC_API_KEY`, `APP_PASSCODE`, `DATABASE_URL`, `HF_TOKEN` (the token) and `READILY_SYNC_REPO` (`<user>/reed-readily-data`). `DATABASE_URL` is the Supabase project's **Session pooler** address (not the transaction pooler on port 6543: the vector database's worker holds a lock for its session). Add `SEARCH_DATABASE_URL` only if the vector database is in another database. Without the first two, the app still opens, read-only. Without `DATABASE_URL` it runs on files. Without the last two, uploaded PDFs (and, on files, all saved work) are forgotten on restart.
 5. On GitHub, **Settings → Secrets and variables → Actions**: add the secret `HF_TOKEN` (the same token) and the variable `HF_SPACE` (`<user>/reed-readily`). Until `HF_SPACE` is set, the deploy step is skipped.
 6. Push to `main`, or run the CI workflow by hand (**Actions → CI → Run workflow**).
 
 #### Saved work survives restarts
+
+On Postgres, Alex's and Reed's work is in the main database and survives restarts as it is; the private dataset keeps only the uploaded PDFs (policy PDFs and questionnaire forms), in the way described below. On files, the dataset keeps everything:
 
 The Space's own disk is wiped whenever it restarts or is redeployed. Alex's saved work (decisions, rule edits, uploaded policies and the rebuilt index, answers, the journal) and Reed's response cache and spend ledger are therefore copied to the private dataset (`readily/persist.py`, using the Hugging Face library's scheduled folder upload):
 
@@ -441,7 +452,26 @@ Safeguards: if the download fails, saving stays off for that run, so the startin
 
 One consequence: once something is saved, a newer committed copy of the same file (for example a fresh questionnaire run made on a laptop and pushed) does not replace it on the live site. To start the live site again from the committed data, delete the `app/` and `llm/` folders in the dataset (or point `READILY_SYNC_REPO` at a new private dataset) and restart the Space. Runs made on the live site itself are saved as usual.
 
-This is the single-user version of persistence. Several analysts working at once need a database (see `docs/design.md`).
+This is the file version of persistence, for one analyst. Several analysts working at once use the database version below.
+
+### Running on Postgres
+
+With `DATABASE_URL` set, the app keeps everything in Postgres: the main database (schema `readily`, the source of truth) and the vector database (schema `search`, which search ranks in and which is rebuilt from the main one). Both can live in one database. How it is built: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) section 13.
+
+Postgres 14 or later with the pgvector extension (Supabase has it). Set up once, in order:
+
+```
+python readily/db.py migrate main          # db/main/0001-0005: tables, triggers
+python readily/db.py migrate search        # db/search/0001-0002: the vector database
+python readily/db.py status main           # applied and pending migrations
+python readily/db_import.py --app data/app --apl data/apl --pdfs "../Public Policies" --docs .. --tz America/Chicago
+python readily/search_db.py rebuild        # index every current policy (local embedding, free)
+python readily/search_db.py check          # "check: main and search agree"
+```
+
+Each command reads `DATABASE_URL` (and `SEARCH_DATABASE_URL`, else the same database), or takes `--dsn`; none prints the address. The import runs once, into a database that holds no documents yet, in one transaction. `--tz` names the zone the files' times were written in: a laptop's local zone, or UTC for files saved on the live site. A database on another machine is reached over TLS only.
+
+After that the app keeps the vector database in step by itself (section 10). `search_db.py check` can be run at any time; it changes nothing. `search_db.py rebuild` indexes everything again. `python readily/search_parity.py --dsn "..."` compares search over the databases with search over the files for every request the app makes (no API calls).
 
 #### Keeping the site awake
 
@@ -490,7 +520,15 @@ It derives the address from `HF_SPACE` (`<user>/reed-readily` → `https://<user
 | `readily/show_prompts.py` | Shows the exact requests that would be sent for chosen items, without sending anything |
 | `app/server.py`, `app/static/` | The web app (FastAPI + plain JavaScript; Reed's 3D figure is `reed.js`) |
 | `Dockerfile`, `.dockerignore` | The app image for the Hugging Face Space |
-| `readily/persist.py` | Live site only: restores saved work from the private dataset at start and uploads changes every 2 minutes |
+| `readily/persist.py` | Live site only: restores saved work from the private dataset at start and uploads changes every 2 minutes (on Postgres: the uploaded PDFs only) |
+| `readily/db.py`, `db/main/*.sql`, `db/search/*.sql` | Database connections and numbered migrations: the main database (schema `readily`) and the vector database (schema `search`) |
+| `readily/library_db.py`, `readily/policy_ingest.py` | The policy library in the main database: load it, add, replace or retire a policy |
+| `readily/answers_db.py` | Questionnaires and guides in the main database: each question or rule a row, its parts and what Reed read in their own tables |
+| `readily/search_db.py` | Fills the vector database from the main one, applies the outbox, checks the two agree |
+| `readily/search_pg.py` | Search on Postgres: the vector database ranks, `search.py` does the rest |
+| `readily/embedder.py` | The search model, in the app's process, with its vectors kept in the main database |
+| `readily/db_import.py` | Moves the files into an empty main database, once |
+| `readily/search_parity.py` | Compares search over the databases with search over the files, for every request the app makes |
 | `.github/workflows/keep_awake.yml` | Visits the live site every 6 hours when `KEEP_AWAKE` is `true`; fails if it does not answer |
 | `deploy/smoke_test.sh` | Starts the image and checks the page, the read-only API, the health check, the passcode lock and search |
 | `deploy/space_header.md`, `deploy/space.gitattributes` | The Space's settings header (prepended to this README) and its large-file rules, used by the deploy job |

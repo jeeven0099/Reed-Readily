@@ -57,11 +57,11 @@ The present system is a working single-analyst version: one library, one user, o
 
 ## 5. Platform for continuous use
 
-The present build stores everything in files and serves one analyst. `docs/design.md` describes the target platform.
+Storage is now in Postgres: a main database and a vector database (ARCHITECTURE.md section 13). `docs/design.md` describes the rest of the target platform.
 
 | Item | Why |
 |---|---|
-| **Database** | Move policies, rules, answers, decisions and the journal from JSON files into Postgres, using the data model in `design.md`. This allows several analysts, history queries and safe concurrent edits. |
+| **Database follow-ups** | Done: policies, questionnaires, guides, answers, reviews, the journal and spend are in the main database, and search ranks in the vector database. Still to do: run `search_db.py check` on a schedule (today it runs by hand), and move uploaded PDFs from the private dataset to object storage. |
 | **Job queue** | Billed runs now run as background threads in the web server. A proper queue would survive restarts, allow retries, and show a run's history. |
 | **Accounts and roles** | Replace the single passcode with sign-in, an analyst and a reviewer role, and per-user journals. |
 | **Assigning and approving** | Let Alex assign a gap to a policy owner and track it until the policy is revised. |
