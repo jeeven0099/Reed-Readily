@@ -105,9 +105,9 @@ CHECKED = {"reed_status": "in_policy", "reed_explanation": "x", "checked_at": "2
 
 def test_applies_once_then_up_to_date(conn, schema):
     assert db.migrate(conn, MAIN, schema) == ["0001_policies.sql", "0002_documents.sql", "0003_spend.sql",
-                                              "0004_rechecks.sql"]
+                                              "0004_rechecks.sql", "0005_answers.sql"]
     assert db.migrate(conn, MAIN, schema) == []
-    assert set(db.applied(conn, schema)) == {1, 2, 3, 4}
+    assert set(db.applied(conn, schema)) == {1, 2, 3, 4, 5}
 
 
 def test_the_policy_library_can_be_set_up_alone(conn, schema):
@@ -118,7 +118,8 @@ def test_the_policy_library_can_be_set_up_alone(conn, schema):
     assert all(has(t) for t in ("policies", "policy_clauses", "policy_glossary", "embeddings", "journal", "outbox"))
     assert not any(has(t) for t in ("documents", "questionnaires", "guides", "guide_rules", "llm_calls"))
     # the rest goes on later, and a journal entry can then name a document only if it exists
-    assert db.migrate(conn, MAIN, schema) == ["0002_documents.sql", "0003_spend.sql", "0004_rechecks.sql"]
+    assert db.migrate(conn, MAIN, schema) == ["0002_documents.sql", "0003_spend.sql", "0004_rechecks.sql",
+                                              "0005_answers.sql"]
     conn.execute(f"SET search_path TO {schema}, public")
     with pytest.raises(errors.ForeignKeyViolation):
         conn.execute("INSERT INTO journal (by, tab, guide_id, action) VALUES ('alex', 'guide', 999, 'edit rule')")
@@ -197,7 +198,8 @@ def test_two_instances_starting_together_apply_it_once(schema):
     for t in threads:
         t.join()
     assert not failures
-    assert sorted(results) == [[], ["0001_policies.sql", "0002_documents.sql", "0003_spend.sql", "0004_rechecks.sql"]]
+    assert sorted(results) == [[], ["0001_policies.sql", "0002_documents.sql", "0003_spend.sql", "0004_rechecks.sql",
+                                    "0005_answers.sql"]]
 
 
 # ---------------------------------------------------------------- the schema's rules
@@ -270,7 +272,7 @@ def test_answers_take_only_their_values(s):
                 {"alex_status": "partly", "reviewed_by": "alex"}):
         with pytest.raises(errors.CheckViolation):
             rule(s, g, **bad)
-    rule(s, g, **CHECKED, alex_status="partly", alex_notes="see GG.1355", reviewed_by="alex",
+    rule(s, g, **CHECKED, alex_action="change", alex_status="partly", alex_notes="see GG.1355", reviewed_by="alex",
          reviewed_at="2026-12-12 10:00+00")
 
 
@@ -392,7 +394,7 @@ def test_the_migration_puts_earlier_replacements_right(conn, schema):
         new = policy(s, version=2)
         na, _ = clause(s, new, "II.A", text="same"), clause(s, new, "II.B", text="after")
     assert s("SELECT count(*) FROM questionnaire_questions WHERE needs_recheck").fetchone()[0] == 2
-    assert db.migrate(conn, MAIN, schema) == ["0004_rechecks.sql"]
+    assert db.migrate(conn, MAIN, schema, upto=4) == ["0004_rechecks.sql"]
     rows = dict((i, (c, f)) for i, c, f in s("SELECT id, clause_ids, needs_recheck FROM questionnaire_questions"))
     assert rows == {q_same: ([na], False), q_changed: ([b], True)}
     assert s("SELECT by, item, action FROM journal").fetchall() == [("migration 0004", "Q1", "citations moved")]
@@ -407,13 +409,15 @@ def test_every_change_to_an_answer_or_review_is_journaled(s, conn):
     with conn.transaction():
         s("SET LOCAL readily.by = 'alex'")
         s("""UPDATE questionnaire_questions SET alex_answer = 'Yes', alex_notes = 'GG.1503 covers it',
-                    reviewed_at = now(), reviewed_by = 'alex' WHERE id = %s""", [q])
+                    reviewed_at = now(), reviewed_by = 'alex', alex_action = 'change', alex_verdict = 'covered'
+              WHERE id = %s""", [q])
     s("UPDATE guide_rules SET reed_status = 'partly', checked_at = now() WHERE id = %s", [r])
     rows = s("""SELECT by, tab, questionnaire_id, guide_id, item, action, detail FROM journal ORDER BY id""").fetchall()
     assert [r_[:6] for r_ in rows] == [
         ("alex", "questionnaire", qn, None, "Q7", "review changed"),
         (conn.info.user, "guide", None, g, "VIII.referrals.A3", "answer changed")]
-    assert rows[0][6]["changed"] == ["alex_answer", "alex_notes", "reviewed_at", "reviewed_by"]
+    assert rows[0][6]["changed"] == ["alex_answer", "alex_notes", "reviewed_at", "reviewed_by", "alex_action",
+                                     "alex_verdict"]
     assert rows[0][6]["was"]["alex_notes"] == "" and rows[0][6]["was"]["reed_verdict"] == "not_covered"
     assert rows[1][6]["changed"] == ["reed_status", "checked_at"]
     assert rows[1][6]["was"]["reed_status"] == "in_policy"

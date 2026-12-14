@@ -26,6 +26,7 @@ persist.start(ROOT / "data")   # live site only: bring back saved work before an
 import guide_update as gu  # noqa: E402
 import questionnaire_app as qa  # noqa: E402
 import policies_app as pa  # noqa: E402
+pa.start()   # on Postgres (DATABASE_URL): Reed's saved answers and spend in the main database
 
 STATIC = Path(__file__).parent / "static"
 MAX_PDF = 40 * 1024 * 1024
@@ -36,6 +37,7 @@ MAX_PDF = 40 * 1024 * 1024
 async def lifespan(_app):
     yield
     persist.flush()   # stopping (a deploy or restart): save what was done since the last save
+    pa.stop_worker()  # on Postgres: the vector database worker finishes what it is applying
 
 
 app = FastAPI(title="Readily", lifespan=lifespan)
@@ -105,7 +107,8 @@ def start_job(kind: str, label: str, fn, **meta) -> dict:
         try:
             job["result"] = fn(progress)
             job["status"] = "done"
-            job["message"] = "Finished"
+            notice = job["result"].get("notice") if isinstance(job["result"], dict) else None
+            job["message"] = notice or "Finished"
         except Exception as e:
             traceback.print_exc()
             job["status"] = "failed"   # a ValueError is a message for Alex; anything else is a bug

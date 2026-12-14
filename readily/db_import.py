@@ -35,6 +35,7 @@ from zoneinfo import ZoneInfo
 import numpy as np
 
 sys.path.insert(0, str(Path(__file__).parent))
+import answers_db  # noqa: E402
 import db  # noqa: E402
 import library_db as L  # noqa: E402
 from build_index import MODEL, policy_summary, read_jsonl, sha  # noqa: E402
@@ -300,9 +301,6 @@ def import_questionnaire(conn, d: Path, clock: Clock, pieces: Pieces, apls: dict
     # answers saved before answered_at was written: the time the answers file was last written
     answers_at = (datetime.fromtimestamp((d / "answers.json").stat().st_mtime, clock.tz)
                   if (d / "answers.json").exists() else None)
-    review = _read(d / "review.json", {})
-    if review:
-        raise ImportError_(f"{m['id']}: Alex's reviews are not imported yet ({len(review)} found)")
     apl = apls.get(m.get("apl"))
     if m.get("apl") and not apl:
         raise ImportError_(f"{m['id']}: its APL {m['apl']} was not imported (give --apl)")
@@ -348,9 +346,19 @@ def import_questionnaire(conn, d: Path, clock: Clock, pieces: Pieces, apls: dict
     extra = set(answers) - {q["n"] for q in qs}
     if extra:
         raise ImportError_(f"{m['id']}: answers for questions it does not have: {sorted(extra)}")
+    _records(conn, "questionnaire", d, clock)
     log(f"questionnaire {m['id']}: {len(qs)} questions ({n_linked} linked to their APL passages), "
         f"{n_ans} answers")
     return {"id": qid, "questions": len(qs), "answers": n_ans, "linked": n_linked}
+
+
+def _records(conn, kind: str, d: Path, clock: Clock) -> None:
+    """The rest of what the tab keeps (answers_db): the APL passages, each answer's parts and what
+    Reed read, Alex's reviews, a Guide's parts and rulings ... as the app itself saves them."""
+    for name in answers_db.NAMES[kind]:
+        data = _read(d / f"{name}.json", None)
+        if data is not None:
+            answers_db.save(conn, kind, d.name, name, data, REVIEWER, imported_from=clock.tz)
 
 
 # ---------------------------------------------------------------- guides
@@ -362,8 +370,6 @@ def import_guide(conn, d: Path, pdfs: Path | None, clock: Clock, pieces: Pieces,
     m = _read(d / "meta.json", None)
     if not m:
         raise ImportError_(f"{d}: no meta.json")
-    if _read(d / "decisions.json", {}):
-        raise ImportError_(f"{m['id']}: Alex's decisions are not imported yet")
     rules = _read(d / "rules.json", [])
     checks = _read(d / "checks.json", {})
     parts = _read(d / "parts.json", {})
@@ -417,6 +423,7 @@ def import_guide(conn, d: Path, pdfs: Path | None, clock: Clock, pieces: Pieces,
     extra = set(checks) - {r["id"] for r in rules}
     if extra:
         raise ImportError_(f"{m['id']}: checks for rules it does not have: {sorted(extra)[:10]}")
+    _records(conn, "guide", d, clock)
     log(f"guide {m['id']}: {len(rules)} rules, {n_chk} checked by Reed")
     return {"id": gid, "rules": len(rules), "checked": n_chk}
 

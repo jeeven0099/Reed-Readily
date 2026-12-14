@@ -825,7 +825,8 @@ const SECT = { POLICY: "II. Policy", PROCEDURE: "III. Procedure" };
 async function loadPolicies(open) {
   P.list = await api("/api/policies");
   const c = P.list.counts;
-  $("#pol-info").textContent = `${c.policies} P&Ps · ${c.clauses.toLocaleString()} clauses · ${c.folders} folders · search index built ${P.list.index_built || "?"}`;
+  $("#pol-info").textContent = `${c.policies} P&Ps · ${c.clauses.toLocaleString()} clauses · ${c.folders} folders · search index built ${P.list.index_built || "?"}`
+    + (P.list.index_waiting?.pending ? ` · ${nn(P.list.index_waiting.pending, "change", "changes")} waiting to reach the vector database${P.list.index_waiting.error ? " (Reed is retrying)" : ""}` : "");
   reedTab("policies", `These are the ${c.policies} Medi-Cal P&amp;Ps I search, ${c.clauses.toLocaleString()} clauses in all. When one is revised, upload the new PDF and I'll show you what changed before anything is saved.`);
   renderPolChanges();
   if (open !== undefined) P.open = open;

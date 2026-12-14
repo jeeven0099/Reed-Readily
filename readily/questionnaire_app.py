@@ -55,7 +55,7 @@ def qdir(qid: str) -> Path:
     if not re.fullmatch(r"[a-z0-9-]{1,60}", qid or ""):
         raise KeyError(qid)
     d = QDIR / qid
-    if not (d / "meta.json").exists():
+    if not gu._exists(d):
         raise KeyError(qid)
     return d
 
@@ -67,7 +67,7 @@ def meta(qid: str) -> dict:
 def _new_id(title: str) -> str:
     base = re.sub(r"[^a-z0-9]+", "-", title.lower()).strip("-")[:40] or "questionnaire"
     qid, k = base, 2
-    while (QDIR / qid).exists():
+    while (QDIR / qid).exists() or gu._exists(QDIR / qid):
         qid, k = f"{base}-{k}", k + 1
     return qid
 
@@ -75,7 +75,8 @@ def _new_id(title: str) -> str:
 def list_all() -> list[dict]:
     seed_default()
     out = []
-    for f in sorted(QDIR.glob("*/meta.json")):
+    for qid in gu._ids(QDIR):
+        f = QDIR / qid / "meta.json"
         m = _read(f, {})
         qs = _read(f.parent / "questions.json", [])
         ans = _read(f.parent / "answers.json", [])
@@ -215,7 +216,7 @@ def fill_form(qid: str) -> bytes:
 def seed_default() -> None:
     """The hospice questionnaire with the locked command-line answers, once."""
     d = QDIR / DEFAULT_ID
-    if (d / "meta.json").exists():
+    if gu.on_db() or (d / "meta.json").exists():     # on Postgres the import brought it (db_import)
         return
     src = ROOT / "data" / "questionnaire"
     form = ROOT.parent / "Regulatory Questionnaire.pdf"
@@ -297,12 +298,19 @@ def add_questionnaire(pdf: bytes, title: str, apl_pdf: bytes | None, progress=la
                   "automatically. Answers can still be exported as CSV."))
         _write(d / "meta.json", m)
         with LOCK:
-            if (QDIR / qid).exists():          # another upload took the name meanwhile
+            if (QDIR / qid).exists() or gu._exists(QDIR / qid):   # another upload took the name meanwhile
                 qid = m["id"] = _new_id(title)
                 m["step_fmt"] = f"questionnaire.{qid}.Q{{n}}"
                 _write(d / "meta.json", m)
             QDIR.mkdir(parents=True, exist_ok=True)
-            d.rename(QDIR / qid)
+            if gu.on_db():                     # the records to the database, the PDFs to its folder
+                gu._write_all(QDIR / qid, {f.stem: _read(f, None) for f in
+                                           sorted(d.glob("*.json"), key=lambda f: f.stem != "meta")})
+                (QDIR / qid).mkdir()
+                for f in d.glob("*.pdf"):
+                    shutil.move(str(f), str(QDIR / qid / f.name))
+            else:
+                d.rename(QDIR / qid)
     except ValueError as e:
         raise ValueError(f"I couldn't read \u201c{title}\u201d as a questionnaire. {e}") from e
     finally:
@@ -354,14 +362,13 @@ def add_question(text: str, reference: str = "") -> dict:
     """A question Alex types in. Kept in 'My questions' (no form)."""
     d = QDIR / MINE_ID
     with LOCK:
-        if not (d / "meta.json").exists():
+        if not gu._exists(d):
             d.mkdir(parents=True, exist_ok=True)
-            for f, v in (("questions.json", []), ("answers.json", []), ("review.json", {}),
-                         ("parts.json", {}), ("passages.json", {})):
-                _write(d / f, v)
-            _write(d / "meta.json", {"id": MINE_ID, "title": "My questions", "apl": None,
-                                     "added": time.strftime("%Y-%m-%d %H:%M"), "status": "ready", "has_form": False,
-                                     "source_fmt": "Question from Alex Q{n}", "step_fmt": "mine.Q{n}"})
+            gu._write_all(d, {"meta": {"id": MINE_ID, "title": "My questions", "apl": None,
+                                       "added": time.strftime("%Y-%m-%d %H:%M"), "status": "ready",
+                                       "has_form": False, "source_fmt": "Question from Alex Q{n}",
+                                       "step_fmt": "mine.Q{n}"},
+                              "questions": [], "answers": [], "review": {}, "parts": {}, "passages": {}})
         qs = _read(d / "questions.json", [])
         q = {"n": max((x["n"] for x in qs), default=0) + 1, "text": text.strip(), "reference": reference.strip()}
         _write(d / "questions.json", qs + [q])
@@ -516,9 +523,12 @@ def decide(qid: str, n: int, action: str, verdict: str | None, citations: list[s
         rev = _read(d / "review.json", {})
         if action == "undo":
             old = rev.pop(str(n), None)
-            _write(d / "review.json", rev)
-            journal({"tab": "questionnaire", "questionnaire": qid, "item": f"Q{n}", "action": "undo",
-                     "question": a["question"], "from": (old or {}).get("verdict")})
+            entry = {"tab": "questionnaire", "questionnaire": qid, "item": f"Q{n}", "action": "undo",
+                     "question": a["question"], "from": (old or {}).get("verdict")}
+            with gu.deciding(entry):
+                _write(d / "review.json", rev)
+            if not gu.on_db():
+                journal(entry)
             return {}
         if action == "accept":
             verdict = a["verdict"]
@@ -532,11 +542,14 @@ def decide(qid: str, n: int, action: str, verdict: str | None, citations: list[s
         dec = {"action": action, "verdict": verdict, "answer": answer_of(verdict), "model_verdict": a["verdict"],
                "citations": cites, "note": note or "", "t": time.strftime("%Y-%m-%d %H:%M")}
         rev[str(n)] = dec
-        _write(d / "review.json", rev)
-    model_cites = [c["clause_id"] for c in a.get("citations") or []]
-    journal({"tab": "questionnaire", "questionnaire": qid, "item": f"Q{n}", "action": action,
-             "question": a["question"], "model_verdict": a["verdict"], "verdict": verdict, "note": note or "",
-             "citations": cites, "citations_changed": sorted(set(cites) ^ set(model_cites))})
+        model_cites = [c["clause_id"] for c in a.get("citations") or []]
+        entry = {"tab": "questionnaire", "questionnaire": qid, "item": f"Q{n}", "action": action,
+                 "question": a["question"], "model_verdict": a["verdict"], "verdict": verdict, "note": note or "",
+                 "citations": cites, "citations_changed": sorted(set(cites) ^ set(model_cites))}
+        with gu.deciding(entry):
+            _write(d / "review.json", rev)
+    if not gu.on_db():
+        journal(entry)
     return dec
 
 

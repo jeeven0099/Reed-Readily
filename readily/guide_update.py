@@ -19,12 +19,17 @@ Everything a Guide has is kept in its own folder, data/app/guides/<id>/:
 
 and data/app/journal.jsonl records every decision and rule edit, for the Profile tab.
 
+On Postgres (DATABASE_URL set) the same records are rows and columns of the main database instead
+(answers_db: guides, guide_parts, guide_rules, answer_parts ...) and the journal is the main
+journal; _read and _write below send a Guide's or a questionnaire's record there, so the code of
+the two tabs is the same either way. The PDFs stay in the folders.
+
 The January 2026 ECM Guide is filled from the earlier command-line run (data/ecm/) the first
 time the app starts, so its rules and checks are not paid for twice.
 """
 from __future__ import annotations
 
-import csv, hashlib, io, json, os, re, shutil, threading, time
+import contextlib, csv, hashlib, io, json, os, re, shutil, threading, time
 from collections import Counter
 from pathlib import Path
 
@@ -32,6 +37,7 @@ import sys
 sys.path.insert(0, str(Path(__file__).parent))
 
 from gaps import tier, ORDER  # noqa: E402
+import answers_db  # noqa: E402
 import guide_parts  # noqa: E402
 import word_doc  # noqa: E402
 
@@ -52,22 +58,89 @@ LOCK = threading.RLock()             # one writer at a time for every file below
 
 
 # ---------------------------------------------------------------- storage
+def on_db() -> bool:
+    """Whether Guides and questionnaires are kept in the main database (policies_app.database)."""
+    import policies_app as pa
+    return pa.database()
+
+
+def _record(path: Path) -> tuple[str, str, str] | None:
+    """On Postgres, a Guide's or questionnaire's record (guides/<id>/rules.json) as (kind, id, name)."""
+    p = Path(path)
+    kind = {"questionnaires": "questionnaire", "guides": "guide"}.get(p.parent.parent.name)
+    if kind and p.suffix == ".json" and p.stem in answers_db.NAMES[kind] and on_db():
+        return kind, p.parent.name, p.stem
+    return None
+
+
 def _read(path: Path, default):
+    r = _record(path)
+    if r:
+        import policies_app as pa
+        return answers_db.load(pa.store("main"), *r, default)
     return json.loads(path.read_text(encoding="utf-8")) if path.exists() else default
 
 
 def _write(path: Path, data) -> None:
+    r = _record(path)
+    if r:
+        import policies_app as pa
+        with pa._own("main") as c:
+            answers_db.save(c, *r, data, pa.ANALYST)
+        return
     path.parent.mkdir(parents=True, exist_ok=True)
     tmp = path.with_suffix(path.suffix + ".tmp")
     tmp.write_text(json.dumps(data, indent=1, ensure_ascii=False), encoding="utf-8")
     tmp.replace(path)
 
 
+def _write_all(folder: Path, records: dict) -> None:
+    """Several records of one Guide or questionnaire, meta first; on Postgres in one transaction."""
+    if on_db():
+        import policies_app as pa
+        with pa._own("main") as c, c.transaction():
+            for name, data in records.items():
+                answers_db.save(c, *_record(folder / f"{name}.json"), data, pa.ANALYST)
+        return
+    for name, data in records.items():
+        _write(folder / f"{name}.json", data)
+
+
+def _exists(folder: Path) -> bool:
+    """Whether a Guide or questionnaire with this folder exists (its meta record)."""
+    r = _record(folder / "meta.json")
+    if r:
+        import policies_app as pa
+        return answers_db.exists(pa.store("main"), r[0], r[1])
+    return (folder / "meta.json").exists()
+
+
+def _ids(top: Path) -> list[str]:
+    """The Guides (top = GUIDES) or questionnaires there are, by id."""
+    kind = {"questionnaires": "questionnaire", "guides": "guide"}[top.name]
+    if on_db():
+        import policies_app as pa
+        return answers_db.codes(pa.store("main"), kind)
+    return sorted(f.parent.name for f in top.glob("*/meta.json"))
+
+
+def deciding(entry: dict):
+    """Around the write of Alex's decision. On Postgres the database journals the change itself
+    (with the row as it was) and this names it and adds entry's details; on files, a no-op and
+    the caller journals the entry."""
+    if not on_db():
+        return contextlib.nullcontext()
+    import policies_app as pa
+    return answers_db.acting(pa.ANALYST, entry["action"],
+                             {k: v for k, v in entry.items()
+                              if k not in ("t", "tab", "item", "action", "questionnaire", "guide")})
+
+
 def gdir(gid: str) -> Path:
     if not re.fullmatch(r"[a-z0-9-]{1,60}", gid or ""):
         raise KeyError(gid)
     d = GUIDES / gid
-    if not (d / "meta.json").exists():
+    if not _exists(d):
         raise KeyError(gid)
     return d
 
@@ -78,6 +151,11 @@ def meta(gid: str) -> dict:
 
 def journal(entry: dict) -> dict:
     entry = {"t": time.strftime("%Y-%m-%d %H:%M:%S"), **entry}
+    if on_db():
+        import policies_app as pa
+        with pa._own("main") as c:
+            answers_db.journal(c, entry, pa.ANALYST)
+        return entry
     with LOCK:
         JOURNAL.parent.mkdir(parents=True, exist_ok=True)
         with JOURNAL.open("a", encoding="utf-8") as f:
@@ -86,6 +164,9 @@ def journal(entry: dict) -> dict:
 
 
 def read_journal() -> list[dict]:
+    if on_db():
+        import policies_app as pa
+        return answers_db.read_journal(pa.store("main"), pa.ANALYST)
     if not JOURNAL.exists():
         return []
     return [json.loads(line) for line in JOURNAL.read_text(encoding="utf-8").splitlines() if line.strip()]
@@ -105,8 +186,8 @@ def _part_sig(part: dict) -> str:
 def list_guides() -> list[dict]:
     seed_default()
     out = []
-    for d in sorted(GUIDES.glob("*/meta.json")):
-        m = _read(d, {})
+    for gid in _ids(GUIDES):
+        m = _read(GUIDES / gid / "meta.json", {})
         out.append({k: m.get(k) for k in ("id", "title", "program", "added", "status", "markers")})
     out.sort(key=lambda m: (m["id"] != DEFAULT_ID, m.get("added") or ""))
     return out
@@ -136,7 +217,7 @@ def add_guide(pdf_bytes: bytes, title: str, program: str, progress=lambda **k: N
     from guide_structure import GuideParser
     base = re.sub(r"[^a-z0-9]+", "-", title.lower()).strip("-")[:40] or "guide"
     gid, k = base, 2
-    while (GUIDES / gid).exists():
+    while (GUIDES / gid).exists() or _exists(GUIDES / gid):
         gid, k = f"{base}-{k}", k + 1
     d = GUIDES / gid
     d.mkdir(parents=True)
@@ -160,7 +241,7 @@ def add_guide(pdf_bytes: bytes, title: str, program: str, progress=lambda **k: N
 def seed_default() -> None:
     """Fill the January 2026 ECM Guide from the earlier command-line run, once."""
     d = GUIDES / DEFAULT_ID
-    if (d / "meta.json").exists():
+    if on_db() or (d / "meta.json").exists():     # on Postgres the import brought it (db_import)
         return
     ecm = ROOT / "data" / "ecm"
     if not (ecm / "guide_structure.json").exists():
@@ -595,9 +676,12 @@ def decide(gid: str, rule_id: str, action: str, verdict: str | None, note: str) 
         elif action == "undo":
             decisions = _read(d / "decisions.json", {})
             old = decisions.pop(rule_id, None)
-            _write(d / "decisions.json", decisions)
-            journal({"tab": "guide", "guide": gid, "item": rule_id, "action": "undo",
-                     "question": c["question"], "from": (old or {}).get("verdict")})
+            entry = {"tab": "guide", "guide": gid, "item": rule_id, "action": "undo",
+                     "question": c["question"], "from": (old or {}).get("verdict")}
+            with deciding(entry):
+                _write(d / "decisions.json", decisions)
+            if not on_db():
+                journal(entry)
             return {}
         else:
             raise ValueError(action)
@@ -605,9 +689,12 @@ def decide(gid: str, rule_id: str, action: str, verdict: str | None, note: str) 
         dec = {"action": action, "verdict": verdict, "model_verdict": c["verdict"], "note": note or "",
                "t": time.strftime("%Y-%m-%d %H:%M")}
         decisions[rule_id] = dec
-        _write(d / "decisions.json", decisions)
-    journal({"tab": "guide", "guide": gid, "item": rule_id, "action": action, "question": c["question"],
-             "model_verdict": c["verdict"], "verdict": verdict, "note": note or ""})
+        entry = {"tab": "guide", "guide": gid, "item": rule_id, "action": action, "question": c["question"],
+                 "model_verdict": c["verdict"], "verdict": verdict, "note": note or ""}
+        with deciding(entry):
+            _write(d / "decisions.json", decisions)
+    if not on_db():
+        journal(entry)
     return dec
 
 
