@@ -4,7 +4,7 @@ This timeline runs from the first look at the data to the finished, deployed app
 
 Three principles, set early, shaped the work:
 - **"Do not use cheap options. It needs to be the best option."** (Thu 10:46) Accuracy comes first.
-- **"I don't want to spend too much, I believe that is what they are grading on."** (Thu 15:04) Every billed run gets an estimate and my approval first.
+- **Cost matters to a health plan, so every billed run gets an estimate and my approval first.** (Thu 15:04)
 - **"This is supposed to be a platform for Alex, so the system design should be built with the idea of Alex using it continuously."** (Fri 08:48)
 
 ---
