@@ -59,6 +59,8 @@ Both jobs share the same search and verdict steps. Only their input differs: que
 
 ### Questionnaire
 
+![Questionnaire pipeline: read the questionnaire, find what Reed reads, then the verdict, checks and Alex's review](docs/images/questionnaire_pipeline.png)
+
 | # | Step | What happens | Cost |
 |---|---|---|---|
 | 1 | Read the questionnaire | The PDF is read into numbered questions, with the APL pages each one cites. A file that cannot be read is refused with the reason (section 8). | free |
@@ -71,6 +73,8 @@ Both jobs share the same search and verdict steps. Only their input differs: que
 | 8 | Outputs | The filled-in form (PDF and CSV) and a draft email to her manager listing what the policies do not cover. | free |
 
 ### Guide updates
+
+![Guide-updates pipeline: read the guide, turn each part into rules, then check each rule against the P&Ps](docs/images/guide_updates_pipeline.png)
 
 | # | Step | What happens | Cost |
 |---|---|---|---|
@@ -321,3 +325,90 @@ Alex can browse every policy, and add, replace or retire one.
 | Vector database | Updated at once. If that fails, the change waits in the outbox and a background worker retries every 60 seconds, waiting longer after repeated failures (up to 30 minutes). The tab shows how many changes are waiting and the last error. Search reads only current versions, so a retired policy never shows its old text. |
 
 Tables are shown as tables: column headings, then the rows, with a darker line between the groups of rows that are searched as one piece. An **Open in full P&P** link marks the exact rows Reed read.
+
+---
+
+## 11. Repository structure
+
+```
+readily-module-2/
+├── app/                      the web app
+│   ├── server.py             FastAPI: serves the page and the API behind the four tabs
+│   ├── static/               the page: index.html, app.js (the tabs, filters and Reed's lines), app.css,
+│   │                         reed.js (Reed's 3D figure, drawn with the bundled Three.js in vendor/)
+│   └── types/                declarations for the TypeScript check of app.js
+├── readily/                  the pipeline: both jobs, search, Reed's calls, the databases (table below)
+│   └── prompts/              Reed's fixed instructions: the verdict (strict, and the lenient experiment), rule extraction
+├── db/
+│   ├── main/                 numbered SQL migrations of the main database (schema "readily")
+│   └── search/               numbered SQL migrations of the vector database (schema "search")
+├── data/                     the library as files, and every saved result (table below)
+├── tests/                    the unit tests; fixtures/ holds two real P&P PDFs
+├── docs/                     architecture, experiments, future work, work journal, design notes
+│   └── images/               the two pipeline diagrams above (PNG, with the SVG source)
+├── deploy/                   the Space's README header, and the smoke test CI runs before deploying
+├── .github/workflows/        ci.yml (lint, tests, type check; on main also build, smoke test, deploy), keep_awake.yml
+├── Dockerfile                the image the Space runs
+├── requirements.txt          Python packages for the app; requirements-dev.txt adds the test tools
+├── pyproject.toml            ruff and pytest settings
+└── package.json, tsconfig.json   TypeScript, used only to type-check app.js
+```
+
+### `readily/`: what each script does
+
+| Group | Script | What it does |
+|---|---|---|
+| **The tabs** | `questionnaire_app.py` | The Questionnaire tab: upload a questionnaire, answer it, Alex's review, the filled-in form and the draft email. |
+| | `guide_update.py` | The Guide-updates tab: read a guide, choose parts, extract rules, check them, Alex's decisions, CSV and Word export. |
+| | `policies_app.py` | The Policies tab: browse the library; add, replace or retire a policy. |
+| | `answers_db.py` | The two jobs' records (questionnaires, guides, answers, reviews) in the main database. |
+| | `persist.py` | Copies `data/app` and `data/llm` (uploaded PDFs, saved responses) to the private dataset every 2 minutes, and back on start, so they survive Space restarts. |
+| **Reading documents** | `split_policies.py` | Splits each P&P PDF into clauses by its layout, not with a model (section 3). |
+| | `defined_terms.py` | Finds the defined terms a clause uses, and their definitions: the clause's own policy first, else the glossary. |
+| | `parse_questionnaire.py` | Reads a questionnaire PDF into numbered questions with the APL pages each cites. |
+| | `apl.py` | Reads an APL and finds the passage each question was written from. |
+| | `guide_structure.py` | Reads a guide PDF into headings, paragraphs, lists, tables and numbered sentences. |
+| | `ecm_updates.py` | Maps the ECM Guide's "Updated January 2026" parts: pages, text, word count. |
+| | `guide_register.py` | Lists the numbered sentences of each part, so the extraction can be checked. |
+| | `guide_parts.py` | Cuts a guide into parts for the three choices: updated parts, whole guide, sections ticked. |
+| | `textnorm.py` | Normalises text for keyword search: number words to digits, stemming, ids kept whole. |
+| **Search** | `embedder.py` | Turns text into vectors with bge-large; the one place the embedding model is reached. |
+| | `search.py` | The search over files: three rankings fused by RRF, then neighbours, whole items and the Policy ↔ Procedure link. |
+| | `search_pg.py` | The same search, with the ranking done in the vector database. |
+| | `search_db.py` | Fills, syncs and checks the vector database from the main one (`rebuild`, `sync`, `check`). |
+| | `build_index.py` | Builds the indexes as files, for running without a database. |
+| | `split_query.py` | Has Haiku split a question into parts with roles, once, and saves them. |
+| **Reed** | `llm.py` | The only place that calls the model: structured output, prompt caching, a saved copy of every response, and its cost. |
+| | `verdict_prompt.py` | Builds a verdict request: instructions, the requirement, the clauses found and their definitions. |
+| | `verdict.py` | Decides one question or rule: search, Reed's verdict, quotes checked in code, the overall verdict worked out from the parts. |
+| | `extract_rules.py` | Turns each guide part into rules, and checks every sentence was used or ruled out. |
+| | `rule_checks.py` | Checks every number and unit in a rule against its source sentences. |
+| | `gaps.py` | Turns checked rules into the gap list, by tier. |
+| **Full runs from the command line** | `run_questionnaire.py` | Answers the whole questionnaire. |
+| | `run_ecm.py` | Checks every extracted ECM rule and builds the gap list. |
+| **Databases** | `db.py` | Connections, and the migrations in `db/` (`migrate`, `status`). |
+| | `library_db.py` | The policy library in the main database: versions, clauses, definitions, vectors. |
+| | `policy_ingest.py` | Adds, replaces or retires a policy, with its outbox entry, in one transaction. |
+| | `db_import.py` | Moves the file storage into an empty main database, once. |
+| **Tests and experiments** | `eval_search.py` | Measures search on the hand-labelled questions (free). |
+| | `eval_verdict.py` | Scores verdicts on the 33 labelled items (billed; `--dry-run` estimates first). |
+| | `search_parity.py` | Checks the database search returns what the file search does. |
+| | `legalbench_rag.py`, `legalbench_pg.py` | Measure the search on the outside benchmark LegalBench-RAG, in Python and in Postgres. |
+| | `make_windows.py` | Builds the overlapping-window pieces that lost to small pieces (EXPERIMENTS 3.12). |
+| | `show_prompts.py` | Shows the exact requests for chosen items, without sending anything. |
+| | `audit_pack.py` | Builds the review pack for the independent check of the labels. |
+| **Review pages and exports** | `questionnaire_page.py`, `review_page.py`, `rules_page.py` | Build stand-alone HTML pages of the answers, the verdict test and the extracted rules, for reading outside the app. |
+| | `word_doc.py` | A small Word (.docx) writer for the rules export. |
+
+### `data/`: what each folder holds
+
+| Folder | What it holds |
+|---|---|
+| `data/policies/` | The split library: policy records, clauses, definitions, tables, and the split report. |
+| `data/index/` | The search indexes as files: vectors and keyword counts. |
+| `data/apl/` | APL 25-008 as read, and the passage for each question. |
+| `data/questionnaire/` | The questions, the answers from each full run, and their review pages. |
+| `data/ecm/` | The ECM Guide as read, its updated parts, the rules per part, the checks and the gap list. |
+| `data/eval/` | The hand-labelled test sets and the verdict test results. |
+| `data/llm/` | `ledger.jsonl`, every billed call and its cost; `responses/`, every saved response, so a repeated request is free. |
+| `data/app/` | The app's saved work when it runs on files: the library, questionnaires and guides. |
